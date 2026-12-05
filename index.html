@@ -1,171 +1,281 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#101827">
-<meta name="description" content="Viral Radar - Smart Global and Bangladesh News and Trends Dashboard">
-<link rel="manifest" href="manifest.webmanifest">
-<title>Viral Radar</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d18">
+<title>VIRAL RADAR</title>
 
 <style>
 :root{
---bg:#0b1220;
---panel:#121d2e;
---panel2:#172438;
---text:#eef4ff;
---muted:#9aabc2;
---line:#26364d;
---accent:#73e0bb;
---blue:#8eb8ff;
---gold:#f5c76b;
---red:#ff8b8b;
+  --bg:#080d18;
+  --panel:#111a2b;
+  --panel2:#172238;
+  --border:#26344d;
+  --text:#edf3ff;
+  --muted:#91a1bb;
+  --blue:#5595ff;
+  --green:#31d69a;
+  --red:#ff667c;
+  --yellow:#ffc65c;
+  --purple:#b28aff;
 }
 *{box-sizing:border-box}
 body{
-margin:0;background:var(--bg);color:var(--text);
-font:15px system-ui,-apple-system,Segoe UI,sans-serif
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Arial,Helvetica,sans-serif;
 }
+button,input,select{font:inherit}
+button{cursor:pointer}
 header{
-padding:20px 16px 14px;
-background:linear-gradient(135deg,#152944,#101827);
-border-bottom:1px solid var(--line);
-position:sticky;top:0;z-index:5
+  padding:20px 16px;
+  border-bottom:1px solid var(--border);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  flex-wrap:wrap;
 }
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.brand{font-weight:850;letter-spacing:.12em;font-size:14px}
-.live{
-font-size:11px;color:var(--accent);
-border:1px solid #286b5a;padding:5px 9px;border-radius:30px
+.logo{
+  font-size:23px;
+  font-weight:900;
+  letter-spacing:2px;
 }
-h1{font-size:27px;margin:16px 0 4px}
-.sub{color:var(--muted);font-size:13px}
-main{max-width:900px;margin:auto;padding:14px 14px 90px}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:12px 0}
-.stat,.panel,.story,.trend,.smart-card{
-background:var(--panel);border:1px solid var(--line);border-radius:15px
+.logo span{color:var(--blue)}
+.status{
+  font-size:11px;
+  color:var(--green);
+  border:1px solid #245b4b;
+  background:#102c27;
+  padding:7px 10px;
+  border-radius:20px;
 }
-.stat{padding:13px}
-.stat small{color:var(--muted)}
-.stat strong{display:block;font-size:23px;margin-top:4px}
-.sectionhead{
-display:flex;justify-content:space-between;align-items:center;
-margin:22px 2px 10px;gap:10px
+.container{
+  max-width:1200px;
+  margin:auto;
+  padding:18px 14px 90px;
 }
-.sectionhead h2{font-size:17px;margin:0}
-.muted{color:var(--muted);font-size:12px}
-.controls{display:flex;gap:8px;overflow:auto;padding:5px 0 12px}
-.chip,button,input,select{font:inherit}
+.section{margin:22px 0}
+.section-title{
+  font-size:17px;
+  font-weight:800;
+  margin-bottom:12px;
+}
+.muted{color:var(--muted)}
+.small{font-size:12px}
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:10px;
+}
+.stat{
+  background:var(--panel);
+  border:1px solid var(--border);
+  padding:14px;
+  border-radius:13px;
+  min-width:0;
+}
+.stat-label{font-size:11px;color:var(--muted)}
+.stat-value{font-size:24px;font-weight:800;margin-top:8px}
+.stat-note{font-size:10px;color:var(--muted);margin-top:5px}
+.panel{
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:14px;
+  padding:15px;
+}
+.smart-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:10px;
+}
+.smart-box{
+  background:var(--panel2);
+  padding:13px;
+  border-radius:11px;
+}
+.smart-box strong{font-size:22px;display:block;margin-top:7px}
+.filters{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin:12px 0;
+}
 .chip{
-white-space:nowrap;background:var(--panel2);color:var(--text);
-border:1px solid var(--line);padding:8px 12px;border-radius:25px
+  border:1px solid var(--border);
+  color:var(--muted);
+  background:var(--panel);
+  padding:8px 12px;
+  border-radius:22px;
+  font-size:12px;
 }
-.chip.active{background:#244d4a;border-color:#367e70;color:#c9fff0}
-.chip:disabled{opacity:.45}
-.toolbar{display:flex;gap:8px;margin:5px 0 14px}
-.toolbar input,.toolbar select{
-min-width:0;flex:1;background:var(--panel);
-border:1px solid var(--line);color:var(--text);
-border-radius:10px;padding:11px
+.chip.active{
+  color:white;
+  border-color:var(--blue);
+  background:#1a3155;
 }
-.toolbar button,.action{
-background:#244d4a;color:#d8fff4;
-border:1px solid #367e70;border-radius:10px;padding:10px 12px
+.search{
+  width:100%;
+  background:var(--panel);
+  border:1px solid var(--border);
+  border-radius:10px;
+  padding:12px;
+  color:var(--text);
+  outline:none;
 }
-.toolbar button{white-space:nowrap}
-.story{padding:14px;margin-bottom:10px}
-.meta{display:flex;justify-content:space-between;gap:8px;color:var(--muted);font-size:11px}
-.tag{color:var(--accent);font-weight:650}
-.story h3{font-size:16px;line-height:1.35;margin:9px 0 7px}
-.story p{color:#bac8da;font-size:13px;line-height:1.5;margin:0 0 10px}
-.storyfoot{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.story a,.trend a{color:var(--blue);text-decoration:none;font-size:12px}
-.trend{padding:14px;margin-bottom:10px}
-.trendtop{display:flex;justify-content:space-between;gap:10px;align-items:center}
-.trendrank{color:var(--gold);font-weight:800;font-size:12px}
-.traffic{
-color:var(--accent);font-size:11px;
-border:1px solid #286b5a;border-radius:20px;padding:5px 8px;
-white-space:nowrap
+.search:focus{border-color:var(--blue)}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:11px;
 }
-.trend h3{font-size:17px;line-height:1.4;margin:12px 0 8px}
-.trendmeta{font-size:11px;color:var(--muted);margin-bottom:10px}
-.related{border-top:1px solid var(--line);padding-top:10px;margin-top:10px}
-.related-title{font-size:12px;color:var(--muted);margin-bottom:8px}
-.related-item{font-size:12px;margin:7px 0;line-height:1.4}
-.related-item a{color:var(--blue)}
+.card{
+  background:var(--panel);
+  border:1px solid var(--border);
+  padding:14px;
+  border-radius:13px;
+  min-width:0;
+}
+.card-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:8px;
+  margin-bottom:10px;
+}
+.tag{
+  font-size:10px;
+  padding:5px 8px;
+  border-radius:20px;
+  background:#202e46;
+  color:#c5d5ef;
+}
+.score{
+  font-weight:900;
+  color:var(--green);
+  font-size:17px;
+}
+.card h3{
+  font-size:15px;
+  line-height:1.45;
+  margin:7px 0 10px;
+  overflow-wrap:anywhere;
+}
+.meta{
+  font-size:11px;
+  color:var(--muted);
+  line-height:1.8;
+}
+.suggestion{
+  margin-top:12px;
+  padding:11px;
+  border-radius:9px;
+  background:#17263c;
+  font-size:12px;
+  line-height:1.6;
+}
+.suggestion b{color:#8bb8ff}
+.card-actions{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:12px;
+}
+.link-btn{
+  display:inline-block;
+  text-decoration:none;
+  color:#a9caff;
+  font-size:11px;
+  border:1px solid var(--border);
+  padding:7px 10px;
+  border-radius:7px;
+}
+.status-rising{color:var(--green)}
+.status-falling{color:var(--red)}
+.status-stable{color:var(--yellow)}
+.status-new{color:var(--blue)}
+.status-reappeared{color:var(--purple)}
+.news-card{
+  padding:13px 0;
+  border-bottom:1px solid var(--border);
+}
+.news-card:last-child{border-bottom:0}
+.news-card a{
+  color:var(--text);
+  text-decoration:none;
+  font-size:14px;
+  line-height:1.5;
+}
+.news-card a:hover{color:var(--blue)}
+.news-meta{font-size:11px;color:var(--muted);margin-top:6px}
+.compare-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+.compare-item{
+  background:var(--panel2);
+  padding:13px;
+  border-radius:10px;
+}
+.compare-item strong{display:block;font-size:20px;margin-top:6px}
 .notice{
-padding:13px;border:1px dashed #52657e;border-radius:13px;
-color:var(--muted);font-size:12px;line-height:1.6;margin-top:14px
+  color:var(--muted);
+  font-size:11px;
+  line-height:1.7;
+  background:#101827;
+  border:1px solid var(--border);
+  padding:13px;
+  border-radius:10px;
 }
 .empty{
-background:var(--panel);padding:20px;text-align:center;
-color:var(--muted);border:1px solid var(--line);border-radius:15px;
-font-size:13px;line-height:1.6
+  text-align:center;
+  color:var(--muted);
+  padding:25px 10px;
+  font-size:13px;
 }
-.smart-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}
-.smart-card{padding:13px;min-width:0}
-.smart-card small{color:var(--muted);font-size:11px}
-.smart-card strong{display:block;font-size:22px;margin-top:5px}
-.score{
-font-weight:850;font-size:13px;color:var(--accent);
-border:1px solid #286b5a;border-radius:20px;padding:5px 9px;
-white-space:nowrap
+button.refresh{
+  background:#1b3c69;
+  color:white;
+  border:1px solid #315a91;
+  padding:9px 13px;
+  border-radius:8px;
 }
-.score.mid{color:var(--gold);border-color:#806b38}
-.score.low{color:var(--muted);border-color:var(--line)}
-.status{
-font-size:10px;font-weight:750;padding:4px 8px;
-border-radius:20px;background:#26364d;color:#c9d9ee;
-white-space:nowrap
+.bottom-nav{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  background:#0d1524;
+  border-top:1px solid var(--border);
+  display:flex;
+  justify-content:space-around;
+  padding:12px 5px;
+  z-index:5;
 }
-.status.rising{background:#174b3d;color:#9affd8}
-.status.new{background:#4a3b19;color:#ffe19a}
-.status.stable{background:#26364d;color:#b9c9df}
-.niche{
-font-size:10px;color:var(--blue);
-border:1px solid #385578;padding:4px 8px;border-radius:20px
+.bottom-nav a{
+  color:var(--muted);
+  font-size:11px;
+  text-decoration:none;
 }
-.scorebar{height:6px;background:#26364d;border-radius:10px;margin-top:9px;overflow:hidden}
-.scorebar span{display:block;height:100%;background:var(--accent);border-radius:10px}
-.opportunity{
-margin-top:11px;padding:10px;background:var(--panel2);
-border-radius:10px;font-size:12px;line-height:1.5;color:#c8d6e9
+.bottom-nav a:hover{color:white}
+footer{
+  text-align:center;
+  color:var(--muted);
+  font-size:10px;
+  padding:25px 10px;
 }
-.opportunity b{color:var(--accent)}
-.comparison{
-display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:10px
+@media(max-width:700px){
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .smart-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cards{grid-template-columns:1fr}
+  .container{padding-left:11px;padding-right:11px}
+  header{padding:16px 12px}
 }
-.compare-box{
-padding:13px;background:var(--panel);border:1px solid var(--line);
-border-radius:13px
-}
-.compare-box strong{font-size:21px;display:block;margin-top:5px}
-.common{
-padding:13px;background:var(--panel);border:1px solid var(--line);
-border-radius:13px;margin-top:9px
-}
-.common-item{
-padding:9px 0;border-bottom:1px solid var(--line);
-font-size:13px;display:flex;justify-content:space-between;gap:8px
-}
-.common-item:last-child{border-bottom:0}
-.small-button{
-background:var(--panel2);border:1px solid var(--line);
-color:var(--blue);padding:7px 10px;border-radius:9px;font-size:11px
-}
-nav{
-position:fixed;bottom:0;left:0;right:0;background:#101a2a;
-border-top:1px solid var(--line);display:flex;justify-content:space-around;
-padding:10px 4px calc(10px + env(safe-area-inset-bottom));z-index:6
-}
-nav button{background:none;border:0;color:var(--muted);font-size:11px}
-nav button b{display:block;font-size:17px;margin-bottom:3px;color:var(--text)}
-footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
-@media(min-width:650px){
-.stats{grid-template-columns:repeat(5,1fr)}
-.smart-grid{grid-template-columns:repeat(4,1fr)}
-main{padding-top:22px}
+@media(min-width:1000px){
+  .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
 </style>
 </head>
@@ -173,715 +283,750 @@ main{padding-top:22px}
 <body>
 
 <header>
-<div class="top">
-<div class="brand">◉ VIRAL RADAR</div>
-<div class="live" id="status">● CONNECTING</div>
-</div>
-<h1>Today's Viral Radar</h1>
-<div class="sub">Global + Bangladesh · বাংলা / English</div>
+  <div class="logo">VIRAL <span>RADAR</span></div>
+  <div class="status" id="connectionStatus">● CONNECTING</div>
 </header>
 
-<main>
+<main class="container">
 
-<!-- DASHBOARD STATISTICS -->
-<div class="stats">
-<div class="stat">
-<small>Google News</small>
-<strong id="total">—</strong>
-<small>Collected headlines</small>
-</div>
-<div class="stat">
-<small>Global News</small>
-<strong id="globalCount">—</strong>
-<small>World feed</small>
-</div>
-<div class="stat">
-<small>Bangladesh News</small>
-<strong id="bdCount">—</strong>
-<small>BD English + বাংলা</small>
-</div>
-<div class="stat">
-<small>Google Trends</small>
-<strong id="trendTotal">—</strong>
-<small>Trending topics</small>
-</div>
-<div class="stat">
-<small>Last update</small>
-<strong id="updated" style="font-size:14px">Waiting</strong>
-<small>News data time</small>
-</div>
-</div>
+  <section class="section">
+    <div class="section-title">Dashboard Overview</div>
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-label">GOOGLE NEWS</div>
+        <div class="stat-value" id="newsTotal">0</div>
+        <div class="stat-note">Collected headlines</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">GLOBAL TRENDS</div>
+        <div class="stat-value" id="globalTotal">0</div>
+        <div class="stat-note">United States feed</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">BANGLADESH TRENDS</div>
+        <div class="stat-value" id="bdTotal">0</div>
+        <div class="stat-note">Bangladesh feed</div>
+      </div>
+      <div class="stat">
+        <div class="stat-label">LAST UPDATE</div>
+        <div class="stat-value" id="lastUpdate" style="font-size:14px">Waiting</div>
+        <div class="stat-note">Data timestamp</div>
+      </div>
+    </div>
+  </section>
 
-<!-- PHASE 4 SMART OVERVIEW -->
-<div class="sectionhead">
-<h2>⚡ Smart Viral Detection</h2>
-<span class="muted">Phase 4</span>
-</div>
+  <section class="section" id="smart">
+    <div class="section-title">Smart Viral Detection</div>
+    <div class="panel">
+      <div class="smart-grid">
+        <div class="smart-box">
+          <span class="small muted">High Opportunity</span>
+          <strong id="highCount">0</strong>
+        </div>
+        <div class="smart-box">
+          <span class="small muted">Rising Topics</span>
+          <strong id="risingCount">0</strong>
+        </div>
+        <div class="smart-box">
+          <span class="small muted">New Topics</span>
+          <strong id="newCount">0</strong>
+        </div>
+        <div class="smart-box">
+          <span class="small muted">History Records</span>
+          <strong id="historyCount">0</strong>
+        </div>
+      </div>
+      <p class="small muted" style="margin-bottom:0">
+        Detection is based on Google Trends data and an internal estimated scoring system.
+      </p>
+    </div>
+  </section>
 
-<div class="smart-grid">
-<div class="smart-card">
-<small>High Opportunity</small>
-<strong id="highCount">—</strong>
-<small>Score 70+</small>
-</div>
-<div class="smart-card">
-<small>Rising Topics</small>
-<strong id="risingCount">—</strong>
-<small>Improving trends</small>
-</div>
-<div class="smart-card">
-<small>New Topics</small>
-<strong id="newCount">—</strong>
-<small>Newly detected</small>
-</div>
-<div class="smart-card">
-<small>History Records</small>
-<strong id="historyCount">—</strong>
-<small>Saved snapshots</small>
-</div>
-</div>
+  <section class="section">
+    <div class="section-title">Top Content Opportunities</div>
+    <input class="search" id="smartSearch" placeholder="Search trending topics...">
+    <div class="filters" id="nicheFilters">
+      <button class="chip active" data-niche="All">All</button>
+      <button class="chip" data-niche="Sports">Sports</button>
+      <button class="chip" data-niche="Entertainment">Entertainment</button>
+      <button class="chip" data-niche="Technology">Technology</button>
+      <button class="chip" data-niche="Politics">Politics</button>
+      <button class="chip" data-niche="Business">Business</button>
+      <button class="chip" data-niche="Health">Health</button>
+      <button class="chip" data-niche="Other">Other</button>
+    </div>
+    <div class="cards" id="smartCards">
+      <div class="empty">Loading opportunities...</div>
+    </div>
+  </section>
 
-<div class="sectionhead">
-<h2>🚀 Top Content Opportunities</h2>
-<span class="muted" id="opportunityCount">Analyzing…</span>
-</div>
+  <section class="section">
+    <div class="section-title">Bangladesh vs Global</div>
+    <div class="panel">
+      <div class="compare-grid">
+        <div class="compare-item">
+          <span class="small muted">Bangladesh Topics</span>
+          <strong id="compareBD">0</strong>
+        </div>
+        <div class="compare-item">
+          <span class="small muted">Global Topics</span>
+          <strong id="compareGlobal">0</strong>
+        </div>
+        <div class="compare-item">
+          <span class="small muted">Common Topics</span>
+          <strong id="commonTopics">0</strong>
+        </div>
+        <div class="compare-item">
+          <span class="small muted">Shared Opportunities</span>
+          <strong id="sharedOpportunities">0</strong>
+        </div>
+      </div>
+      <div id="commonList" class="small muted" style="margin-top:12px"></div>
+    </div>
+  </section>
 
-<div class="controls" id="nicheFilters">
-<button class="chip active" data-niche="All">All Niches</button>
-<button class="chip" data-niche="Sports">Sports</button>
-<button class="chip" data-niche="Entertainment">Entertainment</button>
-<button class="chip" data-niche="Technology">Technology</button>
-<button class="chip" data-niche="Politics">Politics</button>
-<button class="chip" data-niche="Business">Business</button>
-<button class="chip" data-niche="Health">Health</button>
-<button class="chip" data-niche="Other">Other</button>
-</div>
+  <section class="section" id="trends">
+    <div class="section-title">Trending Topics</div>
+    <input class="search" id="trendSearch" placeholder="Search Google Trends...">
+    <div class="filters" id="regionFilters">
+      <button class="chip active" data-region="All">All Regions</button>
+      <button class="chip" data-region="Global">Global (US)</button>
+      <button class="chip" data-region="Bangladesh">Bangladesh</button>
+    </div>
+    <div id="trendList"></div>
+  </section>
 
-<div class="toolbar">
-<input id="smartSearch" placeholder="Search topics / বিষয় খুঁজুন">
-<button id="smartRefresh">↻ Refresh</button>
-</div>
+  <section class="section" id="news">
+    <div class="section-title">Latest News</div>
+    <input class="search" id="newsSearch" placeholder="Search news headlines...">
+    <div class="filters" id="newsFilters">
+      <button class="chip active" data-news-region="All">All</button>
+      <button class="chip" data-news-region="Global">Global</button>
+      <button class="chip" data-news-region="Bangladesh">Bangladesh</button>
+    </div>
+    <div class="panel" id="newsList">
+      <div class="empty">Loading news...</div>
+    </div>
+  </section>
 
-<div id="smartFeed">
-<div class="empty">Smart analysis loading…</div>
-</div>
+  <section class="section">
+    <div class="section-title">Data Sources & Method</div>
+    <div class="notice">
+      • Google News RSS provides news headlines and does not measure social-media virality.<br>
+      • Google Trends traffic values are approximate ranges, not exact search volumes.<br>
+      • Viral Score is an internal estimate based on rank, trend status and available context. It is not an official Google metric.<br>
+      • Global trends currently use the United States feed.<br>
+      • Trend history becomes more useful after multiple successful snapshots.<br>
+      • This dashboard does not directly verify YouTube, TikTok, Instagram or Facebook performance.
+    </div>
+  </section>
 
-<!-- BANGLADESH VS GLOBAL -->
-<div class="sectionhead">
-<h2>🌍 Bangladesh vs Global</h2>
-<span class="muted">Trend comparison</span>
-</div>
-
-<div id="comparisonArea">
-<div class="empty">Comparison data loading…</div>
-</div>
-
-<!-- TRENDING TOPICS -->
-<div class="sectionhead">
-<h2>🔥 Trending Topics</h2>
-<span class="muted">Google Trends · Phase 3</span>
-</div>
-
-<div class="controls" id="trendRegions">
-<button class="chip active" data-trend-region="All">All regions</button>
-<button class="chip" data-trend-region="Global">Global (US)</button>
-<button class="chip" data-trend-region="Bangladesh">Bangladesh</button>
-</div>
-
-<div class="toolbar">
-<input id="trendSearch" placeholder="Search trending topics / ট্রেন্ড খুঁজুন">
-<button id="trendRefresh">↻ Refresh</button>
-</div>
-
-<div class="sectionhead">
-<h2>Popular Searches</h2>
-<span class="muted" id="trendCount">Loading…</span>
-</div>
-
-<div id="trendFeed">
-<div class="empty">Google Trends data loading…</div>
-</div>
-
-<!-- NEWS SECTION -->
-<div class="sectionhead">
-<h2>📰 Latest News</h2>
-<span class="muted">Google News · Phase 2</span>
-</div>
-
-<div class="controls" id="platforms">
-<button class="chip active" data-filter="All">All</button>
-<button class="chip" data-filter="Google">Google News</button>
-<button class="chip" disabled>YouTube · Soon</button>
-<button class="chip" disabled>TikTok · Soon</button>
-<button class="chip" disabled>Instagram · Soon</button>
-<button class="chip" disabled>Facebook · Soon</button>
-</div>
-
-<div class="controls" id="regions">
-<button class="chip active" data-region="All">All regions</button>
-<button class="chip" data-region="Global">Global</button>
-<button class="chip" data-region="Bangladesh">Bangladesh</button>
-</div>
-
-<div class="toolbar">
-<input id="search" placeholder="Search news / বিষয় খুঁজুন">
-<button id="refresh">↻ Refresh</button>
-</div>
-
-<div class="sectionhead">
-<h2>News Feed</h2>
-<span class="muted" id="count">Loading…</span>
-</div>
-
-<div id="feed"></div>
-
-<!-- INFORMATION -->
-<div class="notice">
-<b>Data Sources & Method:</b><br>
-• Google News RSS – Published news headlines.<br>
-• Google Trends RSS – Trending searches and approximate search traffic.<br>
-• Historical Data – Saved trend snapshots for comparison.<br>
-• Viral Score – Our own heuristic score, not an official Google metric.<br><br>
-Rising status is estimated from changes in rank and approximate traffic between collected snapshots. Traffic values are approximate and may be reported in ranges.<br><br>
-Google Trends data does not verify YouTube, TikTok, Facebook or Instagram virality. Global trends currently use the US feed. GitHub Actions may delay scheduled updates.
-</div>
-
-<footer>Viral Radar · Phase 4 · Smart Viral Detection</footer>
+  <footer>VIRAL RADAR · Trend Discovery Dashboard</footer>
 
 </main>
 
-<nav>
-<button onclick="scrollToTop()"><b>⌂</b>Home</button>
-<button onclick="goTo('smartFeed')"><b>⌕</b>Discover</button>
-<button onclick="goTo('comparisonArea')"><b>◷</b>Compare</button>
-<button onclick="goTo('feed')"><b>⚙</b>News</button>
+<nav class="bottom-nav">
+  <a href="#">Home</a>
+  <a href="#smart">Opportunities</a>
+  <a href="#trends">Trends</a>
+  <a href="#news">News</a>
 </nav>
 
 <script>
-let allItems=[];
-let allTrends=[];
-let historyData={snapshots:[]};
+"use strict";
 
-let platform='All';
-let region='All';
-let trendRegion='All';
-let selectedNiche='All';
+const DATA = {
+  news: "./data/news.json",
+  trends: "./data/trends.json",
+  history: "./data/trends-history.json"
+};
 
-const feed=document.getElementById('feed');
-const trendFeed=document.getElementById('trendFeed');
-const smartFeed=document.getElementById('smartFeed');
+let allNews = [];
+let allTrends = [];
+let historyData = {snapshots:[]};
 
-function esc(s){
-return String(s??'').replace(/[&<>"']/g,c=>({
-'&':'&amp;',
-'<':'&lt;',
-'>':'&gt;',
-'"':'&quot;',
-"'":'&#39;'
-}[c]));
+let activeNiche = "All";
+let activeRegion = "All";
+let activeNewsRegion = "All";
+
+const $ = id => document.getElementById(id);
+
+function esc(value){
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  }[char]));
 }
 
 function safeUrl(value){
-try{
-const u=new URL(String(value||''));
-return ['http:','https:'].includes(u.protocol)?u.href:'';
-}catch(e){
-return '';
-}
-}
-
-function dateLabel(s){
-if(!s)return 'Time unavailable';
-const d=new Date(s);
-return isNaN(d)?'Time unavailable':d.toLocaleString();
+  try{
+    const url = new URL(value);
+    if(url.protocol === "https:" || url.protocol === "http:"){
+      return url.href;
+    }
+  }catch(e){}
+  return "";
 }
 
-function normalize(s){
-return String(s||'').toLowerCase().replace(/\s+/g,' ').trim();
+function normalize(value){
+  return String(value || "")
+    .normalize("NFKC")
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}\s]/gu," ")
+    .replace(/\s+/g," ")
+    .trim();
 }
 
-function getNiche(title){
-const t=normalize(title);
-
-const categories={
-Sports:[
-'football','soccer','cricket','ipl','nba','fifa','tennis',
-'world cup','olympic','match','player','champion','league',
-'রান','ক্রিকেট','ফুটবল','খেলা','ম্যাচ','খেলোয়াড়'
-],
-Entertainment:[
-'movie','film','actor','actress','celebrity','music','song',
-'concert','series','drama','hollywood','bollywood','netflix',
-'সিনেমা','নাটক','গান','অভিনেতা','অভিনেত্রী'
-],
-Technology:[
-'ai','artificial intelligence','google','apple','microsoft',
-'samsung','iphone','android','software','robot','tech',
-'technology','chatgpt','টেকনোলজি','প্রযুক্তি'
-],
-Politics:[
-'election','president','prime minister','government',
-'parliament','minister','political','politics','vote',
-'নির্বাচন','সরকার','প্রধানমন্ত্রী','রাজনীতি','সংসদ'
-],
-Business:[
-'stock','market','business','economy','bank','bitcoin',
-'crypto','price','company','trade','finance','অর্থনীতি',
-'ব্যবসা','শেয়ার','বাজার'
-],
-Health:[
-'health','hospital','doctor','disease','medicine','virus',
-'medical','fitness','vaccine','স্বাস্থ্য','হাসপাতাল',
-'চিকিৎসা','রোগ'
-]
-};
-
-for(const [name,words] of Object.entries(categories)){
-if(words.some(word=>t.includes(word)))return name;
+function matchesAny(text, words){
+  const value = normalize(text);
+  return words.some(word => {
+    const target = normalize(word);
+    if(!target) return false;
+    return (" " + value + " ").includes(" " + target + " ");
+  });
 }
 
-return 'Other';
+const SPORTS_WORDS = [
+  "football","soccer","cricket","basketball","baseball",
+  "hockey","ice hockey","tennis","rugby","golf",
+  "formula 1","f1","nba","nfl","nhl","mlb","ipl",
+  "fifa","uefa","premier league","champions league",
+  "europa league","serie a","la liga","bundesliga",
+  "ligue 1","world cup","t20","test match",
+  "match","standings","lineup","fixture","score",
+  "playoff","tournament","league","cup","coach",
+  "manager","striker","goalkeeper","midfielder",
+  "transfer","penalty","hat trick","kickoff",
+  "vs","versus","fc barcelona","barcelona",
+  "manchester city","man city","brentford",
+  "real madrid","arsenal","chelsea","liverpool",
+  "manchester united","man united","napoli",
+  "lecce","monaco","angers","psv","az alkmaar",
+  "ldu quito","independiente del valle",
+  "pittsburgh penguins","eli manning","arch manning",
+  "cooper manning","peyton manning","bill self",
+  "usc trojans","oregon ducks","georgia bulldogs",
+  "lautaro martinez","luis henrique","carlos romero",
+  "abu dhabi knight riders","gulf giants",
+  "fcb","barca","barça"
+];
+
+const ENTERTAINMENT_WORDS = [
+  "movie","film","actor","actress","celebrity",
+  "singer","music","album","song","concert",
+  "netflix","hollywood","bollywood","trailer",
+  "box office","tv show","series","drama",
+  "entertainment","award show","grammy","oscar"
+];
+
+const TECHNOLOGY_WORDS = [
+  "technology","artificial intelligence","chatgpt",
+  "openai","google ai","iphone","android",
+  "smartphone","software","app update","cybersecurity",
+  "robot","machine learning","nvidia","microsoft",
+  "apple","samsung","tesla","electric vehicle",
+  "space launch","satellite","chip"
+];
+
+const POLITICS_WORDS = [
+  "election","president","prime minister",
+  "parliament","government","politics",
+  "political","congress","senate","minister",
+  "vote","voting","campaign","white house",
+  "diplomacy","protest","policy"
+];
+
+const BUSINESS_WORDS = [
+  "business","stock market","share market",
+  "economy","economic","inflation","bank",
+  "bitcoin","cryptocurrency","crypto",
+  "market","investment","company earnings",
+  "oil price","trade deal","finance"
+];
+
+const HEALTH_WORDS = [
+  "health","hospital","disease","virus",
+  "medicine","medical","vaccine","doctor",
+  "fitness","nutrition","outbreak",
+  "mental health","cancer","diabetes"
+];
+
+function getNiche(item){
+  const related = (item.relatedNews || [])
+    .map(n => [
+      n.title || "",
+      n.source || "",
+      n.url || ""
+    ].join(" "))
+    .join(" ");
+
+  const text = [
+    item.title || "",
+    item.description || "",
+    related
+  ].join(" ");
+
+  // Sports is checked first because team and player names
+  // frequently do not contain the word "sports".
+  if(matchesAny(text, SPORTS_WORDS)) return "Sports";
+  if(matchesAny(text, ENTERTAINMENT_WORDS)) return "Entertainment";
+  if(matchesAny(text, TECHNOLOGY_WORDS)) return "Technology";
+  if(matchesAny(text, POLITICS_WORDS)) return "Politics";
+  if(matchesAny(text, BUSINESS_WORDS)) return "Business";
+  if(matchesAny(text, HEALTH_WORDS)) return "Health";
+
+  return "Other";
 }
 
-function getOpportunity(title,niche){
-const ideas={
-Sports:'ম্যাচের বিশ্লেষণ, গুরুত্বপূর্ণ মুহূর্ত এবং খেলোয়াড়দের পারফরম্যান্স নিয়ে ভিডিও তৈরি করা যেতে পারে।',
-Entertainment:'ঘটনার পেছনের গল্প, জনপ্রিয় ব্যক্তির আপডেট অথবা বিস্তারিত ব্যাখ্যামূলক ভিডিও তৈরি করা যেতে পারে।',
-Technology:'নতুন প্রযুক্তি কীভাবে কাজ করে এবং সাধারণ মানুষের কী উপকার হবে, তা নিয়ে ভিডিও তৈরি করা যেতে পারে।',
-Politics:'ঘটনার পটভূমি, প্রভাব এবং নির্ভরযোগ্য তথ্যের ভিত্তিতে ব্যাখ্যামূলক ভিডিও তৈরি করা যেতে পারে।',
-Business:'বিষয়টির অর্থনৈতিক প্রভাব, বাজার পরিস্থিতি এবং সাধারণ মানুষের ওপর প্রভাব ব্যাখ্যা করা যেতে পারে।',
-Health:'বিশ্বস্ত স্বাস্থ্যসূত্র ব্যবহার করে বিষয়টির কারণ, লক্ষণ ও প্রতিরোধ নিয়ে তথ্যভিত্তিক ভিডিও তৈরি করা যেতে পারে।',
-Other:'এই বিষয়টি কেন আলোচনায় এসেছে, এর পেছনের ঘটনা এবং গুরুত্বপূর্ণ তথ্য নিয়ে Explainer ভিডিও তৈরি করা যেতে পারে।'
-};
+function getStatus(item){
+  const value = String(item.trendStatus || "New").toLowerCase();
 
-return ideas[niche]||ideas.Other;
+  if(value === "rising") return "Rising";
+  if(value === "falling") return "Falling";
+  if(value === "stable") return "Stable";
+  if(value === "reappeared") return "Reappeared";
+
+  return "New";
 }
 
-function getScore(x){
-const traffic=Number(x.trafficValue)||0;
-const rank=Number(x.rank)||20;
-const rankPoints=Math.max(0,20-Math.min(rank,20));
+function getScore(item){
+  const rank = Number(item.rank || 100);
+  const status = getStatus(item);
+  const niche = getNiche(item);
+  const relatedCount = (item.relatedNews || []).length;
 
-let score=20+rankPoints;
+  let score = 35;
 
-if(traffic>0){
-score+=Math.min(35,Math.log10(traffic+1)*7);
+  if(rank <= 3) score += 25;
+  else if(rank <= 5) score += 20;
+  else if(rank <= 10) score += 15;
+  else if(rank <= 20) score += 8;
+
+  if(status === "Rising") score += 15;
+  if(status === "New") score += 5;
+  if(status === "Reappeared") score += 5;
+  if(status === "Falling") score -= 10;
+
+  score += Math.min(relatedCount * 3, 12);
+
+  if(niche === "Sports" || niche === "Entertainment") score += 3;
+
+  return Math.max(0,Math.min(100,Math.round(score)));
 }
 
-if(x.trendStatus==='Rising')score+=15;
-if(x.trendStatus==='New')score+=10;
-if(x.trendStatus==='Stable')score+=3;
+function getOpportunity(item){
+  const title = item.title || "এই ট্রেন্ড";
+  const niche = getNiche(item);
 
-if(Array.isArray(x.relatedNews)&&x.relatedNews.length){
-score+=Math.min(10,x.relatedNews.length*2);
+  const suggestions = {
+    Sports:
+      `ভিডিও আইডিয়া: "${title}" নিয়ে Match Preview, Key Players, Match Result ও গুরুত্বপূর্ণ মুহূর্ত বিশ্লেষণ করে ভিডিও তৈরি করো।`,
+    Entertainment:
+      `ভিডিও আইডিয়া: "${title}" নিয়ে কী ঘটেছে, দর্শকদের প্রতিক্রিয়া এবং এর পেছনের গল্প তুলে ধরো।`,
+    Technology:
+      `ভিডিও আইডিয়া: "${title}" কী, কীভাবে কাজ করে এবং সাধারণ মানুষের জন্য এর সুবিধা-অসুবিধা ব্যাখ্যা করো।`,
+    Politics:
+      `ভিডিও আইডিয়া: "${title}" নিয়ে নির্ভরযোগ্য তথ্য, পটভূমি ও সম্ভাব্য প্রভাব নিরপেক্ষভাবে তুলে ধরো।`,
+    Business:
+      `ভিডিও আইডিয়া: "${title}" কেন আলোচনায় এবং সাধারণ মানুষের অর্থনীতি বা ব্যবসায় এর প্রভাব কী তা ব্যাখ্যা করো।`,
+    Health:
+      `ভিডিও আইডিয়া: "${title}" নিয়ে যাচাইকৃত স্বাস্থ্যতথ্য ও বিশেষজ্ঞদের পরামর্শভিত্তিক ব্যাখ্যামূলক ভিডিও তৈরি করো।`,
+    Other:
+      `ভিডিও আইডিয়া: "${title}" নিয়ে বিষয়টির পটভূমি, কেন এখন আলোচনায় এবং গুরুত্বপূর্ণ তথ্য তুলে ধরো।`
+  };
+
+  return suggestions[niche] || suggestions.Other;
 }
 
-if(Number(x.rankChange)>0){
-score+=Math.min(10,Number(x.rankChange)*2);
+function statusClass(status){
+  return "status-" + status.toLowerCase();
 }
 
-return Math.max(0,Math.min(100,Math.round(score)));
+function formatDate(value){
+  if(!value) return "Unknown";
+
+  const date = new Date(value);
+  if(Number.isNaN(date.getTime())) return String(value);
+
+  return date.toLocaleString();
 }
 
-function getSmartItems(){
-return allTrends.map(x=>{
-const niche=getNiche(x.title);
-return {
-...x,
-niche,
-score:getScore(x),
-opportunity:getOpportunity(x.title,niche)
-};
-}).sort((a,b)=>b.score-a.score);
+function updateStats(){
+  const global = allTrends.filter(x => x.geo === "US");
+  const bd = allTrends.filter(x => x.geo === "BD");
+
+  $("newsTotal").textContent = allNews.length;
+  $("globalTotal").textContent = global.length;
+  $("bdTotal").textContent = bd.length;
+
+  $("compareBD").textContent = bd.length;
+  $("compareGlobal").textContent = global.length;
+
+  const rising = allTrends.filter(x => getStatus(x) === "Rising").length;
+  const fresh = allTrends.filter(x => getStatus(x) === "New").length;
+  const high = allTrends.filter(x => getScore(x) >= 75).length;
+
+  $("risingCount").textContent = rising;
+  $("newCount").textContent = fresh;
+  $("highCount").textContent = high;
+
+  $("historyCount").textContent =
+    historyData.snapshotCount ??
+    (historyData.snapshots || []).length;
+
+  const latest = $("lastUpdate");
+  const timestamp = allTrends[0]?.publishedAt ||
+                    historyData.updatedAt;
+
+  latest.textContent = timestamp
+    ? formatDate(timestamp)
+    : "Available";
 }
 
 function renderSmart(){
-const q=document.getElementById('smartSearch').value.toLowerCase();
+  const query = normalize($("smartSearch").value);
 
-let items=getSmartItems().filter(x=>
-(selectedNiche==='All'||x.niche===selectedNiche)&&
-(`${x.title||''} ${x.region||''} ${x.niche}`.toLowerCase().includes(q))
-);
+  let items = allTrends.map(item => ({
+    ...item,
+    niche:getNiche(item),
+    score:getScore(item),
+    status:getStatus(item)
+  }));
 
-document.getElementById('highCount').textContent=
-getSmartItems().filter(x=>x.score>=70).length;
+  if(activeNiche !== "All"){
+    items = items.filter(x => x.niche === activeNiche);
+  }
 
-document.getElementById('risingCount').textContent=
-allTrends.filter(x=>x.trendStatus==='Rising').length;
+  if(query){
+    items = items.filter(x =>
+      normalize(x.title).includes(query) ||
+      normalize(x.description).includes(query)
+    );
+  }
 
-document.getElementById('newCount').textContent=
-allTrends.filter(x=>x.trendStatus==='New').length;
+  items.sort((a,b) => b.score - a.score);
 
-document.getElementById('historyCount').textContent=
-historyData.snapshotCount??historyData.snapshots?.length??0;
+  const container = $("smartCards");
 
-document.getElementById('opportunityCount').textContent=
-items.length+' opportunities';
+  if(!items.length){
+    container.innerHTML = '<div class="empty">No matching topics found.</div>';
+    return;
+  }
 
-if(!items.length){
-smartFeed.innerHTML='<div class="empty">এই Filter-এ কোনো Topic পাওয়া যায়নি।<br>অন্য Niche নির্বাচন করে দেখো।</div>';
-return;
-}
+  container.innerHTML = items.map(item => {
+    const related = (item.relatedNews || []).length;
+    const previous = item.previousRank == null
+      ? "No previous rank"
+      : `Previous rank: #${item.previousRank}`;
 
-smartFeed.innerHTML=items.map((x,i)=>{
-const scoreClass=x.score>=70?'':x.score>=45?'mid':'low';
-const status=(x.trendStatus||'New').toLowerCase();
-const statusText=x.trendStatus||'New';
+    const rankChange = Number(item.rankChange || 0);
+    const movement = rankChange > 0
+      ? `↑ ${rankChange} positions`
+      : rankChange < 0
+        ? `↓ ${Math.abs(rankChange)} positions`
+        : "No rank change";
 
-const change=x.rankChange>0
-?`↑ ${x.rankChange} rank`
-:x.rankChange<0
-?`↓ ${Math.abs(x.rankChange)} rank`
-:'No rank change';
+    const url = safeUrl(item.url);
 
-return `
-<article class="trend">
-<div class="trendtop">
-<span class="trendrank">OPPORTUNITY #${i+1}</span>
-<span class="score ${scoreClass}">VIRAL SCORE ${x.score}/100</span>
-</div>
+    return `
+      <article class="card">
+        <div class="card-top">
+          <span class="tag">${esc(item.niche)} · ${esc(item.region)}</span>
+          <span class="score">${item.score}/100</span>
+        </div>
 
-<h3>${esc(x.title)}</h3>
+        <h3>${esc(item.title)}</h3>
 
-<div class="trendtop">
-<div style="display:flex;gap:6px;flex-wrap:wrap">
-<span class="niche">${esc(x.niche)}</span>
-<span class="status ${esc(status)}">${esc(statusText)}</span>
-</div>
-<span class="traffic">${esc(x.traffic||'Traffic N/A')}</span>
-</div>
+        <div class="meta">
+          Rank: #${esc(item.rank ?? "-")} ·
+          Traffic: ${esc(item.traffic || "N/A")}<br>
+          Status:
+          <b class="${statusClass(item.status)}">${esc(item.status)}</b><br>
+          ${esc(previous)} · ${esc(movement)}<br>
+          Related News: ${related}
+        </div>
 
-<div class="scorebar">
-<span style="width:${x.score}%"></span>
-</div>
+        <div class="suggestion">
+          <b>বাংলা ভিডিও আইডিয়া</b><br>
+          ${esc(getOpportunity(item))}
+        </div>
 
-<div class="trendmeta" style="margin-top:10px">
-${esc(x.region)} · ${esc(x.geo||'')} · Rank #${esc(x.rank??'—')}
-</div>
-
-<div class="opportunity">
-<b>💡 Content Opportunity</b><br>
-${esc(x.opportunity)}
-</div>
-
-<div class="trendmeta" style="margin-top:10px">
-Rank change: ${esc(change)}
-${x.previousRank?` · Previous #${esc(x.previousRank)}`:''}
-</div>
-
-<div class="storyfoot" style="margin-top:10px">
-<span class="muted">Estimated analysis</span>
-${safeUrl(x.url)?`<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener noreferrer">Explore trend ↗</a>`:''}
-</div>
-</article>`;
-}).join('');
-}
-
-function renderComparison(){
-const global=allTrends.filter(x=>x.region==='Global');
-const bd=allTrends.filter(x=>x.region==='Bangladesh');
-
-const globalKeys=new Set(global.map(x=>normalize(x.title)));
-const common=bd.filter(x=>globalKeys.has(normalize(x.title)));
-
-const globalOnly=global.filter(x=>!bd.some(y=>normalize(y.title)===normalize(x.title)));
-const bdOnly=bd.filter(x=>!global.some(y=>normalize(y.title)===normalize(x.title)));
-
-const commonHtml=common.length
-?common.map(x=>`
-<div class="common-item">
-<span>${esc(x.title)}</span>
-<span class="muted">Both regions</span>
-</div>`).join('')
-:'<div class="muted">No matching topics found in the current feeds.</div>';
-
-comparisonArea.innerHTML=`
-<div class="comparison">
-<div class="compare-box">
-<small>🇺🇸 Global (US)</small>
-<strong>${global.length}</strong>
-<small>Trending topics</small>
-</div>
-<div class="compare-box">
-<small>🇧🇩 Bangladesh</small>
-<strong>${bd.length}</strong>
-<small>Trending topics</small>
-</div>
-</div>
-
-<div class="comparison">
-<div class="compare-box">
-<small>Common Topics</small>
-<strong>${common.length}</strong>
-<small>Appearing in both feeds</small>
-</div>
-<div class="compare-box">
-<small>Unique Topics</small>
-<strong>${globalOnly.length+bdOnly.length}</strong>
-<small>Combined region-specific topics</small>
-</div>
-</div>
-
-<div class="common">
-<b>Topics trending in both regions</b>
-${commonHtml}
-</div>
-
-<div class="common">
-<b>Bangladesh-only topics</b>
-${bdOnly.length?bdOnly.slice(0,8).map(x=>`
-<div class="common-item">
-<span>${esc(x.title)}</span>
-<span class="muted">BD</span>
-</div>`).join(''):'<div class="muted">No unique Bangladesh topics.</div>'}
-</div>
-
-<div class="common">
-<b>Global-only topics</b>
-${globalOnly.length?globalOnly.slice(0,8).map(x=>`
-<div class="common-item">
-<span>${esc(x.title)}</span>
-<span class="muted">US</span>
-</div>`).join(''):'<div class="muted">No unique Global topics.</div>'}
-</div>`;
-}
-
-function renderNews(){
-const q=document.getElementById('search').value.toLowerCase();
-
-const items=allItems.filter(x=>
-(platform==='All'||x.platform===platform)&&
-(region==='All'||x.region===region)&&
-(`${x.title||''} ${x.summary||''} ${x.source||''}`.toLowerCase().includes(q))
-);
-
-document.getElementById('count').textContent=items.length+' headlines';
-
-feed.innerHTML=items.length?items.map(x=>{
-const url=safeUrl(x.url);
-return `
-<article class="story">
-<div class="meta">
-<span class="tag">${esc(x.region)} · ${esc(x.language)} · ${esc(x.source)}</span>
-<span>${esc(dateLabel(x.publishedAt))}</span>
-</div>
-<h3>${esc(x.title)}</h3>
-<p>${esc(x.summary||'Open the original source for the full story.')}</p>
-<div class="storyfoot">
-<span class="muted">Google News RSS</span>
-${url?`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Read original ↗</a>`:''}
-</div>
-</article>`;
-}).join(''):`<div class="empty">No headlines match this filter yet.<br>অন্য Region নির্বাচন করে দেখো।</div>`;
+        <div class="card-actions">
+          ${url ? `<a class="link-btn" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Explore Trend ↗</a>` : ""}
+          <span class="link-btn">${esc(item.geo || "")}</span>
+        </div>
+      </article>
+    `;
+  }).join("");
 }
 
 function renderTrends(){
-const q=document.getElementById('trendSearch').value.toLowerCase();
+  const query = normalize($("trendSearch").value);
 
-const items=allTrends.filter(x=>
-(trendRegion==='All'||x.region===trendRegion)&&
-(`${x.title||''} ${x.traffic||''} ${x.description||''}`.toLowerCase().includes(q))
-);
+  let items = [...allTrends];
 
-document.getElementById('trendCount').textContent=items.length+' topics';
+  if(activeRegion !== "All"){
+    items = items.filter(x => x.region === activeRegion);
+  }
 
-trendFeed.innerHTML=items.length?items.map((x,i)=>{
-const related=Array.isArray(x.relatedNews)?x.relatedNews:[];
-const url=safeUrl(x.url);
+  if(query){
+    items = items.filter(x =>
+      normalize(x.title).includes(query)
+    );
+  }
 
-return `
-<article class="trend">
-<div class="trendtop">
-<span class="trendrank">TREND #${i+1}</span>
-<span class="traffic">${esc(x.traffic||'Traffic unavailable')}</span>
-</div>
-<h3>${esc(x.title)}</h3>
-<div class="trendmeta">
-${esc(x.region)} · ${esc(x.geo||'')} · ${esc(dateLabel(x.publishedAt))}
-</div>
-${x.description?`<p class="muted">${esc(x.description)}</p>`:''}
-${related.length?`
-<div class="related">
-<div class="related-title">Related News</div>
-${related.map(n=>{
-const nurl=safeUrl(n.url);
-return `
-<div class="related-item">
-${esc(n.title||'Related story')}
-${n.source?' · '+esc(n.source):''}
-${nurl?`<a href="${esc(nurl)}" target="_blank" rel="noopener noreferrer">Read ↗</a>`:''}
-</div>`;
-}).join('')}
-</div>`:''}
-${url?`<div class="storyfoot"><span class="muted">Google Trends RSS</span><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Explore trend ↗</a></div>`:''}
-</article>`;
-}).join(''):`<div class="empty">No trending topics found for this filter.<br>কিছুক্ষণ পর আবার Refresh করে দেখো।</div>`;
+  items.sort((a,b) => Number(a.rank || 999) - Number(b.rank || 999));
+
+  if(!items.length){
+    $("trendList").innerHTML =
+      '<div class="empty">No trending topics found.</div>';
+    return;
+  }
+
+  $("trendList").innerHTML = items.map(item => {
+    const url = safeUrl(item.url);
+    const status = getStatus(item);
+
+    return `
+      <div class="news-card">
+        <div class="card-top">
+          <span class="tag">${esc(item.region)} · #${esc(item.rank)}</span>
+          <span class="${statusClass(status)} small">${esc(status)}</span>
+        </div>
+        <div style="font-size:14px;font-weight:700">
+          ${esc(item.title)}
+        </div>
+        <div class="news-meta">
+          Traffic: ${esc(item.traffic || "N/A")} ·
+          Category: ${esc(getNiche(item))}
+        </div>
+        ${url ? `<a class="link-btn" href="${esc(url)}" target="_blank" rel="noopener noreferrer">Explore ↗</a>` : ""}
+      </div>
+    `;
+  }).join("");
+}
+
+function renderComparison(){
+  const global = allTrends.filter(x => x.geo === "US");
+  const bd = allTrends.filter(x => x.geo === "BD");
+
+  const globalKeys = new Set(global.map(x => normalize(x.title)));
+  const common = bd.filter(x => globalKeys.has(normalize(x.title)));
+
+  $("commonTopics").textContent = common.length;
+  $("sharedOpportunities").textContent =
+    common.filter(x => getScore(x) >= 65).length;
+
+  $("commonList").innerHTML = common.length
+    ? "Common topics: " + common.map(x => esc(x.title)).join(" · ")
+    : "No common topics found in the current feeds.";
+}
+
+function getNewsRegion(item){
+  const value = String(
+    item.region || item.geo || item.country || ""
+  ).toLowerCase();
+
+  if(value.includes("bd") || value.includes("bangladesh")) {
+    return "Bangladesh";
+  }
+
+  if(value.includes("us") || value.includes("global")) {
+    return "Global";
+  }
+
+  return "Global";
+}
+
+function renderNews(){
+  const query = normalize($("newsSearch").value);
+
+  let items = [...allNews];
+
+  if(activeNewsRegion !== "All"){
+    items = items.filter(x =>
+      getNewsRegion(x) === activeNewsRegion
+    );
+  }
+
+  if(query){
+    items = items.filter(x =>
+      normalize(x.title).includes(query) ||
+      normalize(x.description).includes(query)
+    );
+  }
+
+  if(!items.length){
+    $("newsList").innerHTML =
+      '<div class="empty">No news found.</div>';
+    return;
+  }
+
+  $("newsList").innerHTML = items.map(item => {
+    const title = item.title || "Untitled news";
+    const url = safeUrl(item.url || item.link);
+    const source = item.source || item.publisher || item.region || "Google News";
+    const date = item.publishedAt || item.pubDate || item.date || "";
+
+    return `
+      <div class="news-card">
+        ${url
+          ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(title)}</a>`
+          : `<div style="font-size:14px">${esc(title)}</div>`
+        }
+        <div class="news-meta">
+          ${esc(source)} · ${esc(date)}
+        </div>
+      </div>
+    `;
+  }).join("");
+}
+
+async function fetchJSON(path){
+  const response = await fetch(path + "?ts=" + Date.now(), {
+    cache:"no-store"
+  });
+
+  if(!response.ok){
+    throw new Error(`HTTP ${response.status}: ${path}`);
+  }
+
+  return response.json();
 }
 
 async function loadNews(){
-const status=document.getElementById('status');
-status.textContent='● UPDATING';
+  try{
+    const data = await fetchJSON(DATA.news);
 
-try{
-const r=await fetch('./data/news.json?ts='+Date.now(),{cache:'no-store'});
-if(!r.ok)throw new Error('HTTP '+r.status);
+    allNews = Array.isArray(data)
+      ? data
+      : data.articles || data.news || data.items || [];
 
-const data=await r.json();
-allItems=Array.isArray(data.items)?data.items:[];
-
-document.getElementById('total').textContent=allItems.length;
-document.getElementById('globalCount').textContent=
-allItems.filter(x=>x.region==='Global').length;
-document.getElementById('bdCount').textContent=
-allItems.filter(x=>x.region==='Bangladesh').length;
-
-document.getElementById('updated').textContent=
-data.updatedAt?new Date(data.updatedAt).toLocaleTimeString():'Not yet';
-
-renderNews();
-status.textContent='● DATA CONNECTED';
-
-}catch(e){
-console.error('News loading error:',e);
-status.textContent='● NEWS SYNC ERROR';
-feed.innerHTML='<div class="empty">Google News data could not be loaded.<br>GitHub Actions-এর Sync পরীক্ষা করো।</div>';
-document.getElementById('count').textContent='0 headlines';
-}
+    renderNews();
+    updateStats();
+    return true;
+  }catch(error){
+    console.error("News loading error:",error);
+    $("newsList").innerHTML =
+      '<div class="empty">Unable to load Google News data.</div>';
+    return false;
+  }
 }
 
 async function loadTrends(){
-try{
-const r=await fetch('./data/trends.json?ts='+Date.now(),{cache:'no-store'});
-if(!r.ok)throw new Error('HTTP '+r.status);
+  try{
+    const data = await fetchJSON(DATA.trends);
 
-const data=await r.json();
-allTrends=Array.isArray(data.trends)?data.trends:[];
+    allTrends = Array.isArray(data)
+      ? data
+      : data.trends || [];
 
-document.getElementById('trendTotal').textContent=allTrends.length;
+    renderSmart();
+    renderTrends();
+    renderComparison();
+    updateStats();
 
-renderTrends();
-renderSmart();
-renderComparison();
-
-}catch(e){
-console.error('Trends loading error:',e);
-document.getElementById('trendTotal').textContent='0';
-document.getElementById('trendCount').textContent='Unavailable';
-
-trendFeed.innerHTML=`
-<div class="empty">
-Google Trends data could not be loaded.<br>
-GitHub Actions-এর Collect Google Trends Workflow পরীক্ষা করো।
-</div>`;
-
-smartFeed.innerHTML='<div class="empty">Smart analysis could not load.</div>';
-comparisonArea.innerHTML='<div class="empty">Comparison data unavailable.</div>';
-}
+    return true;
+  }catch(error){
+    console.error("Trends loading error:",error);
+    $("smartCards").innerHTML =
+      '<div class="empty">Unable to load Google Trends data.</div>';
+    $("trendList").innerHTML =
+      '<div class="empty">Unable to load Google Trends data.</div>';
+    return false;
+  }
 }
 
 async function loadHistory(){
-try{
-const r=await fetch('./data/trends-history.json?ts='+Date.now(),{cache:'no-store'});
-if(!r.ok)throw new Error('HTTP '+r.status);
+  try{
+    historyData = await fetchJSON(DATA.history);
 
-historyData=await r.json();
+    if(!Array.isArray(historyData.snapshots)){
+      historyData.snapshots = [];
+    }
 
-if(!Array.isArray(historyData.snapshots)){
-historyData.snapshots=[];
+    updateStats();
+  }catch(error){
+    console.warn("History loading error:",error);
+    historyData = {snapshots:[]};
+    updateStats();
+  }
 }
 
-renderSmart();
+async function refreshAll(){
+  $("connectionStatus").textContent = "● UPDATING";
 
-}catch(e){
-console.warn('History not available yet:',e);
-historyData={snapshots:[],snapshotCount:0};
-document.getElementById('historyCount').textContent='0';
-}
+  const results = await Promise.all([
+    loadNews(),
+    loadTrends(),
+    loadHistory()
+  ]);
+
+  const success = results[0] && results[1];
+
+  $("connectionStatus").textContent = success
+    ? "● DATA CONNECTED"
+    : "● DATA ISSUE";
+
+  $("connectionStatus").style.color =
+    success ? "var(--green)" : "var(--yellow)";
 }
 
-// NEWS FILTERS
-document.querySelectorAll('#platforms button:not([disabled])').forEach(b=>{
-b.onclick=()=>{
-document.querySelectorAll('#platforms button').forEach(x=>x.classList.remove('active'));
-b.classList.add('active');
-platform=b.dataset.filter;
-renderNews();
-};
+function setActive(container, attribute, value){
+  container.querySelectorAll(".chip").forEach(button => {
+    button.classList.toggle(
+      "active",
+      button.getAttribute(attribute) === value
+    );
+  });
+}
+
+$("nicheFilters").addEventListener("click",event => {
+  const button = event.target.closest("[data-niche]");
+  if(!button) return;
+
+  activeNiche = button.dataset.niche;
+  setActive($("nicheFilters"),"data-niche",activeNiche);
+  renderSmart();
 });
 
-document.querySelectorAll('#regions button').forEach(b=>{
-b.onclick=()=>{
-document.querySelectorAll('#regions button').forEach(x=>x.classList.remove('active'));
-b.classList.add('active');
-region=b.dataset.region;
-renderNews();
-};
+$("regionFilters").addEventListener("click",event => {
+  const button = event.target.closest("[data-region]");
+  if(!button) return;
+
+  activeRegion = button.dataset.region;
+  setActive($("regionFilters"),"data-region",activeRegion);
+  renderTrends();
 });
 
-// TREND FILTERS
-document.querySelectorAll('#trendRegions button').forEach(b=>{
-b.onclick=()=>{
-document.querySelectorAll('#trendRegions button').forEach(x=>x.classList.remove('active'));
-b.classList.add('active');
-trendRegion=b.dataset.trendRegion;
-renderTrends();
-};
+$("newsFilters").addEventListener("click",event => {
+  const button = event.target.closest("[data-news-region]");
+  if(!button) return;
+
+  activeNewsRegion = button.dataset.newsRegion;
+  setActive($("newsFilters"),"data-news-region",activeNewsRegion);
+  renderNews();
 });
 
-// NICHE FILTERS
-document.querySelectorAll('#nicheFilters button').forEach(b=>{
-b.onclick=()=>{
-document.querySelectorAll('#nicheFilters button').forEach(x=>x.classList.remove('active'));
-b.classList.add('active');
-selectedNiche=b.dataset.niche;
-renderSmart();
-};
-});
+$("smartSearch").addEventListener("input",renderSmart);
+$("trendSearch").addEventListener("input",renderTrends);
+$("newsSearch").addEventListener("input",renderNews);
 
-// SEARCH
-document.getElementById('search').oninput=renderNews;
-document.getElementById('trendSearch').oninput=renderTrends;
-document.getElementById('smartSearch').oninput=renderSmart;
+refreshAll();
 
-// REFRESH
-document.getElementById('refresh').onclick=loadNews;
+// Automatic dashboard refresh every five minutes.
+setInterval(refreshAll,5 * 60 * 1000);
 
-document.getElementById('trendRefresh').onclick=async()=>{
-await loadTrends();
-await loadHistory();
-};
-
-document.getElementById('smartRefresh').onclick=async()=>{
-await loadTrends();
-await loadHistory();
-};
-
-// NAVIGATION
-function goTo(id){
-document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'});
+if("serviceWorker" in navigator){
+  window.addEventListener("load",() => {
+    navigator.serviceWorker.register("./sw.js")
+      .catch(error => console.log("Service worker:",error));
+  });
 }
-
-function scrollToTop(){
-window.scrollTo({top:0,behavior:'smooth'});
-}
-
-// SERVICE WORKER
-if('serviceWorker' in navigator && location.protocol==='https:'){
-navigator.serviceWorker.register('./sw.js').catch(()=>{});
-}
-
-// INITIAL LOAD
-loadNews();
-loadTrends();
-loadHistory();
-
-// AUTOMATIC DATA CHECK
-setInterval(()=>{
-loadNews();
-loadTrends();
-loadHistory();
-},5*60*1000);
-
 </script>
+
 </body>
 </html>
