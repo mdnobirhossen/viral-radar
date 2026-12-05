@@ -74,7 +74,7 @@ jobs:
           payload = {
               "updatedAt": datetime.now(timezone.utc).isoformat(),
               "source": "Google News RSS",
-              "items": unique[:150],
+              "items": unique[:1000],
               "feedErrors": errors
           }
           Path("data").mkdir(exist_ok=True)
