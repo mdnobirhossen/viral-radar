@@ -1,0 +1,172 @@
+name: Collect YouTube Bangladesh
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect-youtube
+  cancel-in-progress: false
+
+jobs:
+  collect-youtube:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect YouTube popular videos
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+          import urllib.parse
+          import urllib.error
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          api_key = os.environ.get("YOUTUBE_API_KEY")
+
+          if not api_key:
+              raise SystemExit("YOUTUBE_API_KEY secret is missing.")
+
+          params = {
+              "part": "snippet,statistics,contentDetails",
+              "chart": "mostPopular",
+              "regionCode": "BD",
+              "maxResults": 50,
+              "key": api_key
+          }
+
+          url = (
+              "https://www.googleapis.com/youtube/v3/videos?"
+              + urllib.parse.urlencode(params)
+          )
+
+          request = urllib.request.Request(
+              url,
+              headers={"User-Agent": "VIRAL-RADAR/1.0"}
+          )
+
+          try:
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  result = json.loads(response.read().decode("utf-8"))
+
+          except urllib.error.HTTPError as error:
+              try:
+                  details = json.loads(error.read().decode("utf-8"))
+                  message = details.get("error", {}).get(
+                      "message", "Unknown API error"
+                  )
+              except Exception:
+                  message = "Unable to read API error response."
+
+              raise SystemExit(
+                  f"YouTube API request failed: HTTP {error.code}: {message}"
+              )
+
+          except Exception as error:
+              raise SystemExit(
+                  f"Could not connect to YouTube API: {type(error).__name__}"
+              )
+
+          videos = []
+
+          for rank, item in enumerate(result.get("items", []), start=1):
+              snippet = item.get("snippet", {})
+              stats = item.get("statistics", {})
+              content = item.get("contentDetails", {})
+
+              video_id = item.get("id")
+
+              if not video_id:
+                  continue
+
+              thumbnails = snippet.get("thumbnails", {})
+              thumbnail = (
+                  thumbnails.get("high")
+                  or thumbnails.get("medium")
+                  or thumbnails.get("default")
+                  or {}
+              )
+
+              videos.append({
+                  "rank": rank,
+                  "videoId": video_id,
+                  "title": snippet.get("title", ""),
+                  "description": snippet.get("description", ""),
+                  "channelTitle": snippet.get("channelTitle", ""),
+                  "channelId": snippet.get("channelId", ""),
+                  "categoryId": snippet.get("categoryId", ""),
+                  "publishedAt": snippet.get("publishedAt", ""),
+                  "thumbnail": thumbnail.get("url", ""),
+                  "videoUrl": f"https://www.youtube.com/watch?v={video_id}",
+                  "channelUrl": (
+                      "https://www.youtube.com/channel/"
+                      + snippet.get("channelId", "")
+                  ),
+                  "views": int(stats.get("viewCount", 0)),
+                  "likes": int(stats.get("likeCount", 0)),
+                  "comments": int(stats.get("commentCount", 0)),
+                  "duration": content.get("duration", "")
+              })
+
+          if not videos:
+              raise SystemExit(
+                  "YouTube API returned no videos. No data file was updated."
+              )
+
+          now = datetime.now(timezone.utc).isoformat()
+
+          output = {
+              "updatedAt": now,
+              "source": "YouTube Data API v3",
+              "region": "Bangladesh",
+              "regionCode": "BD",
+              "total": len(videos),
+              "chart": "mostPopular",
+              "note": (
+                  "The official mostPopular chart currently focuses on "
+                  "Music, Movies and Gaming charts. It is not a complete "
+                  "list of all viral YouTube videos."
+              ),
+              "videos": videos
+          }
+
+          output_path = Path("data/youtube.json")
+          output_path.parent.mkdir(parents=True, exist_ok=True)
+
+          output_path.write_text(
+              json.dumps(output, ensure_ascii=False, indent=2),
+              encoding="utf-8"
+          )
+
+          print(f"Successfully collected {len(videos)} YouTube videos.")
+          print(f"Saved: {output_path}")
+          PY
+
+      - name: Commit YouTube data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/youtube.json
+
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "Update Bangladesh YouTube data"
+            git push
+          fi
