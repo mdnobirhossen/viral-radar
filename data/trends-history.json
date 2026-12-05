@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T21:33:32.024144+00:00",
+  "updatedAt": "2026-12-05T21:52:56.748046+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 1,
+  "snapshotCount": 2,
   "snapshots": [
     {
       "timestamp": "2026-12-05T21:33:32.024144+00:00",
@@ -146,6 +146,151 @@
           "traffic": "200+",
           "trafficValue": 200,
           "rank": 10
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-05T21:52:56.748046+00:00",
+      "trends": [
+        {
+          "title": "mark richt",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "wvu basketball",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "kirk herbstreit",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ut",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "eli manning",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "bill self",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "pittsburgh penguins",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "usc vs oregon",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "jack lowden new series streaming rankings",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "barstool sports",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "gavi",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "barca",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "fcb",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "barca match",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "nottingham forest vs brighton & hove albion f.c. standings",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "monaco vs angers",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "carlos romero",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "abu dhabi knight riders vs gulf giants standings",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "brentford vs man city",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "napoli vs lecce",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "1000+",
+          "trafficValue": 1000
         }
       ]
     }

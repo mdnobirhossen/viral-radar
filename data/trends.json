@@ -1,51 +1,149 @@
 {
-  "updatedAt": "2026-12-05T21:33:32.024144+00:00",
+  "updatedAt": "2026-12-05T21:52:56.748046+00:00",
   "source": "Google Trends RSS",
   "total": 20,
+  "historySnapshots": 2,
+  "feedErrors": [],
   "trends": [
     {
+      "title": "mark richt",
       "region": "Global",
       "geo": "US",
-      "title": "pittsburgh penguins",
-      "traffic": "500+",
-      "trafficValue": 500,
       "rank": 1,
-      "publishedAt": "Sat, 5 Dec 2026 13:20:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sat, 5 Dec 2026 13:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Devils at Penguins projected lineups",
-          "source": "NHL.com",
-          "url": "https://www.nhl.com/news/new-jersey-devils-pittsburgh-penguins-game-preview-december-5-2026",
-          "snippet": ""
+          "title": "Mark Richt reveals backstory of an unconventional Bulldog moment",
+          "source": "Southeastern Conference",
+          "url": "https://www.secsports.com/videos/2026/12/mark-richt-reveals-backstory-of-an-unconventional-bulldog-moment"
         },
         {
-          "title": "Gamethread: Devils @ Penguins",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/gamethread-devils-penguins-194500923.html",
-          "snippet": ""
+          "title": "Mark Richt reveals backstory of an unconventional Bulldog moment",
+          "source": "ESPN India",
+          "url": "https://www.espn.in/video/clip/_/id/50686688/mark-richt-reveals-backstory-unconventional-bulldog-moment"
         },
         {
-          "title": "2026-27 Gamethread #30: New Jersey Devils at Pittsburgh Penguins",
-          "source": "All About The Jersey",
-          "url": "https://www.allaboutthejersey.com/devils-games/75993/2026-27-gamethread-30-new-jersey-devils-at-pittsburgh-penguins",
-          "snippet": ""
+          "title": "Richt, Cobb reflect on careers after being named SEC Legends",
+          "source": "Southeastern Conference",
+          "url": "https://www.secsports.com/videos/2026/12/richt-cobb-reflect-on-careers-after-being-named-sec-legends"
         }
       ],
       "previousRank": null,
-      "previousTraffic": null,
       "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
+      "title": "wvu basketball",
       "region": "Global",
       "geo": "US",
-      "title": "eli manning",
+      "rank": 2,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sat, 5 Dec 2026 13:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "WVU-Virginia Tech: TV, radio, stream, Vegas odds and more",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/west-virginia/article/wvu-virginia-tech-tv-radio-stream-vegas-odds-and-more-293919239/"
+        },
+        {
+          "title": "Mountaineers, Hokies to Renew Rivalry on Saturday in Morgantown",
+          "source": "West Virginia University Athletics",
+          "url": "https://wvusports.com/news/2026/12/4/mens-basketball-mountaineers-hokies-to-renew-rivalry-on-saturday-in-morgantown"
+        },
+        {
+          "title": "Mountaineers set to face Hokies for first time in 11 years",
+          "source": "WV MetroNews",
+          "url": "https://wvmetronews.com/2026/12/04/mountaineers-set-to-face-hokies-for-first-time-in-11-years/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "kirk herbstreit",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
       "traffic": "500+",
       "trafficValue": 500,
-      "rank": 2,
+      "publishedAt": "Sat, 5 Dec 2026 13:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Did Jeremiah Smith Call Out 'Hater' Desmond Howard After Video of Heisman Trophy Comments?",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25541636-did-jeremiah-smith-call-out-hater-desmond-howard-after-video-heisman-trophy-comments"
+        },
+        {
+          "title": "Kirk Herbstreit Under Fire Over Jeremiah Smith Take on ‘College GameDay’",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/fannation/college/cfb-hq/news/kirk-herbstreit-under-fire-over-jeremiah-smith-take-college-gameday"
+        },
+        {
+          "title": "Jeremiah Smith Breaks Silence With 6-Word Message as Desmond Howard Refuses to Pick OSU WR for Heisman",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-breaks-silence-6-194728657.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ut",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 5 Dec 2026 13:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "What the backlash against Clarence Thomas reveals about academic freedom in America",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/opinion/backlash-against-clarence-thomas-reveals-academic-freedom-america"
+        },
+        {
+          "title": "13 UT Faculty Members Receive NSF CAREER Awards",
+          "source": "UT News",
+          "url": "https://news.utexas.edu/2026/12/04/thirteen-ut-faculty-members-receive-nsf-career-awards/"
+        },
+        {
+          "title": "UT Rio Grande Valley vs. LSU New Orleans",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espnplus/player/_/eventCalendarId/401920214"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "eli manning",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "500+",
+      "trafficValue": 500,
       "publishedAt": "Sat, 5 Dec 2026 13:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -53,71 +151,98 @@
         {
           "title": "Eli Manning got goosebumps watching trailer for Netflix’s ‘Untold: One Giant Upset’",
           "source": "Awful Announcing",
-          "url": "https://awfulannouncing.com/netflix/eli-manning-goosebumps-trailer-untold-one-giant-upset.html",
-          "snippet": ""
+          "url": "https://awfulannouncing.com/netflix/eli-manning-goosebumps-trailer-untold-one-giant-upset.html"
         },
         {
           "title": "Netflix Dropped A New Trailer For 'Untold: One Giant Upset' And It's So Perfect That It Will Give Every Single Giants Fan Goosebumps",
           "source": "Barstool Sports",
-          "url": "https://www.barstoolsports.com/blog/3582094/netflix-dropped-a-new-trailer-for-untold-one-giant-upset-and-its-so-perfect",
-          "snippet": ""
+          "url": "https://www.barstoolsports.com/blog/3582094/netflix-dropped-a-new-trailer-for-untold-one-giant-upset-and-its-so-perfect"
         },
         {
           "title": "NFL World Reacts to Netflix’s Giants Super Bowl XLII Documentary Trailer",
           "source": "Pro Football Network",
-          "url": "https://www.profootballnetwork.com/eli-manning-will-forever-be-tom-bradys-kryptonite-this-looks-amazing-nfl-world-reacts-to-netflixs-giants-super-bowl-xlii-documentary-tr/",
-          "snippet": ""
+          "url": "https://www.profootballnetwork.com/eli-manning-will-forever-be-tom-bradys-kryptonite-this-looks-amazing-nfl-world-reacts-to-netflixs-giants-super-bowl-xlii-documentary-tr/"
         }
       ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "previousRank": 2,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "500+",
+      "previousTrafficValue": 500
     },
     {
+      "title": "bill self",
       "region": "Global",
       "geo": "US",
-      "title": "bill self",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "rank": 3,
+      "rank": 6,
+      "traffic": "500+",
+      "trafficValue": 500,
       "publishedAt": "Sat, 5 Dec 2026 13:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Bill Self Has Heart Procedure, Will Miss Kansas vs. Missouri 'Out of an Abundance of Caution'",
-          "source": "Bleacher Report",
-          "url": "https://bleacherreport.com/articles/25541719-bill-self-has-heart-procedure-will-miss-kansas-vs-missouri-out-abundance-caution",
-          "snippet": ""
+          "title": "Kansas coach Bill Self undergoes heart procedure, will miss rivalry game against Missouri",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/college-basketball/news/kansas-coach-bill-self-heart-procedure/"
         },
         {
-          "title": "Bill Self undergoes heart procedure, will miss Sunday’s Border War game vs. Mizzou",
-          "source": "Kansas City Star",
-          "url": "https://www.kansascity.com/sports/college/big-12/university-of-kansas/article318414925.html",
-          "snippet": ""
+          "title": "Kansas basketball coach Bill Self will miss rivalry game vs Missouri",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/kansas-basketball-coach-bill-self-212618593.html"
         },
         {
-          "title": "Bill Self undergoes heart procedure, won't coach on Sunday",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/kansas/article/bill-self-kansas-health-heart-procedure-293951040/",
-          "snippet": ""
+          "title": "Self to miss Missouri game after heart procedure",
+          "source": "KU Sports",
+          "url": "https://www2.kusports.com/sports/college/basketball-men/2026/dec/05/self-to-miss-missouri-game-after-heart-procedure/"
         }
       ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "previousRank": 3,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
+      "title": "pittsburgh penguins",
       "region": "Global",
       "geo": "US",
+      "rank": 7,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 5 Dec 2026 13:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Devils at Penguins projected lineups",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/new-jersey-devils-pittsburgh-penguins-game-preview-december-5-2026"
+        },
+        {
+          "title": "Gamethread: Devils @ Penguins",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/articles/gamethread-devils-penguins-194500923.html"
+        },
+        {
+          "title": "2026-27 Gamethread #30: New Jersey Devils at Pittsburgh Penguins",
+          "source": "All About The Jersey",
+          "url": "https://www.allaboutthejersey.com/devils-games/75993/2026-27-gamethread-30-new-jersey-devils-at-pittsburgh-penguins"
+        }
+      ],
+      "previousRank": 1,
+      "rankChange": -6,
+      "trendStatus": "Falling",
+      "previousTraffic": "500+",
+      "previousTrafficValue": 500
+    },
+    {
       "title": "usc vs oregon",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "rank": 4,
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "500+",
+      "trafficValue": 500,
       "publishedAt": "Sat, 5 Dec 2026 13:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -125,35 +250,65 @@
         {
           "title": "Oregon basketball returns home searching for answers ahead of No. 22 USC matchup",
           "source": "247Sports",
-          "url": "https://247sports.com/college/oregon/article/oregon-basketball-returns-home-searching-for-answers-ahead-of-no-22-usc-matchup-293883937/",
-          "snippet": ""
+          "url": "https://247sports.com/college/oregon/article/oregon-basketball-returns-home-searching-for-answers-ahead-of-no-22-usc-matchup-293883937/"
         },
         {
           "title": "Oregon Ducks Basketball: #22 USC at Oregon 12-05-26 Game Thread",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/oregon-ducks-basketball-22-usc-200000579.html",
-          "snippet": ""
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/oregon-ducks-basketball-22-usc-200000579.html"
         },
         {
           "title": "Where to watch USC vs. Oregon college basketball for free",
           "source": "OregonLive.com",
-          "url": "https://www.oregonlive.com/tv/2026/12/where-to-watch-usc-vs-oregon-college-basketball-for-free.html",
-          "snippet": ""
+          "url": "https://www.oregonlive.com/tv/2026/12/where-to-watch-usc-vs-oregon-college-basketball-for-free.html"
+        }
+      ],
+      "previousRank": 4,
+      "rankChange": -4,
+      "trendStatus": "Falling",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
+    },
+    {
+      "title": "jack lowden new series streaming rankings",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sat, 5 Dec 2026 13:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Opinion | It’s hard to ruin ‘Pride and Prejudice.’ But the new version is ominous.",
+          "source": "The Washington Post",
+          "url": "https://www.washingtonpost.com/opinions/2026/12/03/netflix-pride-prejudice-heralds-return-oral-tradition/"
+        },
+        {
+          "title": "Talking Love, Lust and the Sweaty Filming of the New ‘Pride and Prejudice’",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/04/style/pride-and-prejudice-netflix-emma-corrin-jack-lowden.html"
+        },
+        {
+          "title": "'Pride and Prejudice' Adaptations, Ranked From Worst to Best",
+          "source": "Time Magazine",
+          "url": "https://time.com/article/2026/12/04/pride-and-prejudice-adaptations-ranked/"
         }
       ],
       "previousRank": null,
-      "previousTraffic": null,
       "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
+      "title": "barstool sports",
       "region": "Global",
       "geo": "US",
-      "title": "barstool sports",
+      "rank": 10,
       "traffic": "200+",
       "trafficValue": 200,
-      "rank": 5,
       "publishedAt": "Sat, 5 Dec 2026 13:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
@@ -161,209 +316,98 @@
         {
           "title": "Has the Barstool bar in Center City closed? Here's what we know",
           "source": "NBC10 Philadelphia",
-          "url": "https://www.nbcphiladelphia.com/news/local/barstool-bar-sansom-street-appears-closed-center-city-philadelphia/4507753/",
-          "snippet": ""
+          "url": "https://www.nbcphiladelphia.com/news/local/barstool-bar-sansom-street-appears-closed-center-city-philadelphia/4507753/"
         },
         {
           "title": "Barstool-Branded Sports Bars Quietly Shut Down in Three Cities",
           "source": "Front Office Sports",
-          "url": "https://frontofficesports.com/article/barstool-branded-sports-bars-quietly-shut-down-in-three-cities/",
-          "snippet": ""
+          "url": "https://frontofficesports.com/article/barstool-branded-sports-bars-quietly-shut-down-in-three-cities/"
         },
         {
           "title": "Barstool Sansom Street apparently has closed in Center City",
           "source": "Inquirer.com",
-          "url": "https://www.inquirer.com/food/restaurants/barstool-sansom-street-closes-dave-portnoy-sports-bar-20261204.html",
-          "snippet": ""
+          "url": "https://www.inquirer.com/food/restaurants/barstool-sansom-street-closes-dave-portnoy-sports-bar-20261204.html"
         }
       ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "previousRank": 5,
+      "rankChange": -5,
+      "trendStatus": "Falling",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
-      "region": "Global",
-      "geo": "US",
-      "title": "arch manning",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "rank": 6,
-      "publishedAt": "Sat, 5 Dec 2026 13:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Arch Manning, the most scrutinized player in college football, can become an SEC champion",
-          "source": "WFAA",
-          "url": "https://www.wfaa.com/article/associatedpress/associatedpress/arch-manning-the-most-scrutinized-player-in-college-football-can-become-an-sec-champion/616-19a03919-5563-40b6-97f3-25fd8446a03c",
-          "snippet": ""
-        },
-        {
-          "title": "Arch Manning and the Longhorns enter championship week as underdogs with playoff hopes in jeopardy",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/outkick-betting/arch-manning-longhorns-enter-championship-week-underdogs-playoff-hopes-jeopardy",
-          "snippet": ""
-        },
-        {
-          "title": "Arch Manning Misses Out on Prestigious College Football Award Ahead of SEC Championship Game",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/arch-manning-misses-prestigious-college-143822619.html",
-          "snippet": ""
-        }
-      ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
-    },
-    {
-      "region": "Global",
-      "geo": "US",
-      "title": "who did georgia lose to",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "rank": 7,
-      "publishedAt": "Sat, 5 Dec 2026 13:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Ranking the 35 best conference championship games ever",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50665071/35-best-conference-championship-games",
-          "snippet": ""
-        },
-        {
-          "title": "A farewell to college football as we know it",
-          "source": "Axios",
-          "url": "https://www.axios.com/2026/12/05/college-football-conference-championship-playoffs",
-          "snippet": ""
-        },
-        {
-          "title": "Georgia-Texas get the SEC’s last dance, but Indiana and UCLA have the most to lose in conference title finale",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/outkick-sports/georgia-texas-get-secs-last-dance-indiana-ucla-have-most-lose-conference-title-finale",
-          "snippet": ""
-        }
-      ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
-    },
-    {
-      "region": "Global",
-      "geo": "US",
-      "title": "cooper manning",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "rank": 8,
-      "publishedAt": "Sat, 5 Dec 2026 13:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Arch Manning: What to Know About Dad, Mom, Girlfriend Rumors & Peyton Manning Connection",
-          "source": "Heavy.com",
-          "url": "https://heavy.com/sports/college-football/texas-longhorns/arch-manning-dad-mom-girlfriend-family-peyton-manning-parents/",
-          "snippet": ""
-        },
-        {
-          "title": "Arch Manning’s Parents: How Is the Texas QB Related to Peyton & Eli Manning?",
-          "source": "Men's Journal",
-          "url": "https://www.mensjournal.com/news/arch-mannings-parents-how-is-the-texas-qb-related-to-peyton-eli-manning",
-          "snippet": ""
-        }
-      ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
-    },
-    {
-      "region": "Global",
-      "geo": "US",
-      "title": "peyton manning",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "rank": 9,
-      "publishedAt": "Sat, 5 Dec 2026 13:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "ESPN and Omaha Productions announce ESPN Original Special ‘The All-Madden Team,’ hosted by Peyton Manning and Rich Eisen",
-          "source": "ESPN Press Room",
-          "url": "https://espnpressroom.com/press-release/espn-and-omaha-productions-announce-espn-original-special-the-all-madden-team-hosted-by-peyton-manning-and-rich-eisen/",
-          "snippet": ""
-        },
-        {
-          "title": "ESPN Announces New Role for Peyton Manning During Super Bowl LXI Amid Troy Aikman Drama",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/essentially-sports-363861119/5043055420214-espn-announces-new-role-for-peyton-manning-during-super-bowl-lxi-amid-troy-aikman-drama",
-          "snippet": ""
-        },
-        {
-          "title": "Peyton Manning, Rich Eisen to revive 'The All-Madden Team'",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/peyton-manning-rich-eisen-revive-003024435.html",
-          "snippet": ""
-        }
-      ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
-    },
-    {
-      "region": "Global",
-      "geo": "US",
-      "title": "ldu quito - independiente del valle",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "rank": 10,
-      "publishedAt": "Sat, 5 Dec 2026 13:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "¿Qué necesita Liga de Quito para jugar la Libertadores de 2027?",
-          "source": "ESPN Deportes",
-          "url": "https://espndeportes.espn.com/futbol/ecuador/nota/_/id/17598975/que-necesita-liga-de-quito-para-jugar-la-libertadores-de-2027",
-          "snippet": ""
-        },
-        {
-          "title": "LigaPro 2026: así se jugará la penúltima fecha del campeonato ecuatoriano",
-          "source": "El Telégrafo (por eliminar)",
-          "url": "https://www.eltelegrafo.com.ec/noticias/deportes/212/ligapro-2026-asi-se-jugara-la-penultima-fecha-del-campeonato-ecuatoriano",
-          "snippet": ""
-        },
-        {
-          "title": "Aucas y Liga de Quito van en busca del último cupo a la Copa Libertadores 2027",
-          "source": "Primicias",
-          "url": "https://www.primicias.ec/deportes/futbol/aucas-liga-quito-cupo-copa-libertadores-138693/",
-          "snippet": ""
-        }
-      ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
-    },
-    {
+      "title": "gavi",
       "region": "Bangladesh",
       "geo": "BD",
-      "title": "fcb",
+      "rank": 1,
       "traffic": "100+",
       "trafficValue": 100,
-      "rank": 1,
+      "publishedAt": "Sat, 5 Dec 2026 13:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Vídeo: Gavi pone fin a su sequía con un golazo, su primer tanto desde abril de 2025",
+          "source": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/v%C3%ADdeo-gavi-pone-sequ%C3%ADa-golazo-210540239.html"
+        },
+        {
+          "title": "Gavi rompe su sequía goleadora y marca al Celta con el Barça",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/novedades/gavi-rompe-su-sequia-goleadora-y-marca-al-celta-con-el-barca-393f6d"
+        },
+        {
+          "title": "Vídeo: ¡un misil a 116 km/h! Gavi pone fin a una larga sequía con un gol excepcional para el Barcelona",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/es-mx/noticias/video-un-misil-a-116-km-h-gavi-pone-fin-a-una-larga-sequia-con-un-gol-excepcional-para-el-barcelona/bltf61a2a216071b09a"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "barca",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 5 Dec 2026 13:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "The squad to face Celta",
+          "source": "FC Barcelona",
+          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta"
+        },
+        {
+          "title": "FC Barcelona v RC Celta LIVE - La Liga score and latest from Camp Nou as Barca denied early penalty after VAR check",
+          "source": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/fc-barcelona-rc-celta_mtc21891378/live-commentary.shtml"
+        },
+        {
+          "title": "Barcelona vs. Celta Vigo Predictions: Yamal Absence Unlikely to Affect Champions",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/barcelona-vs-celta-vigo-predictions-12-5-26"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "fcb",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "100+",
+      "trafficValue": 100,
       "publishedAt": "Sat, 5 Dec 2026 13:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
@@ -371,35 +415,32 @@
         {
           "title": "FC Barcelona to face Real Zaragoza in the last 32",
           "source": "FC Barcelona",
-          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4618769/fc-barcelona-to-face-real-zaragoza-in-the-last-32",
-          "snippet": ""
+          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4618769/fc-barcelona-to-face-real-zaragoza-in-the-last-32"
         },
         {
           "title": "Real Madrid, Barcelona Learn Copa del Rey Round of 32 Opponents in Eye-Catching Draw",
           "source": "Sports Illustrated",
-          "url": "https://www.si.com/soccer/real-madrid-barcelona-copa-del-rey-round-32-opponents-eyecatching-draw/app/?utm_source=forza",
-          "snippet": ""
+          "url": "https://www.si.com/soccer/real-madrid-barcelona-copa-del-rey-round-32-opponents-eyecatching-draw/app/?utm_source=forza"
         },
         {
           "title": "Club Atlético de Madrid - Atleti to face Arosa SC in the Round of 32 of the Copa del Rey",
           "source": "Club Atlético de Madrid",
-          "url": "https://en.atleticodemadrid.com/noticias/copa-del-rey-last-32-rivals-26-27",
-          "snippet": ""
+          "url": "https://en.atleticodemadrid.com/noticias/copa-del-rey-last-32-rivals-26-27"
         }
       ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "previousRank": 1,
+      "rankChange": -2,
+      "trendStatus": "Falling",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
+      "title": "barca match",
       "region": "Bangladesh",
       "geo": "BD",
-      "title": "barca match",
+      "rank": 4,
       "traffic": "100+",
       "trafficValue": 100,
-      "rank": 2,
       "publishedAt": "Sat, 5 Dec 2026 13:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
@@ -407,35 +448,65 @@
         {
           "title": "Lamine Yamal injury: Barcelona forward ruled out until new year and will miss Man City game",
           "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/articles/c5y4jg8dymdko",
-          "snippet": ""
+          "url": "https://www.bbc.com/sport/football/articles/c5y4jg8dymdko"
         },
         {
           "title": "Hansi Flick: 'I trust the team'",
           "source": "FC Barcelona",
-          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team",
-          "snippet": ""
+          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team"
         },
         {
-          "title": "Raphinha, Pedri, Rodri, Pau Cubarsí, Joan Garcia: Who is Barcelona’s best player without injured Lamine Yamal?",
-          "source": "Barca Blaugranes",
-          "url": "https://www.barcablaugranes.com/cant-del-blog-barcelona-opinion/139966/raphinha-pedri-rodri-pau-cubarsi-joan-garcia-who-is-barcelona-best-player-injured-lamine-yamal",
-          "snippet": ""
+          "title": "Flick backs Barcelona to keep winning despite Yamal absence",
+          "source": "Jagonews24",
+          "url": "https://www.jagonews24.com/en/sports/news/99184"
+        }
+      ],
+      "previousRank": 2,
+      "rankChange": -2,
+      "trendStatus": "Falling",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
+    },
+    {
+      "title": "nottingham forest vs brighton & hove albion f.c. standings",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sat, 5 Dec 2026 12:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Nottingham Forest 0-0 Brighton & Hove Albion: Both spurn chances in goalless Premier League draw",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cm4gnwynk9r3t"
+        },
+        {
+          "title": "Preview: Nottingham Forest vs Brighton & Hove Albion - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/nottingham-forest/preview/nottm-forest-vs-brighton-prediction-team-news-lineups_610406.html"
+        },
+        {
+          "title": "Licensable picture: Nottingham Forest FC v Brighton & Hove Albion - Premier League 2026/27",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/nottingham-forest-fc-v-brighton-hove-albion-premier-league-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMEY2OTk2Wg"
         }
       ],
       "previousRank": null,
-      "previousTraffic": null,
       "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
+      "title": "monaco vs angers",
       "region": "Bangladesh",
       "geo": "BD",
-      "title": "monaco vs angers",
+      "rank": 6,
       "traffic": "200+",
       "trafficValue": 200,
-      "rank": 3,
       "publishedAt": "Sat, 5 Dec 2026 12:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
@@ -443,35 +514,32 @@
         {
           "title": "Preview: Monaco vs Angers - prediction, team news, lineups",
           "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/as-monaco/preview/monaco-vs-angers-prediction-team-news-lineups_610366.html",
-          "snippet": ""
+          "url": "https://www.sportsmole.co.uk/football/as-monaco/preview/monaco-vs-angers-prediction-team-news-lineups_610366.html"
         },
         {
           "title": "ASSE-Nancy live",
           "source": "French Football Weekly",
-          "url": "https://frenchfootballweekly.com/2026/12/05/asse-nancy-live/",
-          "snippet": ""
+          "url": "https://frenchfootballweekly.com/2026/12/05/asse-nancy-live/"
         },
         {
           "title": "Monaco-Angers, Saturday in Ligue 1: Monaco come in with four absences",
           "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/monaco-angers-saturday-in-ligue-1-monaco-come-in-with-four-579039",
-          "snippet": ""
+          "url": "https://www.tufutbolero.com/en/news/monaco-angers-saturday-in-ligue-1-monaco-come-in-with-four-579039"
         }
       ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "previousRank": 3,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
+      "title": "carlos romero",
       "region": "Bangladesh",
       "geo": "BD",
-      "title": "carlos romero",
+      "rank": 7,
       "traffic": "100+",
       "trafficValue": 100,
-      "rank": 4,
       "publishedAt": "Sat, 5 Dec 2026 11:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
@@ -479,35 +547,32 @@
         {
           "title": "Posible falta previa en el primer gol del Villarreal",
           "source": "El Diario Vasco",
-          "url": "https://www.diariovasco.com/real-sociedad/posible-falta-previa-primer-gol-villarreal-20261205200348-nt.html",
-          "snippet": ""
+          "url": "https://www.diariovasco.com/real-sociedad/posible-falta-previa-primer-gol-villarreal-20261205200348-nt.html"
         },
         {
           "title": "Pedro Martín, sobre el tanto de Carlos Romero ante la Real Sociedad: \"Yo daría el gol, pero eso no quiere decir que el jugador del Villarreal no tenga mala intención\"",
           "source": "COPE",
-          "url": "https://www.cope.es/programas/tiempo-de-juego/audios/pedro-martin-sobre-tanto-carlos-romero-real-sociedad-daria-gol-no-quiere-decir-jugador-villarreal-no-tenga-mala-intencion-20261205_3489035.html",
-          "snippet": ""
+          "url": "https://www.cope.es/programas/tiempo-de-juego/audios/pedro-martin-sobre-tanto-carlos-romero-real-sociedad-daria-gol-no-quiere-decir-jugador-villarreal-no-tenga-mala-intencion-20261205_3489035.html"
         },
         {
           "title": "Carlos Romero: \"El equipo ha hecho un partidazo\"",
           "source": "Infobae",
-          "url": "https://www.infobae.com/america/agencias/2026/12/05/carlos-romero-el-equipo-ha-hecho-un-partidazo/",
-          "snippet": ""
+          "url": "https://www.infobae.com/america/agencias/2026/12/05/carlos-romero-el-equipo-ha-hecho-un-partidazo/"
         }
       ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "previousRank": 4,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
+      "title": "abu dhabi knight riders vs gulf giants standings",
       "region": "Bangladesh",
       "geo": "BD",
-      "title": "abu dhabi knight riders vs gulf giants standings",
+      "rank": 8,
       "traffic": "200+",
       "trafficValue": 200,
-      "rank": 5,
       "publishedAt": "Sat, 5 Dec 2026 11:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
@@ -515,209 +580,90 @@
         {
           "title": "Klaasen’s unbeaten 59 seals Gulf Giants’ 6-wicket win over Knight Riders",
           "source": "Arab News",
-          "url": "https://www.arabnews.com/cricket/klaasens-unbeaten-59-seals-gulf-giants-6-wicket-win-over-knight-riders-3015372",
-          "snippet": ""
+          "url": "https://www.arabnews.com/cricket/klaasens-unbeaten-59-seals-gulf-giants-6-wicket-win-over-knight-riders-3015372"
         },
         {
           "title": "Andre Russell steals the show as Knight Riders pull off stunning chase against Gulf Giants",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/cricket/articles/andre-russell-steals-show-knight-072000022.html",
-          "snippet": ""
+          "url": "https://sports.yahoo.com/cricket/articles/andre-russell-steals-show-knight-072000022.html"
         },
         {
-          "title": "Gulf Giants v Abu Dhabi Knight Riders ILT20 Tips: Time to pick big-priced lower-order top-bats",
-          "source": "Betfair",
-          "url": "https://betting.betfair.com/cricket/international-league-t20/gulf-giants-v-abu-dhabi-knight-riders-ilt20-tips-time-to-pick-big-priced-lower-order-top-bats-041226-194.html",
-          "snippet": ""
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/player-match-performance/match/175373/player/2276/bowling?inningsId=2"
         }
       ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "previousRank": 5,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
+      "title": "brentford vs man city",
       "region": "Bangladesh",
       "geo": "BD",
-      "title": "brentford vs man city",
+      "rank": 9,
       "traffic": "5000+",
       "trafficValue": 5000,
-      "rank": 6,
       "publishedAt": "Sat, 5 Dec 2026 11:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Brentford vs Manchester City: Premier League preview, team news, stats & head-to-head",
+          "title": "Brentford 0-1 Manchester City: Erling Haaland penalty gives Blues Premier League win",
           "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c69q8128neeet",
-          "snippet": ""
+          "url": "https://www.bbc.com/sport/football/live/c69q8128neeet"
+        },
+        {
+          "title": "Brentford vs Man City LIVE! Premier League match updates, news and score",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/13619587/brentford-vs-man-city-live-premier-league-match-updates-news-and-score"
         },
         {
           "title": "Licensable picture: Premier League - Brentford v Manchester City",
           "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/premier-league-brentford-v-manchester-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzUxTFFIVDA",
-          "snippet": ""
-        },
-        {
-          "title": "Man City XI vs Brentford: Starting lineup and confirmed team news",
-          "source": "London Evening Standard",
-          "url": "https://www.standard.co.uk/sport/football/man-city-xi-vs-brentford-starting-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1307571.html",
-          "snippet": ""
+          "url": "https://www.reutersconnect.com/item/premier-league-brentford-v-manchester-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzUxSUNKUjE"
         }
       ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "previousRank": 6,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "5000+",
+      "previousTrafficValue": 5000
     },
     {
+      "title": "napoli vs lecce",
       "region": "Bangladesh",
       "geo": "BD",
-      "title": "napoli vs lecce",
+      "rank": 10,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "rank": 7,
       "publishedAt": "Sat, 5 Dec 2026 11:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "LIVE Napoli-Lecce 0-1: Falcone dice di no al destro al volo di Lucca",
-          "source": "La Gazzetta dello Sport",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/05-12-2026/napoli-lecce-live-risultato-e-gol-in-diretta-serie-a.shtml",
-          "snippet": ""
+          "title": "Napoli-Lecce stasera alle 20:45: Allegri senza De Bruyne e Lobotka",
+          "source": "365Scores",
+          "url": "https://www.365scores.com/it/news/serie-a/napoli-lecce-stasera-alle-20-45-allegri-senza-de-bruyne-e-lobotka/"
         },
         {
           "title": "Allegri non guarda il rigore sbagliato da McTominay: la fotosequenza",
           "source": "Corriere dello Sport",
-          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/napoli/2026/12/05-153071506/falcone_ipnotizza_mctominay_dal_dischetto_la_fotosequenza",
-          "snippet": ""
+          "url": "https://www.corrieredellosport.it/foto/calcio/serie-a/napoli/2026/12/05-153071506/falcone_ipnotizza_mctominay_dal_dischetto_la_fotosequenza"
         },
         {
           "title": "Napoli – Lecce",
           "source": "US Lecce",
-          "url": "https://uslecce.it/napoli-lecce-3/",
-          "snippet": ""
+          "url": "https://uslecce.it/napoli-lecce-3/"
         }
       ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
-    },
-    {
-      "region": "Bangladesh",
-      "geo": "BD",
-      "title": "luis henrique",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "rank": 8,
-      "publishedAt": "Sat, 5 Dec 2026 11:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Luís Henrique celebra retorno à Inter de Milão após mais de um mês afastado por lesão",
-          "source": "ge",
-          "url": "https://ge.globo.com/pb/futebol/noticia/2026/12/05/luis-henrique-celebra-retorno-a-inter-de-milao-apos-mais-de-um-mes-afastado-por-lesao.ghtml",
-          "snippet": ""
-        },
-        {
-          "title": "Ex-Botafogo celebra retorno à Inter de Milão: 'Muita fome de jogar'",
-          "source": "O Dia",
-          "url": "https://odia.ig.com.br/esporte/2026/12/7328971-ex-botafogo-celebra-retorno-a-inter-de-milao-muita-fome-de-jogar.html",
-          "snippet": ""
-        },
-        {
-          "title": "Luís Henrique supera lesão e volta a defender a Inter de Milão",
-          "source": "LANCE!",
-          "url": "https://www.lance.com.br/futebol-internacional/apos-lesao-luis-henrique-retorna-a-inter-de-milao-e-mira-retomada-de-espaco.html",
-          "snippet": ""
-        }
-      ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
-    },
-    {
-      "region": "Bangladesh",
-      "geo": "BD",
-      "title": "lautaro martínez",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "rank": 9,
-      "publishedAt": "Sat, 5 Dec 2026 11:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "En un partidazo, el Inter de Lautaro empató ¡4-4! con el Frosinone :: Olé - ole.com.ar",
-          "source": "Olé",
-          "url": "https://www.ole.com.ar/futbol-internacional/italia/frosinone-vs-inter-milan-vivo-ole-dia-hora-ver-tv-formaciones-lautaro-martinez-serie-resultados_0_dpCyXDb8BN.html",
-          "snippet": ""
-        },
-        {
-          "title": "Yann Bisseck, baja ante el Frosinone por una molestia en el tobillo",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/novedades/yann-bisseck-baja-ante-el-frosinone-por-una-molestia-en-el-t-f7d680",
-          "snippet": ""
-        },
-        {
-          "title": "Frosinone 4-4 Inter: Esposito rescata al Inter de un 4-1",
-          "source": "Sofascore",
-          "url": "https://www.sofascore.com/es/news/frosinone-4-4-inter-esposito-rescata-al-inter-de-un-4-1",
-          "snippet": ""
-        }
-      ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
-    },
-    {
-      "region": "Bangladesh",
-      "geo": "BD",
-      "title": "az vs psv",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "rank": 10,
-      "publishedAt": "Sat, 5 Dec 2026 11:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Flinke domper voor PSV: Mijnans valt na vroege treffer al snel uit met blessure",
-          "source": "VoetbalPrimeur",
-          "url": "https://www.voetbalprimeur.nl/nieuws/2166758/flinke-domper-voor-psv-mijnans-valt-na-vroege-treffer-al-snel-uit-met-blessure.html",
-          "snippet": ""
-        },
-        {
-          "title": "LIVE | Wat een redding! Matej Kovar voorkomt op wonderbaarlijke wijze gelijkmaker van AZ",
-          "source": "ed.nl",
-          "url": "https://www.ed.nl/psv/live-wat-een-redding-matej-kovar-voorkomt-op-wonderbaarlijke-wijze-gelijkmaker-van-az~a76db75d8/",
-          "snippet": ""
-        },
-        {
-          "title": "EREDIVISIE | Sparta Rotterdam onderuit tegen N.E.C.",
-          "source": "FR-Fans.nl",
-          "url": "https://www.fr-fans.nl/nieuws/80219/eredivisie-sparta-rotterdam-onderuit-tegen-nec",
-          "snippet": ""
-        }
-      ],
-      "previousRank": null,
-      "previousTraffic": null,
-      "rankChange": 0,
-      "trafficChange": 0,
-      "trendStatus": "New"
+      "previousRank": 7,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "1000+",
+      "previousTrafficValue": 1000
     }
-  ],
-  "historySnapshots": 1,
-  "feedErrors": []
+  ]
 }
