@@ -1,3 +1,4 @@
+
 name: Collect Google Trends
 
 on:
@@ -28,251 +29,302 @@ jobs:
           import json
           import os
           import re
+          import unicodedata
           import urllib.request
           import xml.etree.ElementTree as ET
           from datetime import datetime, timezone, timedelta
 
-          feeds = [
+          FEEDS = [
               ("Global", "US"),
               ("Bangladesh", "BD")
           ]
 
+          HISTORY_PATH = "data/trends-history.json"
+          TRENDS_PATH = "data/trends.json"
+
+          now = datetime.now(timezone.utc)
+          now_iso = now.isoformat()
           trends = []
           errors = []
 
-          def tag_name(element):
-              return element.tag.split("}")[-1].split(":")[-1]
+          def local_name(tag):
+              return tag.split("}")[-1].lower()
 
-          def get_text(element, name):
-              for child in element:
-                  if tag_name(child) == name:
-                      return (child.text or "").strip()
+          def child_text(element, wanted):
+              for child in element.iter():
+                  if local_name(child.tag) == wanted.lower():
+                      if child.text:
+                          return child.text.strip()
               return ""
 
           def normalize(value):
-              return " ".join(str(value or "").lower().split())
+              value = unicodedata.normalize("NFKC", str(value or "")).lower()
+              value = re.sub(r"[^\w\s]", " ", value, flags=re.UNICODE)
+              return re.sub(r"\s+", " ", value).strip()
 
           def traffic_number(value):
-              value = str(value or "").replace(",", "").strip().upper()
-              match = re.search(r"(\d+(?:\.\d+)?)\s*([KMB]?)", value)
+              if not value:
+                  return None
+
+              text = str(value).strip().upper().replace(",", "")
+              match = re.search(r"(\d+(?:\.\d+)?)\s*([KMB]?)", text)
 
               if not match:
-                  return 0
+                  return None
 
               number = float(match.group(1))
               suffix = match.group(2)
 
               multiplier = {
-                  "K": 1000,
-                  "M": 1000000,
-                  "B": 1000000000
+                  "": 1,
+                  "K": 1_000,
+                  "M": 1_000_000,
+                  "B": 1_000_000_000
               }.get(suffix, 1)
 
               return int(number * multiplier)
 
-          now = datetime.now(timezone.utc)
+          def get_related_news(item):
+              related = []
 
-          for region, geo in feeds:
-              url = f"https://trends.google.com/trending/rss?geo={geo}"
+              for element in item.iter():
+                  if local_name(element.tag) != "news_item":
+                      continue
 
-              try:
-                  request = urllib.request.Request(
-                      url,
-                      headers={"User-Agent": "Mozilla/5.0"}
-                  )
+                  title = child_text(element, "news_item_title")
+                  source = child_text(element, "news_item_source")
+                  url = child_text(element, "news_item_url")
 
-                  with urllib.request.urlopen(request, timeout=30) as response:
-                      root = ET.fromstring(response.read())
-
-                  rank = 0
-
-                  for item in root.iter():
-                      if tag_name(item) != "item":
-                          continue
-
-                      title = get_text(item, "title")
-
-                      if not title:
-                          continue
-
-                      rank += 1
-                      related = []
-
-                      for child in item:
-                          if tag_name(child) == "news_item":
-                              related.append({
-                                  "title": get_text(child, "news_item_title"),
-                                  "source": get_text(child, "news_item_source"),
-                                  "url": get_text(child, "news_item_url"),
-                                  "snippet": get_text(child, "news_item_snippet")
-                              })
-
-                      traffic = get_text(item, "approx_traffic")
-
-                      trends.append({
-                          "region": region,
-                          "geo": geo,
+                  if title:
+                      related.append({
                           "title": title,
-                          "traffic": traffic,
-                          "trafficValue": traffic_number(traffic),
-                          "rank": rank,
-                          "publishedAt": get_text(item, "pubDate"),
-                          "description": get_text(item, "description"),
-                          "url": get_text(item, "link"),
-                          "relatedNews": related
+                          "source": source,
+                          "url": url
                       })
 
-              except Exception as error:
-                  errors.append({
+              return related[:5]
+
+          def fetch_feed(region, geo):
+              url = f"https://trends.google.com/trending/rss?geo={geo}"
+
+              request = urllib.request.Request(
+                  url,
+                  headers={
+                      "User-Agent": "Mozilla/5.0 (compatible; ViralRadar/1.0)",
+                      "Accept": "application/rss+xml, application/xml, text/xml"
+                  }
+              )
+
+              with urllib.request.urlopen(request, timeout=35) as response:
+                  xml_data = response.read()
+
+              root = ET.fromstring(xml_data)
+              items = []
+
+              for item in root.iter():
+                  if local_name(item.tag) != "item":
+                      continue
+
+                  title = child_text(item, "title")
+                  if not title:
+                      continue
+
+                  rank_text = child_text(item, "approx_traffic")
+                  if not rank_text:
+                      rank_text = child_text(item, "rank")
+
+                  rank = len(items) + 1
+                  traffic = rank_text if rank_text else ""
+
+                  # Google Trends RSS usually provides traffic in approx_traffic.
+                  traffic_value = traffic_number(traffic)
+
+                  related_news = get_related_news(item)
+                  description = child_text(item, "description")
+                  link = child_text(item, "link")
+                  pub_date = child_text(item, "pubdate")
+
+                  items.append({
+                      "title": title,
                       "region": region,
-                      "error": str(error)
+                      "geo": geo,
+                      "rank": rank,
+                      "traffic": traffic,
+                      "trafficValue": traffic_value,
+                      "publishedAt": pub_date,
+                      "description": description,
+                      "url": link,
+                      "relatedNews": related_news
                   })
+
+              if not items:
+                  raise RuntimeError("Feed returned no trend items")
+
+              return items
+
+          # Fetch both regions. Do not create a partial snapshot.
+          for region, geo in FEEDS:
+              try:
+                  fetched = fetch_feed(region, geo)
+                  trends.extend(fetched)
+                  print(f"{region}: collected {len(fetched)} trends")
+              except Exception as exc:
+                  errors.append(f"{region} ({geo}): {exc}")
+
+          if errors:
+              print("ERROR: One or more Google Trends feeds failed:")
+              for error in errors:
+                  print(" -", error)
+              raise SystemExit("No snapshot saved because the collection was incomplete.")
 
           os.makedirs("data", exist_ok=True)
 
-          # Load previous history
-          history_path = "data/trends-history.json"
-
-          if os.path.exists(history_path):
-              try:
-                  with open(history_path, "r", encoding="utf-8") as file:
-                      history_data = json.load(file)
-              except Exception:
-                  history_data = {}
-          else:
-              history_data = {}
-
-          snapshots = history_data.get("snapshots", [])
-
-          if not isinstance(snapshots, list):
-              snapshots = []
-
-          # Compare with the latest available snapshot
-          previous = {}
-
-          if snapshots:
-              latest = snapshots[-1]
-
-              for old in latest.get("trends", []):
-                  key = (
-                      old.get("geo", ""),
-                      normalize(old.get("title", ""))
-                  )
-                  previous[key] = old
-
-          for trend in trends:
-              key = (
-                  trend["geo"],
-                  normalize(trend["title"])
-              )
-
-              old = previous.get(key)
-
-              if old:
-                  old_rank = old.get("rank")
-                  old_traffic = old.get("trafficValue", 0)
-
-                  rank_change = (
-                      old_rank - trend["rank"]
-                      if isinstance(old_rank, int)
-                      else 0
-                  )
-
-                  traffic_change = (
-                      trend["trafficValue"] - old_traffic
-                  )
-
-                  if traffic_change > 0 or rank_change >= 2:
-                      status = "Rising"
-                  else:
-                      status = "Stable"
-
-                  trend["previousRank"] = old_rank
-                  trend["previousTraffic"] = old_traffic
-                  trend["rankChange"] = rank_change
-                  trend["trafficChange"] = traffic_change
-                  trend["trendStatus"] = status
-
-              else:
-                  trend["previousRank"] = None
-                  trend["previousTraffic"] = None
-                  trend["rankChange"] = 0
-                  trend["trafficChange"] = 0
-                  trend["trendStatus"] = "New"
-
-          # Save a new historical snapshot when data is available
-          if trends:
-              snapshots.append({
-                  "timestamp": now.isoformat(),
-                  "trends": [
-                      {
-                          "geo": trend["geo"],
-                          "title": trend["title"],
-                          "traffic": trend["traffic"],
-                          "trafficValue": trend["trafficValue"],
-                          "rank": trend["rank"]
-                      }
-                      for trend in trends
-                  ]
-              })
-
-          # Keep the latest 7 days
-          cutoff = now - timedelta(days=7)
-          retained = []
-
-          for snapshot in snapshots:
-              try:
-                  stamp = datetime.fromisoformat(
-                      snapshot["timestamp"].replace("Z", "+00:00")
-                  )
-
-                  if stamp >= cutoff:
-                      retained.append(snapshot)
-
-              except Exception:
-                  continue
-
-          # Maximum 672 snapshots (7 days × 24 hours × 4)
-          retained = retained[-672:]
-
-          # Save historical data
-          history_output = {
-              "updatedAt": now.isoformat(),
+          # Load existing history.
+          history = {
+              "updatedAt": None,
               "source": "Google Trends RSS",
               "retentionDays": 7,
-              "snapshotCount": len(retained),
-              "snapshots": retained
+              "snapshotCount": 0,
+              "snapshots": []
           }
 
-          with open(history_path, "w", encoding="utf-8") as file:
-              json.dump(
-                  history_output,
-                  file,
-                  ensure_ascii=False,
-                  indent=2
+          if os.path.exists(HISTORY_PATH):
+              try:
+                  with open(HISTORY_PATH, "r", encoding="utf-8") as file:
+                      loaded = json.load(file)
+
+                  if isinstance(loaded, dict):
+                      history.update(loaded)
+
+                  if not isinstance(history.get("snapshots"), list):
+                      history["snapshots"] = []
+
+              except Exception as exc:
+                  print("Could not read old history:", exc)
+
+          snapshots = history["snapshots"]
+
+          def snapshot_time(snapshot):
+              value = snapshot.get("timestamp", "")
+              try:
+                  parsed = datetime.fromisoformat(value.replace("Z", "+00:00"))
+                  if parsed.tzinfo is None:
+                      parsed = parsed.replace(tzinfo=timezone.utc)
+                  return parsed
+              except Exception:
+                  return datetime.min.replace(tzinfo=timezone.utc)
+
+          # Keep only snapshots from the last seven days.
+          cutoff = now - timedelta(days=7)
+          snapshots = [
+              snapshot for snapshot in snapshots
+              if snapshot_time(snapshot) >= cutoff
+          ]
+
+          # Build lookup tables from previous snapshots.
+          # The nearest previous observation is used for rank comparison.
+          previous_by_key = {}
+          recent_seen = set()
+
+          for snapshot in reversed(snapshots):
+              snap_time = snapshot_time(snapshot)
+              age = now - snap_time
+
+              for old in snapshot.get("trends", []):
+                  geo = old.get("geo", "")
+                  key = (geo, normalize(old.get("title", "")))
+
+                  if not key[1]:
+                      continue
+
+                  if key not in previous_by_key:
+                      previous_by_key[key] = old
+
+                  if age <= timedelta(hours=24):
+                      recent_seen.add(key)
+
+          # Add comparison fields to the current trends.
+          for trend in trends:
+              key = (trend["geo"], normalize(trend["title"]))
+              old = previous_by_key.get(key)
+
+              previous_rank = old.get("rank") if old else None
+              current_rank = trend.get("rank")
+
+              rank_change = 0
+              if isinstance(previous_rank, int) and isinstance(current_rank, int):
+                  # Positive means the trend moved up in the rankings.
+                  rank_change = previous_rank - current_rank
+
+              if not old:
+                  status = "New"
+              elif key not in recent_seen:
+                  status = "Reappeared"
+              elif rank_change >= 2:
+                  status = "Rising"
+              elif rank_change <= -2:
+                  status = "Falling"
+              else:
+                  status = "Stable"
+
+              trend["previousRank"] = previous_rank
+              trend["rankChange"] = rank_change
+              trend["trendStatus"] = status
+
+              # Traffic is an approximate band, so it is recorded for reference
+              # but is not used alone to label a trend as Rising.
+              trend["previousTraffic"] = old.get("traffic") if old else None
+              trend["previousTrafficValue"] = (
+                  old.get("trafficValue") if old else None
               )
 
-          # Save current trends
-          output = {
-              "updatedAt": now.isoformat(),
+          # Save a complete snapshot.
+          snapshots.append({
+              "timestamp": now_iso,
+              "trends": [
+                  {
+                      "title": item["title"],
+                      "geo": item["geo"],
+                      "rank": item["rank"],
+                      "traffic": item["traffic"],
+                      "trafficValue": item["trafficValue"]
+                  }
+                  for item in trends
+              ]
+          })
+
+          # Keep the latest 672 snapshots (7 days at 15-minute intervals).
+          snapshots = snapshots[-672:]
+
+          history["updatedAt"] = now_iso
+          history["source"] = "Google Trends RSS"
+          history["retentionDays"] = 7
+          history["snapshotCount"] = len(snapshots)
+          history["snapshots"] = snapshots
+
+          trends_output = {
+              "updatedAt": now_iso,
               "source": "Google Trends RSS",
               "total": len(trends),
-              "trends": trends,
-              "historySnapshots": len(retained),
-              "feedErrors": errors
+              "historySnapshots": len(snapshots),
+              "feedErrors": [],
+              "trends": trends
           }
 
-          with open("data/trends.json", "w", encoding="utf-8") as file:
-              json.dump(
-                  output,
-                  file,
-                  ensure_ascii=False,
-                  indent=2
-              )
+          def save_json(path, data):
+              temporary_path = path + ".tmp"
 
-          print(f"Collected trends: {len(trends)}")
-          print(f"History snapshots: {len(retained)}")
-          print(f"Feed errors: {len(errors)}")
+              with open(temporary_path, "w", encoding="utf-8") as file:
+                  json.dump(data, file, ensure_ascii=False, indent=2)
+
+              os.replace(temporary_path, path)
+
+          save_json(HISTORY_PATH, history)
+          save_json(TRENDS_PATH, trends_output)
+
+          print(f"Saved {len(trends)} trends.")
+          print(f"History snapshots: {len(snapshots)}")
+          print("Google Trends collection completed successfully.")
           PY
 
       - name: Save trends and history
@@ -283,6 +335,6 @@ jobs:
           git add data/trends.json data/trends-history.json
 
           git diff --cached --quiet || (
-            git commit -m "Update Google Trends and history" &&
+            git commit -m "Update Google Trends and history"
             git push
           )
