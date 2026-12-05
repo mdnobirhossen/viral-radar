@@ -1,0 +1,153 @@
+{
+  "updatedAt": "2026-12-05T21:33:32.024144+00:00",
+  "source": "Google Trends RSS",
+  "retentionDays": 7,
+  "snapshotCount": 1,
+  "snapshots": [
+    {
+      "timestamp": "2026-12-05T21:33:32.024144+00:00",
+      "trends": [
+        {
+          "geo": "US",
+          "title": "pittsburgh penguins",
+          "traffic": "500+",
+          "trafficValue": 500,
+          "rank": 1
+        },
+        {
+          "geo": "US",
+          "title": "eli manning",
+          "traffic": "500+",
+          "trafficValue": 500,
+          "rank": 2
+        },
+        {
+          "geo": "US",
+          "title": "bill self",
+          "traffic": "200+",
+          "trafficValue": 200,
+          "rank": 3
+        },
+        {
+          "geo": "US",
+          "title": "usc vs oregon",
+          "traffic": "200+",
+          "trafficValue": 200,
+          "rank": 4
+        },
+        {
+          "geo": "US",
+          "title": "barstool sports",
+          "traffic": "200+",
+          "trafficValue": 200,
+          "rank": 5
+        },
+        {
+          "geo": "US",
+          "title": "arch manning",
+          "traffic": "5000+",
+          "trafficValue": 5000,
+          "rank": 6
+        },
+        {
+          "geo": "US",
+          "title": "who did georgia lose to",
+          "traffic": "5000+",
+          "trafficValue": 5000,
+          "rank": 7
+        },
+        {
+          "geo": "US",
+          "title": "cooper manning",
+          "traffic": "1000+",
+          "trafficValue": 1000,
+          "rank": 8
+        },
+        {
+          "geo": "US",
+          "title": "peyton manning",
+          "traffic": "1000+",
+          "trafficValue": 1000,
+          "rank": 9
+        },
+        {
+          "geo": "US",
+          "title": "ldu quito - independiente del valle",
+          "traffic": "500+",
+          "trafficValue": 500,
+          "rank": 10
+        },
+        {
+          "geo": "BD",
+          "title": "fcb",
+          "traffic": "100+",
+          "trafficValue": 100,
+          "rank": 1
+        },
+        {
+          "geo": "BD",
+          "title": "barca match",
+          "traffic": "100+",
+          "trafficValue": 100,
+          "rank": 2
+        },
+        {
+          "geo": "BD",
+          "title": "monaco vs angers",
+          "traffic": "200+",
+          "trafficValue": 200,
+          "rank": 3
+        },
+        {
+          "geo": "BD",
+          "title": "carlos romero",
+          "traffic": "100+",
+          "trafficValue": 100,
+          "rank": 4
+        },
+        {
+          "geo": "BD",
+          "title": "abu dhabi knight riders vs gulf giants standings",
+          "traffic": "200+",
+          "trafficValue": 200,
+          "rank": 5
+        },
+        {
+          "geo": "BD",
+          "title": "brentford vs man city",
+          "traffic": "5000+",
+          "trafficValue": 5000,
+          "rank": 6
+        },
+        {
+          "geo": "BD",
+          "title": "napoli vs lecce",
+          "traffic": "1000+",
+          "trafficValue": 1000,
+          "rank": 7
+        },
+        {
+          "geo": "BD",
+          "title": "luis henrique",
+          "traffic": "200+",
+          "trafficValue": 200,
+          "rank": 8
+        },
+        {
+          "geo": "BD",
+          "title": "lautaro martínez",
+          "traffic": "100+",
+          "trafficValue": 100,
+          "rank": 9
+        },
+        {
+          "geo": "BD",
+          "title": "az vs psv",
+          "traffic": "200+",
+          "trafficValue": 200,
+          "rank": 10
+        }
+      ]
+    }
+  ]
+}
