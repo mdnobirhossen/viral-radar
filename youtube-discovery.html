@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7f9fc">
+<title>YouTube Viral Discovery | VIRAL RADAR</title>
+
+<style>
+:root {
+  --bg:#f5f7fb;
+  --surface:#ffffff;
+  --text:#172033;
+  --muted:#718096;
+  --border:#e6eaf0;
+  --blue:#2563eb;
+  --blue-light:#eff6ff;
+  --green:#059669;
+  --shadow:0 4px 18px rgba(20,35,70,.055);
+}
+*{box-sizing:border-box}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:Inter,Arial,sans-serif;
+}
+header{
+  background:#fff;border-bottom:1px solid var(--border);
+  padding:17px 5%;display:flex;align-items:center;
+  justify-content:space-between;gap:15px;flex-wrap:wrap;
+}
+.brand{font-size:20px;font-weight:800;letter-spacing:-.5px}
+.brand span{color:var(--blue)}
+.header-right{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.status{font-size:12px;color:var(--green);font-weight:700}
+.back{
+  text-decoration:none;color:var(--blue);font-size:13px;
+  font-weight:700;background:var(--blue-light);
+  padding:10px 14px;border-radius:9px;
+}
+main{max-width:1450px;margin:auto;padding:25px 5% 50px}
+.hero{margin-bottom:22px}
+.hero h1{font-size:27px;margin:0 0 7px;letter-spacing:-.7px}
+.hero p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);
+  gap:13px;margin:22px 0;
+}
+.stat{
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:13px;padding:17px;box-shadow:var(--shadow);
+}
+.stat small{color:var(--muted);font-size:12px}
+.stat strong{display:block;font-size:23px;margin-top:8px}
+.filters{
+  background:#fff;border:1px solid var(--border);
+  border-radius:15px;padding:18px;margin-bottom:20px;
+  box-shadow:var(--shadow);
+}
+.filter-title{font-size:14px;font-weight:800;margin-bottom:14px}
+.filter-grid{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  gap:12px;
+}
+.field label{
+  display:block;font-size:11px;color:var(--muted);
+  font-weight:700;margin-bottom:7px;
+}
+select,input{
+  width:100%;height:42px;border:1px solid var(--border);
+  border-radius:9px;padding:0 11px;background:#fff;
+  color:var(--text);font-size:13px;outline:none;
+}
+select:focus,input:focus{border-color:var(--blue)}
+.filter-bottom{
+  display:flex;gap:10px;margin-top:13px;flex-wrap:wrap;
+}
+.btn{
+  border:0;border-radius:9px;padding:11px 16px;
+  font-size:12px;font-weight:700;cursor:pointer;
+}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-light{background:#f1f4f9;color:#475569}
+.results-head{
+  display:flex;justify-content:space-between;align-items:center;
+  gap:12px;margin:24px 0 14px;flex-wrap:wrap;
+}
+.results-head h2{font-size:18px;margin:0}
+.results-count{font-size:12px;color:var(--muted)}
+.grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:17px;
+}
+.video{
+  background:#fff;border:1px solid var(--border);
+  border-radius:13px;overflow:hidden;box-shadow:var(--shadow);
+  min-width:0;
+}
+.thumb-wrap{position:relative;background:#e9edf4}
+.thumb{
+  width:100%;aspect-ratio:16/9;object-fit:cover;display:block;
+}
+.rank{
+  position:absolute;top:10px;left:10px;background:#172033;
+  color:#fff;padding:5px 9px;border-radius:6px;
+  font-size:11px;font-weight:800;
+}
+.video-body{padding:14px}
+.video-title{
+  font-size:14px;line-height:1.5;font-weight:750;
+  margin:0 0 8px;display:-webkit-box;
+  -webkit-line-clamp:2;-webkit-box-orient:vertical;
+  overflow:hidden;min-height:42px;
+}
+.channel{font-size:12px;color:var(--muted);margin-bottom:12px}
+.metrics{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:5px;padding:10px 0;border-top:1px solid var(--border);
+  border-bottom:1px solid var(--border);
+}
+.metric small{display:block;color:var(--muted);font-size:10px}
+.metric strong{font-size:13px;display:block;margin-top:4px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:11px}
+.tag{
+  font-size:10px;padding:5px 8px;border-radius:6px;
+  background:#f1f5f9;color:#475569;
+}
+.video-actions{display:flex;gap:8px;margin-top:13px}
+.video-actions a{
+  flex:1;text-align:center;text-decoration:none;
+  font-size:11px;font-weight:700;padding:10px 5px;
+  border-radius:8px;background:var(--blue-light);color:var(--blue);
+}
+.video-actions a:last-child{background:#f1f4f9;color:#475569}
+.empty,.loading,.error{
+  grid-column:1/-1;background:#fff;border:1px solid var(--border);
+  padding:35px;text-align:center;border-radius:12px;
+  color:var(--muted);font-size:14px;
+}
+.notice{
+  margin-top:22px;padding:13px 15px;background:#fff;
+  border:1px solid var(--border);border-radius:10px;
+  color:var(--muted);font-size:11px;line-height:1.7;
+}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:25px}
+@media(max-width:900px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .filter-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+  header{padding:14px 4%}
+  main{padding:21px 4% 35px}
+  .hero h1{font-size:23px}
+  .stats{grid-template-columns:repeat(2,1fr);gap:9px}
+  .stat{padding:13px}
+  .stat strong{font-size:20px}
+  .grid{grid-template-columns:1fr}
+  .filter-grid{grid-template-columns:1fr 1fr;gap:10px}
+}
+</style>
+</head>
+
+<body>
+<header>
+  <div class="brand">VIRAL <span>RADAR</span></div>
+  <div class="header-right">
+    <span class="status" id="connection">● Connecting...</span>
+    <a class="back" href="./youtube.html">← YouTube Dashboard</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>YouTube Viral Discovery</h1>
+    <p>Discover trending videos, useful content, new skills and viral opportunities across countries and languages.</p>
+  </section>
+
+  <section class="stats">
+    <div class="stat"><small>Collected Videos</small><strong id="totalVideos">—</strong></div>
+    <div class="stat"><small>Total Views</small><strong id="totalViews">—</strong></div>
+    <div class="stat"><small>Total Likes</small><strong id="totalLikes">—</strong></div>
+    <div class="stat"><small>Channels</small><strong id="totalChannels">—</strong></div>
+  </section>
+
+  <section class="filters">
+    <div class="filter-title">Discover & Filter Videos</div>
+
+    <div class="filter-grid">
+      <div class="field">
+        <label>TIME PERIOD</label>
+        <select id="timeFilter">
+          <option value="all">All (30 Days)</option>
+          <option value="1h">Last 1 Hour</option>
+          <option value="3h">Last 3 Hours</option>
+          <option value="6h">Last 6 Hours</option>
+          <option value="12h">Last 12 Hours</option>
+          <option value="24h">Last 24 Hours</option>
+          <option value="3d">Last 3 Days</option>
+          <option value="5d">Last 5 Days</option>
+          <option value="7d">Last 7 Days</option>
+          <option value="15d">Last 15 Days</option>
+          <option value="30d">Last 1 Month</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>COUNTRY / REGION</label>
+        <select id="regionFilter">
+          <option value="all">All Countries</option>
+          <option value="Bangladesh">Bangladesh</option>
+          <option value="India">India</option>
+          <option value="International">International</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>LANGUAGE</label>
+        <select id="languageFilter">
+          <option value="all">All Languages</option>
+          <option value="Bangla">Bangla</option>
+          <option value="English">English</option>
+          <option value="Hindi">Hindi</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>CATEGORY</label>
+        <select id="categoryFilter">
+          <option value="all">All Categories</option>
+          <option value="Tech">Tech & Innovation</option>
+          <option value="Tutorial">Tutorial & How-to</option>
+          <option value="Podcast">Podcast</option>
+          <option value="Education">Education & Learning</option>
+          <option value="Islamic Lecture">Islamic Lecture</option>
+          <option value="Song & Music">Song & Music</option>
+          <option value="Income & Business">Income & Business</option>
+          <option value="Investment & Finance">Investment & Finance</option>
+          <option value="New Skills">New Skills</option>
+          <option value="Entertainment">Entertainment</option>
+          <option value="Sports">Sports</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>SORT BY</label>
+        <select id="sortFilter">
+          <option value="views">Most Views</option>
+          <option value="likes">Most Likes</option>
+          <option value="comments">Most Comments</option>
+          <option value="newest">Recently Published</option>
+          <option value="growth">View Growth</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label>SEARCH VIDEO / CHANNEL</label>
+        <input id="searchInput" type="search" placeholder="Search here...">
+      </div>
+    </div>
+
+    <div class="filter-bottom">
+      <button class="btn btn-primary" id="applyBtn">Apply Filters</button>
+      <button class="btn btn-light" id="resetBtn">Reset Filters</button>
+      <button class="btn btn-light" id="refreshBtn">↻ Refresh Data</button>
+    </div>
+  </section>
+
+  <div class="results-head">
+    <h2>Discovered Videos</h2>
+    <span class="results-count" id="resultCount">Loading...</span>
+  </div>
+
+  <section class="grid" id="videoGrid">
+    <div class="loading">Loading YouTube discovery data...</div>
+  </section>
+
+  <div class="notice">
+    <strong>Data information:</strong>
+    Region and language filters use YouTube search discovery hints; they do not verify the creator's country or the video's actual language.
+    Growth requires multiple collected snapshots. Short time-period results are based on video publication time, not verified view growth.
+  </div>
+</main>
+
+<footer>
+  VIRAL RADAR · YouTube Viral Discovery · Data from YouTube Data API v3
+  <div id="lastUpdated" style="margin-top:7px"></div>
+</footer>
+
+<script>
+const DATA_URL = "./data/youtube-discovery.json";
+
+let allVideos = [];
+let dataInfo = {};
+
+const $ = id => document.getElementById(id);
+
+function formatNumber(value) {
+  return new Intl.NumberFormat("en", {
+    notation: "compact",
+    maximumFractionDigits: 1
+  }).format(Number(value) || 0);
+}
+
+function dateValue(value) {
+  const time = new Date(value).getTime();
+  return Number.isFinite(time) ? time : 0;
+}
+
+function ageLimit(value) {
+  const hours = {
+    "1h":1, "3h":3, "6h":6, "12h":12, "24h":24,
+    "3d":72, "5d":120, "7d":168, "15d":360, "30d":720
+  };
+  return hours[value] ? hours[value] * 3600000 : null;
+}
+
+function getGrowth(video) {
+  const snapshots = Array.isArray(video.snapshots) ? video.snapshots : [];
+  if (snapshots.length < 2) return null;
+  const first = snapshots[0];
+  const last = snapshots[snapshots.length - 1];
+  return Math.max(0, (Number(last.views)||0) - (Number(first.views)||0));
+}
+
+function renderStats() {
+  $("totalVideos").textContent = formatNumber(allVideos.length);
+  $("totalViews").textContent = formatNumber(
+    allVideos.reduce((sum,v)=>sum+(Number(v.views)||0),0)
+  );
+  $("totalLikes").textContent = formatNumber(
+    allVideos.reduce((sum,v)=>sum+(Number(v.likes)||0),0)
+  );
+  $("totalChannels").textContent = formatNumber(
+    new Set(allVideos.map(v=>v.channelId).filter(Boolean)).size
+  );
+}
+
+function renderVideos() {
+  const region = $("regionFilter").value;
+  const language = $("languageFilter").value;
+  const category = $("categoryFilter").value;
+  const period = $("timeFilter").value;
+  const search = $("searchInput").value.trim().toLowerCase();
+  const sort = $("sortFilter").value;
+
+  let videos = allVideos.filter(video => {
+    const regions = video.discoveryRegions || [];
+    const languages = video.languageHints || [];
+
+    if (region !== "all" && !regions.includes(region)) return false;
+    if (language !== "all" && !languages.includes(language)) return false;
+    if (category !== "all" && video.category !== category) return false;
+
+    const age = ageLimit(period);
+    if (age !== null) {
+      const published = dateValue(video.publishedAt);
+      if (!published || Date.now() - published > age) return false;
+    }
+
+    if (search) {
+      const text = `${video.title||""} ${video.channelTitle||""} ${video.description||""}`.toLowerCase();
+      if (!text.includes(search)) return false;
+    }
+
+    return true;
+  });
+
+  videos.sort((a,b)=>{
+    if (sort === "newest") return dateValue(b.publishedAt)-dateValue(a.publishedAt);
+    if (sort === "growth") return (getGrowth(b)||0)-(getGrowth(a)||0);
+    return (Number(b[sort])||0)-(Number(a[sort])||0);
+  });
+
+  $("resultCount").textContent = `${videos.length} videos found`;
+
+  if (!videos.length) {
+    $("videoGrid").innerHTML =
+      '<div class="empty">No videos found for these filters. Try changing your selection.</div>';
+    return;
+  }
+
+  $("videoGrid").innerHTML = videos.map((video,index)=>{
+    const growth = getGrowth(video);
+    const regionTags = (video.discoveryRegions||[]).map(x=>
+      `<span class="tag">${escapeHTML(x)}</span>`).join("");
+    const languageTags = (video.languageHints||[]).map(x=>
+      `<span class="tag">${escapeHTML(x)}</span>`).join("");
+
+    return `
+      <article class="video">
+        <div class="thumb-wrap">
+          <img class="thumb"
+            src="${safeURL(video.thumbnail)}"
+            alt="${escapeHTML(video.title||"YouTube video")}"
+            loading="lazy"
+            onerror="this.style.visibility='hidden'">
+          <span class="rank">#${index+1}</span>
+        </div>
+        <div class="video-body">
+          <h3 class="video-title">${escapeHTML(video.title||"Untitled video")}</h3>
+          <div class="channel">${escapeHTML(video.channelTitle||"Unknown channel")}</div>
+          <div class="metrics">
+            <div class="metric"><small>VIEWS</small><strong>${formatNumber(video.views)}</strong></div>
+            <div class="metric"><small>LIKES</small><strong>${formatNumber(video.likes)}</strong></div>
+            <div class="metric"><small>COMMENTS</small><strong>${formatNumber(video.comments)}</strong></div>
+          </div>
+          <div class="tags">
+            <span class="tag">${escapeHTML(video.category||"Other")}</span>
+            ${regionTags}
+            ${languageTags}
+          </div>
+          <div class="video-actions">
+            <a href="${safeURL(video.videoUrl)}" target="_blank" rel="noopener">▶ Watch Video</a>
+            <a href="${safeURL(video.channelUrl)}" target="_blank" rel="noopener">View Channel</a>
+          </div>
+          <div style="font-size:10px;color:#8993a4;margin-top:10px">
+            ${growth===null ? "Growth: collecting snapshots" : "Snapshot growth: +"+formatNumber(growth)+" views"}
+          </div>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+function escapeHTML(value) {
+  return String(value??"").replace(/[&<>"']/g, char=>({
+    "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+  }[char]));
+}
+
+function safeURL(value) {
+  try {
+    const url = new URL(String(value||""), location.href);
+    return ["https:","http:"].includes(url.protocol) ? escapeHTML(url.href) : "#";
+  } catch {
+    return "#";
+  }
+}
+
+async function loadData() {
+  $("connection").textContent = "● Connecting...";
+  $("videoGrid").innerHTML = '<div class="loading">Loading videos...</div>';
+
+  try {
+    const response = await fetch(DATA_URL + "?t=" + Date.now());
+    if (!response.ok) throw new Error("HTTP " + response.status);
+
+    const data = await response.json();
+    if (!Array.isArray(data.videos)) throw new Error("Invalid JSON data");
+
+    allVideos = data.videos;
+    dataInfo = data;
+
+    $("connection").textContent = "● Data Connected";
+    $("connection").style.color = "#059669";
+
+    renderStats();
+    renderVideos();
+
+    $("lastUpdated").textContent =
+      "Last update: " + (data.updatedAt ? new Date(data.updatedAt).toLocaleString() : "Unknown");
+
+  } catch(error) {
+    $("connection").textContent = "● Connection Failed";
+    $("connection").style.color = "#dc2626";
+    $("videoGrid").innerHTML =
+      `<div class="error">Unable to load discovery data.<br>${escapeHTML(error.message)}<br><br>Please check data/youtube-discovery.json and try again.</div>`;
+    $("resultCount").textContent = "Data unavailable";
+  }
+}
+
+["timeFilter","regionFilter","languageFilter","categoryFilter","sortFilter"].forEach(id=>{
+  $(id).addEventListener("change",renderVideos);
+});
+
+$("searchInput").addEventListener("input",renderVideos);
+$("applyBtn").addEventListener("click",renderVideos);
+$("refreshBtn").addEventListener("click",loadData);
+
+$("resetBtn").addEventListener("click",()=>{
+  $("timeFilter").value="all";
+  $("regionFilter").value="all";
+  $("languageFilter").value="all";
+  $("categoryFilter").value="all";
+  $("sortFilter").value="views";
+  $("searchInput").value="";
+  renderVideos();
+});
+
+loadData();
+</script>
+</body>
+</html>
