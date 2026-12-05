@@ -1,0 +1,98 @@
+name: Update Google News Feed
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Fetch Google News RSS feeds
+        run: |
+          python - <<'PY'
+          import json, re, urllib.request, xml.etree.ElementTree as ET
+          from datetime import datetime, timezone
+          from email.utils import parsedate_to_datetime
+          from html import unescape
+          from pathlib import Path
+
+          feeds = [
+              ("Global", "English", "https://news.google.com/rss/search?q=world&hl=en-US&gl=US&ceid=US:en"),
+              ("Bangladesh", "English", "https://news.google.com/rss?hl=en-BD&gl=BD&ceid=BD:en"),
+              ("Bangladesh", "বাংলা", "https://news.google.com/rss?hl=bn&gl=BD&ceid=BD:bn"),
+          ]
+
+          def clean(value):
+              value = re.sub(r"<[^>]+>", " ", value or "")
+              return re.sub(r"\s+", " ", unescape(value)).strip()
+
+          items, errors = [], []
+          for region, language, url in feeds:
+              try:
+                  req = urllib.request.Request(url, headers={"User-Agent": "ViralRadar/1.0"})
+                  with urllib.request.urlopen(req, timeout=25) as response:
+                      root = ET.fromstring(response.read())
+                  for node in root.findall("./channel/item"):
+                      title = clean(node.findtext("title"))
+                      link = (node.findtext("link") or "").strip()
+                      if not title or not link.startswith("https://"):
+                          continue
+                      source_node = node.find("source")
+                      source = clean(source_node.text if source_node is not None else "Google News") or "Google News"
+                      try:
+                          published = parsedate_to_datetime(node.findtext("pubDate") or "").astimezone(timezone.utc).isoformat()
+                      except Exception:
+                          published = ""
+                      items.append({
+                          "platform": "Google",
+                          "region": region,
+                          "language": language,
+                          "title": title,
+                          "summary": clean(node.findtext("description"))[:420],
+                          "source": source,
+                          "url": link,
+                          "publishedAt": published
+                      })
+              except Exception as exc:
+                  errors.append({"feed": url, "error": str(exc)[:240]})
+
+          seen, unique = set(), []
+          for item in sorted(items, key=lambda x: x["publishedAt"], reverse=True):
+              key = (item["title"].lower(), item["url"])
+              if key not in seen:
+                  seen.add(key)
+                  unique.append(item)
+
+          payload = {
+              "updatedAt": datetime.now(timezone.utc).isoformat(),
+              "source": "Google News RSS",
+              "items": unique[:150],
+              "feedErrors": errors
+          }
+          Path("data").mkdir(exist_ok=True)
+          Path("data/news.json").write_text(
+              json.dumps(payload, ensure_ascii=False, indent=2),
+              encoding="utf-8"
+          )
+          print(f"Saved {len(payload['items'])} headlines; feed errors: {len(errors)}")
+          PY
+
+      - name: Commit updated news data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news.json
+          if git diff --cached --quiet; then
+            echo "No news data changes to commit"
+          else
+            git commit -m "Update Google News feed"
+            git push
+          fi
