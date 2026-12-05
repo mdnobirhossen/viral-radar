@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f7fb">
+<title>YouTube Bangladesh | VIRAL RADAR</title>
+
+<style>
+:root {
+  --bg:#f5f7fb;
+  --surface:#ffffff;
+  --text:#172033;
+  --muted:#748096;
+  --primary:#2563eb;
+  --border:#e7ebf2;
+  --green:#059669;
+  --shadow:0 5px 22px rgba(25,42,70,.055);
+}
+
+* { box-sizing:border-box; }
+
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+
+button,input,select { font:inherit; }
+
+.topbar {
+  background:#fff;
+  border-bottom:1px solid var(--border);
+  padding:17px 5%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:15px;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:11px;
+  font-weight:800;
+  font-size:19px;
+  letter-spacing:-.5px;
+}
+
+.logo {
+  width:38px;
+  height:28px;
+  border-radius:9px;
+  background:#ef4444;
+  display:grid;
+  place-items:center;
+  color:white;
+  font-size:16px;
+}
+
+.brand small {
+  display:block;
+  color:var(--muted);
+  font-size:10px;
+  font-weight:600;
+  letter-spacing:1.5px;
+  margin-top:3px;
+}
+
+.top-actions {
+  display:flex;
+  align-items:center;
+  gap:9px;
+}
+
+.btn {
+  border:1px solid var(--border);
+  background:white;
+  padding:10px 14px;
+  border-radius:10px;
+  color:var(--text);
+  cursor:pointer;
+  font-size:13px;
+  font-weight:650;
+}
+
+.btn.primary {
+  background:var(--primary);
+  color:white;
+  border-color:var(--primary);
+}
+
+.container {
+  width:min(1240px,92%);
+  margin:30px auto 60px;
+}
+
+.heading {
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-end;
+  gap:15px;
+  margin-bottom:24px;
+}
+
+.heading h1 {
+  font-size:27px;
+  margin:0 0 7px;
+  letter-spacing:-1px;
+}
+
+.heading p {
+  margin:0;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.location {
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  background:#eaf2ff;
+  color:#1d4ed8;
+  padding:9px 13px;
+  border-radius:30px;
+  font-size:12px;
+  font-weight:700;
+}
+
+.stats {
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:15px;
+  margin-bottom:25px;
+}
+
+.stat {
+  background:var(--surface);
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:20px;
+  box-shadow:var(--shadow);
+}
+
+.stat-label {
+  font-size:12px;
+  color:var(--muted);
+  font-weight:600;
+}
+
+.stat-value {
+  font-size:27px;
+  font-weight:800;
+  margin-top:11px;
+  letter-spacing:-1px;
+}
+
+.stat-icon {
+  width:35px;
+  height:35px;
+  display:grid;
+  place-items:center;
+  border-radius:10px;
+  background:#eff6ff;
+  color:var(--primary);
+  margin-bottom:13px;
+  font-size:17px;
+}
+
+.section {
+  background:white;
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:21px;
+  box-shadow:var(--shadow);
+  margin-bottom:22px;
+}
+
+.section-head {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  margin-bottom:18px;
+}
+
+.section-head h2 {
+  margin:0;
+  font-size:17px;
+  letter-spacing:-.3px;
+}
+
+.meta {
+  color:var(--muted);
+  font-size:12px;
+}
+
+.filters {
+  display:grid;
+  grid-template-columns:1fr 180px;
+  gap:10px;
+  margin-bottom:18px;
+}
+
+.field {
+  width:100%;
+  border:1px solid var(--border);
+  background:#fbfcfe;
+  padding:12px 14px;
+  border-radius:10px;
+  outline:none;
+  color:var(--text);
+  min-width:0;
+}
+
+.field:focus {
+  border-color:#93b4fa;
+  box-shadow:0 0 0 3px #dbeafe;
+}
+
+.video-grid {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+}
+
+.video-card {
+  border:1px solid var(--border);
+  border-radius:13px;
+  overflow:hidden;
+  background:white;
+  transition:.2s;
+  min-width:0;
+}
+
+.video-card:hover {
+  transform:translateY(-3px);
+  box-shadow:var(--shadow);
+}
+
+.thumb-wrap {
+  position:relative;
+  background:#eef1f6;
+  aspect-ratio:16/9;
+}
+
+.thumb {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+
+.rank {
+  position:absolute;
+  top:10px;
+  left:10px;
+  background:rgba(20,30,50,.88);
+  color:white;
+  border-radius:7px;
+  padding:5px 9px;
+  font-size:11px;
+  font-weight:800;
+}
+
+.video-info {
+  padding:14px;
+}
+
+.video-title {
+  font-size:14px;
+  line-height:1.5;
+  font-weight:750;
+  margin:0 0 9px;
+  display:-webkit-box;
+  -webkit-line-clamp:2;
+  -webkit-box-orient:vertical;
+  overflow:hidden;
+  min-height:42px;
+}
+
+.channel {
+  color:var(--muted);
+  font-size:12px;
+  margin-bottom:13px;
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+.metrics {
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  color:#64748b;
+  font-size:11px;
+  padding:11px 0;
+  border-top:1px solid var(--border);
+}
+
+.video-actions {
+  display:flex;
+  gap:8px;
+  margin-top:5px;
+}
+
+.video-actions a {
+  flex:1;
+  text-align:center;
+  text-decoration:none;
+  border-radius:8px;
+  padding:9px 5px;
+  font-size:11px;
+  font-weight:700;
+  background:#eff6ff;
+  color:#1d4ed8;
+}
+
+.video-actions a.watch {
+  background:#fff0f0;
+  color:#dc2626;
+}
+
+.status {
+  display:flex;
+  align-items:center;
+  gap:7px;
+  font-size:11px;
+  color:var(--green);
+  font-weight:650;
+}
+
+.dot {
+  width:7px;
+  height:7px;
+  background:#10b981;
+  border-radius:50%;
+}
+
+.notice {
+  background:#f8fafc;
+  border:1px solid var(--border);
+  padding:14px;
+  border-radius:11px;
+  color:#64748b;
+  font-size:12px;
+  line-height:1.6;
+  margin-top:18px;
+}
+
+.empty {
+  grid-column:1/-1;
+  text-align:center;
+  padding:45px 15px;
+  color:var(--muted);
+  font-size:13px;
+}
+
+.footer {
+  text-align:center;
+  color:#94a3b8;
+  font-size:11px;
+  padding:20px;
+}
+
+@media(max-width:850px) {
+  .video-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .stats { grid-template-columns:repeat(2,1fr); }
+}
+
+@media(max-width:560px) {
+  .topbar { padding:13px 4%; }
+  .brand { font-size:16px; }
+  .container { width:92%; margin-top:22px; }
+  .heading { align-items:flex-start; flex-direction:column; }
+  .heading h1 { font-size:23px; }
+  .stats { gap:10px; }
+  .stat { padding:15px; }
+  .stat-value { font-size:23px; }
+  .video-grid { grid-template-columns:1fr; }
+  .filters { grid-template-columns:1fr; }
+  .section { padding:15px; }
+  .top-actions .btn { padding:9px 10px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <div class="logo">▶</div>
+    <div>
+      VIRAL RADAR
+      <small>YOUTUBE INTELLIGENCE</small>
+    </div>
+  </div>
+
+  <div class="top-actions">
+    <button class="btn" onclick="location.href='./index.html'">← Main Dashboard</button>
+    <button class="btn primary" onclick="loadData()">↻ Refresh</button>
+  </div>
+</header>
+
+<main class="container">
+
+  <div class="heading">
+    <div>
+      <h1>YouTube Bangladesh</h1>
+      <p>Popular video intelligence and content discovery</p>
+    </div>
+    <div class="location">🇧🇩 Bangladesh</div>
+  </div>
+
+  <section class="stats">
+    <div class="stat">
+      <div class="stat-icon">▶</div>
+      <div class="stat-label">Collected Videos</div>
+      <div class="stat-value" id="totalVideos">—</div>
+    </div>
+
+    <div class="stat">
+      <div class="stat-icon">◉</div>
+      <div class="stat-label">Total Views</div>
+      <div class="stat-value" id="totalViews">—</div>
+    </div>
+
+    <div class="stat">
+      <div class="stat-icon">♥</div>
+      <div class="stat-label">Total Likes</div>
+      <div class="stat-value" id="totalLikes">—</div>
+    </div>
+
+    <div class="stat">
+      <div class="stat-icon">♙</div>
+      <div class="stat-label">Channels</div>
+      <div class="stat-value" id="totalChannels">—</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Popular Videos</h2>
+      <div class="status">
+        <span class="dot"></span>
+        <span id="connection">Connecting...</span>
+      </div>
+    </div>
+
+    <div class="filters">
+      <input
+        class="field"
+        id="searchInput"
+        type="search"
+        placeholder="Search videos or channels..."
+        oninput="renderVideos()"
+      >
+
+      <select class="field" id="sortSelect" onchange="renderVideos()">
+        <option value="rank">YouTube Chart Order</option>
+        <option value="views">Most Views</option>
+        <option value="likes">Most Likes</option>
+        <option value="comments">Most Comments</option>
+      </select>
+    </div>
+
+    <div class="meta" id="resultCount">Loading videos...</div>
+    <br>
+
+    <div class="video-grid" id="videoGrid">
+      <div class="empty">Loading YouTube data...</div>
+    </div>
+
+    <div class="notice" id="dataNotice">
+      Data is collected from the official YouTube Data API.
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head">
+      <h2>Data Information</h2>
+      <span class="meta">System Status</span>
+    </div>
+    <div class="meta" id="updatedAt">Last update: Checking...</div>
+    <div class="meta" style="margin-top:10px" id="dataSource">
+      Source: YouTube Data API v3
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  VIRAL RADAR © 2026 · YouTube Bangladesh Intelligence
+</footer>
+
+<script>
+let allVideos = [];
+
+function formatNumber(value) {
+  return new Intl.NumberFormat("en", {
+    notation: "compact",
+    maximumFractionDigits: 1
+  }).format(Number(value || 0));
+}
+
+function escapeHTML(value) {
+  return String(value ?? "").replace(/[&<>"']/g, char => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#039;"
+  })[char]);
+}
+
+function formatDate(value) {
+  if (!value) return "Unavailable";
+
+  const date = new Date(value);
+
+  if (isNaN(date.getTime())) return "Unavailable";
+
+  return date.toLocaleString("en-BD", {
+    dateStyle:"medium",
+    timeStyle:"short"
+  });
+}
+
+async function loadData() {
+  const connection = document.getElementById("connection");
+
+  connection.textContent = "Updating...";
+
+  try {
+    const response = await fetch(
+      "./data/youtube.json?t=" + Date.now(),
+      { cache:"no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error("HTTP " + response.status);
+    }
+
+    const data = await response.json();
+
+    allVideos = Array.isArray(data.videos) ? data.videos : [];
+
+    document.getElementById("totalVideos").textContent =
+      formatNumber(allVideos.length);
+
+    document.getElementById("totalViews").textContent =
+      formatNumber(allVideos.reduce((sum, video) =>
+        sum + Number(video.views || 0), 0
+      ));
+
+    document.getElementById("totalLikes").textContent =
+      formatNumber(allVideos.reduce((sum, video) =>
+        sum + Number(video.likes || 0), 0
+      ));
+
+    document.getElementById("totalChannels").textContent =
+      formatNumber(new Set(
+        allVideos.map(video => video.channelId).filter(Boolean)
+      ).size);
+
+    document.getElementById("updatedAt").textContent =
+      "Last update: " + formatDate(data.updatedAt);
+
+    document.getElementById("dataSource").textContent =
+      "Source: " + (data.source || "YouTube Data API v3");
+
+    document.getElementById("dataNotice").textContent =
+      data.note || "Data collected from YouTube Data API.";
+
+    connection.textContent = "Data Connected";
+
+    renderVideos();
+
+  } catch (error) {
+    connection.textContent = "Data Unavailable";
+
+    document.getElementById("videoGrid").innerHTML =
+      '<div class="empty">Unable to load YouTube data. Please try again later.</div>';
+
+    document.getElementById("resultCount").textContent =
+      "Could not connect to data/youtube.json";
+
+    console.error("YouTube data error:", error);
+  }
+}
+
+function renderVideos() {
+  const grid = document.getElementById("videoGrid");
+  const search = document.getElementById("searchInput")
+    .value.trim().toLowerCase();
+
+  const sort = document.getElementById("sortSelect").value;
+
+  let videos = allVideos.filter(video => {
+    const text = (
+      (video.title || "") + " " +
+      (video.channelTitle || "") + " " +
+      (video.description || "")
+    ).toLowerCase();
+
+    return text.includes(search);
+  });
+
+  if (sort !== "rank") {
+    videos.sort((a,b) => Number(b[sort] || 0) - Number(a[sort] || 0));
+  } else {
+    videos.sort((a,b) => Number(a.rank || 999) - Number(b.rank || 999));
+  }
+
+  document.getElementById("resultCount").textContent =
+    "Showing " + videos.length + " of " + allVideos.length + " videos";
+
+  if (!videos.length) {
+    grid.innerHTML = '<div class="empty">No matching videos found.</div>';
+    return;
+  }
+
+  grid.innerHTML = videos.map(video => {
+    const title = escapeHTML(video.title);
+    const channel = escapeHTML(video.channelTitle);
+    const thumbnail = escapeHTML(video.thumbnail);
+    const videoUrl = escapeHTML(video.videoUrl);
+    const channelUrl = escapeHTML(video.channelUrl);
+    const rank = Number(video.rank || 0);
+
+    return `
+      <article class="video-card">
+        <div class="thumb-wrap">
+          <img
+            class="thumb"
+            src="${thumbnail}"
+            alt="${title}"
+            loading="lazy"
+            onerror="this.style.opacity='.2'"
+          >
+          <div class="rank">#${rank}</div>
+        </div>
+
+        <div class="video-info">
+          <h3 class="video-title">${title}</h3>
+          <div class="channel">${channel}</div>
+
+          <div class="metrics">
+            <span>◉ ${formatNumber(video.views)} views</span>
+            <span>♥ ${formatNumber(video.likes)}</span>
+            <span>▤ ${formatNumber(video.comments)}</span>
+          </div>
+
+          <div class="video-actions">
+            <a class="watch" href="${videoUrl}" target="_blank" rel="noopener">
+              ▶ Watch Video
+            </a>
+            <a href="${channelUrl}" target="_blank" rel="noopener">
+              View Channel
+            </a>
+          </div>
+        </div>
+      </article>
+    `;
+  }).join("");
+}
+
+loadData();
+</script>
+
+</body>
+</html>
