@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-05T21:52:56.748046+00:00",
+  "updatedAt": "2026-12-06T02:08:20.204728+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 2,
+  "snapshotCount": 3,
   "snapshots": [
     {
       "timestamp": "2026-12-05T21:33:32.024144+00:00",
@@ -291,6 +291,151 @@
           "rank": 10,
           "traffic": "1000+",
           "trafficValue": 1000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T02:08:20.204728+00:00",
+      "trends": [
+        {
+          "title": "cameron diaz",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "black mirror",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "celtics score",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "joe pesci",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "holland roden",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "livvy dunne",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ucla head coach",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "joel klatt",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "jude law",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "olivia wilde",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "শিক্ষা",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "spain national under-17 football team",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "test",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "fifa world cup",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "নামাজের সময়সূচি",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "new england vs columbus",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "as monaco fc vs angers sco standings",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "বাংলাদেশ জামায়াতে ইসলামী",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "fc barcelona vs rc celta de vigo standings",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "brentford f.c. vs man city standings",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "20000+",
+          "trafficValue": 20000
         }
       ]
     }
