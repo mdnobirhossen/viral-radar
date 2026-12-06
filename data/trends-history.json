@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T10:24:30.577693+00:00",
+  "updatedAt": "2026-12-06T18:49:58.957824+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 4,
+  "snapshotCount": 5,
   "snapshots": [
     {
       "timestamp": "2026-12-05T21:33:32.024144+00:00",
@@ -581,6 +581,151 @@
           "rank": 10,
           "traffic": "100+",
           "trafficValue": 100
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T18:49:58.957824+00:00",
+      "trends": [
+        {
+          "title": "drake london",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "jameis winston",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "pinstripe bowl",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ryan reynolds",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "gator bowl",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "penei sewell",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "shedeur sanders",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "jameson williams",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "kc concepcion",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "jj mccarthy",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "grêmio vs palmeiras",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "laliga games",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "south africa national cricket team",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "লা লিগা",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "rennes vs brest",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "denzel dumfries",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "real madrid vs atlético madrid",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "getafe vs valencia",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "schalke vs borussia dortmund standings",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "sv elversberg vs vfb stuttgart",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
