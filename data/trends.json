@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-06T18:49:58.957824+00:00",
+  "updatedAt": "2026-12-07T01:00:30.922448+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 5,
+  "historySnapshots": 6,
   "feedErrors": [],
   "trends": [
     {
-      "title": "drake london",
+      "title": "vikings nfl standings",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Sun, 6 Dec 2026 10:30:00 -0800",
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "publishedAt": "Sun, 6 Dec 2026 16:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Fantasy football last-minute pickups: Lemon, Perine among top candidates",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/id/50674973/fantasy-football-streamers-last-minute-pickups-week-13"
-        },
-        {
-          "title": "NFL Week 13 fantasy football rankings: Lineup need-to-knows for the playoff push - The Athletic",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7828708/2026/12/06/nfl-week-13-fantasy-football-rankings/"
-        },
-        {
-          "title": "NFL Week 13 fantasy sleepers: QB Sam Darnold, WR Khalil Shakir have favorable matchups",
+          "title": "Notable injuries, news from Sunday's Week 13 games: Lions' Penei Sewell believed to have MCL sprain",
           "source": "NFL.com",
-          "url": "https://www.nfl.com/news/nfl-week-13-fantasy-sleepers-qb-sam-darnold-wr-khalil-shakir-have-favorable-matchups"
+          "url": "https://www.nfl.com/news/notable-injuries-news-sunday-week-13-games-2026"
+        },
+        {
+          "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
+          "source": "ESPN",
+          "url": "https://www.espn.com/fantasy/football/story/_/page/FFSundayInactives-50675196/fantasy-football-injuries-nfl-week-13-inactive-active"
+        },
+        {
+          "title": "Week 13 NFL injury news, live updates: Jahmyr Gibbs carted to locker room with ankle injury; Jayden Daniels, Michael Penix Jr., Carson Schwesinger ruled out with injuries",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/live/nfl-scores-news-live-updates-week-13-schedule-inactives-highlights-stats-where-to-watch-140614037.html"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jameis winston",
+      "title": "panthers nfl standings",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 6 Dec 2026 10:30:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sun, 6 Dec 2026 16:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Saturday open game thread: How to watch, stream, odds, and rankings for Week 13",
-          "source": "Tomahawk Nation",
-          "url": "https://www.tomahawknation.com/florida-state-football/142228/conference-championship-weekend-open-thread-scouting-glenn-schumanns-defense-in-georgias-sec-title-three-peat-bid-texas-steve-sarkisian"
+          "title": "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50684679/carolina-panthers-rb-chuba-hubbard-fresh-nfl-stretch"
         },
         {
-          "title": "3 Blue-Chip Recruitments Schumann should work to get FSU back involved",
-          "source": "On3",
-          "url": "https://www.on3.com/teams/florida-state-seminoles/news/3-blue-chip-recruitments-schumann-should-work-to-get-fsu-back-involved/"
+          "title": "Four takeaways from Friday, including Chuba Hubbard's importance, and the health of the offensive tackles",
+          "source": "Carolina Panthers",
+          "url": "https://www.panthers.com/news/four-takeaways-from-friday-including-chuba-hubbard-s-importance-and-the-health-of-the-offensive-tackles"
         },
         {
-          "title": "Kirby Smart on Glenn Schumann's double duty: 'There's 24 hours in a day. I think Glenn works 20 of them'",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/florida-state/article/kirby-smart-glenn-schumann-double-duty-294004835/"
+          "title": "Chuba Hubbard Week 13 Outlook for Fantasy Football (2026)",
+          "source": "RotoBaller",
+          "url": "https://www.rotoballer.com/player-news/chuba-hubbard-should-be-confidently-started-in-week-13-versus-tough-vikings-defense/2012843"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "pinstripe bowl",
+      "title": "rosario central - boca juniors",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 6 Dec 2026 10:30:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 6 Dec 2026 16:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Virginia Tech Bowl Projections: Multiple Outlets Point Hokies to Military Bowl After Championship Weekend",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/virginia-tech/article/virginia-tech-footbal-bowl-projections-cbs-athlon-military-bowl-2026-293990469/"
+          "title": "EN VIVO: Boca visita a Rosario Central en las semifinales del Torneo Clausura",
+          "source": "ESPN Deportes",
+          "url": "https://espndeportes.espn.com/futbol/argentina/nota/_/id/17610916/rosario-central-vs-boca-semifinal-torneo-clausura-equipo-fecha-hora-tv-en-vivo"
         },
         {
-          "title": "Final Bowl Projections for UVA Football: Where will the Cavaliers Play?",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/college/virginia/final-bowl-projections-for-uva-football-where-will-the-cavaliers-play-01m93r7255q9"
+          "title": "Rosario Central vs. Boca, por el Torneo Clausura: a qué hora juegan, formaciones y dónde ver EN VIVO",
+          "source": "TyC Sports",
+          "url": "https://www.tycsports.com/boca-juniors/argentina-torneo-clausura-2026-rosario-central-vs-boca-juniors-semifinal-2-id774238.html"
         },
         {
-          "title": "Where is Virginia Tech football heading in latest bowl projections?",
-          "source": "Roanoke Times",
-          "url": "https://roanoke.com/sports/college/football/virginia-tech-hokies/article_9cad4445-c2dc-4317-b867-b8841c5ddb45.html"
+          "title": "Boca Juniors enfrenta a Rosario Central por la otra semifinal del Torneo Clausura",
+          "source": "Infobae",
+          "url": "https://www.infobae.com/deportes/2026/12/06/boca-juniors-jugara-con-rosario-central-por-la-otra-semifinal-del-torneo-clausura-hora-tv-y-formaciones/"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ryan reynolds",
+      "title": "dalton schultz",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 6 Dec 2026 10:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 6 Dec 2026 16:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Ryan Reynolds’ New Disney+ Series Officially Confirms 2026 Release With First Look",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/ryan-reynolds-animal-oddbals-disney-plus-release-date-trailer/"
+          "title": "Ravens vs. Texans Betting Picks and Analysis",
+          "source": "PFF",
+          "url": "https://www.pff.com/news/bet-nfl-week-12-data-backed-bet-ravens-texans"
         },
         {
-          "title": "WILD, WACKY AND WONDERFULLY DIFFERENT! MEET NATURE’S QUIRKIEST CHARACTERS IN NATIONAL GEOGRAPHIC’S ANIMAL ODDBALLS, NARRATED BY RYAN REYNOLDS",
-          "source": "detpress.com",
-          "url": "https://www.detpress.com/natgeo/pressrelease/wild-wacky-and-wonderfully-different-meet-natures-quirkiest-characters-in-national-geographics-animal-oddballs-narrated-by-ryan-reynolds-1/"
+          "title": "Can the Ravens Block Will Anderson Jr.? Texans Roundup: Houston vs. Baltimore",
+          "source": "Houston Texans",
+          "url": "https://www.houstontexans.com/news/can-the-ravens-block-will-anderson-jr-texans-roundup-houston-vs-baltimore"
         },
         {
-          "title": "\"Animal Oddballs\" Trailer Released",
-          "source": "What's On Disney Plus",
-          "url": "https://whatsondisneyplus.com/animal-oddballs-trailer-released/"
+          "title": "Nebraska Creighton Basketball",
+          "source": "couriernews.com",
+          "url": "https://www.couriernews.com/sports/nebraska-creighton-basketball/image_98aa4446-4a54-5465-9f2e-290afc128df3.html"
         }
       ],
       "previousRank": null,
@@ -138,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "gator bowl",
+      "title": "patriots schedule",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 6 Dec 2026 10:30:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sun, 6 Dec 2026 16:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Louisville Selected to Play in TaxSlayer Gator Bowl in Jacksonville",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/florida/article/louisville-selected-to-play-in-taxslayer-gator-bowl-in-jacksonville-294005058/"
+          "title": "Patriots rooting guide for Week 13",
+          "source": "Pats Pulpit",
+          "url": "https://www.patspulpit.com/new-england-patriots-opinion/146071/patriots-rooting-guide-nfl-week-13"
         },
         {
-          "title": "Louisville football's bowl game revealed",
-          "source": "WHAS11",
-          "url": "https://www.whas11.com/article/sports/football/louisville-footballs-bowl-game-revealed/417-6314721f-7c6a-4cca-90c2-53334f40287a"
+          "title": "Where the Patriots stand in the AFC playoff picture right now",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/where-patriots-stand-afc-playoff-212632164.html"
         },
         {
-          "title": "Louisville football bowl projections after Governor's Cup loss to UK",
-          "source": "The Courier-Journal",
-          "url": "https://www.courier-journal.com/story/sports/college/louisville/2026/12/01/louisville-cardinals-uofl-football-2026-pop-tarts-taxslayer-gator-holiday-bowl-projections/92904730007/"
+          "title": "Ranking Patriots' Four December Games By Degree Of Difficulty",
+          "source": "NESN",
+          "url": "https://nesn.com/new-england-patriots/news/ranking-patriots-four-december-games-degree-difficulty/6e23360687cd6f20d2f0a884"
         }
       ],
       "previousRank": null,
@@ -171,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "penei sewell",
+      "title": "bills schedule",
       "region": "Global",
       "geo": "US",
       "rank": 6,
       "traffic": "5000+",
       "trafficValue": 5000,
-      "publishedAt": "Sun, 6 Dec 2026 10:20:00 -0800",
+      "publishedAt": "Sun, 6 Dec 2026 16:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Penei Sewell injury update as Lions LT carted off field",
-          "source": "Detroit Free Press",
-          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/06/penei-sewell-injury-update-detroit-lions-carted-off/91582143007/"
+          "title": "Super Bowl LXI's true contenders: One of these five teams will hoist the Lombardi Trophy in February",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/super-bowl-lxi-s-true-contenders-one-of-these-five-teams-will-hoist-the-lombardi-trophy-in-february"
         },
         {
-          "title": "Lions LT Penei Sewell Carted Off With Right Leg Injury",
-          "source": "NFLTradeRumors.co",
-          "url": "https://nfltraderumors.co/lions-lt-penei-sewell-carted-off-with-right-leg-injury/"
+          "title": "Super Bowl odds: 49ers, Bills pulling away from chasing pack - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7828347/2026/12/01/super-bowl-odds-bills-49ers/"
         },
         {
-          "title": "Penei Sewell injury update: Detroit Lions OT carted off with apparent leg injury",
-          "source": "Pride Of Detroit",
-          "url": "https://www.prideofdetroit.com/detroit-lions-news/183927/penei-sewell-injury-update-detroit-lions-ot-carted-off-with-apparent-leg-injury"
+          "title": "NFL Super Bowl contenders and pretenders: Breaking down which teams could lift the Lombardi Trophy in Los Angeles",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/nfl/news/13619085/nfl-super-bowl-contenders-and-pretenders-breaking-down-which-teams-could-lift-the-lombardi-trophy-in-los-angeles"
         }
       ],
       "previousRank": null,
@@ -204,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "shedeur sanders",
+      "title": "jaylen warren",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Sun, 6 Dec 2026 10:20:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 6 Dec 2026 16:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Deshaun Watson set for March surgery after LCL repair, but QB's future in doubt",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50691775/deshaun-watson-set-2nd-surgery-march-lcl-repair"
+          "title": "Steelers film study: What might Mike McCarthy do to get Jaylen Warren back on track?",
+          "source": "Pittsburgh Post-Gazette",
+          "url": "https://www.post-gazette.com/sports/steelers/steelers-film-study-jaylen-warren-24YUJGQCC5AK3NP4Q4UPK7CA5U/"
         },
         {
-          "title": "Cleveland Browns QB Deshaun Watson references 'next chapter' in post",
+          "title": "Mike McCarthy's new RB strategy could carry the Steelers offense",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/cleveland-browns-qb-deshaun-watson-175730661.html"
+          "url": "https://sports.yahoo.com/nfl/articles/mike-mccarthys-rb-strategy-could-120006511.html"
         },
         {
-          "title": "NFL Network: Deshaun Watson out until late 2027 after surgeries; Browns to release QB in March",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/news/deshaun-watson-multiple-surgeries-browns-to-release-qb-march"
+          "title": "Ray Fittipaldo On Board If Steelers Want To 'Do The Load Management Things' With Struggling Jaylen Warren",
+          "source": "Steelers Depot",
+          "url": "https://steelersdepot.com/2026/12/ray-fittipaldo-on-board-if-steelers-want-to-do-the-load-management-things-with-struggling-jaylen-warren/"
         }
       ],
       "previousRank": null,
@@ -237,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jameson williams",
+      "title": "afc west",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Sun, 6 Dec 2026 10:20:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 6 Dec 2026 16:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Jameson Williams injury update as Lions WR exits early vs Falcons",
-          "source": "Detroit Free Press",
-          "url": "https://www.freep.com/story/sports/nfl/lions/2026/12/06/detroit-lions-wr-jameson-williams-exits-vs-atlanta-falcons/91580093007/"
+          "title": "Here’s where the Chiefs sit in the AFC playoff standings after Sunday",
+          "source": "Arrowhead Pride",
+          "url": "https://www.arrowheadpride.com/kansas-city-chiefs-nfl-playoffs/218537/chiefs-playoff-picture-afc-west-standings-week-13"
         },
         {
-          "title": "Lions at Falcons: How to watch, listen and follow",
-          "source": "Detroit Lions",
-          "url": "https://www.detroitlions.com/news/lions-at-falcons-how-to-watch-listen-and-follow-2026"
+          "title": "Renck: Chiefs got better at deadline. Broncos got bitter. Denver has ground to cover in race for AFC West.",
+          "source": "The Denver Post",
+          "url": "https://www.denverpost.com/2026/12/05/broncos-chiefs-afc-west-offense-not-super-bowl-caliber-renck/"
         },
         {
-          "title": "Detroit Lions vs. Atlanta Falcons: Live score updates, highlights, injury news",
-          "source": "Pride Of Detroit",
-          "url": "https://www.prideofdetroit.com/detroit-lions-game-recaps/183861/detroit-lions-vs-atlanta-falcons-live-score-updates-highlights-injury-news"
+          "title": "Chiefs Week 13 rooting guide for a suddenly shifting AFC playoff picture",
+          "source": "Arrowhead Addict",
+          "url": "https://arrowheadaddict.com/chiefs-week-13-rooting-guide-for-suddenly-shifting-afc-playoff-picture"
         }
       ],
       "previousRank": null,
@@ -270,30 +270,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "kc concepcion",
+      "title": "rhamondre stevenson",
       "region": "Global",
       "geo": "US",
       "rank": 9,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Sun, 6 Dec 2026 10:20:00 -0800",
+      "publishedAt": "Sun, 6 Dec 2026 16:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Browns injury update: Is KC Concepcion playing in Week 13?",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/browns-injury-kc-concepcion-playing-174452742.html"
+          "title": "Fantasy playbook: Week 13's lineup locks and projected scores for each game",
+          "source": "ESPN",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50646292/fantasy-playbook-projections-lineup-locks-week-13-shadow"
         },
         {
-          "title": "Concepcion and Jeudy both remain limited Thursday",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-03/concepcion-and-jeudy-both-remain-limited-thursday"
+          "title": "NFL Week 13 bold predictions: Patriots sweep Bills! Titans disrupt Commanders' playoff push",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-week-13-bold-predictions-patriots-sweep-bills-titans-disrupt-commanders-playoff-push"
         },
         {
-          "title": "KC Concepcion Jr. (hamstring) limited at practice Wednesday",
-          "source": "FantasyPros",
-          "url": "https://www.fantasypros.com/nfl/news/624160/kc-concepcion-jr-hamstring-limited-practice-wednesday.php"
+          "title": "NFL DFS, Week 13, 2026: Sunday main slate optimal FanDuel, DraftKings lineups from a daily Fantasy pro",
+          "source": "SportsLine",
+          "url": "https://www.sportsline.com/insiders/nfl-dfs-week-13-2026-sunday-main-slate-optimal-fanduel-draftkings-lineups-from-a-daily-fantasy-pro/"
         }
       ],
       "previousRank": null,
@@ -303,30 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jj mccarthy",
+      "title": "woody marks",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sun, 6 Dec 2026 10:20:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 6 Dec 2026 16:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "New York Giants mailbag: Xavier Gipson, J.J. McCarthy, Malik Nabers, more",
-          "source": "Big Blue View",
-          "url": "https://www.bigblueview.com/new-york-giants-discussion/182216/new-york-giants-big-blue-view-mailbag-xavier-gipson-j-j-mccarthy-malik-nabers"
+          "title": "Should You Start Woody Marks Against the Steelers in Week 13?",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/fantasy/articles/start-woody-marks-against-steelers-151900702.html"
         },
         {
-          "title": "Has J.J. McCarthy always been a gunslinger?",
-          "source": "Big Blue View",
-          "url": "https://www.bigblueview.com/new-york-giants-analysis/182598/has-j-j-mccarthy-always-been-a-gunslinger"
+          "title": "Woody Marks hauls in four passes in Week 12 win",
+          "source": "FantasyPros",
+          "url": "https://www.fantasypros.com/nfl/news/623445/woody-marks-hauls-four-passes-week-12-win.php"
         },
         {
-          "title": "Balancing J.J. McCarthy's downfield instincts remains key focus for Giants",
-          "source": "Giants Wire",
-          "url": "https://giantswire.usatoday.com/story/sports/nfl/giants/2026/12/04/balancing-jj-mccarthy-downfield-instincts-remains-key-focus-giants/93082204007/"
+          "title": "Woody Marks Modest numbers in OT win",
+          "source": "Fantasy Footballers Podcast",
+          "url": "https://www.thefantasyfootballers.com/news/650607/woody-marks-modest-numbers-in-ot-win/"
         }
       ],
       "previousRank": null,
@@ -336,30 +336,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "grêmio vs palmeiras",
+      "title": "charlotte fc vs fc cincinnati standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 6 Dec 2026 10:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 6 Dec 2026 16:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Palmeiras Online. . 🏆 Pelo Penta!\n\nHoje é dia da grande final da Copa do Brasil e nossa @macamillo_g fala sobre o que está em jogo para o Verdão!",
-          "source": "Facebook",
-          "url": "https://www.facebook.com/palmeirasonline/videos/-pelo-pentahoje-%C3%A9-dia-da-grande-final-da-copa-do-brasil-e-nossa-macamillo_g-fala/1171980715227486/"
+          "title": "PHOTOS: Best of Charlotte FC vs. FC Cincinnati | December 6, 2026",
+          "source": "Charlotte FC",
+          "url": "https://www.charlottefootballclub.com/photos/photos-best-of-charlotte-fc-vs-fc-cincinnati-december-6-2026"
         },
         {
-          "title": "Escalação do Grêmio: Renato reforça o meio-campo para a decisão contra o Palmeiras",
-          "source": "Correio do Povo",
-          "url": "https://www.correiodopovo.com.br/esportes/gr%C3%AAmio/escalacao-do-gremio-renato-reforca-o-meio-campo-para-a-decisao-contra-o-palmeiras-1.1770894"
+          "title": "GOAL | Ice in his veins! Carles Gil converts late penalty to seal win over Crew",
+          "source": "revolutionsoccer.net",
+          "url": "https://www.revolutionsoccer.net/video/goal-gil-converts-late-pk-to-seal-win-over-crew"
         },
         {
-          "title": "Torcida do Grêmio faz festa em Brasília e provoca o Inter",
-          "source": "365Scores",
-          "url": "https://www.365scores.com/pt-br/news/magazine/torcida-gremio-festa-provoca-inter/"
+          "title": "From the Sky: Idan Toklomati Scores in the 90+5 Minute to Put Charlotte FC Up 2-1",
+          "source": "Charlotte FC",
+          "url": "https://www.charlottefootballclub.com/video/from-the-sky-idan-toklomati-scores-in-the-90-5-minute-to-put-charlotte-fc-up-2-1"
         }
       ],
       "previousRank": null,
@@ -369,63 +369,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "laliga games",
+      "title": "test",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Sun, 6 Dec 2026 09:30:00 -0800",
+      "publishedAt": "Sun, 6 Dec 2026 16:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "SCOUTING ATHLETIC CLUB: Terzić can bank on form",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/scouting-athletic-club-terzi-bank-053708785.html"
+          "title": "Chinese space weapon intercepted a missile in test, US admiral says",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/06/politics/china-space-weapon-intercepts-missile-in-test"
         },
         {
-          "title": "Terzic says Athletic lack consistency after 100 days in charge",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/en/news/302686"
+          "title": "China Tested a Space-Based Weapon, U.S. Official Says",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/05/us/politics/china-tested-space-based-weapon.html"
         },
         {
-          "title": "SCOUTING ATHLETIC CLUB: Terzić can bank on form",
-          "source": "Managing Madrid",
-          "url": "https://www.managingmadrid.com/real-madrid-cf-data-analysis/116301/scouting-athletic-club-terzic-can-bank-on-form"
+          "title": "China's 'brazen' weapon test lifts veil on space warfare, US admiral says",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/chinas-brazen-weapon-test-lifts-veil-space-warfare-us-admiral-says-2026-12-05/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 3,
+      "rankChange": 1,
+      "trendStatus": "Stable",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
-      "title": "south africa national cricket team",
+      "title": "river vs independiente",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 6 Dec 2026 09:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 6 Dec 2026 15:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Shoriful, Yasir ruled out of South Africa T20Is",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141181/shoriful-yasir-ruled-out-of-south-africa-t20is"
+          "title": "Fin de ciclo. Cuatro años de mediocridad",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/es/noticias/fin-de-ciclo-cuatro-anos-de-mediocridad-43911917"
         },
         {
-          "title": "Shoriful Islam set to be ruled out of the South Africa ODI series",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/sa-vs-ban-shoriful-islam-likely-to-be-ruled-out-of-the-south-africa-odi-series-1565682"
+          "title": "Exhibición histórica de Correa",
+          "source": "Diario AS",
+          "url": "https://as.com/futbol/internacional/exhibicion-historica-de-correa-f202612-n/"
         },
         {
-          "title": "Shoriful doubtful for final South Africa ODI, T20Is after side strain",
-          "source": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/sport/cricket/426664/shoriful-doubtful-for-final-south-africa-odi"
+          "title": "VIDEO: Así abrió Driussi el marcador para River ante Independiente",
+          "source": "365Scores",
+          "url": "https://www.365scores.com/es/news/video-asi-abrio-driussi-gol-river-liga/"
         }
       ],
       "previousRank": null,
@@ -435,25 +435,91 @@
       "previousTrafficValue": null
     },
     {
-      "title": "লা লিগা",
+      "title": "atlético madrid vs real betis standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 6 Dec 2026 09:20:00 -0800",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sun, 6 Dec 2026 14:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "১৯৬ ম্যাচে সেঞ্চুরি রাফিনিয়ার, মেসির কয় ম্যাচ লেগেছিল",
-          "source": "Tsports",
-          "url": "https://www.tsports.com/football/5741/%E0%A7%A7%E0%A7%AF%E0%A7%AC-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%87-%E0%A6%B8%E0%A7%87%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A7%81%E0%A6%B0%E0%A6%BF-%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A7%87%E0%A6%B8%E0%A6%BF%E0%A6%B0-%E0%A6%95%E0%A6%AF%E0%A6%BC-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A-%E0%A6%B2%E0%A7%87%E0%A6%97%E0%A7%87%E0%A6%9B%E0%A6%BF%E0%A6%B2"
+          "title": "Atlético Madrid vs Real Betis: Spanish La Liga stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c6reg3nn87pwt"
         },
+        {
+          "title": "Preview: Atletico Madrid vs Real Betis - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/race-for-the-la-liga-title/preview/atletico-vs-betis-prediction-team-news-lineups_610568.html"
+        },
+        {
+          "title": "Atletico Madrid vs Real Betis prediction and betting tips 06 December 2026",
+          "source": "Dailysports",
+          "url": "https://dailysports.net/predictions/atletico-aim-to-bounce-back-after-defeat-to-barcelona-atletico-madrid-vs-betis-prediction/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "desert vipers vs dubai capitals",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 6 Dec 2026 14:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Full Scorecard of Dubai Capitals vs Desert Vipers, International League T20 2026, 6th Match - Score Report",
+          "source": "ESPN India",
+          "url": "https://www.espn.in/cricket/series/20921/scorecard/1557448/dubai-capitals-vs-desert-vipers-6th-match-international-league-t20-2026-27"
+        },
+        {
+          "title": "ILT20 2026: Noor Ahmad four-fer spins Dubai Capitals to first win as Desert Vipers lose their second game",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-news/141065/ilt20-2026-noor-ahmad-four-fer-spins-dubai-capitals-to-first-win-as-desert-vipers-lose-their-second-game-cricbuzzcom"
+        },
+        {
+          "title": "ILT20: Dubai Capitals beat Desert Vipers by 45 runs, register first win of season 5",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/ilt20-dubai-capitals-beat-desert-vipers-by-45-runs-register-first-win-of-season-5/articleshow/136176112.cms"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "রাফিনহা",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 6 Dec 2026 13:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
         {
           "title": "বার্সার বড় জয়ে রাফিনিয়ার ১০০তম গোল",
           "source": "প্রথম আলো",
           "url": "https://www.prothomalo.com/sports/football/x4xx2gpl55"
+        },
+        {
+          "title": "মেসি-রোনালদোর কীর্তি ছুঁলেন রাফিনিয়া, ভাঙতে পারবেন কি মেসির আরেক রেকর্ড?",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/sports/football/news-3987721"
         },
         {
           "title": "‘ভীষণ গুরুত্বপূর্ণ’ হাফিনিয়াকে নিয়ে উচ্ছ্বসিত ফ্লিক-গাভি",
@@ -468,96 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rennes vs brest",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 6 Dec 2026 09:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "OL : le premier but dingue d’Alejandro Gomes Rodriguez en Ligue 1",
-          "source": "Foot Mercato",
-          "url": "https://www.footmercato.net/a7034638155813124643-ol-le-premier-but-dingue-dalejandro-gomes-rodriguez-en-ligue-1"
-        },
-        {
-          "title": "La Totale : Lyon sur le pont, Mbappé blessé avec le Real !",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/fr/news/la-totale-lyon-sur-le-pont-mbappe-blesse-avec-le-real-43908697"
-        },
-        {
-          "title": "ESTAC 1-2 Lyon : Les Troyens ont poussé jusqu’au bout",
-          "source": "estac",
-          "url": "https://www.estac.fr/estac-1-2-lyon-les-troyens-ont-pousse-jusquau-bout/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "denzel dumfries",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 6 Dec 2026 09:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Barcelona media reveal angry Trent Alexander-Arnold plan after becoming Real Madrid casualty",
-          "source": "TEAMtalk",
-          "url": "https://www.teamtalk.com/news/trent-alexander-arnold-real-madrid-exit-liverpool-return"
-        },
-        {
-          "title": "DAILY THREAD: 05 Dec. 2026",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/daily-thread-05-dec-2026-010512850.html"
-        },
-        {
-          "title": "Denzel Dumfries Speaks to Real Madrid Manager Jose Mourinho On Playing Time",
-          "source": "roundtable.io",
-          "url": "https://roundtable.io/sports/soccer/la-liga/real-madrid/news/denzel-dumfries-speaks-to-real-madrid-manager-jose-mourinho-on-playing-time"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "real madrid vs atlético madrid",
+      "title": "isco",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sun, 6 Dec 2026 09:00:00 -0800",
+      "publishedAt": "Sun, 6 Dec 2026 13:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "La posible alineación titular del Atlético de Madrid para enfrentar al Real Betis",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/es-us/la-posible-alineacion-titular-del-atletico-de-madrid-para-enfrentar-al-real-betis-6-12-2026"
+          "title": "Gol de Parrott (Atlético, 5 - Betis, 5)",
+          "source": "COPE",
+          "url": "https://www.cope.es/programas/tiempo-de-juego/audios/gol-parrott-atletico-5-betis-5-20261206_3489194.html"
         },
         {
-          "title": "La clave que explica el pulso entre Betis y Atleti",
-          "source": "VAVEL.com",
-          "url": "https://www.vavel.com/es/futbol/2026/12/06/atletico-de-madrid/1282523-la-clave-que-explica-el-pulso-entre-el-atleti-y-betis.html"
+          "title": "Mercado de Pases: Lucas Boyé llegó a siete goles y lidera a los argentinos en Europa",
+          "source": "El Intransigente",
+          "url": "https://elintransigente.com/2026/12/05/mercado-pases-lucas-boye-llego-siete-goles-lidera-argentinos-europa/"
         },
         {
-          "title": "Un nuevo reto para el Betis tras quitarse la 'losa' del Metropolitano",
-          "source": "MARCA",
-          "url": "https://www.marca.com/futbol/betis/2026/12/06/nuevo-reto-betis-quitarse-losa-metropolitano.html"
+          "title": "Ni Julián Álvarez ni Lautaro Martínez: quién es el máximo goleador argentino en las 5 grandes ligas de Europa",
+          "source": "El Gráfico",
+          "url": "https://www.elgrafico.com.ar/articulo/futbol-europeo/104311/ni-julian-alvarez-ni-lautaro-martinez-quien-es-el-maximo-goleador-argentino-en-las-5-grandes-ligas-de-europa"
         }
       ],
       "previousRank": null,
@@ -567,30 +567,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "getafe vs valencia",
+      "title": "marseille vs nice",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 6 Dec 2026 08:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 6 Dec 2026 12:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Preview: Getafe vs Valencia - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/getafe/preview/getafe-vs-valencia-prediction-team-news-lineups_610563.html"
+          "title": "Nice : Nkounkou crie au scandale après le but de Højbjerg",
+          "source": "Foot Mercato",
+          "url": "https://www.footmercato.net/a7458797015782078985-nice-nkounkou-crie-au-scandale-apres-le-but-de-hojbjerg"
         },
         {
-          "title": "Satriano and Ünal to start for Getafe against Valencia after six goalless games",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/en/news/350297"
+          "title": "De 17e à 2e en 8 journées, 2,6 points par match, la remontée hallucinante de l'OM de Genesio !",
+          "source": "Onze Mondial",
+          "url": "https://www.onzemondial.com/ligue-1/de-17e-a-2e-en-8-journees-26-points-par-match-la-remontee-hallucinante-de-lom-de-genesio-1013678"
         },
         {
-          "title": "Watch Getafe vs Valencia live today: Who is broadcasting the match on TV and via live stream?",
+          "title": "Soirée contrastée pour les joueurs arabes : Abdelmonem et le duo marocain brillent, Gouiri et Boudaoui déçoivent",
           "source": "Goal.com",
-          "url": "https://www.goal.com/en-in/news/live-stream-online-tv-where-to-watch-getafe-v-valencia/blt81ba03dae5d8886b"
+          "url": "https://www.goal.com/fr/news/soiree-contrastee-pour-les-joueurs-arabes-abdelmonem-et-le-duo-marocain-brillent-gouiri-et-boudaoui-decoivent/blt7ef586e384cc8f13"
         }
       ],
       "previousRank": null,
@@ -600,30 +600,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "schalke vs borussia dortmund standings",
+      "title": "01",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 6 Dec 2026 08:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 6 Dec 2026 11:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Preview: Schalke 04 vs Borussia Dortmund - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/schalke-04/bundesliga-title-race/preview/schalke-vs-dortmund-prediction-team-news-lineups_610545.html"
+          "title": "asc Tree Lighting #05.jpg",
+          "source": "The Advocate",
+          "url": "https://www.theadvocate.com/asc-tree-lighting-05-jpg/image_3df6ba66-5454-5fc8-a78b-672da5b7cc25.html"
         },
         {
-          "title": "Dortmund sink derby rivals Schalke to return to Bundesliga summit",
-          "source": "AFP.com",
-          "url": "https://www.afp.com/en/dortmund-sink-derby-rivals-schalke-return-bundesliga-summit"
+          "title": "Gonzales, Sorrento and Donaldsonville celebrating holiday events",
+          "source": "Gonzales Weekly Citizen",
+          "url": "https://www.weeklycitizen.com/story/news/local/2026/11/29/ascension-parish-communities-schedule-holiday-events/92987860007/"
         },
         {
-          "title": "Schalke and Dortmund fans clash ahead of kickoff in one of Germany's biggest soccer rivalries",
-          "source": "iNFOnews.ca",
-          "url": "https://infonews.ca/news/8003178/schalke-and-dortmund-fans-clash-ahead-of-kickoff-in-one-of-germanys-biggest-soccer-rivalries/"
+          "title": "Gonzales Christmas Tree Lighting rescheduled to Wednesday (tomorrow)",
+          "source": "Pelican Post - Online Newspaper",
+          "url": "https://pelicanpostonline.com/gonzales-christmas-tree-lighting-rescheduled-to-wednesday-tomorrow/"
         }
       ],
       "previousRank": null,
@@ -633,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "sv elversberg vs vfb stuttgart",
+      "title": "atlético vs betis",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 6 Dec 2026 08:50:00 -0800",
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "publishedAt": "Sun, 6 Dec 2026 11:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "VfB vor Rekordjagd bei Saarland-Premiere: Diese irre Serie macht den Stuttgartern jetzt Hoffnung",
-          "source": "Absolut Fussball",
-          "url": "https://www.absolutfussball.com/deutschland/vfb-stuttgart/sv-elversberg-gegen-vfb-stuttgart-matchfacts-zur-premiere-94625464.html"
+          "title": "Cucho Hernández, tras el 5-6 en el Metropolitano: «Al bético que estaba en su casa le quitamos años de vida",
+          "source": "MundoBetis",
+          "url": "https://mundobetis.com/2026/12/06/cucho-hernandez-tras-el-5-6-en-el-metropolitano-al-betico-que-estaba-en-su-casa-le-quitamos-anos-de-vida/"
         },
         {
-          "title": "Die Elversberg-PK vor dem 12. Spieltag gegen Stuttgart",
-          "source": "Bundesliga | official website",
-          "url": "https://www.bundesliga.com/de/bundesliga/videos/watch/die-elversberg-pk-vor-dem-12-spieltag-gegen-stuttgart-bjilCL1z"
+          "title": "Atlético 5-6 Betis: Posiciones y distancia del Barça y Madrid",
+          "source": "365Scores",
+          "url": "https://www.365scores.com/es/news/atletico-5-5-betis-posiciones-tabla-liga/"
         },
         {
-          "title": "VfB Stuttgart: Stuttgart-Blamage in Elversberg bei 7-Tore-Spektakel!",
-          "source": "BILD",
-          "url": "https://www.bild.de/sport/fussball/vfb-stuttgart-stuttgart-blamage-in-elversberg-bei-7-tore-spektakel-6b156e7d054a9871c77f44f1"
+          "title": "Abde: “Siento euforia; no podía más, pero tenía que dar esa última carrera”",
+          "source": "Infobae",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/06/abde-siento-euforia-no-podia-mas-pero-tenia-que-dar-esa-ultima-carrera/"
         }
       ],
       "previousRank": null,
