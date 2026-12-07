@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T20:56:34.176093+00:00",
+  "updatedAt": "2026-12-07T02:16:28.124564+00:00",
   "source": "YouTube Data API v3",
   "region": "Bangladesh",
   "regionCode": "BD",
@@ -19,9 +19,9 @@
       "thumbnail": "https://i.ytimg.com/vi/2pIRdpQhvpU/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=2pIRdpQhvpU",
       "channelUrl": "https://www.youtube.com/channel/UCq-Fj5jknLsUf-MWSy4_brA",
-      "views": 49992715,
-      "likes": 306407,
-      "comments": 16792,
+      "views": 50105332,
+      "likes": 306710,
+      "comments": 16815,
       "duration": "PT1M45S"
     },
     {
@@ -36,9 +36,9 @@
       "thumbnail": "https://i.ytimg.com/vi/Wb8Tq_HD4E8/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
       "channelUrl": "https://www.youtube.com/channel/UCvC4D8onUfXzvjTOM-dBfEA",
-      "views": 90724733,
-      "likes": 1812020,
-      "comments": 102802,
+      "views": 91130111,
+      "likes": 1813397,
+      "comments": 102898,
       "duration": "PT3M16S"
     },
     {
@@ -53,9 +53,9 @@
       "thumbnail": "https://i.ytimg.com/vi/0TBocFGbUks/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=0TBocFGbUks",
       "channelUrl": "https://www.youtube.com/channel/UCB2FdzIkBm9a1EeGRXkDLAA",
-      "views": 586546,
-      "likes": 1957,
-      "comments": 69,
+      "views": 588800,
+      "likes": 1986,
+      "comments": 71,
       "duration": "PT8M38S"
     },
     {
@@ -70,8 +70,8 @@
       "thumbnail": "https://i.ytimg.com/vi/S8roghubOhU/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=S8roghubOhU",
       "channelUrl": "https://www.youtube.com/channel/UCOZRGUzwnjeLyf8sxK9DF0Q",
-      "views": 722542,
-      "likes": 2219,
+      "views": 733612,
+      "likes": 2264,
       "comments": 31,
       "duration": "PT5M3S"
     },
@@ -87,9 +87,9 @@
       "thumbnail": "https://i.ytimg.com/vi/AWst20-mAbc/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=AWst20-mAbc",
       "channelUrl": "https://www.youtube.com/channel/UCZxu0dMOx9JpYsWkyDwunAQ",
-      "views": 382621,
-      "likes": 2035,
-      "comments": 71,
+      "views": 388204,
+      "likes": 2051,
+      "comments": 72,
       "duration": "PT2M8S"
     },
     {
@@ -104,8 +104,8 @@
       "thumbnail": "https://i.ytimg.com/vi/him77T_3R1o/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=him77T_3R1o",
       "channelUrl": "https://www.youtube.com/channel/UCvQ-8TQZMNC57AWrLqb1sKQ",
-      "views": 493759,
-      "likes": 3516,
+      "views": 494609,
+      "likes": 3537,
       "comments": 173,
       "duration": "PT11M50S"
     },
@@ -121,8 +121,8 @@
       "thumbnail": "https://i.ytimg.com/vi/lh9-djR9j3E/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=lh9-djR9j3E",
       "channelUrl": "https://www.youtube.com/channel/UCRm96I5kmb_iGFofE5N691w",
-      "views": 3391720,
-      "likes": 9314,
+      "views": 3407858,
+      "likes": 9390,
       "comments": 101,
       "duration": "PT3M59S"
     },
@@ -138,8 +138,8 @@
       "thumbnail": "https://i.ytimg.com/vi/Ra5jKBFJs78/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=Ra5jKBFJs78",
       "channelUrl": "https://www.youtube.com/channel/UCzUpRdOwrILcg6c6dKxPr0g",
-      "views": 532917,
-      "likes": 6305,
+      "views": 535131,
+      "likes": 6308,
       "comments": 305,
       "duration": "PT1M56S"
     },
@@ -155,9 +155,9 @@
       "thumbnail": "https://i.ytimg.com/vi/YJ6MBae2ODE/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=YJ6MBae2ODE",
       "channelUrl": "https://www.youtube.com/channel/UCIPPMRA040LQr5QPyJEbmXA",
-      "views": 29284089,
-      "likes": 343684,
-      "comments": 12979,
+      "views": 32771077,
+      "likes": 367123,
+      "comments": 13817,
       "duration": "PT42M34S"
     },
     {
@@ -172,8 +172,8 @@
       "thumbnail": "https://i.ytimg.com/vi/FJxNOJ_J4hY/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=FJxNOJ_J4hY",
       "channelUrl": "https://www.youtube.com/channel/UCVrYfb9lQCsFnpO0-YjtMlQ",
-      "views": 733198,
-      "likes": 2249,
+      "views": 740798,
+      "likes": 2271,
       "comments": 65,
       "duration": "PT4M23S"
     },
@@ -189,9 +189,9 @@
       "thumbnail": "https://i.ytimg.com/vi/1XBtU6L14lQ/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=1XBtU6L14lQ",
       "channelUrl": "https://www.youtube.com/channel/UC3wfNI_ZipV1Nihswf540oA",
-      "views": 494633,
+      "views": 496015,
       "likes": 6220,
-      "comments": 212,
+      "comments": 213,
       "duration": "PT2M7S"
     },
     {
@@ -206,8 +206,8 @@
       "thumbnail": "https://i.ytimg.com/vi/FR8f_TM0uGw/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=FR8f_TM0uGw",
       "channelUrl": "https://www.youtube.com/channel/UCSY1FIWnpjS35mWBUHq2r2A",
-      "views": 738071,
-      "likes": 3079,
+      "views": 739041,
+      "likes": 3091,
       "comments": 41,
       "duration": "PT19M30S"
     },
@@ -223,9 +223,9 @@
       "thumbnail": "https://i.ytimg.com/vi/gLlA2EovYDg/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=gLlA2EovYDg",
       "channelUrl": "https://www.youtube.com/channel/UCJrDMFOdv1I2k8n9oK_V21w",
-      "views": 17216849,
-      "likes": 65989,
-      "comments": 1470,
+      "views": 17314204,
+      "likes": 66321,
+      "comments": 1481,
       "duration": "PT3M58S"
     },
     {
@@ -240,9 +240,9 @@
       "thumbnail": "https://i.ytimg.com/vi/77GSX8umxgQ/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=77GSX8umxgQ",
       "channelUrl": "https://www.youtube.com/channel/UCKQ5Jj35sjTmJigRtlCPhVQ",
-      "views": 576411,
-      "likes": 20157,
-      "comments": 727,
+      "views": 697000,
+      "likes": 21724,
+      "comments": 758,
       "duration": "PT15M40S"
     },
     {
@@ -257,8 +257,8 @@
       "thumbnail": "https://i.ytimg.com/vi/FlvJKiUUCwU/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=FlvJKiUUCwU",
       "channelUrl": "https://www.youtube.com/channel/UC0p6oMLfohOqYt2h2kKu8Yg",
-      "views": 699303,
-      "likes": 2315,
+      "views": 703573,
+      "likes": 2384,
       "comments": 57,
       "duration": "PT8M5S"
     },
@@ -274,8 +274,8 @@
       "thumbnail": "https://i.ytimg.com/vi/iVM5Y4BvTF0/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=iVM5Y4BvTF0",
       "channelUrl": "https://www.youtube.com/channel/UC49sP1El2pKdDpum-i2WveA",
-      "views": 845473,
-      "likes": 4964,
+      "views": 848963,
+      "likes": 4977,
       "comments": 109,
       "duration": "PT5M4S"
     },
@@ -291,9 +291,9 @@
       "thumbnail": "https://i.ytimg.com/vi/36a-E7A35F8/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=36a-E7A35F8",
       "channelUrl": "https://www.youtube.com/channel/UC4zWG9LccdWGUlF77LZ8toA",
-      "views": 42116939,
-      "likes": 293144,
-      "comments": 11627,
+      "views": 42125335,
+      "likes": 293151,
+      "comments": 11632,
       "duration": "PT2M37S"
     },
     {
@@ -308,9 +308,9 @@
       "thumbnail": "https://i.ytimg.com/vi/VQntmsbRL6M/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=VQntmsbRL6M",
       "channelUrl": "https://www.youtube.com/channel/UC2VaKCdwBTe8gYgY_0WwnCw",
-      "views": 2352673,
-      "likes": 14115,
-      "comments": 450,
+      "views": 2360034,
+      "likes": 14224,
+      "comments": 452,
       "duration": "PT18M33S"
     },
     {
@@ -325,8 +325,8 @@
       "thumbnail": "https://i.ytimg.com/vi/OND8mjWJ0HE/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=OND8mjWJ0HE",
       "channelUrl": "https://www.youtube.com/channel/UCF-8OC0QiT6tg6zEcKW7PPg",
-      "views": 511675,
-      "likes": 4373,
+      "views": 514361,
+      "likes": 4386,
       "comments": 98,
       "duration": "PT5M48S"
     },
@@ -342,8 +342,8 @@
       "thumbnail": "https://i.ytimg.com/vi/Vsj12j9QgbA/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=Vsj12j9QgbA",
       "channelUrl": "https://www.youtube.com/channel/UCLnxsptAdA9as2YNPIeJ94A",
-      "views": 297202,
-      "likes": 2052,
+      "views": 297462,
+      "likes": 2055,
       "comments": 20,
       "duration": "PT1M56S"
     },
@@ -359,8 +359,8 @@
       "thumbnail": "https://i.ytimg.com/vi/sFIG1ju6MpQ/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=sFIG1ju6MpQ",
       "channelUrl": "https://www.youtube.com/channel/UCLFx8k-QspdXV9wv5Q3C-Ig",
-      "views": 752656,
-      "likes": 9241,
+      "views": 755240,
+      "likes": 9296,
       "comments": 394,
       "duration": "PT15M47S"
     },
@@ -376,9 +376,9 @@
       "thumbnail": "https://i.ytimg.com/vi/uNmD5FzEF6c/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=uNmD5FzEF6c",
       "channelUrl": "https://www.youtube.com/channel/UC8OWCTzTmBuK5UEa0VTTKiw",
-      "views": 875351,
-      "likes": 2790,
-      "comments": 149,
+      "views": 881493,
+      "likes": 2821,
+      "comments": 150,
       "duration": "PT7M16S"
     },
     {
@@ -393,7 +393,7 @@
       "thumbnail": "https://i.ytimg.com/vi/_AR_OHKV5lY/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=_AR_OHKV5lY",
       "channelUrl": "https://www.youtube.com/channel/UCbHkmWyX4j76YkPK6Wir9Ug",
-      "views": 775301,
+      "views": 776242,
       "likes": 0,
       "comments": 63,
       "duration": "PT18M54S"
@@ -410,8 +410,8 @@
       "thumbnail": "https://i.ytimg.com/vi/A_Sdgoik66k/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=A_Sdgoik66k",
       "channelUrl": "https://www.youtube.com/channel/UCFWZdyepJWXKD6LstFs-vOw",
-      "views": 7812762,
-      "likes": 83055,
+      "views": 7874767,
+      "likes": 83397,
       "comments": 0,
       "duration": "PT4M12S"
     },
@@ -427,8 +427,8 @@
       "thumbnail": "https://i.ytimg.com/vi/MxGjPxCSEto/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=MxGjPxCSEto",
       "channelUrl": "https://www.youtube.com/channel/UC3VXhb0fYueMmmZd41NsLxw",
-      "views": 1948977,
-      "likes": 3966,
+      "views": 1950810,
+      "likes": 3983,
       "comments": 96,
       "duration": "PT12M29S"
     },
@@ -444,8 +444,8 @@
       "thumbnail": "https://i.ytimg.com/vi/7Ii1x24mIaw/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=7Ii1x24mIaw",
       "channelUrl": "https://www.youtube.com/channel/UCRCph8zA4Qwx5ZQApDfIO9w",
-      "views": 913202,
-      "likes": 3414,
+      "views": 916077,
+      "likes": 3425,
       "comments": 62,
       "duration": "PT5M27S"
     },
@@ -461,8 +461,8 @@
       "thumbnail": "https://i.ytimg.com/vi/4gXmret2MBk/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=4gXmret2MBk",
       "channelUrl": "https://www.youtube.com/channel/UCfeNCtGIEcO2NeTbNnPDCKw",
-      "views": 613861,
-      "likes": 1103,
+      "views": 615588,
+      "likes": 1126,
       "comments": 23,
       "duration": "PT6M3S"
     },
@@ -478,9 +478,9 @@
       "thumbnail": "https://i.ytimg.com/vi/70pTzQNB_Cg/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=70pTzQNB_Cg",
       "channelUrl": "https://www.youtube.com/channel/UCADzLujsLdMZEQoMDX9f4xw",
-      "views": 922151,
-      "likes": 1642,
-      "comments": 29,
+      "views": 924414,
+      "likes": 1646,
+      "comments": 30,
       "duration": "PT4M6S"
     },
     {
@@ -495,8 +495,8 @@
       "thumbnail": "https://i.ytimg.com/vi/2Juctn8g4zI/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=2Juctn8g4zI",
       "channelUrl": "https://www.youtube.com/channel/UCFDOrMtVv1GbQ_mkHB1CYDQ",
-      "views": 622362,
-      "likes": 4237,
+      "views": 622729,
+      "likes": 4241,
       "comments": 23,
       "duration": "PT10M34S"
     },
@@ -512,9 +512,9 @@
       "thumbnail": "https://i.ytimg.com/vi/AHF-EZocdSI/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=AHF-EZocdSI",
       "channelUrl": "https://www.youtube.com/channel/UC6tpyBt63bIKnnwfN78T0Pw",
-      "views": 5757474,
-      "likes": 96718,
-      "comments": 6809,
+      "views": 5773364,
+      "likes": 96817,
+      "comments": 6812,
       "duration": "PT4M9S"
     },
     {
@@ -529,8 +529,8 @@
       "thumbnail": "https://i.ytimg.com/vi/H5f5h52xFfU/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=H5f5h52xFfU",
       "channelUrl": "https://www.youtube.com/channel/UCgdRFDnvfkkCFvojfBaVR5A",
-      "views": 555430,
-      "likes": 1634,
+      "views": 556418,
+      "likes": 1639,
       "comments": 26,
       "duration": "PT13M1S"
     },
@@ -546,8 +546,8 @@
       "thumbnail": "https://i.ytimg.com/vi/VOturaOS5vI/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=VOturaOS5vI",
       "channelUrl": "https://www.youtube.com/channel/UCUCHZJaVG-79d5xf891DvMg",
-      "views": 186854,
-      "likes": 1835,
+      "views": 188821,
+      "likes": 1839,
       "comments": 75,
       "duration": "PT3M44S"
     },
@@ -563,9 +563,9 @@
       "thumbnail": "https://i.ytimg.com/vi/GfN5ssgwqsQ/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=GfN5ssgwqsQ",
       "channelUrl": "https://www.youtube.com/channel/UC8B0eGdaC0hjHxmzmsD7eUQ",
-      "views": 514131,
-      "likes": 5672,
-      "comments": 489,
+      "views": 515744,
+      "likes": 5706,
+      "comments": 491,
       "duration": "PT16M56S"
     },
     {
@@ -580,8 +580,8 @@
       "thumbnail": "https://i.ytimg.com/vi/0-0UuZR-dB0/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=0-0UuZR-dB0",
       "channelUrl": "https://www.youtube.com/channel/UCXP4giBrd--NQxUp5yu3r5g",
-      "views": 2088306,
-      "likes": 3638,
+      "views": 2108909,
+      "likes": 3668,
       "comments": 53,
       "duration": "PT5M16S"
     },
@@ -597,9 +597,9 @@
       "thumbnail": "https://i.ytimg.com/vi/oGzY5wIbEvA/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=oGzY5wIbEvA",
       "channelUrl": "https://www.youtube.com/channel/UCX8pnu3DYUnx8qy8V_c6oHg",
-      "views": 8318206,
-      "likes": 218207,
-      "comments": 14164,
+      "views": 8372141,
+      "likes": 218860,
+      "comments": 14210,
       "duration": "PT1H33M58S"
     },
     {
@@ -614,9 +614,9 @@
       "thumbnail": "https://i.ytimg.com/vi/I2-d9wjlNu4/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=I2-d9wjlNu4",
       "channelUrl": "https://www.youtube.com/channel/UCye6Oz0mg46S362LwARGVcA",
-      "views": 11644524,
-      "likes": 97278,
-      "comments": 2354,
+      "views": 11727364,
+      "likes": 97604,
+      "comments": 2361,
       "duration": "PT2M38S"
     },
     {
@@ -631,8 +631,8 @@
       "thumbnail": "https://i.ytimg.com/vi/p5uaGX9nXMU/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=p5uaGX9nXMU",
       "channelUrl": "https://www.youtube.com/channel/UC_KTMhA1X80mISD4Iyk4etQ",
-      "views": 315742,
-      "likes": 1051,
+      "views": 316613,
+      "likes": 1060,
       "comments": 26,
       "duration": "PT17M19S"
     },
@@ -648,9 +648,9 @@
       "thumbnail": "https://i.ytimg.com/vi/20DSlaOLDoI/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=20DSlaOLDoI",
       "channelUrl": "https://www.youtube.com/channel/UCGd440Cza5RcBJaFe9Pb8EQ",
-      "views": 170608,
-      "likes": 3846,
-      "comments": 199,
+      "views": 171329,
+      "likes": 3853,
+      "comments": 200,
       "duration": "PT4M27S"
     },
     {
@@ -665,8 +665,8 @@
       "thumbnail": "https://i.ytimg.com/vi/UC7TWtG4a3M/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=UC7TWtG4a3M",
       "channelUrl": "https://www.youtube.com/channel/UCXeW2a3pXKz4Q8Qz6YYOyqw",
-      "views": 435344,
-      "likes": 1947,
+      "views": 436059,
+      "likes": 1961,
       "comments": 19,
       "duration": "PT20M10S"
     },
@@ -682,9 +682,9 @@
       "thumbnail": "https://i.ytimg.com/vi/2zPlHOpsdVU/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=2zPlHOpsdVU",
       "channelUrl": "https://www.youtube.com/channel/UC56gTxNs4f9xZ7Pa2i5xNzg",
-      "views": 1348733,
-      "likes": 6063,
-      "comments": 115,
+      "views": 1369690,
+      "likes": 6212,
+      "comments": 117,
       "duration": "PT6M55S"
     },
     {
@@ -699,7 +699,7 @@
       "thumbnail": "https://i.ytimg.com/vi/I2b9G4JFQSU/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=I2b9G4JFQSU",
       "channelUrl": "https://www.youtube.com/channel/UCPzm5ZPe5_Trw6EvDVPyZlA",
-      "views": 486867,
+      "views": 487527,
       "likes": 0,
       "comments": 63,
       "duration": "PT21M45S"
@@ -716,9 +716,9 @@
       "thumbnail": "https://i.ytimg.com/vi/B55FxdrxFBI/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=B55FxdrxFBI",
       "channelUrl": "https://www.youtube.com/channel/UCEy-Yfb5qeVK6Y5Lnmnel1A",
-      "views": 1229755,
-      "likes": 6821,
-      "comments": 166,
+      "views": 1238179,
+      "likes": 6860,
+      "comments": 167,
       "duration": "PT3M50S"
     },
     {
@@ -733,8 +733,8 @@
       "thumbnail": "https://i.ytimg.com/vi/tjIofrC6QXw/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=tjIofrC6QXw",
       "channelUrl": "https://www.youtube.com/channel/UCQ1_9hti3wLDkcSnSG9LO0g",
-      "views": 548871,
-      "likes": 2452,
+      "views": 549467,
+      "likes": 2459,
       "comments": 21,
       "duration": "PT12M51S"
     },
@@ -750,27 +750,27 @@
       "thumbnail": "https://i.ytimg.com/vi/FnQOXtr3Au0/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=FnQOXtr3Au0",
       "channelUrl": "https://www.youtube.com/channel/UCbOpBeLhI_yifDw51sk_qbA",
-      "views": 398829,
-      "likes": 2352,
-      "comments": 142,
+      "views": 400571,
+      "likes": 2360,
+      "comments": 143,
       "duration": "PT6M2S"
     },
     {
       "rank": 45,
-      "videoId": "E3p-6E_yLGs",
-      "title": "Franklin & Shinchan Become TRILLIONAIRES By Controlling Sheru Bhai's Mind! | GTA 5 Bangla Gameplay",
-      "description": "GTA 5: Franklin & Shinchan Become TRILLIONAIRES By Mind Controlling Sheru Bhai! | GTA 5 Bangla Gameplay\n#gta5bangla #shinchan #shinchangta5\n\nIn this exciting GTA 5 Bangla episode, Franklin and Shinchan become TRILLIONAIRES by controlling Sheru Bhai's mind! An unbelievable mind control adventure changes their lives and introduces them to an extraordinary trillionaire lifestyle!\n\n🧠 Mind Control Power | 💰 Trillionaire Lifestyle | 😱 Sheru Bhai Mystery | Franklin & Shinchan GTA 5\n\nWatch Franklin and Shinchan use their mysterious mind control power on Sheru Bhai and experience an incredible transformation in their fortunes. How do they become trillionaires by controlling Sheru Bhai's mind? What will happen when Sheru Bhai discovers their secret?\n\nEnjoy this entertaining GTA 5 Bangla gameplay episode featuring mysterious powers, unbelievable wealth, luxury lifestyle, and another exciting Franklin & Shinchan adventure!\n\n💬 If YOU became a TRILLIONAIRE for 24 hours, what would you buy first? 💰👇\n\n👍 LIKE, SHARE & SUBSCRIBE to Mr Xpart GTA for more GTA 5 Bangla gameplay, trillionaire adventures, magical powers, and Franklin & Shinchan stories!\n\n🎮 **DISCLAIMER:**\nThis video contains fictional and modified GTA 5 gameplay created for entertainment and storytelling purposes. All characters, powers, events, and situations shown in this video are part of a video game and are not real.\n\n━━━━━━━━━━━━━━━━━━━━━━━\n\n**Search Keywords:**\n\nFranklin Shinchan Become Trillionaires\nGTA 5 Sheru Bhai Mind Control\nGTA 5 Franklin Mind Control Power\nFranklin Shinchan Trillionaire Lifestyle\nGTA 5 Mind Control Mod\nSheru Bhai GTA 5 Bangla\nGTA 5 Franklin Becomes Trillionaire\nFranklin Shinchan Rich Lifestyle\nGTA 5 Magical Powers\nGTA 5 Trillionaire Story\nGTA 5 Bangla Gameplay\n\n━━━━━━━━━━━━━━━━━━━━━━━\n\n#gta5bangla #franklin #shinchan #sherubhai #trillionaire #mindcontrol #trillionairelifestyle #gta5magic #gta5mods #gtabanglastory #mrxpartgta",
-      "channelTitle": "Mr Xpart GTA",
-      "channelId": "UCBvkOBLsSj9kusGYlroQkBg",
+      "videoId": "XiqnaxX3h68",
+      "title": "শিনচ্যান, নবিতা আর ফ্র্যাঙ্কলিন বেড়াতে গেল শেরু ভাইয়ের বাড়ি! 😱Indian Theft Auto & Sheru Bhai Game",
+      "description": "শিনচ্যান, নবিতা আর ফ্র্যাঙ্কলিন বেড়াতে গেল শেরু ভাইয়ের বাড়ি! 😱Indian Theft Auto & Sheru Bhai Game",
+      "channelTitle": "KING GAMER AR",
+      "channelId": "UC18a3KJISnYI3Jau2NWfqzA",
       "categoryId": "20",
-      "publishedAt": "2026-12-03T14:07:54Z",
-      "thumbnail": "https://i.ytimg.com/vi/E3p-6E_yLGs/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=E3p-6E_yLGs",
-      "channelUrl": "https://www.youtube.com/channel/UCBvkOBLsSj9kusGYlroQkBg",
-      "views": 311749,
-      "likes": 2178,
-      "comments": 82,
-      "duration": "PT22M41S"
+      "publishedAt": "2026-12-05T11:50:12Z",
+      "thumbnail": "https://i.ytimg.com/vi/XiqnaxX3h68/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=XiqnaxX3h68",
+      "channelUrl": "https://www.youtube.com/channel/UC18a3KJISnYI3Jau2NWfqzA",
+      "views": 193279,
+      "likes": 737,
+      "comments": 36,
+      "duration": "PT12M40S"
     },
     {
       "rank": 46,
@@ -784,27 +784,27 @@
       "thumbnail": "https://i.ytimg.com/vi/D0W-cAe1Y-g/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=D0W-cAe1Y-g",
       "channelUrl": "https://www.youtube.com/channel/UCUNkaUjhRArzU4Tm_TPSDlg",
-      "views": 188343,
-      "likes": 5256,
-      "comments": 454,
+      "views": 190041,
+      "likes": 5356,
+      "comments": 459,
       "duration": "PT3M19S"
     },
     {
       "rank": 47,
-      "videoId": "XiqnaxX3h68",
-      "title": "শিনচ্যান, নবিতা আর ফ্র্যাঙ্কলিন বেড়াতে গেল শেরু ভাইয়ের বাড়ি! 😱Indian Theft Auto & Sheru Bhai Game",
-      "description": "শিনচ্যান, নবিতা আর ফ্র্যাঙ্কলিন বেড়াতে গেল শেরু ভাইয়ের বাড়ি! 😱Indian Theft Auto & Sheru Bhai Game",
-      "channelTitle": "KING GAMER AR",
-      "channelId": "UC18a3KJISnYI3Jau2NWfqzA",
+      "videoId": "E3p-6E_yLGs",
+      "title": "Franklin & Shinchan Become TRILLIONAIRES By Controlling Sheru Bhai's Mind! | GTA 5 Bangla Gameplay",
+      "description": "GTA 5: Franklin & Shinchan Become TRILLIONAIRES By Mind Controlling Sheru Bhai! | GTA 5 Bangla Gameplay\n#gta5bangla #shinchan #shinchangta5\n\nIn this exciting GTA 5 Bangla episode, Franklin and Shinchan become TRILLIONAIRES by controlling Sheru Bhai's mind! An unbelievable mind control adventure changes their lives and introduces them to an extraordinary trillionaire lifestyle!\n\n🧠 Mind Control Power | 💰 Trillionaire Lifestyle | 😱 Sheru Bhai Mystery | Franklin & Shinchan GTA 5\n\nWatch Franklin and Shinchan use their mysterious mind control power on Sheru Bhai and experience an incredible transformation in their fortunes. How do they become trillionaires by controlling Sheru Bhai's mind? What will happen when Sheru Bhai discovers their secret?\n\nEnjoy this entertaining GTA 5 Bangla gameplay episode featuring mysterious powers, unbelievable wealth, luxury lifestyle, and another exciting Franklin & Shinchan adventure!\n\n💬 If YOU became a TRILLIONAIRE for 24 hours, what would you buy first? 💰👇\n\n👍 LIKE, SHARE & SUBSCRIBE to Mr Xpart GTA for more GTA 5 Bangla gameplay, trillionaire adventures, magical powers, and Franklin & Shinchan stories!\n\n🎮 **DISCLAIMER:**\nThis video contains fictional and modified GTA 5 gameplay created for entertainment and storytelling purposes. All characters, powers, events, and situations shown in this video are part of a video game and are not real.\n\n━━━━━━━━━━━━━━━━━━━━━━━\n\n**Search Keywords:**\n\nFranklin Shinchan Become Trillionaires\nGTA 5 Sheru Bhai Mind Control\nGTA 5 Franklin Mind Control Power\nFranklin Shinchan Trillionaire Lifestyle\nGTA 5 Mind Control Mod\nSheru Bhai GTA 5 Bangla\nGTA 5 Franklin Becomes Trillionaire\nFranklin Shinchan Rich Lifestyle\nGTA 5 Magical Powers\nGTA 5 Trillionaire Story\nGTA 5 Bangla Gameplay\n\n━━━━━━━━━━━━━━━━━━━━━━━\n\n#gta5bangla #franklin #shinchan #sherubhai #trillionaire #mindcontrol #trillionairelifestyle #gta5magic #gta5mods #gtabanglastory #mrxpartgta",
+      "channelTitle": "Mr Xpart GTA",
+      "channelId": "UCBvkOBLsSj9kusGYlroQkBg",
       "categoryId": "20",
-      "publishedAt": "2026-12-05T11:50:12Z",
-      "thumbnail": "https://i.ytimg.com/vi/XiqnaxX3h68/hqdefault.jpg",
-      "videoUrl": "https://www.youtube.com/watch?v=XiqnaxX3h68",
-      "channelUrl": "https://www.youtube.com/channel/UC18a3KJISnYI3Jau2NWfqzA",
-      "views": 191162,
-      "likes": 711,
-      "comments": 36,
-      "duration": "PT12M40S"
+      "publishedAt": "2026-12-03T14:07:54Z",
+      "thumbnail": "https://i.ytimg.com/vi/E3p-6E_yLGs/hqdefault.jpg",
+      "videoUrl": "https://www.youtube.com/watch?v=E3p-6E_yLGs",
+      "channelUrl": "https://www.youtube.com/channel/UCBvkOBLsSj9kusGYlroQkBg",
+      "views": 312054,
+      "likes": 2191,
+      "comments": 82,
+      "duration": "PT22M41S"
     },
     {
       "rank": 48,
@@ -818,8 +818,8 @@
       "thumbnail": "https://i.ytimg.com/vi/8kNV3B-xtS8/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=8kNV3B-xtS8",
       "channelUrl": "https://www.youtube.com/channel/UC_A7K2dXFsTMAciGmnNxy-Q",
-      "views": 4215036,
-      "likes": 16552,
+      "views": 4228039,
+      "likes": 16573,
       "comments": 157,
       "duration": "PT6M5S"
     },
@@ -835,8 +835,8 @@
       "thumbnail": "https://i.ytimg.com/vi/cDQSUkIvRr4/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=cDQSUkIvRr4",
       "channelUrl": "https://www.youtube.com/channel/UC7iLnwfWTSxpw2uC_2xLHcg",
-      "views": 1004083,
-      "likes": 7675,
+      "views": 1004465,
+      "likes": 7677,
       "comments": 968,
       "duration": "PT18M33S"
     },
@@ -852,8 +852,8 @@
       "thumbnail": "https://i.ytimg.com/vi/iY8SWq5pFAo/hqdefault.jpg",
       "videoUrl": "https://www.youtube.com/watch?v=iY8SWq5pFAo",
       "channelUrl": "https://www.youtube.com/channel/UCv3f_xTkSrOdYMbVVjUplOQ",
-      "views": 415120,
-      "likes": 3200,
+      "views": 416926,
+      "likes": 3214,
       "comments": 0,
       "duration": "PT5M2S"
     }
