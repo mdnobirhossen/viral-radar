@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-07T09:51:40.460147+00:00",
+  "updatedAt": "2026-12-07T23:38:50.972421+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 7,
+  "snapshotCount": 8,
   "snapshots": [
     {
       "timestamp": "2026-12-05T21:33:32.024144+00:00",
@@ -1016,6 +1016,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-07T23:38:50.972421+00:00",
+      "trends": [
+        {
+          "title": "seahawk",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "was there an earthquake just now",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "jensen huang estate tax strategy",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "heat vs pacers",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "devils vs rangers",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "blue jackets vs lightning",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "post cereal recall",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "iowa basketball",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "trump dc golf course injunction battle",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "la earthquake now",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "sevilla fc vs málaga cf standings",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "gulf giants",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "vivo s70",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "আজকের স্বর্ণের দাম ২২ ক্যারেট ভরি",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "jo bachay hain sang samait lo netflix",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "sevilla vs málaga",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "iphone 20",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "fiorentina vs cagliari",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "চুক্তি",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "al-hilal vs al ain",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
         }
       ]
     }

@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-07T09:51:40.460147+00:00",
+  "updatedAt": "2026-12-07T23:38:50.972421+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 7,
+  "historySnapshots": 8,
   "feedErrors": [],
   "trends": [
     {
-      "title": "prince harry, duke of sussex",
+      "title": "seahawk",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 7 Dec 2026 01:30:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Mon, 7 Dec 2026 15:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Exclusive | What Prince Harry’s secret meeting with King Charles really means for his future as a royal",
-          "source": "Page Six",
-          "url": "https://pagesix.com/2026/12/05/royal-family/what-prince-harrys-secret-meeting-with-king-charles-really-means-for-his-future-as-a-royal/"
+          "title": "Cowboys-Seahawks betting preview: Analysis and the best props to play",
+          "source": "ESPN",
+          "url": "https://www.espn.com/espn/betting/story/_/id/50673105/nfl-week-13-odds-cowboys-seahawks-betting-preview-props"
         },
         {
-          "title": "Prince Harry Secretly Reunited with King Charles at Balmoral for First Time Since Moving Back to the U.K.",
-          "source": "People.com",
-          "url": "https://people.com/prince-harry-secretly-reunited-with-king-charles-at-balmoral-for-first-time-since-moving-back-to-the-u-k-12286065"
+          "title": "Live: Seahawks vs. Dallas Cowboys: Live updates, how to watch",
+          "source": "The Seattle Times",
+          "url": "https://www.seattletimes.com/sports/seahawks/seahawks-vs-dallas-cowboys-live-updates-how-to-watch/"
         },
         {
-          "title": "Prince Harry And Meghan Won’t Get HRH Titles Back Despite Secret King Charles Meeting: ‘Not Letting Him Back In’",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-meghan-won-t-180000542.html"
+          "title": "NFL Monday Night Football preview: Seahawks QB Sam Darnold tries to rebound against a shoddy Cowboys defense",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/article/nfl-monday-night-football-preview-seahawks-qb-sam-darnold-tries-to-rebound-against-a-shoddy-cowboys-defense-144901761.html"
         }
       ],
       "previousRank": null,
@@ -39,162 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "megan fox",
+      "title": "was there an earthquake just now",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 01:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Dakota Johnson Says Go Ahead, Wear the Naked Look to Meet the Family for the Holidays",
-          "source": "Harper's BAZAAR",
-          "url": "https://www.harpersbazaar.com/celebrity/latest/a74567666/dakota-johnson-sheer-skirt-exposed-thong-naked-trend-dinner-outfit-photos/"
-        },
-        {
-          "title": "Dakota Johnson Takes Major Step in MGK Romance as They Enjoy Night Out With His Daughter Casie",
-          "source": "E! News",
-          "url": "https://www.eonline.com/news/1438474/dakota-johnson-mgk-step-out-for-dinner-with-his-daughter-casie"
-        },
-        {
-          "title": "Dakota Johnson and Machine Gun Kelly take the next step in their unexpected romance",
-          "source": "HOLA",
-          "url": "https://www.hola.com/us/celebrities/20261202938715/dakota-johnson-machine-gun-kelly-take-next-step-relationship/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "harrison ford",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 7 Dec 2026 01:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Harrison Ford’s rare confession about 16-year marriage to Calista Flockhart",
-          "source": "Nine.com.au",
-          "url": "https://www.nine.com.au/entertainment/celebrity/harrison-ford-wife-calista-flockhart-marriage-rare-comment-20261206-p61k4q.html"
-        },
-        {
-          "title": "Harrison Ford Makes Rare Comments About 25-Year Relationship with Calista Flockhart",
-          "source": "People.com",
-          "url": "https://people.com/harrison-ford-s-makes-rare-comments-about-nearly-25-year-relationship-with-calista-flockhart-12337645"
-        },
-        {
-          "title": "Harrison Ford makes rare comment about wife of 16 years Calista Flockhart",
-          "source": "Entertainment Weekly",
-          "url": "https://ew.com/harrison-ford-makes-rare-comment-about-wife-calista-flockhart-12338230"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ryan cornelius",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 7 Dec 2026 01:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "UK businessmen Ryan Cornelius and Charles Ridley freed after 18 year in Dubai prison",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c6x208vg39yvo"
-        },
-        {
-          "title": "British businessman released after 18 years’ imprisonment in Dubai",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib"
-        },
-        {
-          "title": "Two British men freed after 18 years in Dubai prison",
-          "source": "Sky News",
-          "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "al pacino",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 7 Dec 2026 01:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "8 Masterpiece Movie Sequels Better Than The Godfather 2",
-          "source": "Comic Book Resources",
-          "url": "https://www.cbr.com/best-movie-sequels-better-than-the-godfather-2-list/"
-        },
-        {
-          "title": "10 Masterpiece Movies Better Than The Godfather, According to Letterboxd",
-          "source": "Comic Book Resources",
-          "url": "https://www.cbr.com/movies-better-than-the-godfather-letterboxd-list/"
-        },
-        {
-          "title": "2003 Meryl Streep-Al Pacino Epic, Which Won 11 Emmys, Named No. 1 'Best TV Miniseries Ever' 23 Years Later",
-          "source": "Parade Magazine",
-          "url": "https://parade.com/tv/2003-meryl-streep-al-pacino-epic-which-won-11-emmys-named-no-1-best-tv-miniseries-ever-23-years-later"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "severe thunderstorm warning",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Mon, 7 Dec 2026 01:10:00 -0800",
+      "publishedAt": "Mon, 7 Dec 2026 15:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Damage, flooding across North Georgia as powerful storm moves through",
-          "source": "FOX 5 Atlanta",
-          "url": "https://www.fox5atlanta.com/live-blog/weather/tornado-watch-issued-north-georgia-ahead-sunday-squall-line"
+          "title": "Map: 3.1-Magnitude Earthquake Shakes Southern California",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/interactive/2026/12/07/us/earthquake-southern-california.html"
         },
         {
-          "title": "Storms moving across metro Atlanta after severe threat ends | Recap",
-          "source": "11Alive.com",
-          "url": "https://www.11alive.com/article/weather/weather-impact/tornado-warning-issued-multiple-north-georgia-counties-live-updates/85-23018c6f-9897-4d3c-89a6-8f13afa832c7"
+          "title": "Preliminary Magnitude 3.7 earthquake rattles the Manhattan Beach area",
+          "source": "NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/news/local/preliminary-magnitude-3-7-earthquake-rattles-the-manhattan-beach-area/3979860/"
         },
         {
-          "title": "Severe weather risk in metro Atlanta Sunday afternoon with tornadoes possible",
-          "source": "WSB-TV",
-          "url": "https://www.wsbtv.com/news/local/severe-weather-risk-metro-atlanta-sunday-afternoon-with-tornadoes-possible/GLRE3G25RNC2PDWWHN6SDRZICU/"
+          "title": "Another earthquake shakes SoCal hotspot miles from massive beach cluster",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/weather-news/articles/another-earthquake-shakes-socal-hotspot-202655431.html"
         }
       ],
       "previousRank": null,
@@ -204,30 +72,162 @@
       "previousTrafficValue": null
     },
     {
-      "title": "evercold benchmark",
+      "title": "jensen huang estate tax strategy",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 7 Dec 2026 15:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "How Jensen Huang Avoids Paying Taxes on Billions Worth of Nvidia Shares",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/07/business/economy/jensen-huang-nvidia-taxes.html"
+        },
+        {
+          "title": "Democrats vow to shut the trust loophole Musk, Huang, Nadella and Lisa Su use to park $20B in stock. How the trick works",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/democrats-vow-shut-trust-loophole-113000079.html"
+        },
+        {
+          "title": "How Market Volatility Makes GRATs Ideal for Estate Planning",
+          "source": "Barron's",
+          "url": "https://www.barrons.com/articles/estate-planning-taxes-grat-abb1e395"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "heat vs pacers",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "publishedAt": "Mon, 7 Dec 2026 15:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Heat vs. Pacers (Dec 7, 2026) Pregame",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/preview/_/gameId/401937103"
+        },
+        {
+          "title": "Giannis, Larsson & Haliburton's status for Heat-Pacers: Injuries, Odds, How to Watch & Starters",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/nba/heat/onsi/giannis-larsson-haliburton-s-status-for-heat-pacers-injuries-odds-how-to-watch-starters-01m994hm3e0w"
+        },
+        {
+          "title": "Heat vs. Pacers prediction, odds, time: 2026 NBA picks for Monday, Dec. 7 from advanced model",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/heat-pacers-prediction-odds-time-2026-nba-picks-best-bets-monday-december-7/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "devils vs rangers",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Mon, 7 Dec 2026 15:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Lead with our Best: Devils face the Rangers",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/nhl-network/topic/nhln-latest-video/lead-with-our-best-devils-face-the-rangers-6409400725112"
+        },
+        {
+          "title": "Mike Sullivan Speaks Highly Of Jack Hughes, Connor Hellebuyck Ahead Of Devils-Rangers Matchup",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/articles/mike-sullivan-speaks-highly-jack-222707806.html"
+        },
+        {
+          "title": "NHL Predictions: Expert Picks on Monday, December 7",
+          "source": "VSiN",
+          "url": "https://vsin.com/nhl/nhl-predictions-expert-picks-on-monday-december-7/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "blue jackets vs lightning",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Mon, 7 Dec 2026 15:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Nuts & Bolts: Opening a three-game homestand",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/lightning/news/nuts-bolts-opening-a-three-game-homestand-dec-7-2026"
+        },
+        {
+          "title": "Columbus Blue Jackets vs Tampa Bay Lightning Prediction, Picks & Odds | 07 Dec 2026",
+          "source": "Sportsgambler",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/columbus-blue-jackets-vs-tampa-bay-lightning-prediction-odds-2026-12-07/"
+        },
+        {
+          "title": "Blue Jackets vs Lightning Prediction, Picks, NHL Odds for Monday, December 7",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/articles/blue-jackets-vs-lightning-prediction-164803892.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "post cereal recall",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 7 Dec 2026 01:10:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Mon, 7 Dec 2026 15:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "FINAL FANTASY XIV: EVERCOLD BENCHMARK SOFTWARE REVEALED",
-          "source": "Square Enix Press Hub",
-          "url": "https://press.na.square-enix.com/FINAL-FANTASY-XIV-EVERCOLD-BENCHMARK-SOFTWARE-REVEALED"
+          "title": "Post Consumer Brands Recalls Select Cereal Products Due to Potential Health Risk",
+          "source": "PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/post-consumer-brands-recalls-select-cereal-products-due-to-potential-health-risk-302958357.html"
         },
         {
-          "title": "Final Fantasy XIV Evercold pre orders are already discounted at Instant Gaming",
-          "source": "PC Guide",
-          "url": "https://www.pcguide.com/news/final-fantasy-xiv-evercold-pre-orders-are-already-discounted-at-instant-gaming/"
+          "title": "Post Consumer Brands issues cereal recall after reports of choking and dental injuries",
+          "source": "10TV",
+          "url": "https://www.10tv.com/article/news/nation-world/post-cereal-recall-choking-dental-injuries/507-e1c301f1-1b3c-495c-a019-5e0ed6c0a91b"
         },
         {
-          "title": "FINAL FANTASY XIV updates: Beastmaster goes live, Zephyr unveiled, and Evercold gets a 2027 release date",
-          "source": "techAU",
-          "url": "https://techau.com.au/final-fantasy-xiv-updates-zephyr/"
+          "title": "Post Is Recalling More Than 20 Cereals Nationwide Due to Potential Choking and Dental Damage",
+          "source": "Reader's Digest",
+          "url": "https://www.rd.com/article/post-recalling-cereals-choking/"
         }
       ],
       "previousRank": null,
@@ -237,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "covid symptoms 2026",
+      "title": "iowa basketball",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Mon, 7 Dec 2026 01:10:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Mon, 7 Dec 2026 15:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "A new Covid-19 variant is driving up cases in the US. Here’s what to know",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2026/12/02/health/covid-19-variant-perijove"
+          "title": "Game Thread: No. 15 Indiana at Iowa",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/indiana/article/game-thread-no-15-indiana-at-iowa-294076986/"
         },
         {
-          "title": "The New PJ.2.1 ‘Perijove’ COVID Variant Is Spreading in 30 States. What Are the Symptoms?",
-          "source": "TODAY.com",
-          "url": "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620"
+          "title": "Indiana vs. Iowa prediction, odds, time: 2026 college basketball picks for Monday, Dec. 7 from advanced model",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/indiana-iowa-prediction-odds-time-2026-college-basketball-picks-best-bets-monday-december-7/"
         },
         {
-          "title": "New coronavirus variant gaining ground in U.S. and Canada",
-          "source": "The Washington Post",
-          "url": "https://www.washingtonpost.com/health/2026/12/04/new-coronavirus-variant-gaining-ground-us-canada/"
+          "title": "IU basketball gameday essentials: Hoosiers face first true road test at Iowa",
+          "source": "The Daily Hoosier",
+          "url": "https://www.thedailyhoosier.com/iu-basketball-gameday-essentials-hoosiers-face-first-true-road-test-at-iowa/"
         }
       ],
       "previousRank": null,
@@ -270,30 +270,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ajax",
+      "title": "trump dc golf course injunction battle",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 01:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 7 Dec 2026 15:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Valentijn Driessen vol lof na Ajax - FC Utrecht: 'Dat is een uitstekende speler!'",
-          "source": "De Telegraaf",
-          "url": "https://www.telegraaf.nl/video/valentijn-driessen-vol-lof-na-ajax-fc-utrecht-dat-is-een-uitstekende-speler/165630638.html"
+          "title": "DOJ seeks to close East Potomac golf course with new law despite judge’s temporary block",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-doj-permitting-law-east-potomac-golf-course-rcna613301"
         },
         {
-          "title": "Ajax wint mede door goals Tolu ruim van Utrecht en blijft in spoor koploper PSV",
-          "source": "NU",
-          "url": "https://www.nu.nl/voetbal/6418959/ajax-wint-mede-door-goals-tolu-ruim-van-utrecht-en-blijft-in-spoor-koploper-psv.html"
+          "title": "Trump officials invoke new permitting-reform law in effort to close golf course",
+          "source": "The Washington Post",
+          "url": "https://www.washingtonpost.com/sports/2026/12/07/trump-officials-invoke-new-permitting-reform-law-effort-close-golf-course/"
         },
         {
-          "title": "VI Live: FC Utrecht raakt niet in paniek na nederlaag bij Ajax",
-          "source": "Voetbal International",
-          "url": "https://www.vi.nl/nieuws/vi-live-ajax-tegen-fc-utrecht-in-de-eredivisie"
+          "title": "National Capital Planning Commission votes 8-4 to advance renovation plans for East Potomac Golf Links",
+          "source": "WUSA9",
+          "url": "https://www.wusa9.com/article/sports/golf/national-capital-planning-commission-votes-8-4-to-advance-renovation-plans-east-potomac-golf-links/65-d9e208c8-b98e-44ec-84d6-24aafbb81c75"
         }
       ],
       "previousRank": null,
@@ -303,30 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "baltimore weather",
+      "title": "la earthquake now",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 01:10:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Mon, 7 Dec 2026 15:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Impact weather arrives this evening across Maryland",
-          "source": "WBAL-TV",
-          "url": "https://www.wbaltv.com/article/impact-weather-arrives-this-evening-across-maryland/74622679"
+          "title": "3.2-magnitude earthquake strikes off the coast of Los Angeles",
+          "source": "KTLA",
+          "url": "https://ktla.com/news/earthquakes/3-2-magnitude-earthquake-strikes-off-the-coast-of-los-angeles/"
         },
         {
-          "title": "The Rain Returns Sunday; Feeling More Like December For The Week Ahead",
-          "source": "WBFF",
-          "url": "https://foxbaltimore.com/news/local/the-rain-returns-sunday-feeling-more-like-december-for-the-week-ahead"
+          "title": "3.2 magnitude earthquake strikes off Manhattan Beach, USGS says, latest in string of aftershocks",
+          "source": "ABC7 Los Angeles",
+          "url": "https://abc7.com/post/32-magnitude-earthquake-strikes-off-manhattan-beach-usgs-says-latest-string-aftershocks/20126765/"
         },
         {
-          "title": "Maryland faces heavy rain, possible thunderstorms before temps plunge into the 20s",
-          "source": "The Baltimore Banner",
-          "url": "https://www.thebanner.com/community/climate-environment/weather/maryland-rain-forecast-possible-thunderstorms-temps-plunge-GISLVXOHKBBVXOVGTM3CTMEF2Q/"
+          "title": "Magnitude 3.2 aftershock rumbles off the South Bay coast",
+          "source": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-12-06/magnitude-3-2-aftershock-rumbles-off-south-bay-coast"
         }
       ],
       "previousRank": null,
@@ -336,30 +336,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ভারত",
+      "title": "sevilla fc vs málaga cf standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 7 Dec 2026 00:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 7 Dec 2026 14:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "বিজেপি-কে হতাশ করল লাদাখ! পার্বত্য পরিষদের প্রথম ভোটে জিতল কংগ্রেস, পদ্মের আসন নির্দলদের থেকেও কম",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/india/congress-sweeps-ladakh-hill-council-elections-as-bjp-suffers-setback-and-aap-wins-punjab-municipal-bypolls-dgtl/cid/1731266"
+          "title": "Sevilla vs Málaga: Spanish La Liga stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cxvg212md2g8t"
         },
         {
-          "title": "Ladakh Council Polls: রাজস্থানের পর লে-লাদাখ, ফের বিপুল জয় কংগ্রেসের, নির্দলের থেকে সামান্য",
-          "source": "ABP Ananda",
-          "url": "https://bengali.abplive.com/news/congress-wins-ladakh-council-polls-how-many-seats-bjp-get-in-this-election-1201358"
+          "title": "Málaga head to Seville with 24 players, Dotor out injured",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/malaga-head-to-seville-with-24-players-dotor-out-injured-b9a2a9"
         },
         {
-          "title": "লাদাখের পার্বত্য ও পুর ভোটে বড় জয় কংগ্রেসের, কৃতজ্ঞতা জয়রামের",
-          "source": "Aaro Ananda",
-          "url": "https://www.aaroananda.com/story/news/in-focus/congress-wins-big-in-ladakh-hill-council-and-municipal-polls/11031440"
+          "title": "Training session at the stadium ahead of #SevillaMálaga",
+          "source": "Málaga CF",
+          "url": "https://www.malagacf.com/en/news/sesion-en-el-estadio-antes-del-sevillamalaga"
         }
       ],
       "previousRank": null,
@@ -369,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "bangladesh national cricket team",
+      "title": "gulf giants",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Mon, 7 Dec 2026 00:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 7 Dec 2026 14:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ACC Women's U19 Asia Cup 2026 schedule, live scores and results",
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
           "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-series/13658/acc-womens-u19-asia-cup-2026/matches"
+          "url": "https://www.cricbuzz.com/player-match-performance/match/175253/player/6532/bowling?inningsId=2"
         },
         {
-          "title": "BCB reveals U-19 squad for Women’s Asia Cup",
-          "source": "en.bd-pratidin.com",
-          "url": "https://en.bd-pratidin.com/sports/2026/12/06/74403"
+          "title": "Fast and imperious, Shamar Joseph is finally at the ILT20",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/ilt20-gg-vs-mie-west-indies-quick-shamar-joseph-is-making-the-ball-talk-at-the-ilt20-1563866"
         },
         {
-          "title": "India U-19 to begin title defence against Indonesia",
-          "source": "The Shillong Times",
-          "url": "https://theshillongtimes.com/2026/12/03/india-u-19-to-begin-title-defence-against-indonesia/"
+          "title": "Joseph, Wiese, and Zadran power Gulf Giants to dominant six-wicket win over MI Emirates",
+          "source": "CricTracker",
+          "url": "https://www.crictracker.com/cricket-news/joseph-wiese-and-zadran-power-gulf-giants-to-dominant-six-wicket-win-over-mi-emirates-7002/"
         }
       ],
       "previousRank": null,
@@ -402,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "14",
+      "title": "vivo s70",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 00:30:00 -0800",
+      "publishedAt": "Mon, 7 Dec 2026 13:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
-          "source": "Quantinuum",
-          "url": "https://www.quantinuum.com/press-releases/uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing"
+          "title": "Here's your first look at the upcoming vivo S70 lineup - GSMArena.com news",
+          "source": "GSMArena.com",
+          "url": "https://www.gsmarena.com/heres_your_first_look_at_the_upcoming_vivo_s70_lineup-news-75795.php"
         },
         {
-          "title": "Infleqtion Wins £14 Million ($18.2 Million USD) UK ProQure Contract to Build 1,000-Qubit Dual-Species Neutral-Atom System",
-          "source": "Quantum Computing Report",
-          "url": "https://quantumcomputingreport.com/infleqtion-wins-14-million-18-2-million-usd-uk-proqure-contract-to-build-1000-qubit-dual-species-neutral-atom-system/"
+          "title": "Vivo teases mid-range smartphones with flagship camera features and an external xenon flash",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Vivo-teases-mid-range-smartphones-with-flagship-camera-features-and-an-external-xenon-flash.1469975.0.html"
         },
         {
-          "title": "Diraq expands into the United Kingdom, selected to deliver two quantum computers under UK Government's £2 billion quantum program",
-          "source": "TMCnet",
-          "url": "https://www.tmcnet.com/usubmit/2026/12/05/10491582.htm"
+          "title": "Vivo S70 Series With Godox Flash Kit Set for Dec 14 Launch",
+          "source": "Memeburn",
+          "url": "https://memeburn.com/vivo-s70-series-launch-date/"
         }
       ],
       "previousRank": null,
@@ -435,30 +435,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ব্রাজিল জাতীয় ফুটবল দল",
+      "title": "আজকের স্বর্ণের দাম ২২ ক্যারেট ভরি",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 00:10:00 -0800",
+      "publishedAt": "Mon, 7 Dec 2026 13:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "বিশেষ সম্মাননায় ভূষিত হচ্ছেন ব্রাজিল কোচ আনচেলত্তি",
-          "source": "Tsports",
-          "url": "http://www.tsports.com/football/5745/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B7-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A7%82%E0%A6%B7%E0%A6%BF%E0%A6%A4-%E0%A6%B9%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%B2-%E0%A6%95%E0%A7%8B%E0%A6%9A-%E0%A6%86%E0%A6%A8%E0%A6%9A%E0%A7%87%E0%A6%B2%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BF"
+          "title": "দুই মাসের মধ্যে সর্বোচ্চ সোনার দাম বাড়ল আজ, ভরিতে ৬,৮২৩ টাকা",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/industry/m34191ngxd"
         },
         {
-          "title": "এসি মিলানের হল অব ফেমে জায়গা পাচ্ছেন ব্রাজিল কোচ আনচেলত্তি",
+          "title": "আজকের স্বর্ণের দাম: ৭ ডিসেম্বর ২০২৬",
+          "source": "Jugantor",
+          "url": "https://www.jugantor.com/economics/1195464"
+        },
+        {
+          "title": "দেশের বাজারে আজ যে দামে বিক্রি হচ্ছে সোনা",
           "source": "RTV News",
-          "url": "https://rtvonline.com/sports/football/420253"
-        },
-        {
-          "title": "সম্মাননা পাচ্ছেন ব্রাজিলের কোচ আনচেলত্তি",
-          "source": "জাতীয় অর্থনীতি",
-          "url": "https://jatiyoarthoniti.com/2026/12/07/smmanna-pacchen-brajiler-koc-anceltti"
+          "url": "https://rtvonline.com/economy/420176"
         }
       ],
       "previousRank": null,
@@ -468,30 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "weather forecast",
+      "title": "jo bachay hain sang samait lo netflix",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 00:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 7 Dec 2026 12:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Hawaii County Weather Forecast for December 07, 2026",
-          "source": "Big Island Now",
-          "url": "https://bigislandnow.com/2026/12/06/hawaii-county-weather-forecast-for-december-07-2026/"
+          "title": "Jo Bachay Hain Sang Samait Lo stars Ahmed Ali Akbar, Aamina Sheikh on love, betrayal and Pakistan’s Netflix hit",
+          "source": "Gulf News",
+          "url": "https://gulfnews.com/entertainment/jo-bachay-hain-sang-samait-lo-stars-ahmed-ali-akbar-aamina-sheikh-on-love-betrayal-and-pakistans-netflix-hit-1.500774446"
         },
         {
-          "title": "North Idaho 14-day weather forecast",
-          "source": "Coeur d'Alene Press",
-          "url": "https://cdapress.com/news/2026/dec/07/north-idaho-14-day-weather-forecast/"
+          "title": "Fawad Khan and Mahira Khan Bring Pakistan Into Netflix Top 10",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/fawad-mahira-netflix-top-ten"
         },
         {
-          "title": "Newcastle weather forecast: Enjoy sunny intervals with mild temperatures and low rain chances",
-          "source": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/weather/uk/newcastle-weather-forecast-enjoy-sunny-intervals-with-mild-temperatures-and-low-rain-chances/articleshow/136515792.cms"
+          "title": "'Jo Bachay Hain Sang Samait Lo': The many faces of toxic masculinity in Pakistani society",
+          "source": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2644402/jo-bachay-hain-sang-samait-lo-the-many-faces-of-toxic-masculinity-in-pakistani-society"
         }
       ],
       "previousRank": null,
@@ -501,30 +501,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বাংলাদেশের পররাষ্ট্র প্রতিমন্ত্রী",
+      "title": "sevilla vs málaga",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 7 Dec 2026 00:10:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Mon, 7 Dec 2026 11:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ঢাকা বিশ্ববিদ্যালয়ের চারুকলার প্রাক্তনী এখন বাংলাদেশ সেনার আতঙ্ক! বান্দরবানে সন্ত্রাসের জেরে ভারত সীমান্তে শুরু অভিযান",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/world/bangladesh-claims-knf-chief-nathan-bom-is-the-mastermind-behind-bandarban-of-chittagong-hill-tracts-dgtl/cid/1731000"
+          "title": "El Sevilla destroza al colista Málaga y pone en peligro el puesto de Funes",
+          "source": "EL PAÍS",
+          "url": "https://elpais.com/deportes/futbol/2026-12-07/el-sevilla-destroza-al-colista-malaga-y-pone-en-peligro-el-puesto-de-funes.html"
         },
         {
-          "title": "৩ জিম্মিকে ‘মিয়ানমারে নিয়ে গেছে’ কেএনএফ",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3988021"
+          "title": "LUIS GARCÍA PLAZA: \"ESTOY MUY ORGULLOSO POR LOS CHAVALES Y POR VER A LA GENTE DISFRUTAR\"",
+          "source": "Sevilla FC",
+          "url": "https://sevillafc.es/actualidad/noticias/declaraciones-luis-garcia-plaza-postpartido-sevilla-fc-malaga-cf-laliga-2026-2027"
         },
         {
-          "title": "আমি আবারও সৈনিকের মা হতে চাই - বিজিবি সদস্য রাজিব জমাদ্দারের মা",
-          "source": "bn.thefinancialpostbd.com",
-          "url": "https://bn.thefinancialpostbd.com/news/19846"
+          "title": "Rueda de prensa Funes | #SevillaMálaga",
+          "source": "Málaga CF",
+          "url": "https://www.malagacf.com/videos/rueda-de-prensa-funes-sevillamalaga-czlkwx1lt5a"
         }
       ],
       "previousRank": null,
@@ -534,30 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সীমান্ত",
+      "title": "iphone 20",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 00:10:00 -0800",
+      "publishedAt": "Mon, 7 Dec 2026 11:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "এরা ট্রেনিং কোথায় পেয়েছে, অস্ত্র কারা দিচ্ছে আমরা জানি: রিজভী",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/w5uwrwo0j0"
+          "title": "iPhone20 Proは筐体剛性30%増、主要部品の耐衝撃性80%向上か - iPhone Mania",
+          "source": "iPhone Mania",
+          "url": "https://iphone-mania.jp/apple-609665/"
         },
         {
-          "title": "দেশ রক্ষায় যেকোনো চক্রান্ত মোকাবিলায় সবাইকে ঐক্যবদ্ধ থাকতে হবে: রিজভী",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/824725/%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A7%9F-%E0%A6%AF%E0%A7%87%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A7%8B-%E0%A6%9A%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%AE%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%87"
+          "title": "20周年iPhoneの完全ベゼルレスはムリ！ どうする？",
+          "source": "Gizmodo",
+          "url": "https://www.gizmodo.jp/article/2612-iphone-20th-anniversary-design/"
         },
         {
-          "title": "স্বাধীনতা ও সার্বভৌমত্বের প্রশ্নে কোনো ছাড় নয়: রুহুল কবির রিজভী",
-          "source": "https://bhorerdarpan.com/",
-          "url": "https://bhorerdarpan.com/archives/197164"
+          "title": "AppleはiPhone 20周年版に3D プリントチタンを準備",
+          "source": "VOI.ID",
+          "url": "https://voi.id/ja/teknologi/605210"
         }
       ],
       "previousRank": null,
@@ -567,30 +567,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "brazil vs italy",
+      "title": "fiorentina vs cagliari",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 7 Dec 2026 00:10:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Mon, 7 Dec 2026 11:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "U-17 World Cup: Argentina face Spain, Brazil take on Italy in quarter-finals",
-          "source": "Jagonews24",
-          "url": "https://www.jagonews24.com/en/sports/news/99248"
+          "title": "Vanoli dopo il Cagliari -",
+          "source": "ACF Fiorentina",
+          "url": "https://www.acffiorentina.com/news/vanoli-dopo-il-cagliari"
         },
         {
-          "title": "Italy U17 vs Brazil U17 prediction and betting tips 07 December 2026",
-          "source": "Dailysports",
-          "url": "https://dailysports.net/predictions/who-will-reach-the-world-cup-semifinals-italy-u17-vs-brazil-u17-prediction-december-7/"
+          "title": "CALCIO SERIE A- Le Pagelle viola di Firenze Viola Supersport per Fiorentina-Cagliari",
+          "source": "FirenzeViolaSuperSport Live",
+          "url": "https://www.firenzeviolasupersportlive.it/fiorentina/notizie-viola/calcio-serie-a-le-pagelle-viola-di-firenze-viola-supersport-per-fiorentina-cagliari-2/"
         },
         {
-          "title": "Breno Sales looks ahead to Italy clash: “We’re ready”",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-sports/articles/breno-sales-looks-ahead-italy-161200594.html"
+          "title": "Highlights Fiorentina-Cagliari 3-1: doppietta di Pellegrino, rivedi i gol su DAZN | DAZN News Italia",
+          "source": "DAZN",
+          "url": "https://www.dazn.com/it-IT/news/calcio/highlights-fiorentina-cagliari-3-1-adopo-illude-i-sardi-la-doppietta-di-pellegrino-ribalta-tutto-rivedi-i-gol-su-dazn/4f1bewf12sxg1cyw7wcs4hdw7"
         }
       ],
       "previousRank": null,
@@ -600,30 +600,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ব্র্যাক",
+      "title": "চুক্তি",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Mon, 7 Dec 2026 00:00:00 -0800",
+      "publishedAt": "Mon, 7 Dec 2026 10:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "এইচএসসি পাসেই ব্র্যাকে চাকরি, প্রতি বছর ইনক্রিমেন্টসহ রয়েছে নানান সুবিধা",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/jobs/419222"
+          "title": "গঙ্গা নদী বিরোধ: আবারও কেন যেতে হবে জাতিসংঘে",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/opinion/column/tfyd1zuo8l"
         },
         {
-          "title": "ম্যানেজার নিয়োগ দেবে ব্র্যাক, আবেদন ১৩ ডিসেম্বর পর্যন্ত",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/private-jobs/285416"
+          "title": "গঙ্গা পানিবণ্টন চুক্তি নবায়ন আলোচনা | গঙ্গা চুক্তি নিয়ে ঢাকার চিঠির জবাবে যা জানাল নয়াদিল্লি",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3988116"
         },
         {
-          "title": "ম্যানেজার নেবে ব্র্যাক এনজিও, স্নাতক পাসেই আবেদনের সুযোগ",
-          "source": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/job/ngo/ajpeldxmm4s4n"
+          "title": "মেয়াদোত্তর গঙ্গাচুক্তিতে বাংলাদেশের হাইড্রো-কূটনীতি",
+          "source": "Daily Naya Diganta",
+          "url": "https://dailynayadiganta.com/post/op-ed/1076473"
         }
       ],
       "previousRank": null,
@@ -633,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বাংলাদেশ জাতীয় ক্রিকেট দল",
+      "title": "al-hilal vs al ain",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 6 Dec 2026 23:50:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Mon, 7 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ম্যাচের সকালে ওয়ানডে দলে রিপন",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/cricket/5t7q4prn94"
+          "title": "Inzaghi embarrasses Al Ain with eye-catching claim and reveals secret behind Watkins and Salem Al-Dawsari's form!",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/inzaghi-embarrasses-al-ain-with-eye-catching-claim-and-reveals-secret-behind-watkins-and-salem-al-dawsari-s-form/bltf0bd35ce02d55ec4"
         },
         {
-          "title": "হোয়াইটওয়াশ এড়ানোর ম্যাচে বাংলাদেশ দলে রিপন",
-          "source": "SAMAKAL",
-          "url": "https://samakal.com/sports/article/387028/%E0%A6%B9%E0%A7%8B%E0%A7%9F%E0%A6%BE%E0%A6%87%E0%A6%9F%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B6-%E0%A6%8F%E0%A7%9C%E0%A6%BE%E0%A6%A8%E0%A7%8B%E0%A6%B0-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%A6%E0%A6%B2%E0%A7%87-%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A6%A8"
+          "title": "Today's matches (Monday) and broadcast channels: Al Ain, Al Hilal, Al Wasl, and Al Ittihad in Asia's elite competition",
+          "source": "صوت الإمارات",
+          "url": "https://www.voiceofemirates.com/en/emirates/2026/12/07/todays-matches-monday-and-broadcast-channels-al-ain-al-hilal-al-wasl-and-al-ittihad-in-asias-elite-competition/"
         },
         {
-          "title": "ওভার অসমাপ্ত রেখে মাঠ ছাড়লেন শরিফুল, ঘুরে দাঁড়িয়েছে প্রোটিয়ারা",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/sports/cricket/news-3987361"
+          "title": "Al-Dawsari Aims for Scoring Record vs. Al Ain",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/2026/12/07/al-dawsari-scoring-record-al-ain"
         }
       ],
       "previousRank": null,
