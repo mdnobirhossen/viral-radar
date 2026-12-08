@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T08:37:20.510235+00:00",
+  "updatedAt": "2026-12-08T20:53:44.076649+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 9,
+  "snapshotCount": 10,
   "snapshots": [
     {
       "timestamp": "2026-12-05T21:33:32.024144+00:00",
@@ -1306,6 +1306,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-08T20:53:44.076649+00:00",
+      "trends": [
+        {
+          "title": "psg",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "bayern munich",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "bill belichick",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "pep guardiola",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "fcb",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "bayern",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "enzo fernández",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "meghan, duchess of sussex",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "sean murray",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "nancy pelosi",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "fermín lópez",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "psg",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "elliot anderson",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "erling haaland",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "barcelona",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "fcb",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "barca vs",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "spotify",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "enzo fernández",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ayyoub bouaddi",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
         }
       ]
     }

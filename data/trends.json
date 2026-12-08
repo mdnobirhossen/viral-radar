@@ -1,365 +1,35 @@
 {
-  "updatedAt": "2026-12-08T08:37:20.510235+00:00",
+  "updatedAt": "2026-12-08T20:53:44.076649+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 9,
+  "historySnapshots": 10,
   "feedErrors": [],
   "trends": [
     {
-      "title": "cyber attack",
+      "title": "psg",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 8 Dec 2026 00:20:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Tue, 8 Dec 2026 12:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Australia's Woolworths says customer data sample published online after cyber attack",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/australias-woolworths-says-customer-data-sample-published-online-after-cyber-2026-12-07/"
+          "title": "EN DIRECT, Aston Villa-PSG : Goretzka concrétise le bon début de rencontre des Villans",
+          "source": "Le Monde.fr",
+          "url": "https://www.lemonde.fr/sport/live/2026/12/08/en-direct-aston-villa-psg-suivez-le-match-de-ligue-des-champions_6819536_3242.html"
         },
         {
-          "title": "Woolworths apologises to customers as online shopping shut down after second cyber-attack",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+          "title": "EN DIRECT - Aston Villa-PSG : Paris se réveille après une entame inquiétante, le prince William en tribunes",
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/sports/football/live/ligue-des-champions/2026/2685466/aston-villa-paris-sg"
         },
         {
-          "title": "Woolworths app and website now down days after major cyber hack",
-          "source": "Nine.com.au",
-          "url": "https://www.nine.com.au/lifestyle/money/woolworths-app-website-down-after-cyber-attack-20261208-p61krq.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "swimming",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 8 Dec 2026 00:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Central Mountain looks to remain successful in the pool this season",
-          "source": "Lock Haven Express",
-          "url": "https://www.lockhaven.com/sports/local-sports/2026/12/central-mountain-looks-to-remain-successful-in-the-pool-this-season/"
-        },
-        {
-          "title": "Carroll swimming impresses in busy week",
-          "source": "carrollspaper.com",
-          "url": "https://carrollspaper.com/sports/carroll-swimming-impresses-in-busy-week/article_bbd39ecf-688d-42ae-9da8-8725bfd67962.html"
-        },
-        {
-          "title": "Fort Dodge swimmers win five events",
-          "source": "Messenger News",
-          "url": "https://www.messengernews.net/sports/local-sports/2026/12/fort-dodge-swimmers-win-five-events/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "jeff bezos",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 8 Dec 2026 00:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Liverpool confirm Jeff Bezos-backed consortium to buy 38% of club",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50713223/liverpool-jeff-bezos"
-        },
-        {
-          "title": "Strategic minority investment in Liverpool FC receives regulatory approvals",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/strategic-minority-investment-in-liverpool-fc-receives-regulatory-approvals"
-        },
-        {
-          "title": "The real Amit Bhatia, Liverpool’s new powerbroker: ‘He could sell sand in the desert’",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7830429/2026/12/08/amit-bhatia-liverpool-profile/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "fitness",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 8 Dec 2026 00:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "INAUGURAL PLANET FITNESS CHECK-IN RECAPS HOW AMERICA MOVED IN 2026 AND CHARTS WHAT'S NEXT FOR 2027",
-          "source": "PR Newswire",
-          "url": "https://www.prnewswire.com/news-releases/inaugural-planet-fitness-check-in-recaps-how-america-moved-in-2026-and-charts-whats-next-for-2027-302958266.html"
-        },
-        {
-          "title": "Planet Fitness Data Shows Night Owls, Treadmill Loyalists Heading Into 2027",
-          "source": "Athletech News",
-          "url": "https://athletechnews.com/planet-fitness-data-shows-night-owls-treadmill-loyalists/"
-        },
-        {
-          "title": "Mountainside Fitness to add 6 centers with wellness amenities in 2027",
-          "source": "The Business Journals",
-          "url": "https://www.bizjournals.com/phoenix/news/2026/12/07/mountainside-fitness-plans-major-expansion.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "price of oil",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 8 Dec 2026 00:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Current price of oil as of December 7, 2026",
-          "source": "Fortune",
-          "url": "https://fortune.com/article/price-of-oil-12-07-2026/"
-        },
-        {
-          "title": "AG Squawk AM 12/7/2026 with Jed Sidwell | The ICE is Trading LIVESTOCK",
-          "source": "Ag Bull Trading",
-          "url": "https://www.agbull.com/ag-squawk-am-12-7-2026-with-jed-sidwell-the-ice-is-trading-livestock/"
-        },
-        {
-          "title": "Brent Stuck in Tug of War. Forecast as of 02.12.2026",
-          "source": "LiteFinance",
-          "url": "https://www.litefinance.org/blog/analysts-opinions/oil-price-prediction-forecast/brent-stuck-in-tug-of-war-forecast-as-of-02122026/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "india",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 8 Dec 2026 00:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Foreign investors return to India but its economy faces fresh challenges",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmqx5l2q3r3do"
-        },
-        {
-          "title": "The Indian Stock Market Is Suddenly Hot Again. Money Could Keep Pouring In.",
-          "source": "Barron's",
-          "url": "https://www.barrons.com/articles/india-stock-market-hot-again-f117a53a"
-        },
-        {
-          "title": "The case for a better bargain on AI investments in India",
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/opinion/op-ed/the-case-for-a-better-bargain-on-ai-investments-in-india/article71778344.ece"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "sndk",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 8 Dec 2026 00:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "SanDisk (SNDK) Lost its Steam. Here’s What to Expect in The Next Few Months",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-lost-steam-expect-033215433.html"
-        },
-        {
-          "title": "Is Sandisk Stock a Buy Right Now?",
-          "source": "The Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/"
-        },
-        {
-          "title": "Sandisk: A $94 Billion AI Reckoning Is Coming (NASDAQ:SNDK)",
-          "source": "Seeking Alpha",
-          "url": "https://seekingalpha.com/article/4974486-sandisk-a-94-billion-ai-reckoning-is-coming"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "tennis",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 7 Dec 2026 23:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Alexandra Eala's homecoming to the Philippines includes tennis with President Marcos and encouragement from pole vault great EJ Obiena",
-          "source": "Olympics",
-          "url": "https://www.olympics.com/en/news/alexandra-eala-homecoming-philippines-tennis-with-president-marcos"
-        },
-        {
-          "title": "Alex Eala, Janice Tjen hope match opens doors for young talents",
-          "source": "Inquirer.net",
-          "url": "https://sports.inquirer.net/710402/eala-tjen-optimistic-their-match-will-open-doors-for-young-talents"
-        },
-        {
-          "title": "‘SEAsters’ duel poised to break Federer-Nadal attendance record of 51,954",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/sports/more-sports/tennis/news/south-asian-star-ealas-seasters-clash-poised-break-federer-nadal-attendance-record-51954-4354736"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "kon knueppel injury",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 7 Dec 2026 23:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Hornets vs. Celtics Injury Report: 2 Players Ruled Out",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/hornets-vs-celtics-injury-report-160136781.html"
-        },
-        {
-          "title": "Hornets to provide injury update on Kon Knueppel",
-          "source": "TalkBasket.net",
-          "url": "https://www.talkbasket.net/232695-hornets-to-provide-injury-update-on-kon-knueppel"
-        },
-        {
-          "title": "Kon Knueppel's injury is complicating the Hornets' season evaluation",
-          "source": "Swarm and Sting",
-          "url": "https://swarmandsting.com/kon-knueppel-s-injury-complicating-hornets-season-evaluation"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "price of gold today",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 7 Dec 2026 23:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Gold subdued as markets await Fed decision",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/india/gold-holds-steady-markets-await-fed-decision-2026-12-08/"
-        },
-        {
-          "title": "Gold forecast: Fed decision and CPI could expose limits to dollar strength",
-          "source": "FOREX.com",
-          "url": "https://www.forex.com/en-us/news-and-analysis/gold-forecast-fed-decision-and-cpi-could-expose-limits-to-dollar-strength/"
-        },
-        {
-          "title": "Gold retreats below $3,800, silver slides as Wall Street selloff deepens - Kitco PM Report",
-          "source": "Kitco",
-          "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "billionaire",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 8 Dec 2026 00:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "French billionaire Bollore slapped on entering court as corruption trial begins",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/europe/french-billionaire-vincent-bollore-slapped-he-enters-court-trial-2026-12-07/"
-        },
-        {
-          "title": "French media tycoon Bolloré slapped as he enters court for Togo bribery trial",
+          "title": "Sports - Ligue des champions : le Paris Saint-Germain retrouve Aston Villa et Ibrahim Mbaye",
           "source": "France 24",
-          "url": "https://www.france24.com/en/france/20261207-french-media-tycoon-bollor%C3%A9-stands-trial-for-corruption-related-to-togo-guinea-elections"
-        },
-        {
-          "title": "Licensable video: Trial of French businessman Bolloré begins in Paris for alleged corruption in Togo",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/trial-of-french-businessman-bollore-begins-in-paris-for-alleged-corruption-in-togo/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMjExMjQ0MDAx"
+          "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261208-ligue-des-champions-psg-paris-saint-germain-retrouve-aston-villa-ibrahim-mbaye"
         }
       ],
       "previousRank": null,
@@ -369,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "fc barcelona vs man city",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "bayern munich",
+      "region": "Global",
+      "geo": "US",
       "rank": 2,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 8 Dec 2026 00:00:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Tue, 8 Dec 2026 12:30:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Barcelona vs Manchester City: UEFA Champions League stats & head-to-head",
+          "title": "Bayern Munich vs Slavia Prague: UEFA Champions League stats & head-to-head",
           "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cm4gn4ex71v4t"
+          "url": "https://www.bbc.com/sport/football/live/cm1dvkzg93vqt"
         },
         {
-          "title": "Barcelona vs Man City: Champions League – Preview, team news, predictions",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/2026/12/7/barcelona-vs-man-city-champions-league-preview-team-news-predictions"
+          "title": "Vincent Kompany gives injury update ahead of Slavia Prague",
+          "source": "Bavarian Football Works",
+          "url": "https://www.bavarianfootballworks.com/bayern-munich-champions-league/291280/vincent-kompany-gives-injury-update-ahead-of-slavia-prague"
         },
         {
-          "title": "Enzo Maresca: 'It will be a nice game'",
-          "source": "FC Barcelona Official Website",
-          "url": "https://www.fcbarcelona.com/en/football/first-team/news/4620188/enzo-maresca-it-will-be-a-nice-game"
+          "title": "Champions League preview: FC Bayern vs. Slavia Prague",
+          "source": "FC Bayern",
+          "url": "https://fcbayern.com/en/news/matchpreviews/2026/12/preview-fc-bayern-vs.-slavia-prague-cl-md-6"
         }
       ],
       "previousRank": null,
@@ -402,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "13",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "bill belichick",
+      "region": "Global",
+      "geo": "US",
       "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 23:30:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Tue, 8 Dec 2026 12:30:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Joint Statement on the Human Rights Situation in China",
-          "source": "United States Mission to the United Nations (.gov)",
-          "url": "https://usun.usmission.gov/joint-statement-on-the-human-rights-situation-in-china-2/"
+          "title": "Ex-North Carolina staffer files lawsuit, claiming racial discrimination",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50723743/ex-unc-staffer-files-lawsuit-claiming-racial-discrimination"
         },
         {
-          "title": "Hong Kong slams US-led accusations on activists’ jail terms as ‘untrue and biased’",
-          "source": "South China Morning Post",
-          "url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3377038/hong-kong-slams-us-led-accusations-activists-jail-terms-untrue-and-biased"
+          "title": "Ex-director accuses UNC-Chapel Hill of racial discrimination in football program",
+          "source": "Courthouse News Service",
+          "url": "https://www.courthousenews.com/ex-director-accuses-unc-chapel-hill-of-racial-discrimination-in-football-program"
         },
         {
-          "title": "13 Countries Voice Concern Over China's Tibet Policies",
-          "source": "Wisevoter",
-          "url": "https://wisevoter.com/world/2026/12/07/thirteen-countries-concern-china-tibet-rights"
+          "title": "Fired UNC staffer alleges racial discrimination by former GM Michael Lombardi in lawsuit - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7847390/2026/12/08/unc-football-lawsuit-fired-bill-belichick/"
         }
       ],
       "previousRank": null,
@@ -435,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ভারতের পররাষ্ট্র সচিব",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "pep guardiola",
+      "region": "Global",
+      "geo": "US",
       "rank": 4,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Mon, 7 Dec 2026 22:50:00 -0800",
+      "publishedAt": "Tue, 8 Dec 2026 12:30:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "৫১ বছর পর বাবার পরিণতিই হবে হাসিনার? ৭৯ বছরের মুজিব-কন্যাকে হত্যার ‘দুঃসাহস’ দেখাবে ঢাকা?",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/photogallery/does-bangladesh-have-courage-to-execute-sheikh-hasina-why-she-wants-to-return-dhaka-dgtl-photogallery-prnt/cid/1731112"
+          "title": "La metamorfosis del nuevo Manchester City",
+          "source": "SPORT",
+          "url": "https://www.sport.es/es/noticias/barca/metamorfosis-nuevo-manchester-city-137160606"
         },
         {
-          "title": "হাসিনার দেশে ফেরা ও সহিংসতা নিয়ে বিস্ফোরক মন্তব্য এমপি মানসুরার",
-          "source": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/politics/1076510"
+          "title": "La herencia del City",
+          "source": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260337/herencia-city.html"
         },
         {
-          "title": "‘২১ ডিসেম্বরের পর কার্যক্রম নিষিদ্ধ আওয়ামী লীগের একটি অংশ দেশে ফেরার উদ্যোগ নিতে পারে’",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/825088/%E2%80%98%E0%A7%A8%E0%A7%A7-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0"
+          "title": "Carles Planchart, exayudante de Pep Guardiola: “Nos sentíamos obligados a ganar\"",
+          "source": "SPORT",
+          "url": "https://www.sport.es/es/noticias/barca/carles-planchart-exayudante-pep-guardiola-137198908"
         }
       ],
       "previousRank": null,
@@ -468,30 +138,360 @@
       "previousTrafficValue": null
     },
     {
-      "title": "নিম্নচাপ এলাকা",
+      "title": "fcb",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 8 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Barça 4-1 Espanyol: Home derby win",
+          "source": "FC Barcelona Website",
+          "url": "https://www.fcbarcelona.com/en/football/womens-football/news/4620650/barca-4-1-espanyol-home-derby-win"
+        },
+        {
+          "title": "Sara Monforte: “We can stand up to Barça and spring a surprise”",
+          "source": "Diari ARA",
+          "url": "https://en.ara.cat/sports/sara-monforte-we-can-stand-up-to-barca-and-spring-surprise_25_5935868.html"
+        },
+        {
+          "title": "FC Barcelona Femení vs RCD Espanyol: Live Score, Where to Watch and Liga F Catalan Derby Updates",
+          "source": "Aktualita.co",
+          "url": "https://aktualita.co/en/sports/fc-barcelona-femeni-vs-rcd-espanyol-live-score"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "bayern",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Tue, 8 Dec 2026 12:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Champions League: FC Bayern spielt ohne Stürmer",
+          "source": "BILD",
+          "url": "https://www.bild.de/sport/fussball/champions-league-fc-bayern-spielt-ohne-stuermer-6b183832b5206dfde8616279"
+        },
+        {
+          "title": "Bammel vor den Kleinen: Prag ist für FC Bayern kein Selbstläufer | BR24",
+          "source": "BR",
+          "url": "https://www.br.de/nachrichten/sport/champions-league-fc-bayern-slavia-prag-bammel-vor-den-kleinen-wird-prag-zum-stolperstein,Vd6kEeg"
+        },
+        {
+          "title": "Was bei Bayern-Gegner Slavia Prag wirklich \"ganz verrückt\" ist",
+          "source": "Kicker",
+          "url": "https://www.kicker.de/was-bei-bayern-gegner-slavia-prag-wirklich-ganz-verrueckt-ist-1279069/artikel"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "enzo fernández",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 8 Dec 2026 12:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Una gloria del Manchester City apuntó contra Enzo Fernández como el “hijo del entrenador” y lanzó un ácido análisis sobre el argentino",
+          "source": "Infobae",
+          "url": "https://www.infobae.com/deportes/2026/12/08/una-gloria-del-manchester-city-apunto-contra-enzo-fernandez-como-el-hijo-del-entrenador-y-lanzo-un-acido-analisis-sobre-el-argentino/"
+        },
+        {
+          "title": "Nasri: \"Cherki compite contra el 'hijo' de Maresca\"",
+          "source": "MARCA",
+          "url": "https://www.marca.com/futbol/premier-league/2026/12/07/nasri-cherki-compite-hijo-maresca.html"
+        },
+        {
+          "title": "Enzo Fernández fue duramente criticado en Inglaterra: Hay mucha más magia en Rayan Cherki",
+          "source": "Los Andes",
+          "url": "https://www.losandes.com.ar/deportes/enzo-fernandez-fue-duramente-criticado-inglaterra-hay-mucha-mas-magia-rayan-cherki-n6017165"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "meghan, duchess of sussex",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 8 Dec 2026 12:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Meghan Markle Shares Her Kids’ Christmas Messages — And They Have American Accents",
+          "source": "TODAY.com",
+          "url": "https://www.today.com/popculture/royals/meghan-markle-kids-american-accents-christmas-message-radio-rcna613256"
+        },
+        {
+          "title": "Body language expert reveals real motive behind Meghan’s radio special",
+          "source": "News24",
+          "url": "https://www.news24.com.au/lifestyle/celebrity-life/a-regular-slot-real-motive-behind-meghan-markles-magic-radio-christmas-special-according-to-a-body-language-expert/news-story/c00213619bb14c069a909abdf4bb4b2c"
+        },
+        {
+          "title": "Prince Harry and Meghan’s children have a Christmas message for Britons",
+          "source": "The Washington Post",
+          "url": "https://www.washingtonpost.com/world/2026/12/07/prince-harry-meghans-children-have-christmas-message-britons/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "sean murray",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 8 Dec 2026 12:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "‘NCIS’ Star Sean Murray Admits He’s Considered Leaving the Show and Reveals Why He’s Stayed for 500 Episodes (Exclusive)",
+          "source": "People.com",
+          "url": "https://people.com/ncis-sean-murray-admits-considered-leaving-show-reveals-why-stayed-500-episodes-exclusive-12357148"
+        },
+        {
+          "title": "How Sean Murray's Unexpected Role Change Made Him an NCIS Series Regular",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/sean-murrays-unexpected-role-change-160900783.html"
+        },
+        {
+          "title": "Sean Murray looks back on 500 episodes of ‘NCIS’ and McGee’s most memorable moments",
+          "source": "Entertainment Weekly",
+          "url": "https://ew.com/ncis-sean-murray-500-episodes-mcgee-best-moments-12356708"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "nancy pelosi",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 8 Dec 2026 12:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Nancy Pelosi, 1st woman House speaker, to deliver farewell address to Congress",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/Politics/nancy-pelosi-1st-woman-house-speaker-deliver-farewell/story?id=138726286"
+        },
+        {
+          "title": "Pelosi’s last ‘clarion call’",
+          "source": "Politico",
+          "url": "https://www.politico.com/newsletters/playbook/2026/12/08/pelosis-last-clarion-call-01197776"
+        },
+        {
+          "title": "Pelosi to stress ‘duty to … working families’ in farewell remarks",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/pelosi-stress-duty-working-families-151251602.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "fermín lópez",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 8 Dec 2026 12:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "El once que medita Flick ante el Manchester City",
+          "source": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/fc-barcelona/20261207/1004260364/once-medita-flick-manchester-city.html"
+        },
+        {
+          "title": "Flick apuesta de inicio por Olmo y Fermín",
+          "source": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/flick-apuesta-inicio-olmo-ferm%C3%ADn-190652301.html"
+        },
+        {
+          "title": "Mundo Deportivo sitúa a Olmo junto a Rodri y a Fermín de mediapunta",
+          "source": "FútbolFantasy",
+          "url": "https://www.futbolfantasy.com/laliga/noticias/156735-mundo-deportivo-situa-a-olmo-junto-a-rodri-y-a-fermin-de-mediapunta"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "psg",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 8 Dec 2026 12:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Betclic Boost x5 : multiplie par 5 tes gains sur ton 1er pari",
+          "source": "Futbol24",
+          "url": "https://www.futbol24.com/fr/pronostic-foot/site-paris-sportif-france/betclic-cote-boostee-5/"
+        },
+        {
+          "title": "L’arrivée du Paris SG avant d’affronter Aston Villa",
+          "source": "UEFA.com",
+          "url": "https://fr.uefa.com/uefachampionsleague/video/02ac-22426f8dc5b3-bd0910e14002-1000--l-arrivee-du-paris-sg-avant-d-affronter-aston-villa/"
+        },
+        {
+          "title": "Manchester United - Mauricio Pochettino : \"Nous travaillons très dur\"",
+          "source": "MadeInFoot",
+          "url": "https://madeinfoot.ouest-france.fr/infos/article-manchester-united-mauricio-pochettino-nous-travaillons-tres-dur-548348.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "elliot anderson",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 8 Dec 2026 12:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "New Rodri & next Declan Rice?! Elliot Anderson’s path to superstardom following £116m Man City transfer",
+          "source": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/premier-league/new-rodri-next-declan-rice-elliot-andersons-path-to-superstardom-following-116m-man-city-transfer-goal/"
+        },
+        {
+          "title": "Big-money buys Ayyoub Bouaddi & Elliot Anderson showing signs of being able to fill the Rodri-shaped hole in Manchester City's midfield",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/originals/ayyoub-bouaddi-elliot-anderson-filling-rodri-shaped-hold-manchester-city-midfield/blt9c890dfd03220b63"
+        },
+        {
+          "title": "Anderson, midfield and a minefield",
+          "source": "Substack",
+          "url": "https://henrywinterfootball.substack.com/p/anderson-midfield-and-a-minefield"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "erling haaland",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 8 Dec 2026 12:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "‘Honestly’—Erling Haaland Reveals Reason Behind Viral Preseason Haircut",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/erling-haaland-reason-behind-preseason-haircut/app/?utm_source=forza"
+        },
+        {
+          "title": "Haaland Says Buzzcut Was Spur-of-the-Moment Decision",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/2026/12/08/haaland-buzzcut-tnt-sports-interview"
+        },
+        {
+          "title": "'What a time to be alive' - Haaland reveals all in 'best interview I've had'",
+          "source": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/erling-haaland-manchester-city-interview-jack-grealish-phil-foden-martin-odegaard-oasis-noel-gallagher-sidemen-phil-foden-martin-odegaard-jack-grealish-alf-inge-dad_sto23360699/story.shtml"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "barcelona",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 7 Dec 2026 22:40:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Tue, 8 Dec 2026 12:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সাগরে নিম্নচাপ, তিন বিভাগে বৃষ্টির আভাস",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/low-pressure-area-over-the-sea-rain-forecast-for-three-divisions-392810"
+          "title": "Marc Bernal regresa a una convocatoria",
+          "source": "HolaNews",
+          "url": "https://holanews.com/marc-bernal-regresa-a-una-convocatoria/"
         },
         {
-          "title": "নিম্নচাপের কারণে জেলেদের সাগরে সাবধানে চলাচলের নির্দেশনা",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/climate-nature/news/bd/1698319.details"
+          "title": "Las acusaciones de espionaje al Manchester City antes del duelo Champions vs Barça",
+          "source": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/acusaciones-espionaje-manchester-city-duelo-192251557.html"
         },
         {
-          "title": "সাগরে নিম্নচাপ, যেসব এলাকায় বৃষ্টি হতে পারে",
-          "source": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/weather/985778/%E0%A6%B8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%A8%E0%A6%9A%E0%A6%BE%E0%A6%AA-%E0%A6%AF%E0%A7%87%E0%A6%B8%E0%A6%AC-%E0%A6%8F%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A7%83%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BF-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87"
+          "title": "Barcelona vs Manchester City: los jugadores que vistieron ambas camisetas",
+          "source": "365Scores",
+          "url": "https://www.365scores.com/es/news/barcelona-vs-manchester-city-jugadores/"
         }
       ],
       "previousRank": null,
@@ -501,63 +501,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "নিবন্ধন",
+      "title": "fcb",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 22:30:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 8 Dec 2026 12:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সারাদেশে জমির দাম নির্ধারণে নতুন বিধিমালা, ১ জানুয়ারি থেকে কার্যকর",
-          "source": "Channel i Online",
-          "url": "https://www.channelionline.com/new-rules-land-prices-january-1/"
+          "title": "How to Watch Barcelona W vs Espanyol W Live Stream, Kick-Off Time, Global TV Guide- Liga F",
+          "source": "Sportsdunia",
+          "url": "https://www.sportsdunia.com/football-news/barcelona-w-vs-espanyol-w-live-stream-info-liga-f-2026-27"
         },
         {
-          "title": "১ জানুয়ারি থেকে জমি নিবন্ধনে কার্যকর হচ্ছে নতুন বাজারমূল্য",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/972098"
+          "title": "Kika Nazareth returns to Barça's squad for the derby",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/kika-nazareth-returns-to-barca-s-squad-for-the-derby-58f059"
         },
         {
-          "title": "ভাঙ্গুড়ায় সম্পত্তির মূল্য নির্ধারণে গণশুনানি অনুষ্ঠিত",
-          "source": "দৈনিক এদিন",
-          "url": "https://www.dailyadin.com/country/33265"
+          "title": "Natalia Escot returns to Johan Cruyff with Espanyol to face Barcelona",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/en/news/367233"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 3,
+      "rankChange": -3,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
-      "title": "northern lights",
+      "title": "barca vs",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 22:00:00 -0800",
+      "publishedAt": "Tue, 8 Dec 2026 12:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Your one-stop guide to seeing the Northern Lights by cruise in 2027",
-          "source": "The Times",
-          "url": "https://www.thetimes.com/travel/inspiration/cruises/your-one-stop-guide-to-seeing-the-northern-lights-by-cruise-in-2027-cx87v6z7m"
+          "title": "Rodri elige al jugador más en forma del mundo y deja afuera a Lamine Yamal",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/es-us/rodri-elige-al-jugador-mas-en-forma-del-mundo-y-deja-afuera-a-lamine-yamal"
         },
         {
-          "title": "Where to See the Northern Lights This Winter (USA)",
-          "source": "TravelAwaits",
-          "url": "https://www.travelawaits.com/3030024/where-to-see-the-northern-lights-this-winter/"
+          "title": "Rodri Rodri habla sobre el partido del Barcelona contra su ex equipo, el Manchester City",
+          "source": "UEFA.com",
+          "url": "https://es.uefa.com/uefachampionsleague/video/02ac-22405374c119-1d857597e817-1000--rodri-rodri-habla-sobre-el-partido-del-barcelona-contra-s/"
         },
         {
-          "title": "America's 5 Most Breathtaking Destinations You Didn't Know Offer Northern Lights Views",
-          "source": "Yahoo",
-          "url": "https://travel.yahoo.com/slideshows/americas-5-most-breathtaking-destinations-193500043.html"
+          "title": "Rodri, sobre Lamine Yamal: \"Soy un poco padre para él, estoy todo el día como un pesado haciéndole ver cosas diferentes\"",
+          "source": "COPE",
+          "url": "https://www.cope.es/programas/tiempo-de-juego/noticias/rodri-sobre-lamine-yamal-poco-padre-dia-pesado-haciendole-ver-cosas-diferentes-20261207_3489540.html"
         }
       ],
       "previousRank": null,
@@ -567,30 +567,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "real madrid vs arsenal",
+      "title": "spotify",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 21:50:00 -0800",
+      "publishedAt": "Tue, 8 Dec 2026 12:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Arteta sees Real Madrid clash as chance to end Arsenal’s draw run",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/sports/football/news/arteta-sees-real-madrid-clash-chance-end-arsenals-draw-run-4354711"
+          "title": "Meet Your Musical Match With Audio Twin",
+          "source": "Spotify",
+          "url": "https://newsroom.spotify.com/2026-12-02/wrapped-audio-twin/"
         },
         {
-          "title": "Champions League Predictions & Betting Tips: Wednesday 9th December",
-          "source": "William Hill News",
-          "url": "https://news.williamhill.com/football/champions-league-predictions-wednesday-9th-december-2026/"
+          "title": "Spotify transforms the way students listen to music",
+          "source": "Scot Scoop News",
+          "url": "https://scotscoop.com/how-spotify-transforms-the-way-students-listen-to-music/"
         },
         {
-          "title": "Jablonski, Meler and Letexier to referee Real Madrid, Atletico and Betis ties",
-          "source": "BeSoccer Livescore",
-          "url": "https://www.besoccer.com/new/jablonski-meler-and-letexier-to-referee-real-madrid-atletico-and-betis-ties-1445968"
+          "title": "Rank the top five songs in the U.S. in the 2026 Spotify Wrapped",
+          "source": "Front Office Sports",
+          "url": "https://frontofficesports.com/trivia-question/rank-the-top-five-songs-in-the-u-s-in-the-2026-spotify-wrapped/"
         }
       ],
       "previousRank": null,
@@ -600,30 +600,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "euro 2028 qualifying draw",
+      "title": "enzo fernández",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 20:20:00 -0800",
+      "publishedAt": "Tue, 8 Dec 2026 12:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "UEFA EURO 2028 qualifying draw made",
-          "source": "UEFA.com",
-          "url": "https://www.uefa.com/euro2028/news/02ac-223e575c25a1-f2bcf1856137-1000--uefa-euro-2028-qualifying-draw-made/"
+          "title": "Un exjugador de Manchester City cuestionó la titularidad de Enzo Fernández por sobre la de un compatriota suyo: “Es el hijo del entrenador”",
+          "source": "La Nación",
+          "url": "https://www.lanacion.com.ar/deportes/futbol/un-exjugador-de-manchester-city-cuestiono-la-titularidad-de-enzo-fernandez-por-sobre-la-de-un-nid08122026/"
         },
         {
-          "title": "Xavi warns Euro qualifiers will be tough despite favourable draw",
-          "source": "DutchNews.nl",
-          "url": "https://www.dutchnews.nl/2026/12/xavi-warns-euro-qualifiers-will-be-tough-despite-favourable-draw/"
+          "title": "Nasri: \"Cherki compite contra el 'hijo' de Maresca\"",
+          "source": "MARCA",
+          "url": "https://www.marca.com/futbol/premier-league/2026/12/07/nasri-cherki-compite-hijo-maresca.html"
         },
         {
-          "title": "Ireland Euro 2028 qualifier dates: Four matches in 10 days and travel headaches",
-          "source": "The Irish Times",
-          "url": "https://www.irishtimes.com/sport/soccer/2026/12/07/ireland-face-four-matches-in-10-days-and-travel-headaches-to-qualify-for-euro-2028/"
+          "title": "Enzo Fernández fue duramente criticado en Inglaterra: Hay mucha más magia en Rayan Cherki",
+          "source": "Los Andes",
+          "url": "https://www.losandes.com.ar/deportes/enzo-fernandez-fue-duramente-criticado-inglaterra-hay-mucha-mas-magia-rayan-cherki-n6017165"
         }
       ],
       "previousRank": null,
@@ -633,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "aston villa vs psg prediction",
+      "title": "ayyoub bouaddi",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 7 Dec 2026 20:10:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 8 Dec 2026 12:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Preview: Aston Villa vs Paris Saint-Germain - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/aston-villa/champions-league/preview/aston-villa-vs-psg-prediction-team-news-lineups_610665.html"
+          "title": "Confirmed: Barcelona starting lineup against Manchester City – Martin in, Gavi out",
+          "source": "Barca Universal",
+          "url": "https://barcauniversal.com/confirmed-barcelona-starting-lineup-against-manchester-city-martin-in-gavi-out/"
         },
         {
-          "title": "Emery: \"El partido con el PSG será diferente a los anteriores\"",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/video/emery-el-partido-con-el-psg-sera-diferente-a-los-anteriores-43918489"
+          "title": "Licensable video: Barcelona's Marc Bernal set for return ahead of Champions League clash with Manchester City",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/barcelonas-marc-bernal-set-for-return-ahead-of-champions-league-clash-with-manchester-city/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX09XRUZWQzU1MDIyMjA5MTY2MDAx"
         },
         {
-          "title": "'A defeat is never acceptable': Nuno Mendes sends defiant message before PSG's trip to Villa Park",
-          "source": "Tribuna.com",
-          "url": "https://tribuna.com/en/news/2026-12-07-a-defeat-is-never-acceptable-nuno-mendes-sends-defiant-message-before-psgs-trip-to-villa/"
+          "title": "Barcelona-Manchester City, Tuesday: Barcelona missing seven players",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/barcelona-manchester-city-tuesday-barcelona-missing-seven-2b7c4d"
         }
       ],
       "previousRank": null,
