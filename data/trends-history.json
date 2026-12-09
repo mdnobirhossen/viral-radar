@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T05:22:17.619641+00:00",
+  "updatedAt": "2026-12-09T19:16:59.067423+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 11,
+  "snapshotCount": 12,
   "snapshots": [
     {
       "timestamp": "2026-12-05T21:33:32.024144+00:00",
@@ -1592,6 +1592,151 @@
         },
         {
           "title": "শিক্ষা মন্ত্রণালয়",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-09T19:16:59.067423+00:00",
+      "trends": [
+        {
+          "title": "scott clifton",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "theft",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "jim furyk",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "bo bassett",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "yoasobi",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "weber state basketball",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "club león",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "george washington",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "eastern connecticut state university",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "zaporizhzhia",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "psv vs atlético",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "liverpool vs porto",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "dortmund vs inter",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "xiaomi 18",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "assane diao",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "forex factory",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "abde ezzalzouli",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "antony",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "slovan bratislava vs shakhtar donetsk",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "fifa intercontinental cup",
           "geo": "BD",
           "rank": 10,
           "traffic": "200+",

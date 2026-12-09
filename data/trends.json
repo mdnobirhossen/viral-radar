@@ -1,68 +1,35 @@
 {
-  "updatedAt": "2026-12-09T05:22:17.619641+00:00",
+  "updatedAt": "2026-12-09T19:16:59.067423+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 11,
+  "historySnapshots": 12,
   "feedErrors": [],
   "trends": [
     {
-      "title": "tiger",
+      "title": "scott clifton",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 8 Dec 2026 21:10:00 -0800",
+      "publishedAt": "Wed, 9 Dec 2026 11:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Drones, commandos and goats: The hunt for a tiger on the loose in India",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/videos/cvx2x1pj1p7go"
+          "title": "‘General Hospital’ Brings Back Scott Clifton To Reprise Role As Dillon Quartermaine",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/general-hospital-scott-clifton-returns-dillon-quartermaine-1237245120/"
         },
         {
-          "title": "Tiger that previously killed 2 people escapes zoo in India, triggering search with drones and live animals as bait",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/tiger-escapes-zoo-india-linked-human-deaths/"
+          "title": "Scott Clifton Leaving ‘B&B’ for ‘General Hospital’: Inside Dillon’s Return After 20 Years",
+          "source": "TV Insider",
+          "url": "https://www.tvinsider.com/1308047/scott-clifton-general-hospital-return-dillon-quartermaine/"
         },
         {
-          "title": "No hunting of elusive tiger without tranquilisation efforts: Madras High Court to Tamil Nadu forest department",
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/do-not-hunt-down-elusive-tiger-in-vandalur-madras-high-court-directs-tamil-nadu-forest-department/article71790834.ece"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "widows bay",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 8 Dec 2026 21:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "The Odyssey Dune: Part Three , and Obsession Named Top Films of 2026 by AFI",
-          "source": "Rotten Tomatoes",
-          "url": "https://editorial.rottentomatoes.com/article/2026-afi-winners/"
-        },
-        {
-          "title": "AFI Top 10: ‘Disclosure Day,’ ‘I Play Rocky’ and ‘Cliff Booth’ Among Surprise Film Entries; TV List Honors New Shows ‘Furious’ and ‘Cupertino’",
+          "title": "‘General Hospital’: Scott Clifton to Return as Dillon Quartermaine After 17 Years on ‘The Bold and the Beautiful’",
           "source": "Variety",
-          "url": "https://variety.com/2026/film/news/afi-top-10-i-play-rocky-cliff-booth-furious-cupertino-1236964727/"
-        },
-        {
-          "title": "Apple TV hit series named among 10 best shows of the year",
-          "source": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/04/apple-tv-hit-series-named-among-10-best-shows-of-the-year-2026/"
+          "url": "https://variety.com/2026/tv/news/general-hospital-scott-clifton-returns-leaving-bold-and-beautiful-1236970289/"
         }
       ],
       "previousRank": null,
@@ -72,30 +39,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "de'aaron fox",
+      "title": "theft",
+      "region": "Global",
+      "geo": "US",
+      "rank": 2,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 9 Dec 2026 10:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Police break up alleged juvenile car theft ring in New Mexico",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/US/police-break-alleged-juvenile-car-theft-ring-new/story?id=138787385"
+        },
+        {
+          "title": "Santa Fe police use drone to track four juveniles after car theft spree",
+          "source": "KOAT",
+          "url": "https://www.koat.com/article/santa-fe-police-break-up-a-juvenile-car-theft-ring/74646327"
+        },
+        {
+          "title": "Four auto theft suspects, ages 12-14, arrested in Santa Fe",
+          "source": "KOB 4",
+          "url": "https://www.kob.com/news/top-news/four-auto-theft-suspects-ages-12-14-arrested-in-santa-fe/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "jim furyk",
       "region": "Global",
       "geo": "US",
       "rank": 3,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Tue, 8 Dec 2026 20:50:00 -0800",
+      "publishedAt": "Wed, 9 Dec 2026 10:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "What does De’Aaron Fox mean to the Spurs? Victor Wembanyama will explain, if you insist - The Athletic",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7838056/2026/12/05/deaaron-fox-victor-wembanyama-spurs-value/"
+          "title": "Jim Furyk, Dottie Pepper, Inbee Park highlight 2027 World Golf Hall of Fame class",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/golf/breaking-news/article/jim-furyk-dottie-pepper-inbee-park-highlight-2027-world-golf-hall-of-fame-class-213320561.html"
         },
         {
-          "title": "Spurs’ Fox Leading By Example Through Sacrifice",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/nba/spurs/onsi/de-aaron-fox-knows-what-he-signed-up-for-san-antonio-spurs-that-doesnt-make-it-easy"
+          "title": "Furyk, Harmon, Pepper among 6 elected to the World Golf HOF",
+          "source": "ESPN",
+          "url": "https://www.espn.com/golf/story/_/id/50714912/jim-furyk-butch-harmon-dottie-pepper-6-elected-world-golf-hall-fame"
         },
         {
-          "title": "\"You want to replicate the same shot over and over,\" …",
-          "source": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/03/you-want-to-replicate-the-same-shot-over-and-over/93070195007/"
+          "title": "Butch Harmon emotional over 2027 World Golf Hall of Fame induction: 'It's almost unreal'",
+          "source": "Golf Channel",
+          "url": "https://www.golfchannel.com/watch/golf-central/butch-harmon-emotional-over-2027-world-golf-hall-of-fame-induction-its-almost-unreal"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "turki alalshikh",
+      "title": "bo bassett",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 8 Dec 2026 20:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 9 Dec 2026 10:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Derby back in takeover talks with Saudi boxing power broker Turki Alalshikh",
-          "source": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/football/2026/12/04/derby-back-in-takeover-talks-with-saudi-boxing-power-broker/"
+          "title": "2026 National Duals Invitational Prize Money And Payout Breakdown",
+          "source": "FloWrestling",
+          "url": "https://www.flowrestling.org/articles/16556453-2026-national-duals-invitational-prize-money-and-payout-breakdown"
         },
         {
-          "title": "Derby County takeover: Turki Alalshikh prepares to revive interest in takeover of Championship club",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/articles/c6kgv15pvlddo"
+          "title": "No. 14 Wrestling Set for 2026 National Duals Invitational",
+          "source": "Rutgers University Athletics",
+          "url": "https://scarletknights.com/news/2026/12/9/no-14-wrestling-set-for-2026-national-duals-invitational"
         },
         {
-          "title": "Cryptic message and a deadline: Al-Sheikh plans to break into English football",
-          "source": "شبكة تواصل الإخبارية",
-          "url": "https://twaslnews1.twaslnews.com/8881092/"
+          "title": "Iowa State Draws Minnesota in National Duals First Round",
+          "source": "Iowa State Athletics",
+          "url": "https://cyclones.com/news/2026/12/1/mens-wrestling-iowa-state-draws-minnesota-in-national-duals-first-round"
         }
       ],
       "previousRank": null,
@@ -138,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "wow forever hotfix",
+      "title": "yoasobi",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 8 Dec 2026 20:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 9 Dec 2026 10:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "WoW Forever flings out a round of class tuning while retail WoW rolls back keybinds",
-          "source": "Massively Overpowered",
-          "url": "https://massivelyop.com/2026/12/08/wow-forever-flings-out-a-round-of-class-tuning-while-retail-wow-rolls-back-keybinds/"
+          "title": "YOASOBI、5大ドームツアー完走で32万人動員も「全部同じ曲に聞こえる」SNSで囁かれる “飽きられ説” の真相とは",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/articles/1d3b24081a89bd829dacc239b042ee110101d894"
         },
         {
-          "title": "WoW: Forever’s First Big Balancing Pass Hugely Nerfs One Class and Buffs Another",
-          "source": "Polygon.com",
-          "url": "https://www.polygon.com/wow-forever-balance-changes-hunter-nerf-rogue-buff/"
+          "title": "画像・写真 | チャン・グンソク、ファンと大忘年会開催「お疲れさま」「ありがとう」 新曲「KIZUNA」も披露 1枚目",
+          "source": "オリコンニュース",
+          "url": "https://www.oricon.co.jp/news/2498140/photo/1/"
         },
         {
-          "title": "WoW: Forever's sweeping changes to health values are a massive shake-up to the entire game, despite being thrown into a random 'hotfix' on a Tuesday",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/world-of-warcraft/wow-forevers-sweeping-changes-to-health-values-are-a-massive-shake-up-to-the-entire-game-despite-being-thrown-into-a-random-hotfix-on-a-tuesday/"
+          "title": "YOASOBI、6都市12公演巡る初のツーマンツアー『YOASOBI 2MAN ARENA TOUR 2027』開催",
+          "source": "リアルサウンド",
+          "url": "https://realsound.jp/2026/12/post-2606186.html"
         }
       ],
       "previousRank": null,
@@ -171,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "only murders cast",
+      "title": "weber state basketball",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Tue, 8 Dec 2026 20:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 9 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Only Murders in London review – back to its best. What a relief!",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/08/only-murders-in-london-review-disney-plus"
+          "title": "This week in WSU hoops: Cougars desperately seek to end road drought",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/washington-state/article/washington-state-basketball-this-week-in-wsu-hoops-cougars-desperately-seek-to-end-road-drought-294064160/"
         },
         {
-          "title": "How Selena Gomez fell in love with London while filming Only Murders",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm174v8q74dqo"
+          "title": "Washington State vs. Weber State prediction, odds, time: 2026 CBB picks for Wednesday, Dec. 9 by proven model",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/washington-state-weber-state-prediction-odds-time-2026-college-basketball-picks-wednesday-december-7/"
         },
         {
-          "title": "‘Only Murders in the Building’ Goes to London",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/04/arts/television/only-murders-in-the-building-london.html"
+          "title": "Cougars Face Wildcats in First Trip to Ogden",
+          "source": "Washington State University Athletics",
+          "url": "https://wsucougars.com/news/2026/12/08/cougars-face-wildcats-in-first-trip-to-ogden"
         }
       ],
       "previousRank": null,
@@ -204,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "round 6 nfr results",
+      "title": "club león",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 8 Dec 2026 20:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 9 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Calhoun, Henry Split Round 5: 2026 NFR Calf Roping Results, Updated World Standings",
-          "source": "CalfRoping.com",
-          "url": "https://calfroping.com/2026-nfr-calf-roping-results/"
+          "title": "Luto en el futbol mexicano; muere exdelantero de León que fue ícono del ascenso en 2012",
+          "source": "Mediotiempo",
+          "url": "https://www.mediotiempo.com/futbol/liga-mx/eder-pacheco-muere-exdelantero-leon-que-icono-del-ascenso-en-2012"
         },
         {
-          "title": "Big Matchups and Bigger Expectations Heading Into Round 5 of the 2026 NFR",
-          "source": "roundtable.io",
-          "url": "https://roundtable.io/sports/rodeo/rough-stock/big-matchups-and-bigger-expectations-heading-into-round-5-of-the-2026-nfr"
+          "title": "Reportan \"muy delicado de salud\" a exfutbolista del León que ayudó a su último ascenso",
+          "source": "LatinUS",
+          "url": "https://latinus.us/deportes/futbol-mexicano/2026/12/8/reportan-muy-delicado-de-salud-a-exfutbolista-del-leon-que-ayudo-a-su-ultimo-ascenso-184738.html"
         },
         {
-          "title": "NFR 2026 Releases Round 1 Calf Draw and Run Notes",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/nfr-2026-round-one-calf-draw"
+          "title": "El fútbol despide a un protagonista de una noche histórica que quedó grabada para siempre en la memoria de una institución y sus hinchas.",
+          "source": "emsavalles.com",
+          "url": "https://emsavalles.com/DV79432/el-futbol-despide-a-un-protagonista-de-una-noche-historica-que-quedo-grabada-para-siempre-en-la-memoria-de-una-institucion-y-sus-hinchas"
         }
       ],
       "previousRank": null,
@@ -237,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "the game awards",
+      "title": "george washington",
       "region": "Global",
       "geo": "US",
       "rank": 8,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Tue, 8 Dec 2026 20:40:00 -0800",
+      "publishedAt": "Wed, 9 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "What to Expect From The Game Awards 2026 — The Witcher 4, Resident Evil Veronica, GTA 6, and More",
-          "source": "IGN",
-          "url": "https://www.ign.com/articles/what-to-expect-from-the-game-awards-2026"
+          "title": "Book Review: George Washington and Frederick the Great: Parallel Lives, Jürgen Overhoff",
+          "source": "Independent Institute",
+          "url": "https://www.independent.org/tir/2026-27-winter/george-washington-and-frederick-the-great/"
         },
         {
-          "title": "All six Game of the Year 2026 nominees – and the three you need to play",
-          "source": "The Independent",
-          "url": "https://www.the-independent.com/extras/indybest/gadgets-tech/video-games-consoles/game-awards-2026-nominees-b3098198.html"
+          "title": "Pa. park unveils 40-foot replica of George Washington’s Delaware River crossing boat",
+          "source": "Lehighvalleylive.com",
+          "url": "https://www.lehighvalleylive.com/news/2026/12/pa-park-unveils-40-foot-replica-of-george-washingtons-delaware-river-crossing-boat.html"
         },
         {
-          "title": "Watch The Game Awards 2026 Live On Disney+",
-          "source": "Disney Plus",
-          "url": "https://www.disneyplus.com/explore/articles/game-awards-2026"
+          "title": "250th Anniversary Events To Commemorate Washington's Landing In New Jersey",
+          "source": "Patch",
+          "url": "https://patch.com/pennsylvania/newtown-pa/250th-anniversary-events-commemorate-washington-s-landing-new-jersey"
         }
       ],
       "previousRank": null,
@@ -270,30 +270,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "stephen root",
+      "title": "eastern connecticut state university",
       "region": "Global",
       "geo": "US",
       "rank": 9,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Tue, 8 Dec 2026 20:30:00 -0800",
+      "publishedAt": "Wed, 9 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Brian's GTA 6 Voice Actor, Stephen Root, Says He Recorded 15,000 of Dialogue for the Game",
-          "source": "IGN",
-          "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6"
+          "title": "Eastern Connecticut State University campus closed due to ‘unsubstantiated threat'",
+          "source": "NBC Connecticut",
+          "url": "https://www.nbcconnecticut.com/news/local/ecsu-campus-closed-due-to-unsubstantiated-threat/3803943/"
         },
         {
-          "title": "Stephen Root on ‘Widow’s Bay,’ ‘It’s Florida, Man,’ GTA 6",
-          "source": "TODAY.com",
-          "url": "https://www.today.com/video/stephen-root-talks-it-s-florida-man-and-voicing-brian-in-gta-6-274650693762"
+          "title": "Eastern Connecticut State Univ. campus closed due to 'unsubstantiated threat'",
+          "source": "fox61.com",
+          "url": "https://www.fox61.com/article/news/local/windham-county/windham-ct/eastern-connecticut-state-univ-campus-closed-due-unsubstantiated-threat/520-0aedcd4a-fd93-492f-883d-d38f6f79b40e"
         },
         {
-          "title": "GTA 6’s Brian Voice Actor Recorded 15,000 Lines of ADR",
-          "source": "Insider Gaming",
-          "url": "https://insider-gaming.com/gta-6-brian-voice-actor-15000-lines-adr/"
+          "title": "Eastern Connecticut State University closing campus due to “unsubstantiated” threat",
+          "source": "WFSB",
+          "url": "https://www.wfsb.com/2026/12/09/eastern-connecticut-state-university-closing-campus-due-unsubstantiated-threat/"
         }
       ],
       "previousRank": null,
@@ -303,30 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jeremy renner ex wife",
+      "title": "zaporizhzhia",
       "region": "Global",
       "geo": "US",
       "rank": 10,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Tue, 8 Dec 2026 20:30:00 -0800",
+      "publishedAt": "Wed, 9 Dec 2026 10:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Selling Sunset’s Sonni Pacheco Reveals Where She Stands With Ex-Husband Jeremy Renner (Exclusive)",
-          "source": "Us Weekly",
-          "url": "https://www.usmagazine.com/celebrity-news/news/where-selling-sunsets-sonni-stands-with-ex-husband-jeremy-renner/"
+          "title": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661"
         },
         {
-          "title": "Who Is Sonni Pacheco? Meet Jeremy Renner’s Ex-Wife Who Joined ‘Selling Sunset’ Season 10",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66141298/?ref_=int_nwr_1"
+          "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances",
+          "source": "Pittsburgh Post-Gazette",
+          "url": "https://www.post-gazette.com/nation-world/ukraine-russia-zelenskyy-putin-kyiv-moscow-HVCO67GDWTOENSBGYJNCCGQIFM/"
         },
         {
-          "title": "Selling Sunset star Sonni Pacheco shares rare update on relationship with ex-husband Jeremy Renner",
-          "source": "Entertainment Weekly",
-          "url": "https://ew.com/sonni-pacheco-update-relationship-ex-husband-jeremy-renner-selling-sunset-12352155"
+          "title": "Putin pledges to take Zaporizhia; Ukraine attacks kills 8 in western Russia",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
         }
       ],
       "previousRank": null,
@@ -336,30 +336,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "book",
+      "title": "psv vs atlético",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 8 Dec 2026 21:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 9 Dec 2026 11:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Frank Miller, Comic Book Titan Behind ‘Batman: Dark Knight Returns,’ ‘Sin City’ and ‘300,’ Dies at 69",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/"
+          "title": "Preview: PSV Eindhoven vs Atletico Madrid - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/champions-league/preview/psv-vs-atletico-prediction-team-news-lineups_610691.html"
         },
         {
-          "title": "Frank Miller, Comic Book Force Behind ‘Sin City,’ Batman and More, Has Died",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/08/books/frank-miller-dead.html"
+          "title": "Atleti revisit the ground where their 11-year Champions League exile ended",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/en/news/atleti-revisit-the-ground-where-their-11-year-champions-league-exile-ended-43926794"
         },
         {
-          "title": "Frank Miller, comics visionary behind ‘The Dark Knight Returns’ and ‘300,’ dies",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2026/12/08/entertainment/frank-miller-death-cec"
+          "title": "Simeone proud of 15-year Atletico tenure: \"It has brought success to the club\"",
+          "source": "BeSoccer Livescore",
+          "url": "https://www.besoccer.com/new/simeone-proud-of-15-year-atletico-tenure-it-has-brought-success-to-the-club-1446328"
         }
       ],
       "previousRank": null,
@@ -369,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "godzilla x kong supernova trailer",
+      "title": "liverpool vs porto",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 8 Dec 2026 21:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 9 Dec 2026 11:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Godzilla rescues Earth from a Kong gone wrong in Godzilla X Kong: Supernova trailer",
-          "source": "A.V. Club",
-          "url": "https://www.avclub.com/godzilla-x-kong-supernova-trailer-sam-neill"
+          "title": "Liverpool vs Porto: UEFA Champions League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/crd91gngjeqnt"
         },
         {
-          "title": "Godzilla x Kong: Supernova Film Reveals Teaser Trailer, Poster",
-          "source": "Crunchyroll",
-          "url": "https://www.crunchyroll.com/news/latest/2026/12/8/godzilla-kong-supernova-teaser-trailer-poster"
+          "title": "Injury update | Cody Gakpo and Ryan Gravenberch latest ahead of Liverpool v Porto",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/injury-update-cody-gakpo-ryan-gravenberch-fc-porto"
         },
         {
-          "title": "Evil Crystals Do a Number on King Kong in the Teaser for Godzilla x Kong: Supernova",
-          "source": "reactormag.com",
-          "url": "https://reactormag.com/godzilla-x-kong-supernova-teaser/"
+          "title": "Preview: Liverpool vs Porto - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html"
         }
       ],
       "previousRank": null,
@@ -402,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ক্যারেট",
+      "title": "dortmund vs inter",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 8 Dec 2026 20:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 9 Dec 2026 11:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "আজকের স্বর্ণের দাম: ৯ ডিসেম্বর ২০২৬",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/economics/1196337"
+          "title": "Noch ein Ausfall: Drei Überraschungen im BVB-Kader",
+          "source": "Fussball Transfers",
+          "url": "https://www.fussballtransfers.com/a7996670314874501193-noch-ein-ausfall-drei-ueberraschungen-im-bvb-kader"
         },
         {
-          "title": "নতুন দামে বিক্রি হচ্ছে সোনা, আজ ভরি কত",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/business/2026/12/09/1778347"
+          "title": "BVB (Borussia Dortmund) vs. Inter LIVE: Champions League im LIVE-TICKER",
+          "source": "DAZN",
+          "url": "https://www.dazn.com/de-DE/news/fussball/bvb-borussia-dortmund-vs-inter-live-champions-league-im-live-ticker/1oxzvywug9rol1jo1a58m6tp4c"
         },
         {
-          "title": "সোনা ক্রয়-বিক্রয় ও এক্সচেঞ্জের নতুন নিয়ম",
-          "source": "Jagonews24",
-          "url": "https://www.jagonews24.com/economy/news/1188412"
+          "title": "BVB unter Druck? So wichtig ist das CL-Spiel gegen Inter Mailand",
+          "source": "SPORT1",
+          "url": "https://www.sport1.de/tv-video/video/bvb-unter-druck-so-wichtig-ist-das-cl-spiel-gegen-inter-mailand__b7ab07f0-5216-434f-894a-508d9fcda0e5"
         }
       ],
       "previousRank": null,
@@ -435,30 +435,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "uganda vs jersey",
+      "title": "xiaomi 18",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 8 Dec 2026 20:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 9 Dec 2026 10:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "JER vs UGA, 10th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/178283/jer-vs-uga-10th-match-icc-cricket-world-cup-qualifier-play-off-2026"
+          "title": "Xiaomi 18 to debut on December 10, new color option revealed - GSMArena.com news",
+          "source": "GSMArena.com",
+          "url": "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php"
         },
         {
-          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/live-score/cricket/jersey-uganda-live-cricket-scorecard-276096"
+          "title": "Xiaomi 18 can't be priced cheaper due to Pro-level specs",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Xiaomi-18-can-t-be-priced-cheaper-due-to-Pro-level-specs.1472838.0.html"
         },
         {
-          "title": "JER vs UGA, 10th Match, ICC Cricket World Cup Qualifier Play-off 2026 - Commentary",
-          "source": "Cricbuzz",
-          "url": "https://m.cricbuzz.com/live-cricket-scores/178283/uga-vs-jer-10th-match-icc-cricket-world-cup-qualifier-play-off-2026"
+          "title": "Xiaomi 18 launches tomorrow with 3 killer upgrades confirmed",
+          "source": "Tech Advisor",
+          "url": "https://www.techadvisor.com/article/3309530/xiaomi-18-launch-design-chipset-cameras-battery-confirmed.html"
         }
       ],
       "previousRank": null,
@@ -468,30 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "কর্মকর্তা",
+      "title": "assane diao",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 8 Dec 2026 20:40:00 -0800",
+      "publishedAt": "Wed, 9 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "কর্মস্থলের সময়সূচি মেনে চলার নির্দেশ মাউশি কর্মকর্তা-কর্মচারীদের",
-          "source": "দৈনিক এদিন",
-          "url": "https://www.dailyadin.com/education/33599"
+          "title": "Real Betis vs Como: UEFA Champions League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/ckj05djdy7y4t"
         },
         {
-          "title": "কর্মকর্তা-কর্মচারীদের বিলম্বে অফিস ও আগে প্রস্থান না করার নির্দেশ",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/campus-online/2026/12/09/1778334"
+          "title": "'I'd rather win 6-5!' Manuel Pellegrini laughs off generational gap with Cesc Fabregas and takes swipe at Italian football ahead of Como clash",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/manuel-pellegrini-real-betis-como-champions-league-cesc-fabregas/blt54511ae1a4ae1aa8"
         },
         {
-          "title": "কর্মকর্তা-কর্মচারীদের বিলম্বে অফিস ও আগে প্রস্থান না করার নির্দেশ মাউশির",
-          "source": "NewsNow24",
-          "url": "https://newsnow24.com/education/WAcsIoUbqa"
+          "title": "Cesc Fàbregas without Milla and Kean for Betis in La Cartuja",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/cesc-fabregas-without-milla-and-kean-for-betis-in-la-cartuja-d51380"
         }
       ],
       "previousRank": null,
@@ -501,30 +501,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "cloud",
+      "title": "forex factory",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 8 Dec 2026 20:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 9 Dec 2026 10:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/business/global-debt-hits-record-372-trillion-ai-sovereigns-compete-cash-2026-12-08/"
+          "title": "November home sales plunge nearly 15%, even as prices finally fall",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
         },
         {
-          "title": "Microsoft, Amazon Face Tighter EU Scrutiny Over Cloud Software",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/tech/microsoft-amazon-get-tighter-eu-scrutiny-over-cloud-software-1c1b9449"
+          "title": "US NAR MONTHS' SUPPLY OF EXISTING HOMES 5.2 IN NOV. VS 5.0 IN OCT.; 4.2 IN NOV. 2025",
+          "source": "TradingView",
+          "url": "https://www.tradingview.com/news/macenews:dad6cef6e094b:0-us-nar-months-supply-of-existing-homes-5-2-in-nov-vs-5-0-in-oct-4-2-in-nov-2025/"
         },
         {
-          "title": "Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act",
-          "source": "Digital Markets Act",
-          "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+          "title": "Existing home sales fall short of expectations, signaling housing market challenges",
+          "source": "Investing.com Nigeria",
+          "url": "https://ng.investing.com/news/stock-market-news/existing-home-sales-fall-short-of-expectations-signaling-housing-market-challenges-93CH-2852280"
         }
       ],
       "previousRank": null,
@@ -534,30 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "canada vs italy",
+      "title": "abde ezzalzouli",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 8 Dec 2026 19:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 9 Dec 2026 10:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ICC Cricket World Cup Qualifier Playoff 2026: Canada vs Italy, Jersey vs Uganda – Match previews and predictions",
-          "source": "Cricket World",
-          "url": "https://www.cricketworld.com/match-predictions-icc-cricket-world-cup-qualifier-playoff-2026-9th-10th-match-canada-vs-italy-jersey-vs-uganda-9th-december-2026/114683.htm"
+          "title": "Ángel Haro: \"No me extrañaría que alguien pudiera llegar a pagar los 60 millones de la cláusula de Abde\"",
+          "source": "MARCA",
+          "url": "https://www.marca.com/futbol/betis/2026/12/08/angel-haro-me-extranaria-alguien-pudiera-llegar-pagar-60-millones-clausula-abde.html"
         },
         {
-          "title": "Canada Faces Italy in 2026 Cricket Qualifier Playoff",
-          "source": "SuaraGarut.ID",
-          "url": "https://suaragarut.id/en/canada-italy-cricket-qualifier"
+          "title": "Abde deslumbra en el Betis y el Barça se frota las manos: un traspaso le reportaría un buen ingreso",
+          "source": "El Nacional.cat",
+          "url": "https://www.elnacional.cat/es/deportes/abde-deslumbra-betis-barca-frota-manos-traspaso-reportaria-buen-ingreso_1737315_102.html"
         },
         {
-          "title": "Canada vs Italy Preview & Prediction | ICC Men's Cricket World Cup Qualifier Play-Off | Round Robin",
-          "source": "The Stats Zone",
-          "url": "https://www.thestatszone.com/canada-vs-italy-preview-prediction-icc-men-s-cricket-world-cup-qualifier-play-off-round-robin-248576"
+          "title": "El PSG pone el foco en la estrella de Marruecos y el Barcelona espera su parte",
+          "source": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/psg-pone-foco-estrella-marruecos-184007052.html"
         }
       ],
       "previousRank": null,
@@ -567,30 +567,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "australia vs new zealand",
+      "title": "antony",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "20000+",
-      "trafficValue": 20000,
-      "publishedAt": "Tue, 8 Dec 2026 18:20:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 9 Dec 2026 09:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary"
+          "title": "Spain Champions League Soccer",
+          "source": "Idaho Press",
+          "url": "http://www.idahopress.com/sports/national/spain-champions-league-soccer/image_7a75cdfd-6f14-501e-87ec-ff638561c83a.html"
         },
         {
-          "title": "Hazlewood left out for Boland as Australia name two debutants for Perth Test",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141197/aus-vs-nz-josh-hazlewood-dropped-for-scott-boland-as-australia-name-two-debutants-for-perth-test-cricbuzzcom"
+          "title": "APTOPIX Spain Champions League Soccer",
+          "source": "Corsicana Daily Sun",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/aptopix-spain-champions-league-soccer/image_45a93d38-522b-5870-a9a4-c8528ce37fa1.html"
         },
         {
-          "title": "Boland in as Australia confirm Rocchiccioli, Clayton debuts",
-          "source": "cricket.com.au",
-          "url": "https://www.cricket.com.au/news/4620323/australia-new-zealand-first-test-xi-perth-stadium-debut-jack-clayton-team-line-up-squad-changes-corey-rocchiccioli-scott-boland-four-quicks"
+          "title": "Spain Champions League Soccer",
+          "source": "Athens Daily Review",
+          "url": "https://www.athensreview.com/sports/national_sports/spain-champions-league-soccer/image_1377d25c-3a59-52a0-86c7-81719d2c0ac7.html"
         }
       ],
       "previousRank": null,
@@ -600,30 +600,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "আর্জেন্টিনা জাতীয় ফুটবল দল",
+      "title": "slovan bratislava vs shakhtar donetsk",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 8 Dec 2026 18:20:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 9 Dec 2026 09:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "রাজনৈতিক বিতর্কে বাতিল অস্ট্রেলিয়া-আর্জেন্টিনা প্রীতি ম্যাচ",
-          "source": "NewsNow24",
-          "url": "https://newsnow24.com/football/zbxlHTWbXs"
+          "title": "Slovan Bratislava vs Shakhtar Donetsk: UEFA Champions League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cqvg28x8v4w2t"
         },
         {
-          "title": "রাজনৈতিক বিতর্কে ভেস্তে গেল অস্ট্রেলিয়া-আর্জেন্টিনা ম্যাচ",
-          "source": "Bdtoday",
-          "url": "https://bdtoday.net/sports/155890"
+          "title": "Slovan Bratislava vs Shakhtar Donetsk prediction, preview & betting tips 09/12/26",
+          "source": "Football Whispers",
+          "url": "https://footballwhispers.com/blog/slovan-bratislava-vs-shakhtar-donetsk-prediction-09-12-26/"
         },
         {
-          "title": "বিতর্কে ভেস্তে গেল আর্জেন্টিনার ম্যাচ",
-          "source": "T Sports Live",
-          "url": "https://www.tsports.com/football/5795/%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87-%E0%A6%AD%E0%A7%87%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%97%E0%A7%87%E0%A6%B2-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%AE%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9A"
+          "title": "Licensable picture: UEFA Champions League - Slovan Bratislava v Shakhtar Donetsk",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/uefa-champions-league-slovan-bratislava-v-shakhtar-donetsk/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzkxQ0ZYMTI"
         }
       ],
       "previousRank": null,
@@ -633,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "শিক্ষা মন্ত্রণালয়",
+      "title": "fifa intercontinental cup",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 8 Dec 2026 18:10:00 -0800",
+      "publishedAt": "Wed, 9 Dec 2026 09:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "পিএসসি থেকে বেরিয়ে দ্রুত শিক্ষক নিয়োগ দেওয়ার বিষয়টি গুরুত্ব সহকারে দেখছি",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/what-the-education-minister-said-regarding-the-teacher-shortage-and-new-recruitments-392714"
+          "title": "FIFA 2026 World Cup final official assigned for Sundowns match",
+          "source": "KickOff",
+          "url": "https://www.kickoff.com/psl/mamelodi-sundowns/match-officials-for-fifa-challenger-cup-revealed"
         },
         {
-          "title": "শূন্য পদে শিক্ষক নিয়োগে কাজ করছে মন্ত্রণালয়: শিক্ষামন্ত্রী",
-          "source": "দৈনিক এদিন",
-          "url": "https://dailyadin.com/national/33134"
+          "title": "FIFA Appoints Jordanian Referee Adham Makhadmeh for Mamelodi Sundowns’ Challenge Cup Clash",
+          "source": "Africa Top Sports",
+          "url": "https://en.africatopsports.com/fifa-appoints-jordanian-referee-adham-makhadmeh-for-mamelodi-sundowns-challenge-cup-clash/"
         },
         {
-          "title": "৯ম শিক্ষক নিয়োগ বিজ্ঞপ্তি কবে, যা বলছে মন্ত্রণালয়",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/ntrca/286074"
+          "title": "The Sundowns Players Who Did Not Travel To Qatar",
+          "source": "Soccer Laduma",
+          "url": "https://www.soccerladuma.co.za/psl/mamelodi-sundowns/the-mamelodi-sundowns-players-who-did-not-travel-to-qatar"
         }
       ],
       "previousRank": null,
