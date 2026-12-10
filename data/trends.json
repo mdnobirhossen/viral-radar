@@ -1,563 +1,35 @@
 {
-  "updatedAt": "2026-12-09T19:16:59.067423+00:00",
+  "updatedAt": "2026-12-10T08:30:51.875448+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 12,
+  "historySnapshots": 13,
   "feedErrors": [],
   "trends": [
     {
-      "title": "scott clifton",
+      "title": "melania trump",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 9 Dec 2026 11:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "‘General Hospital’ Brings Back Scott Clifton To Reprise Role As Dillon Quartermaine",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/general-hospital-scott-clifton-returns-dillon-quartermaine-1237245120/"
-        },
-        {
-          "title": "Scott Clifton Leaving ‘B&B’ for ‘General Hospital’: Inside Dillon’s Return After 20 Years",
-          "source": "TV Insider",
-          "url": "https://www.tvinsider.com/1308047/scott-clifton-general-hospital-return-dillon-quartermaine/"
-        },
-        {
-          "title": "‘General Hospital’: Scott Clifton to Return as Dillon Quartermaine After 17 Years on ‘The Bold and the Beautiful’",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/general-hospital-scott-clifton-returns-leaving-bold-and-beautiful-1236970289/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "theft",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 10:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Police break up alleged juvenile car theft ring in New Mexico",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://abcnews.com/US/police-break-alleged-juvenile-car-theft-ring-new/story?id=138787385"
-        },
-        {
-          "title": "Santa Fe police use drone to track four juveniles after car theft spree",
-          "source": "KOAT",
-          "url": "https://www.koat.com/article/santa-fe-police-break-up-a-juvenile-car-theft-ring/74646327"
-        },
-        {
-          "title": "Four auto theft suspects, ages 12-14, arrested in Santa Fe",
-          "source": "KOB 4",
-          "url": "https://www.kob.com/news/top-news/four-auto-theft-suspects-ages-12-14-arrested-in-santa-fe/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "jim furyk",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 10:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Jim Furyk, Dottie Pepper, Inbee Park highlight 2027 World Golf Hall of Fame class",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/golf/breaking-news/article/jim-furyk-dottie-pepper-inbee-park-highlight-2027-world-golf-hall-of-fame-class-213320561.html"
-        },
-        {
-          "title": "Furyk, Harmon, Pepper among 6 elected to the World Golf HOF",
-          "source": "ESPN",
-          "url": "https://www.espn.com/golf/story/_/id/50714912/jim-furyk-butch-harmon-dottie-pepper-6-elected-world-golf-hall-fame"
-        },
-        {
-          "title": "Butch Harmon emotional over 2027 World Golf Hall of Fame induction: 'It's almost unreal'",
-          "source": "Golf Channel",
-          "url": "https://www.golfchannel.com/watch/golf-central/butch-harmon-emotional-over-2027-world-golf-hall-of-fame-induction-its-almost-unreal"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "bo bassett",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 10:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "2026 National Duals Invitational Prize Money And Payout Breakdown",
-          "source": "FloWrestling",
-          "url": "https://www.flowrestling.org/articles/16556453-2026-national-duals-invitational-prize-money-and-payout-breakdown"
-        },
-        {
-          "title": "No. 14 Wrestling Set for 2026 National Duals Invitational",
-          "source": "Rutgers University Athletics",
-          "url": "https://scarletknights.com/news/2026/12/9/no-14-wrestling-set-for-2026-national-duals-invitational"
-        },
-        {
-          "title": "Iowa State Draws Minnesota in National Duals First Round",
-          "source": "Iowa State Athletics",
-          "url": "https://cyclones.com/news/2026/12/1/mens-wrestling-iowa-state-draws-minnesota-in-national-duals-first-round"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "yoasobi",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 10:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "YOASOBI、5大ドームツアー完走で32万人動員も「全部同じ曲に聞こえる」SNSで囁かれる “飽きられ説” の真相とは",
-          "source": "Yahoo!ニュース",
-          "url": "https://news.yahoo.co.jp/articles/1d3b24081a89bd829dacc239b042ee110101d894"
-        },
-        {
-          "title": "画像・写真 | チャン・グンソク、ファンと大忘年会開催「お疲れさま」「ありがとう」 新曲「KIZUNA」も披露 1枚目",
-          "source": "オリコンニュース",
-          "url": "https://www.oricon.co.jp/news/2498140/photo/1/"
-        },
-        {
-          "title": "YOASOBI、6都市12公演巡る初のツーマンツアー『YOASOBI 2MAN ARENA TOUR 2027』開催",
-          "source": "リアルサウンド",
-          "url": "https://realsound.jp/2026/12/post-2606186.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "weber state basketball",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Wed, 9 Dec 2026 10:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "This week in WSU hoops: Cougars desperately seek to end road drought",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/washington-state/article/washington-state-basketball-this-week-in-wsu-hoops-cougars-desperately-seek-to-end-road-drought-294064160/"
-        },
-        {
-          "title": "Washington State vs. Weber State prediction, odds, time: 2026 CBB picks for Wednesday, Dec. 9 by proven model",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/washington-state-weber-state-prediction-odds-time-2026-college-basketball-picks-wednesday-december-7/"
-        },
-        {
-          "title": "Cougars Face Wildcats in First Trip to Ogden",
-          "source": "Washington State University Athletics",
-          "url": "https://wsucougars.com/news/2026/12/08/cougars-face-wildcats-in-first-trip-to-ogden"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "club león",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 10:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Luto en el futbol mexicano; muere exdelantero de León que fue ícono del ascenso en 2012",
-          "source": "Mediotiempo",
-          "url": "https://www.mediotiempo.com/futbol/liga-mx/eder-pacheco-muere-exdelantero-leon-que-icono-del-ascenso-en-2012"
-        },
-        {
-          "title": "Reportan \"muy delicado de salud\" a exfutbolista del León que ayudó a su último ascenso",
-          "source": "LatinUS",
-          "url": "https://latinus.us/deportes/futbol-mexicano/2026/12/8/reportan-muy-delicado-de-salud-a-exfutbolista-del-leon-que-ayudo-a-su-ultimo-ascenso-184738.html"
-        },
-        {
-          "title": "El fútbol despide a un protagonista de una noche histórica que quedó grabada para siempre en la memoria de una institución y sus hinchas.",
-          "source": "emsavalles.com",
-          "url": "https://emsavalles.com/DV79432/el-futbol-despide-a-un-protagonista-de-una-noche-historica-que-quedo-grabada-para-siempre-en-la-memoria-de-una-institucion-y-sus-hinchas"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "george washington",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 10:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Book Review: George Washington and Frederick the Great: Parallel Lives, Jürgen Overhoff",
-          "source": "Independent Institute",
-          "url": "https://www.independent.org/tir/2026-27-winter/george-washington-and-frederick-the-great/"
-        },
-        {
-          "title": "Pa. park unveils 40-foot replica of George Washington’s Delaware River crossing boat",
-          "source": "Lehighvalleylive.com",
-          "url": "https://www.lehighvalleylive.com/news/2026/12/pa-park-unveils-40-foot-replica-of-george-washingtons-delaware-river-crossing-boat.html"
-        },
-        {
-          "title": "250th Anniversary Events To Commemorate Washington's Landing In New Jersey",
-          "source": "Patch",
-          "url": "https://patch.com/pennsylvania/newtown-pa/250th-anniversary-events-commemorate-washington-s-landing-new-jersey"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "eastern connecticut state university",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 10:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Eastern Connecticut State University campus closed due to ‘unsubstantiated threat'",
-          "source": "NBC Connecticut",
-          "url": "https://www.nbcconnecticut.com/news/local/ecsu-campus-closed-due-to-unsubstantiated-threat/3803943/"
-        },
-        {
-          "title": "Eastern Connecticut State Univ. campus closed due to 'unsubstantiated threat'",
-          "source": "fox61.com",
-          "url": "https://www.fox61.com/article/news/local/windham-county/windham-ct/eastern-connecticut-state-univ-campus-closed-due-unsubstantiated-threat/520-0aedcd4a-fd93-492f-883d-d38f6f79b40e"
-        },
-        {
-          "title": "Eastern Connecticut State University closing campus due to “unsubstantiated” threat",
-          "source": "WFSB",
-          "url": "https://www.wfsb.com/2026/12/09/eastern-connecticut-state-university-closing-campus-due-unsubstantiated-threat/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "zaporizhzhia",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 10:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Russia says it is planning to storm Ukraine’s Zaporizhzhia, a key target in Putin’s war",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/world/ukraine/russia-planning-storm-ukraines-zaporizhzhia-key-target-putins-war-rcna613661"
-        },
-        {
-          "title": "Russian military claims troops are closing in on a major Ukrainian city as Putin vows more advances",
-          "source": "Pittsburgh Post-Gazette",
-          "url": "https://www.post-gazette.com/nation-world/ukraine-russia-zelenskyy-putin-kyiv-moscow-HVCO67GDWTOENSBGYJNCCGQIFM/"
-        },
-        {
-          "title": "Putin pledges to take Zaporizhia; Ukraine attacks kills 8 in western Russia",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "psv vs atlético",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 11:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Preview: PSV Eindhoven vs Atletico Madrid - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/champions-league/preview/psv-vs-atletico-prediction-team-news-lineups_610691.html"
-        },
-        {
-          "title": "Atleti revisit the ground where their 11-year Champions League exile ended",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/news/atleti-revisit-the-ground-where-their-11-year-champions-league-exile-ended-43926794"
-        },
-        {
-          "title": "Simeone proud of 15-year Atletico tenure: \"It has brought success to the club\"",
-          "source": "BeSoccer Livescore",
-          "url": "https://www.besoccer.com/new/simeone-proud-of-15-year-atletico-tenure-it-has-brought-success-to-the-club-1446328"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "liverpool vs porto",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 2,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 11:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Liverpool vs Porto: UEFA Champions League stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/crd91gngjeqnt"
-        },
-        {
-          "title": "Injury update | Cody Gakpo and Ryan Gravenberch latest ahead of Liverpool v Porto",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/injury-update-cody-gakpo-ryan-gravenberch-fc-porto"
-        },
-        {
-          "title": "Preview: Liverpool vs Porto - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/liverpool/champions-league/preview/liverpool-vs-porto-prediction-team-news-lineups_610734.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "dortmund vs inter",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 9 Dec 2026 11:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Noch ein Ausfall: Drei Überraschungen im BVB-Kader",
-          "source": "Fussball Transfers",
-          "url": "https://www.fussballtransfers.com/a7996670314874501193-noch-ein-ausfall-drei-ueberraschungen-im-bvb-kader"
-        },
-        {
-          "title": "BVB (Borussia Dortmund) vs. Inter LIVE: Champions League im LIVE-TICKER",
-          "source": "DAZN",
-          "url": "https://www.dazn.com/de-DE/news/fussball/bvb-borussia-dortmund-vs-inter-live-champions-league-im-live-ticker/1oxzvywug9rol1jo1a58m6tp4c"
-        },
-        {
-          "title": "BVB unter Druck? So wichtig ist das CL-Spiel gegen Inter Mailand",
-          "source": "SPORT1",
-          "url": "https://www.sport1.de/tv-video/video/bvb-unter-druck-so-wichtig-ist-das-cl-spiel-gegen-inter-mailand__b7ab07f0-5216-434f-894a-508d9fcda0e5"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "xiaomi 18",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 10:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Xiaomi 18 to debut on December 10, new color option revealed - GSMArena.com news",
-          "source": "GSMArena.com",
-          "url": "https://www.gsmarena.com/xiaomi_18_to_debut_on_december_10_new_color_option_revealed-news-75794.php"
-        },
-        {
-          "title": "Xiaomi 18 can't be priced cheaper due to Pro-level specs",
-          "source": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/Xiaomi-18-can-t-be-priced-cheaper-due-to-Pro-level-specs.1472838.0.html"
-        },
-        {
-          "title": "Xiaomi 18 launches tomorrow with 3 killer upgrades confirmed",
-          "source": "Tech Advisor",
-          "url": "https://www.techadvisor.com/article/3309530/xiaomi-18-launch-design-chipset-cameras-battery-confirmed.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "assane diao",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 9 Dec 2026 10:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Real Betis vs Como: UEFA Champions League stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/ckj05djdy7y4t"
-        },
-        {
-          "title": "'I'd rather win 6-5!' Manuel Pellegrini laughs off generational gap with Cesc Fabregas and takes swipe at Italian football ahead of Como clash",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/manuel-pellegrini-real-betis-como-champions-league-cesc-fabregas/blt54511ae1a4ae1aa8"
-        },
-        {
-          "title": "Cesc Fàbregas without Milla and Kean for Betis in La Cartuja",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/cesc-fabregas-without-milla-and-kean-for-betis-in-la-cartuja-d51380"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "forex factory",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 9 Dec 2026 10:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "November home sales plunge nearly 15%, even as prices finally fall",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html"
-        },
-        {
-          "title": "US NAR MONTHS' SUPPLY OF EXISTING HOMES 5.2 IN NOV. VS 5.0 IN OCT.; 4.2 IN NOV. 2025",
-          "source": "TradingView",
-          "url": "https://www.tradingview.com/news/macenews:dad6cef6e094b:0-us-nar-months-supply-of-existing-homes-5-2-in-nov-vs-5-0-in-oct-4-2-in-nov-2025/"
-        },
-        {
-          "title": "Existing home sales fall short of expectations, signaling housing market challenges",
-          "source": "Investing.com Nigeria",
-          "url": "https://ng.investing.com/news/stock-market-news/existing-home-sales-fall-short-of-expectations-signaling-housing-market-challenges-93CH-2852280"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "abde ezzalzouli",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Wed, 9 Dec 2026 10:00:00 -0800",
+      "publishedAt": "Thu, 10 Dec 2026 00:10:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Ángel Haro: \"No me extrañaría que alguien pudiera llegar a pagar los 60 millones de la cláusula de Abde\"",
-          "source": "MARCA",
-          "url": "https://www.marca.com/futbol/betis/2026/12/08/angel-haro-me-extranaria-alguien-pudiera-llegar-pagar-60-millones-clausula-abde.html"
+          "title": "Melania Trump shares a fashion moment with a toddler during a holiday visit at a children's hospital",
+          "source": "AP News",
+          "url": "https://apnews.com/video/melania-trump-visits-young-patients-at-childrens-hospital-for-annual-holiday-tradition-3c7584d62fca4c7ca84f0ea3768cdf83"
         },
         {
-          "title": "Abde deslumbra en el Betis y el Barça se frota las manos: un traspaso le reportaría un buen ingreso",
-          "source": "El Nacional.cat",
-          "url": "https://www.elnacional.cat/es/deportes/abde-deslumbra-betis-barca-frota-manos-traspaso-reportaria-buen-ingreso_1737315_102.html"
+          "title": "Melania Trump spreads holiday cheer at DC children's hospital",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/picture-gallery/news/politics/2026/12/08/melania-trump-visits-childrens-national-hospital-holidays-photos/93154145007/"
         },
         {
-          "title": "El PSG pone el foco en la estrella de Marruecos y el Barcelona espera su parte",
-          "source": "Yahoo",
-          "url": "https://es-us.noticias.yahoo.com/deportes/psg-pone-foco-estrella-marruecos-184007052.html"
+          "title": "Kids steal show as Melania Trump visits sick youngsters, with one trying to take over her book reading",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/08/us-news/kids-steal-show-as-melania-trump-visits-sick-youngsters-for-pre-christmas-reading/"
         }
       ],
       "previousRank": null,
@@ -567,30 +39,558 @@
       "previousTrafficValue": null
     },
     {
-      "title": "antony",
+      "title": "kon knueppel injury",
+      "region": "Global",
+      "geo": "US",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 10 Dec 2026 00:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Hornets Provide Kon Knueppel Injury Update, Game Status vs. Knicks",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/hornets-kon-knueppel-injury-game-021226040.html"
+        },
+        {
+          "title": "Pelle Larsson (ankle) upgraded to available Monday",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/pelle-larsson-ankle-upgraded-to-available-monday"
+        },
+        {
+          "title": "Kon Knueppel progresses to individual basketball activity",
+          "source": "HoopsHype",
+          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/kon-knueppel-progresses-to-individual-basketball-activity/93149865007/"
+        }
+      ],
+      "previousRank": 9,
+      "rankChange": 7,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
+    },
+    {
+      "title": "price of oil",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Current price of oil as of December 9, 2026",
+          "source": "Fortune",
+          "url": "https://fortune.com/article/price-of-oil-12-09-2026/"
+        },
+        {
+          "title": "Current price of oil as of December 8, 2026",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/energy/articles/current-price-oil-december-8-134500925.html"
+        },
+        {
+          "title": "DAILY OIL PRICE: December 9, 2026",
+          "source": "Odessa American",
+          "url": "https://www.oaoa.com/local-news/daily-oil-price-december-9-2026/"
+        }
+      ],
+      "previousRank": 5,
+      "rankChange": 2,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
+    },
+    {
+      "title": "tuten",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Jaguars will miss key players in Week 13 game vs. Bears | 'The NFL Report'",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/videos/jaguars-will-miss-key-players-in-week-13-game-vs-bears-the-nfl-report"
+        },
+        {
+          "title": "Is Bhayshul Tuten Out for the Season? Injury Update and Fantasy Football Outlook (Week 14)",
+          "source": "RotoBaller",
+          "url": "https://www.rotoballer.com/is-bhayshul-tuten-out-for-the-season-injury-update-and-fantasy-football-outlook-week-14/2016038"
+        },
+        {
+          "title": "Injured Jaguars hope to find a way to win in Week 13 vs. the 9-2 Bears",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50679746/injured-jaguars-enter-big-game-vs-bears-week-13"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "погода завтра",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Морозами и снегопадами завершится рабочая неделя в районах Приангарья",
+          "source": "Байкал24",
+          "url": "https://baikal24.ru/text/10-12-2026/041/"
+        },
+        {
+          "title": "Небольшой снег ожидается в Иркутске в пятницу",
+          "source": "НИА-Байкал",
+          "url": "https://www.38rus.com/more/115841"
+        },
+        {
+          "title": "Прогноз на 11–13 декабря: в Иркутске резко потеплеет к воскресенью",
+          "source": "ФедералПресс",
+          "url": "https://fedpress.ru/news/38/society/3463163"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "tqqq",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "TQQQ: The Right Tool At The Wrong Time (NASDAQ:TQQQ)",
+          "source": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4976144-tqqq-the-right-tool-at-the-wrong-time"
+        },
+        {
+          "title": "Understanding the Setup: (TQQQ) and Scalable Risk",
+          "source": "Stock Traders Daily",
+          "url": "https://news.stocktradersdaily.com/news_release/149/Understanding_the_Setup:_TQQQ_and_Scalable_Risk_120926074201_1796820121.html"
+        },
+        {
+          "title": "TQQQ Faces Resistance as Analysts Warn of Market Risks",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/tqqq-resistance-market-risks"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "bill skarsgård",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Nicolas Cage and Bill Skarsgård Face off in Official Trailer for 'Lords of War'",
+          "source": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/nicolas-cage-bill-skarsgard-lords-of-war-official-trailer-release-info"
+        },
+        {
+          "title": "Nicolas Cage Officially Returns to His 21-Year-Old Crime Thriller With Bill Skarsgård",
+          "source": "Collider",
+          "url": "https://collider.com/lords-of-war-trailer-nicolas-cage-bill-skarsgard/"
+        },
+        {
+          "title": "Cage & Skarsgård Battle in 'Lords of War' Sequel Full Official Trailer",
+          "source": "FirstShowing.net",
+          "url": "https://www.firstshowing.net/2026/cage-skarsgard-battle-in-lords-of-war-sequel-full-official-trailer/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "chuck grassley",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Grassley pays tribute to Ernst on Senate floor",
+          "source": "KCCI",
+          "url": "https://www.kcci.com/article/grassley-pays-tribute-to-ernst-on-senate-floor/74658331"
+        },
+        {
+          "title": "RT @SenJohnBarrasso: For twelve years in the Senate, @SenJoniErnst has made life uncomfortable for heavy-handed bureaucrats. At the same ti…",
+          "source": "Forth.News",
+          "url": "https://www.forth.news/lists/ussen-ernst/ChoBBN3iJtYPmxqrzGXic"
+        },
+        {
+          "title": "MEDIA ADVISORY | Sen. Joni Ernst to Deliver Farewell Address on Senate Floor",
+          "source": "Senator Joni Ernst (.gov)",
+          "url": "https://www.ernst.senate.gov/news/press-releases/media-advisory_sen-joni-ernst-to-deliver-farewell-address-on-senate-floor"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ricky martin",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Del Mundial a los 'therians': lo que más despertó la curiosidad de los latinos en Google en 2026",
+          "source": "Telemundo",
+          "url": "https://www.telemundo.com/noticias/noticias-telemundo-mediodia/estados-unidos/video/del-mundial-a-los-therians-lo-que-mas-desperto-la-curiosidad-de-los-latinos-en-google-en-2026-tmvo13252871"
+        },
+        {
+          "title": "Búsquedas en español en Google en 2026, ¿qué buscarón más los latinos en EEUU durante este año?",
+          "source": "Univision",
+          "url": "https://www.univision.com/shows/la-voz-de-la-manana/busquedas-en-espanol-en-google-en-2026-que-buscaron-mas-los-latinos-en-eeuu-durante-este-ano-video"
+        },
+        {
+          "title": "Therians, Oliver Tree, “six seven” y el Mundial: las tendencias más búsquedas en Google por los mexicanos en 2026",
+          "source": "WIRED",
+          "url": "https://es.wired.com/articulos/therians-oliver-tree-six-seven-y-el-mundial-las-tendencias-mas-busquedas-en-google-por-los-mexicanos-en-2026"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "kanye west",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Kanye West’s Minimalist Calabasas Condo Lists for $2.8 Million",
+          "source": "Robb Report",
+          "url": "https://robbreport.com/shelter/celebrity-homes/kanye-west-condo-calabasas-1238898137/"
+        },
+        {
+          "title": "Kanye West’s Calabasas Condo in Photos",
+          "source": "Yahoo Lifestyle Singapore",
+          "url": "https://sg.style.yahoo.com/kanye-west-calabasas-condo-photos-135939646.html"
+        },
+        {
+          "title": "Kanye West Lists $2.75 Million California Condo Amid Foreclosure Lawsuit",
+          "source": "Mansion Global",
+          "url": "https://www.mansionglobal.com/articles/kanye-west-lists-2-75-million-california-condo-amid-foreclosure-lawsuit-6f1a50d3"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ঢাকা বিশ্ববিদ্যালয়",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 10 Dec 2026 00:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "ঢাবিতে বো/মা হা/মলার হু/মকির ঘটনায় গ্রেফতার ১",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/id-393061"
+        },
+        {
+          "title": "ঢাকা বিশ্ববিদ্যালয় এলাকায় বোমা হামলার হুমকিদাতা গ্রেপ্তার",
+          "source": "The Daily Campus",
+          "url": "https://thedailycampus.com/universities/286384"
+        },
+        {
+          "title": "ঢাবিতে বোমা হামলার হুমকি দিয়ে বরিশালে আত্মগোপন, গ্রেপ্তার ২২ বছর বয়সী যুবক",
+          "source": "thenews24.com",
+          "url": "https://www.thenews24.com/crime/news/97155"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "devon conway",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Thu, 10 Dec 2026 00:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Jimmy Neesham Blasts Broadcast Graphic Putting Devon Conway's Weight at 76% Forward",
+          "source": "Wisevoter",
+          "url": "https://wisevoter.com/world/au/2026/12/10/neesham-criticises-conway-weight-graphic"
+        },
+        {
+          "title": "'Biggest load of crap' - Jimmy Neesham slams weight transfer graphic",
+          "source": "CricTracker",
+          "url": "https://www.crictracker.com/cricket-news/biggest-load-of-crap-jimmy-neesham-slams-weight-transfer-graphic-7290/"
+        },
+        {
+          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "কুকি-চিন ন্যাশনাল ফ্রন্ট",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "কেএনএফের হাতে জিম্মি ৩ জন ‘বেঁচে আছেন’, উদ্ধার না হওয়া পর্যন্ত আলোচনা-অভিযান চলবে",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3988646"
+        },
+        {
+          "title": "ঢাকা বিশ্ববিদ্যালয়ের প্রাক্তন পড়ুয়ার নেতৃত্বেই ‘স্বাধীন’ চট্টগ্রাম গড়তে চায় কেএনএফ! কে এই লনচেন বম",
+          "source": "Sangbad Pratidin",
+          "url": "https://www.sangbadpratidin.in/bangladesh/who-is-nathan-bom-the-terror-of-bangladesh/pid/1459550/"
+        },
+        {
+          "title": "জিম্মিদের অবস্থান শনাক্ত, উদ্ধারে চলছে সমন্বিত অভিযান",
+          "source": "The Bangladesh Today",
+          "url": "https://thebangladeshtoday.com/bangla/bangladesh/2026/12/10/175779"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "dune 3",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 9 Dec 2026 23:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Dune: Part Three review: The last film in the sci-fi trilogy is a 'shockingly bleak' but 'superficial' blockbuster ★★★☆☆",
+          "source": "BBC",
+          "url": "https://www.bbc.com/culture/article/20261209-dune-part-three-review"
+        },
+        {
+          "title": "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/"
+        },
+        {
+          "title": "Dune: Part Three review – Denis Villeneuve’s stunningly spectacular sci-fi fable reaches its monumental conclusion",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "13",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 9 Dec 2026 23:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "RUCSU audit yet to begin 13 days after board formation",
+          "source": "The Financial Express",
+          "url": "https://thefinancialexpress.com.bd/others/rucsu-audit-yet-to-begin-13-days-after-board-formation"
+        },
+        {
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cr782q4gv2glo"
+        },
+        {
+          "title": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in Houthi attack",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk"
+        }
+      ],
+      "previousRank": 3,
+      "rankChange": -2,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
+    },
+    {
+      "title": "সামুদ্রিক",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 9 Dec 2026 23:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "সমুদ্রের তলদেশে লুকানো বন, নিউইয়র্কের চেয়ে ১৯ গুণ বড়",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/south-america/5o8oughdgf"
+        },
+        {
+          "title": "ব্রাজিলের উপকূলে বিশ্বের বৃহত্তম গ্রীষ্মমণ্ডলীয় সামুদ্রিক বনের সন্ধান",
+          "source": "Channel i Online",
+          "url": "https://www.channelionline.com/brazil-largest-tropical-forest-found/"
+        },
+        {
+          "title": "সমুদ্রের তলদেশে বিশ্বের বৃহত্তম সামুদ্রিক বন আবিষ্কার, আয়তনে নিউইয়র্কের ১৯ গুণ বড়",
+          "source": "RTV News",
+          "url": "https://rtvonline.com/nature/420823"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "avengers doomsday movie",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 9 Dec 2026 22:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "How to get Avengers: Doomsday tickets in Dhaka",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/life-living/news/how-get-avengers-doomsday-tickets-dhaka-4356561"
+        },
+        {
+          "title": "Avengers: Doomsday's Rs 10k Ticket Price In Mumbai Theatre Leaves Parth Samthaan Stunned: ‘Hype Is Real’",
+          "source": "News18",
+          "url": "https://www.news18.com/movies/hollywood/avengers-doomsdays-rs-10k-ticket-price-in-mumbai-theatre-leaves-parth-samthaan-stunned-hype-is-real-ws-l-10458528.html"
+        },
+        {
+          "title": "Avengers: Doomsday Advance Booking - MCU Film To Surpass Jawan’s Opening Day Collection?",
+          "source": "Mashable India",
+          "url": "https://in.mashable.com/entertainment/117139/avengers-doomsday-advance-booking-mcu-film-to-surpass-jawans-opening-day-collection"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "tin",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 09:30:00 -0800",
+      "publishedAt": "Wed, 9 Dec 2026 21:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Spain Champions League Soccer",
-          "source": "Idaho Press",
-          "url": "http://www.idahopress.com/sports/national/spain-champions-league-soccer/image_7a75cdfd-6f14-501e-87ec-ff638561c83a.html"
+          "title": "Bầu Đức tiến thêm bước lớn trong kế hoạch đưa cà phê ra thị trường quốc tế",
+          "source": "MoneyF",
+          "url": "https://moneyf.vn/bau-duc-tien-them-buoc-lon-trong-ke-hoach-dua-ca-p-uzsmgza3"
         },
         {
-          "title": "APTOPIX Spain Champions League Soccer",
-          "source": "Corsicana Daily Sun",
-          "url": "https://www.corsicanadailysun.com/sports/national_sports/aptopix-spain-champions-league-soccer/image_45a93d38-522b-5870-a9a4-c8528ce37fa1.html"
+          "title": "HAGL đón nhận chứng nhận quốc tế uy tín cho 4.000 ha cà phê",
+          "source": "Báo Tiền Phong",
+          "url": "https://tienphong.vn/hagl-don-nhan-chung-nhan-quoc-te-uy-tin-cho-4000-ha-ca-phe-post1901871.tpo"
         },
         {
-          "title": "Spain Champions League Soccer",
-          "source": "Athens Daily Review",
-          "url": "https://www.athensreview.com/sports/national_sports/spain-champions-league-soccer/image_1377d25c-3a59-52a0-86c7-81719d2c0ac7.html"
+          "title": "Bầu Đức có gần 3.800ha cà phê đạt chứng nhận, 3 tuần trước khi EU siết luật chống phá rừng",
+          "source": "CafeBiz",
+          "url": "https://cafebiz.vn/bau-duc-co-gan-3800ha-ca-phe-dat-chung-nhan-3-tuan-truoc-khi-eu-siet-luat-chong-pha-rung-176261210151225391.chn"
         }
       ],
       "previousRank": null,
@@ -600,30 +600,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "slovan bratislava vs shakhtar donetsk",
+      "title": "সঞ্চয়",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 09:30:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 9 Dec 2026 21:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Slovan Bratislava vs Shakhtar Donetsk: UEFA Champions League stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cqvg28x8v4w2t"
+          "title": "সঞ্চয়পত্রের সার্ভার বন্ধ কেন, মুনাফা ও টাকা তুলতে পারছেন না গ্রাহক",
+          "source": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/business/money-and-investment/986412/%E0%A6%B8%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A7%9F%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%95%E0%A7%87%E0%A6%A8-%E0%A6%AE%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AB%E0%A6%BE-%E0%A6%93-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A6%A4%E0%A7%87"
         },
         {
-          "title": "Slovan Bratislava vs Shakhtar Donetsk prediction, preview & betting tips 09/12/26",
-          "source": "Football Whispers",
-          "url": "https://footballwhispers.com/blog/slovan-bratislava-vs-shakhtar-donetsk-prediction-09-12-26/"
+          "title": "বগুড়া ডাকঘরের সঞ্চয়ী হিসাবে টাকা জমা দেওয়ার অনলাইন কার্যক্রম বন্ধ",
+          "source": "karatoa.com.bd",
+          "url": "https://www.dailykaratoa.com/article/194194"
         },
         {
-          "title": "Licensable picture: UEFA Champions League - Slovan Bratislava v Shakhtar Donetsk",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/uefa-champions-league-slovan-bratislava-v-shakhtar-donetsk/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQzkxQ0ZYMTI"
+          "title": "সঞ্চয়পত্রের সার্ভার আপগ্রেডেশনে ভোগান্তি, বিপাকে হাজারো গ্রাহক",
+          "source": "Views Bangladesh",
+          "url": "https://bn.viewsbangladesh.com/sanchayapatra-server-upgrade-disrupts-services-hundreds-of-customers-face-hardship/"
         }
       ],
       "previousRank": null,
@@ -633,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "fifa intercontinental cup",
+      "title": "মির্জা ফখরুল ইসলাম আলমগীর",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 9 Dec 2026 09:20:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 9 Dec 2026 21:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "FIFA 2026 World Cup final official assigned for Sundowns match",
-          "source": "KickOff",
-          "url": "https://www.kickoff.com/psl/mamelodi-sundowns/match-officials-for-fifa-challenger-cup-revealed"
+          "title": "রেকো ডিক খনিতে হামলা, মধ্যপ্রাচ্যে প্রভাব বাড়ানোর পথে চ্যালেঞ্জে পাকিস্তান",
+          "source": "Banglanews24",
+          "url": "https://www.banglanews24.com/international/news/bd/1698917.details"
         },
         {
-          "title": "FIFA Appoints Jordanian Referee Adham Makhadmeh for Mamelodi Sundowns’ Challenge Cup Clash",
-          "source": "Africa Top Sports",
-          "url": "https://en.africatopsports.com/fifa-appoints-jordanian-referee-adham-makhadmeh-for-mamelodi-sundowns-challenge-cup-clash/"
+          "title": "প্রতিকূল পরিস্থিতির মধ্য দিয়েই সফল হয়েছেন বেগম রোকেয়া ও খালেদা জিয়া: প্রেসিডেন্ট",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/972969"
         },
         {
-          "title": "The Sundowns Players Who Did Not Travel To Qatar",
-          "source": "Soccer Laduma",
-          "url": "https://www.soccerladuma.co.za/psl/mamelodi-sundowns/the-mamelodi-sundowns-players-who-did-not-travel-to-qatar"
+          "title": "দেশের যত পরিবর্তন জিয়া পরিবারের হাত ধরেই এসেছে: রাষ্ট্রপতি",
+          "source": "স্টার নিউজ",
+          "url": "https://starnews.com.bd/national/30932/all-the-changes-in-the-country-have-come-about-through-the-zia-family-president.html"
         }
       ],
       "previousRank": null,

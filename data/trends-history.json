@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T19:16:59.067423+00:00",
+  "updatedAt": "2026-12-10T08:30:51.875448+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 12,
+  "snapshotCount": 13,
   "snapshots": [
     {
       "timestamp": "2026-12-05T21:33:32.024144+00:00",
@@ -1741,6 +1741,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-10T08:30:51.875448+00:00",
+      "trends": [
+        {
+          "title": "melania trump",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "kon knueppel injury",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "price of oil",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "tuten",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "погода завтра",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "tqqq",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "bill skarsgård",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "chuck grassley",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "ricky martin",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "kanye west",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "ঢাকা বিশ্ববিদ্যালয়",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "devon conway",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "কুকি-চিন ন্যাশনাল ফ্রন্ট",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "dune 3",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "13",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "সামুদ্রিক",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "avengers doomsday movie",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "tin",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "সঞ্চয়",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "মির্জা ফখরুল ইসলাম আলমগীর",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "1000+",
+          "trafficValue": 1000
         }
       ]
     }
