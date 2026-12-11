@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-10T08:30:51.875448+00:00",
+  "updatedAt": "2026-12-11T02:02:17.033688+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 13,
+  "historySnapshots": 14,
   "feedErrors": [],
   "trends": [
     {
-      "title": "melania trump",
+      "title": "capitals vs kraken",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 10 Dec 2026 00:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 10 Dec 2026 17:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Melania Trump shares a fashion moment with a toddler during a holiday visit at a children's hospital",
-          "source": "AP News",
-          "url": "https://apnews.com/video/melania-trump-visits-young-patients-at-childrens-hospital-for-annual-holiday-tradition-3c7584d62fca4c7ca84f0ea3768cdf83"
+          "title": "\"Little Pro\" Has Big Expectations of Himself",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/capitals/news/little-pro-has-big-expectations-of-himself"
         },
         {
-          "title": "Melania Trump spreads holiday cheer at DC children's hospital",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/picture-gallery/news/politics/2026/12/08/melania-trump-visits-childrens-national-hospital-holidays-photos/93154145007/"
+          "title": "Capitals morning skate: Latest on Jakob Chychrun and Jordan Kyrou’s injury recovery, Spencer Carbery on Ilya Protas, and Logan Thompson back in net",
+          "source": "RMNB",
+          "url": "https://russianmachineneverbreaks.com/2026/12/10/capitals-morning-skate-jakob-chychrun-jordan-kyrou-injury-ilya-protas-logan-thompson-kraken/"
         },
         {
-          "title": "Kids steal show as Melania Trump visits sick youngsters, with one trying to take over her book reading",
-          "source": "New York Post",
-          "url": "https://nypost.com/2026/12/08/us-news/kids-steal-show-as-melania-trump-visits-sick-youngsters-for-pre-christmas-reading/"
+          "title": "How to watch the Seattle Kraken vs. Washington Capitals for free tonight",
+          "source": "OregonLive.com",
+          "url": "https://www.oregonlive.com/tv/2026/12/how-to-watch-the-seattle-kraken-vs-washington-capitals-for-free-tonight.html"
         }
       ],
       "previousRank": null,
@@ -39,228 +39,202 @@
       "previousTrafficValue": null
     },
     {
-      "title": "kon knueppel injury",
+      "title": "morgan moses",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 10 Dec 2026 00:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 10 Dec 2026 17:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Hornets Provide Kon Knueppel Injury Update, Game Status vs. Knicks",
+          "title": "Bills Patriots Football",
+          "source": "Bluefield Daily Telegraph",
+          "url": "https://www.bdtonline.com/sports/national_sports/bills-patriots-football/image_2be6f1c0-bea1-5d89-89a6-35e0492b78aa.html"
+        },
+        {
+          "title": "Bills Patriots Football",
+          "source": "Herald and News",
+          "url": "https://www.heraldandnews.com/ap_news/sports/bills-patriots-football/image_1feeb169-2378-54f4-9e7c-4b9a56b227fe.html"
+        },
+        {
+          "title": "Bills Patriots Football",
+          "source": "couriernews.com",
+          "url": "https://www.couriernews.com/sports/bills-patriots-football/image_25873405-4608-507b-82e3-62167462e651.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "fallout season 3",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 10 Dec 2026 17:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Fallout Season 3: Release Date, Cast and What We Know",
+          "source": "Digital Boom",
+          "url": "https://adigitalboom.com/culture/fallout-season-3/"
+        },
+        {
+          "title": "Fallout Shelter: The Experiment Debut Trailer",
+          "source": "Bethesda.net",
+          "url": "https://fallout.bethesda.net/en-US/news/fallout-shelter-the-experiment-amazon-prime-debut-trailer"
+        },
+        {
+          "title": "‘Fallout Shelter: The Experiment’ Trailer: 30 Contestants Test Their Post-Apocalyptic Skills in Prime Video Reality Series",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/fallout-shelter-the-experiment-trailer-reality-series-game-1236968543/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "new godzilla movie",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 10 Dec 2026 17:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "MTG Ghidorah, King of the Cosmos Price Hits $165 Thanks to New Godzilla Movie",
+          "source": "MTG Rocks",
+          "url": "https://mtgrocks.com/mtg-ghidorah-king-of-the-cosmos-price-spike/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "drake maye",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Thu, 10 Dec 2026 17:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "What happened to Drake Maye? Latest on Patriots QB's injury, potential return date",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/sports/nfl/patriots/2026/12/10/drake-maye-injury-update-when-will-patriots-qb-return/93154177007/"
+        },
+        {
+          "title": "What Happened to Drake Maye and When Will He Return? Latest Update on Patriots QB’s Injury and Why He’s Out in Week 14 vs. Vikings",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/hornets-kon-knueppel-injury-game-021226040.html"
+          "url": "https://sports.yahoo.com/nfl/articles/happened-drake-maye-return-latest-000039651.html"
         },
         {
-          "title": "Pelle Larsson (ankle) upgraded to available Monday",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-07/pelle-larsson-ankle-upgraded-to-available-monday"
+          "title": "Mike Vrabel provides update on Patriots QB Drake Maye staying involved",
+          "source": "Boston Herald",
+          "url": "https://www.bostonherald.com/2026/12/09/mike-vrabel-provides-update-on-patriots-qb-drake-maye-staying-involved/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "robert kraft",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Thu, 10 Dec 2026 17:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "rhamondre stevenson",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 10 Dec 2026 17:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Why Rhamondre Stevenson Is Key for the Patriots",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/watch/nfl/video/why-rhamondre-stevenson-is-key-for-the-patriots"
         },
         {
-          "title": "Kon Knueppel progresses to individual basketball activity",
-          "source": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/rumors/2026/12/08/kon-knueppel-progresses-to-individual-basketball-activity/93149865007/"
+          "title": "Patriots injury update: Is Rhamondre Stevenson playing in Week 14?",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/patriots-injury-rhamondre-stevenson-playing-221750186.html"
+        },
+        {
+          "title": "Fantasy Football Week 14 Start ‘Em, Sit ‘Em: Rhamondre Stevenson vs. Josh Jacobs",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-14-start-em-sit-em-rhamondre-stevenson-vs-josh-jacobs"
         }
       ],
       "previousRank": 9,
-      "rankChange": 7,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
-    },
-    {
-      "title": "price of oil",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Current price of oil as of December 9, 2026",
-          "source": "Fortune",
-          "url": "https://fortune.com/article/price-of-oil-12-09-2026/"
-        },
-        {
-          "title": "Current price of oil as of December 8, 2026",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/energy/articles/current-price-oil-december-8-134500925.html"
-        },
-        {
-          "title": "DAILY OIL PRICE: December 9, 2026",
-          "source": "Odessa American",
-          "url": "https://www.oaoa.com/local-news/daily-oil-price-december-9-2026/"
-        }
-      ],
-      "previousRank": 5,
       "rankChange": 2,
       "trendStatus": "Reappeared",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
+      "previousTraffic": "2000+",
+      "previousTrafficValue": 2000
     },
     {
-      "title": "tuten",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 10 Dec 2026 00:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Jaguars will miss key players in Week 13 game vs. Bears | 'The NFL Report'",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/videos/jaguars-will-miss-key-players-in-week-13-game-vs-bears-the-nfl-report"
-        },
-        {
-          "title": "Is Bhayshul Tuten Out for the Season? Injury Update and Fantasy Football Outlook (Week 14)",
-          "source": "RotoBaller",
-          "url": "https://www.rotoballer.com/is-bhayshul-tuten-out-for-the-season-injury-update-and-fantasy-football-outlook-week-14/2016038"
-        },
-        {
-          "title": "Injured Jaguars hope to find a way to win in Week 13 vs. the 9-2 Bears",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50679746/injured-jaguars-enter-big-game-vs-bears-week-13"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "погода завтра",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Морозами и снегопадами завершится рабочая неделя в районах Приангарья",
-          "source": "Байкал24",
-          "url": "https://baikal24.ru/text/10-12-2026/041/"
-        },
-        {
-          "title": "Небольшой снег ожидается в Иркутске в пятницу",
-          "source": "НИА-Байкал",
-          "url": "https://www.38rus.com/more/115841"
-        },
-        {
-          "title": "Прогноз на 11–13 декабря: в Иркутске резко потеплеет к воскресенью",
-          "source": "ФедералПресс",
-          "url": "https://fedpress.ru/news/38/society/3463163"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "tqqq",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "TQQQ: The Right Tool At The Wrong Time (NASDAQ:TQQQ)",
-          "source": "Seeking Alpha",
-          "url": "https://seekingalpha.com/article/4976144-tqqq-the-right-tool-at-the-wrong-time"
-        },
-        {
-          "title": "Understanding the Setup: (TQQQ) and Scalable Risk",
-          "source": "Stock Traders Daily",
-          "url": "https://news.stocktradersdaily.com/news_release/149/Understanding_the_Setup:_TQQQ_and_Scalable_Risk_120926074201_1796820121.html"
-        },
-        {
-          "title": "TQQQ Faces Resistance as Analysts Warn of Market Risks",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/tqqq-resistance-market-risks"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "bill skarsgård",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Nicolas Cage and Bill Skarsgård Face off in Official Trailer for 'Lords of War'",
-          "source": "Hypebeast",
-          "url": "https://hypebeast.com/2026/12/nicolas-cage-bill-skarsgard-lords-of-war-official-trailer-release-info"
-        },
-        {
-          "title": "Nicolas Cage Officially Returns to His 21-Year-Old Crime Thriller With Bill Skarsgård",
-          "source": "Collider",
-          "url": "https://collider.com/lords-of-war-trailer-nicolas-cage-bill-skarsgard/"
-        },
-        {
-          "title": "Cage & Skarsgård Battle in 'Lords of War' Sequel Full Official Trailer",
-          "source": "FirstShowing.net",
-          "url": "https://www.firstshowing.net/2026/cage-skarsgard-battle-in-lords-of-war-sequel-full-official-trailer/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "chuck grassley",
+      "title": "christian elliss",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Thu, 10 Dec 2026 17:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Grassley pays tribute to Ernst on Senate floor",
-          "source": "KCCI",
-          "url": "https://www.kcci.com/article/grassley-pays-tribute-to-ernst-on-senate-floor/74658331"
+          "title": "Patriots finally get encouraging news on injury front after win over Bills",
+          "source": "Boston Herald",
+          "url": "https://www.bostonherald.com/2026/12/07/patriots-finally-get-encouraging-news-on-injury-front-after-win-over-bills/"
         },
         {
-          "title": "RT @SenJohnBarrasso: For twelve years in the Senate, @SenJoniErnst has made life uncomfortable for heavy-handed bureaucrats. At the same ti…",
-          "source": "Forth.News",
-          "url": "https://www.forth.news/lists/ussen-ernst/ChoBBN3iJtYPmxqrzGXic"
+          "title": "Injury Report Analysis: Patriots rule out three; Christian Elliss, Romeo Doubs among six questionable for Week 13 vs. Bills",
+          "source": "New England Patriots",
+          "url": "https://www.patriots.com/news/injury-report-analysis-patriots-rule-out-three-christian-elliss-romeo-doubs-among-six-questionable-for-week-13-vs-bills"
         },
         {
-          "title": "MEDIA ADVISORY | Sen. Joni Ernst to Deliver Farewell Address on Senate Floor",
-          "source": "Senator Joni Ernst (.gov)",
-          "url": "https://www.ernst.senate.gov/news/press-releases/media-advisory_sen-joni-ernst-to-deliver-farewell-address-on-senate-floor"
+          "title": "What I’m hearing at Gillette Stadium: Thursday rumblings (Week 13)",
+          "source": "Patriots Wire",
+          "url": "https://patriotswire.usatoday.com/story/sports/nfl/patriots/2026/12/03/what-hearing-gillette-stadium-thursday-week-13/93071950007/"
         }
       ],
       "previousRank": null,
@@ -270,30 +244,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ricky martin",
+      "title": "tommy cutlets",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 10 Dec 2026 17:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Del Mundial a los 'therians': lo que más despertó la curiosidad de los latinos en Google en 2026",
-          "source": "Telemundo",
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo-mediodia/estados-unidos/video/del-mundial-a-los-therians-lo-que-mas-desperto-la-curiosidad-de-los-latinos-en-google-en-2026-tmvo13252871"
+          "title": "Tommy DeVito may be facing a market correction against the Vikings, plus players to watch and a prediction",
+          "source": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/09/sports/unconventional-preview-vikings-patriots/"
         },
         {
-          "title": "Búsquedas en español en Google en 2026, ¿qué buscarón más los latinos en EEUU durante este año?",
-          "source": "Univision",
-          "url": "https://www.univision.com/shows/la-voz-de-la-manana/busquedas-en-espanol-en-google-en-2026-que-buscaron-mas-los-latinos-en-eeuu-durante-este-ano-video"
+          "title": "Tommy DeVito, Patriots look to channel 'Rocky' as home underdogs against Vikings",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/tommy-devito-patriots-rocky-home-underdogs-point-spreads-vikings"
         },
         {
-          "title": "Therians, Oliver Tree, “six seven” y el Mundial: las tendencias más búsquedas en Google por los mexicanos en 2026",
-          "source": "WIRED",
-          "url": "https://es.wired.com/articulos/therians-oliver-tree-six-seven-y-el-mundial-las-tendencias-mas-busquedas-en-google-por-los-mexicanos-en-2026"
+          "title": "Why Patriots QB Tommy 'Cutlets' DeVito is a Rhode Islander at heart",
+          "source": "The Providence Journal",
+          "url": "https://www.providencejournal.com/story/news/columns/2026/12/10/patriots-qb-tommy-devito-may-be-from-jersey-but-hes-pure-ri/93163852007/"
         }
       ],
       "previousRank": null,
@@ -303,30 +277,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "kanye west",
+      "title": "where to watch chivas vs cruz azul",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 10 Dec 2026 17:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Kanye West’s Minimalist Calabasas Condo Lists for $2.8 Million",
-          "source": "Robb Report",
-          "url": "https://robbreport.com/shelter/celebrity-homes/kanye-west-condo-calabasas-1238898137/"
+          "title": "Cruz Azul vs. Chivas Guadalajara prediction, where to watch, live stream: Liga MX prediction, odds, lineups",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/soccer/news/cruz-azul-vs-chivas-guadalajara-prediction-where-to-watch-live-stream-liga-mx-prediction-odds-lineups/"
         },
         {
-          "title": "Kanye West’s Calabasas Condo in Photos",
-          "source": "Yahoo Lifestyle Singapore",
-          "url": "https://sg.style.yahoo.com/kanye-west-calabasas-condo-photos-135939646.html"
+          "title": "EVERYTHING you need to know about the first leg of the Apertura 2026 Final between Chivas and Cruz Azul",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/everything-know-first-leg-apertura-115500926.html"
         },
         {
-          "title": "Kanye West Lists $2.75 Million California Condo Amid Foreclosure Lawsuit",
-          "source": "Mansion Global",
-          "url": "https://www.mansionglobal.com/articles/kanye-west-lists-2-75-million-california-condo-amid-foreclosure-lawsuit-6f1a50d3"
+          "title": "Cruz Azul vs Chivas: AI picks its Liga MX champion",
+          "source": "Diario AS",
+          "url": "https://en.as.com/soccer/cruz-azul-vs-chivas-ai-picks-its-liga-mx-champion-f202612-n/"
         }
       ],
       "previousRank": null,
@@ -336,30 +310,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ঢাকা বিশ্ববিদ্যালয়",
+      "title": "getafe cf vs inter club d'escaldes standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 10 Dec 2026 00:20:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Thu, 10 Dec 2026 16:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ঢাবিতে বো/মা হা/মলার হু/মকির ঘটনায় গ্রেফতার ১",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/id-393061"
+          "title": "Getafe vs Inter Club d'Escaldes: UEFA Conference League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c68x0ywejqket"
         },
         {
-          "title": "ঢাকা বিশ্ববিদ্যালয় এলাকায় বোমা হামলার হুমকিদাতা গ্রেপ্তার",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/universities/286384"
+          "title": "Licensable picture: UEFA Conference League - Getafe v Inter Club d'Escaldes",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/uefa-conference-league-getafe-v-inter-club-descaldes/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExQ09TM1E"
         },
         {
-          "title": "ঢাবিতে বোমা হামলার হুমকি দিয়ে বরিশালে আত্মগোপন, গ্রেপ্তার ২২ বছর বয়সী যুবক",
-          "source": "thenews24.com",
-          "url": "https://www.thenews24.com/crime/news/97155"
+          "title": "Getafe Entered Inter dEscaldes Clash Under European Pressure",
+          "source": "Demokratis.co.id",
+          "url": "https://demokratis.co.id/en/getafe-inter-escaldes-conference-clash"
         }
       ],
       "previousRank": null,
@@ -369,30 +343,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "devon conway",
+      "title": "israeli elections netanyahu",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 10 Dec 2026 00:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 10 Dec 2026 15:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Jimmy Neesham Blasts Broadcast Graphic Putting Devon Conway's Weight at 76% Forward",
-          "source": "Wisevoter",
-          "url": "https://wisevoter.com/world/au/2026/12/10/neesham-criticises-conway-weight-graphic"
+          "title": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm"
         },
         {
-          "title": "'Biggest load of crap' - Jimmy Neesham slams weight transfer graphic",
-          "source": "CricTracker",
-          "url": "https://www.crictracker.com/cricket-news/biggest-load-of-crap-jimmy-neesham-slams-weight-transfer-graphic-7290/"
+          "title": "Israel's parliament to vote on new government as Eisenkot hopes to replace Netanyahu",
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/ck868dxzxpgyo"
         },
         {
-          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary"
+          "title": "Meet the 23 ministers in Gadi Eisenkot’s government",
+          "source": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/meet-the-25-ministers-in-gadi-eisenkots-emerging-government/"
         }
       ],
       "previousRank": null,
@@ -402,30 +376,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "কুকি-চিন ন্যাশনাল ফ্রন্ট",
+      "title": "pakistan vs west indies",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 23:50:00 -0800",
+      "publishedAt": "Thu, 10 Dec 2026 15:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "কেএনএফের হাতে জিম্মি ৩ জন ‘বেঁচে আছেন’, উদ্ধার না হওয়া পর্যন্ত আলোচনা-অভিযান চলবে",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3988646"
+          "title": "WIW vs PAKW, 2nd T20I, Pakistan Women tour of West Indies, 2026 - Commentary",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/179432/wiw-vs-pakw-2nd-t20i-pakistan-women-tour-of-west-indies-2026"
         },
         {
-          "title": "ঢাকা বিশ্ববিদ্যালয়ের প্রাক্তন পড়ুয়ার নেতৃত্বেই ‘স্বাধীন’ চট্টগ্রাম গড়তে চায় কেএনএফ! কে এই লনচেন বম",
-          "source": "Sangbad Pratidin",
-          "url": "https://www.sangbadpratidin.in/bangladesh/who-is-nathan-bom-the-terror-of-bangladesh/pid/1459550/"
+          "title": "Dottin and Claxton put West Indies 1-0 up after strolling past Pakistan",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-t20i-1564608/match-report"
         },
         {
-          "title": "জিম্মিদের অবস্থান শনাক্ত, উদ্ধারে চলছে সমন্বিত অভিযান",
-          "source": "The Bangladesh Today",
-          "url": "https://thebangladeshtoday.com/bangla/bangladesh/2026/12/10/175779"
+          "title": "Sana looks to end wait for a series win against Windies",
+          "source": "ICC",
+          "url": "https://www.icc-cricket.com/news/sana-looks-to-end-wait-for-a-series-win-against-windies"
         }
       ],
       "previousRank": null,
@@ -435,30 +409,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "dune 3",
+      "title": "brighton & hove albion f.c. vs as monaco fc standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 9 Dec 2026 23:40:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 10 Dec 2026 15:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Dune: Part Three review: The last film in the sci-fi trilogy is a 'shockingly bleak' but 'superficial' blockbuster ★★★☆☆",
+          "title": "Brighton 2-2 Monaco: Edan Diop scores two in quick succession as Seagulls collapse in Conference League",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13622443/brighton-2-2-monaco-edan-diop-scores-two-in-quick-succession-as-seagulls-collapse-in-conference-league"
+        },
+        {
+          "title": "Brighton 2-2 Monaco (Dec 10, 2026) Game Analysis",
+          "source": "ESPN",
+          "url": "https://www.espn.com/soccer/report/_/gameId/401915732"
+        },
+        {
+          "title": "Sussex and Surrey buses disrupted in second strike over pay",
           "source": "BBC",
-          "url": "https://www.bbc.com/culture/article/20261209-dune-part-three-review"
-        },
-        {
-          "title": "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/"
-        },
-        {
-          "title": "Dune: Part Three review – Denis Villeneuve’s stunningly spectacular sci-fi fable reaches its monumental conclusion",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/film/2026/dec/09/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinsond-denis-villeneuve"
+          "url": "https://www.bbc.com/news/articles/c6zjr8dxjwjro"
         }
       ],
       "previousRank": null,
@@ -468,63 +442,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "13",
+      "title": "afc bournemouth vs viktoria plzeň standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 9 Dec 2026 23:40:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 10 Dec 2026 15:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "RUCSU audit yet to begin 13 days after board formation",
-          "source": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/others/rucsu-audit-yet-to-begin-13-days-after-board-formation"
-        },
-        {
-          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "title": "Bournemouth 2-3 Viktoria Plzen: Cherries' Europa League winning streak ends",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cr782q4gv2glo"
+          "url": "https://www.bbc.com/sport/football/live/c6pqrwpz9yvyt"
         },
         {
-          "title": "Iconic Kingdom Tower skyscraper in Saudi capital damaged in Houthi attack",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2026/12/08/middleeast/saudi-arabia-kingdom-tower-houthi-attack-intl-hnk"
+          "title": "How to watch Bournemouth v Viktoria Plzen: Live stream, TV channel and kick-off time",
+          "source": "news.bet365.com",
+          "url": "https://news.bet365.com/en-gb/article/how-to-watch-bournemouth-v-viktoria-plzen-live-stream-tv-channel-and-kick-off-time/2026121008495347194"
+        },
+        {
+          "title": "Licensable picture: Bournemouth v FC Viktoria Plzeň UEFA Europa League",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/bournemouth-v-fc-viktoria-plzen-uefa-europa-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxMllNSFI"
         }
       ],
-      "previousRank": 3,
-      "rankChange": -2,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "সামুদ্রিক",
+      "title": "benfica vs ofi crete f.c. standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 9 Dec 2026 23:00:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 10 Dec 2026 14:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সমুদ্রের তলদেশে লুকানো বন, নিউইয়র্কের চেয়ে ১৯ গুণ বড়",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/south-america/5o8oughdgf"
+          "title": "Licensable picture: SL Benfica Vs OFI Crete - UEFA Europa League",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/sl-benfica-vs-ofi-crete-uefa-europa-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBDTFdFNzQ"
         },
         {
-          "title": "ব্রাজিলের উপকূলে বিশ্বের বৃহত্তম গ্রীষ্মমণ্ডলীয় সামুদ্রিক বনের সন্ধান",
-          "source": "Channel i Online",
-          "url": "https://www.channelionline.com/brazil-largest-tropical-forest-found/"
+          "title": "Marco Silva Explains Benfica Selection and Tactical Balance",
+          "source": "Limapagi",
+          "url": "https://www.limapagi.id/en/silva-benfica-selection-tactical-balance"
         },
         {
-          "title": "সমুদ্রের তলদেশে বিশ্বের বৃহত্তম সামুদ্রিক বন আবিষ্কার, আয়তনে নিউইয়র্কের ১৯ গুণ বড়",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/nature/420823"
+          "title": "Benfica without Lenglet, Barreiro and Durán for OFI clash",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/benfica-without-lenglet-barreiro-and-duran-for-ofi-clash-92f1da"
         }
       ],
       "previousRank": null,
@@ -534,30 +508,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "avengers doomsday movie",
+      "title": "real sociedad vs torreense standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 9 Dec 2026 22:50:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 10 Dec 2026 14:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "How to get Avengers: Doomsday tickets in Dhaka",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/life-living/news/how-get-avengers-doomsday-tickets-dhaka-4356561"
+          "title": "Real Sociedad vs. Torreense - Game Highlights",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/watch/general/video/real-sociedad-vs-torreense-game-highlights"
         },
         {
-          "title": "Avengers: Doomsday's Rs 10k Ticket Price In Mumbai Theatre Leaves Parth Samthaan Stunned: ‘Hype Is Real’",
-          "source": "News18",
-          "url": "https://www.news18.com/movies/hollywood/avengers-doomsdays-rs-10k-ticket-price-in-mumbai-theatre-leaves-parth-samthaan-stunned-hype-is-real-ws-l-10458528.html"
+          "title": "Licensable picture: UEFA Europa League - Real Sociedad v Torreense",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/uefa-europa-league-real-sociedad-v-torreense/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0ExT1NIUjQ"
         },
         {
-          "title": "Avengers: Doomsday Advance Booking - MCU Film To Surpass Jawan’s Opening Day Collection?",
-          "source": "Mashable India",
-          "url": "https://in.mashable.com/entertainment/117139/avengers-doomsday-advance-booking-mcu-film-to-surpass-jawans-opening-day-collection"
+          "title": "Portugal’s cup winners take on Spain’s cup winners in unlikely European showdown",
+          "source": "portugoal.net",
+          "url": "https://portugoal.net/club-news/6362-portugals-cup-winners-take-on-spains-cup-winners-in-unlikely-european-showdown"
         }
       ],
       "previousRank": null,
@@ -567,30 +541,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "tin",
+      "title": "ac milan vs sunderland a.f.c. standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 9 Dec 2026 21:50:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 10 Dec 2026 14:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Bầu Đức tiến thêm bước lớn trong kế hoạch đưa cà phê ra thị trường quốc tế",
-          "source": "MoneyF",
-          "url": "https://moneyf.vn/bau-duc-tien-them-buoc-lon-trong-ke-hoach-dua-ca-p-uzsmgza3"
+          "title": "AC Milan 3-0 Sunderland: Black Cats concede three in first 38 minutes",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c6074j2ng5npt"
         },
         {
-          "title": "HAGL đón nhận chứng nhận quốc tế uy tín cho 4.000 ha cà phê",
-          "source": "Báo Tiền Phong",
-          "url": "https://tienphong.vn/hagl-don-nhan-chung-nhan-quoc-te-uy-tin-cho-4000-ha-ca-phe-post1901871.tpo"
+          "title": "Milan’s Camarda makes history with first goal for the club in Europe",
+          "source": "شبكة تواصل الإخبارية",
+          "url": "https://twaslnews1.twaslnews.com/9304846/"
         },
         {
-          "title": "Bầu Đức có gần 3.800ha cà phê đạt chứng nhận, 3 tuần trước khi EU siết luật chống phá rừng",
-          "source": "CafeBiz",
-          "url": "https://cafebiz.vn/bau-duc-co-gan-3800ha-ca-phe-dat-chung-nhan-3-tuan-truoc-khi-eu-siet-luat-chong-pha-rung-176261210151225391.chn"
+          "title": "AC Milan 3-0 Sunderland: Milan, 14th on 9 points in the table",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/ac-milan-3-0-sunderland-milan-14th-on-9-points-in-the-table-821b0f"
         }
       ],
       "previousRank": null,
@@ -600,30 +574,25 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সঞ্চয়",
+      "title": "riga fc vs atalanta bc standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Wed, 9 Dec 2026 21:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 10 Dec 2026 13:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সঞ্চয়পত্রের সার্ভার বন্ধ কেন, মুনাফা ও টাকা তুলতে পারছেন না গ্রাহক",
-          "source": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/business/money-and-investment/986412/%E0%A6%B8%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A7%9F%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7-%E0%A6%95%E0%A7%87%E0%A6%A8-%E0%A6%AE%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AB%E0%A6%BE-%E0%A6%93-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%A4%E0%A7%81%E0%A6%B2%E0%A6%A4%E0%A7%87"
+          "title": "Conference League table: Atalanta secure at least play-off spot, need victory for top 8",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/conference-league-table-atalanta-secure-225900435.html"
         },
         {
-          "title": "বগুড়া ডাকঘরের সঞ্চয়ী হিসাবে টাকা জমা দেওয়ার অনলাইন কার্যক্রম বন্ধ",
-          "source": "karatoa.com.bd",
-          "url": "https://www.dailykaratoa.com/article/194194"
-        },
-        {
-          "title": "সঞ্চয়পত্রের সার্ভার আপগ্রেডেশনে ভোগান্তি, বিপাকে হাজারো গ্রাহক",
-          "source": "Views Bangladesh",
-          "url": "https://bn.viewsbangladesh.com/sanchayapatra-server-upgrade-disrupts-services-hundreds-of-customers-face-hardship/"
+          "title": "How to get Atalanta vs Mjaellby tickets: Conference League prices, fixture information, last-minute sales & more",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en-ke/tickets-travel/match/atalanta-mjaellby-tickets/A~blt026ae719d0c61282"
         }
       ],
       "previousRank": null,
@@ -633,30 +602,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "মির্জা ফখরুল ইসলাম আলমগীর",
+      "title": "hapoel be'er sheva f.c. vs juventus fc standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Wed, 9 Dec 2026 21:20:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 10 Dec 2026 12:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "রেকো ডিক খনিতে হামলা, মধ্যপ্রাচ্যে প্রভাব বাড়ানোর পথে চ্যালেঞ্জে পাকিস্তান",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/international/news/bd/1698917.details"
+          "title": "Europa League: Bournemouth stunned by Viktoria Plzen, Juventus go top",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/10/europa-league-roundup-celtic-omonia-jagiellonia-crystal-palace-bournemouth-viktoria-brighton-monaco"
         },
         {
-          "title": "প্রতিকূল পরিস্থিতির মধ্য দিয়েই সফল হয়েছেন বেগম রোকেয়া ও খালেদা জিয়া: প্রেসিডেন্ট",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/972969"
+          "title": "Europa League: Juventus new leaders, Milan closing on top 8",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/europa-league-juventus-leaders-milan-224400785.html"
         },
         {
-          "title": "দেশের যত পরিবর্তন জিয়া পরিবারের হাত ধরেই এসেছে: রাষ্ট্রপতি",
-          "source": "স্টার নিউজ",
-          "url": "https://starnews.com.bd/national/30932/all-the-changes-in-the-country-have-come-about-through-the-zia-family-president.html"
+          "title": "GdS: Nine points for a 71.1% chance – Milan’s Europa League picture with three games left",
+          "source": "SempreMilan",
+          "url": "https://sempremilan.com/milan-europa-league-picture-three-games"
         }
       ],
       "previousRank": null,

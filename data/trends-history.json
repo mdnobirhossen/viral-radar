@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-10T08:30:51.875448+00:00",
+  "updatedAt": "2026-12-11T02:02:17.033688+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 13,
+  "snapshotCount": 14,
   "snapshots": [
     {
       "timestamp": "2026-12-05T21:33:32.024144+00:00",
@@ -1886,6 +1886,151 @@
           "rank": 10,
           "traffic": "1000+",
           "trafficValue": 1000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-11T02:02:17.033688+00:00",
+      "trends": [
+        {
+          "title": "capitals vs kraken",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "morgan moses",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "fallout season 3",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "new godzilla movie",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "drake maye",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "robert kraft",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "rhamondre stevenson",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "christian elliss",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "tommy cutlets",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "where to watch chivas vs cruz azul",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "getafe cf vs inter club d'escaldes standings",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "israeli elections netanyahu",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "pakistan vs west indies",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "brighton & hove albion f.c. vs as monaco fc standings",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "afc bournemouth vs viktoria plzeň standings",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "benfica vs ofi crete f.c. standings",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "real sociedad vs torreense standings",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "ac milan vs sunderland a.f.c. standings",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "riga fc vs atalanta bc standings",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "hapoel be'er sheva f.c. vs juventus fc standings",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
         }
       ]
     }
