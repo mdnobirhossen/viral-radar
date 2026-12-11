@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T02:02:17.033688+00:00",
+  "updatedAt": "2026-12-11T18:12:04.423827+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 14,
+  "snapshotCount": 15,
   "snapshots": [
     {
       "timestamp": "2026-12-05T21:33:32.024144+00:00",
@@ -2031,6 +2031,151 @@
           "rank": 10,
           "traffic": "2000+",
           "trafficValue": 2000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-11T18:12:04.423827+00:00",
+      "trends": [
+        {
+          "title": "silver alert",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "snow storm weather forecast",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "wisconsin volleyball",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "wake forest coach",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "pamela anderson",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "netflix stock",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "netflix world cup",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "blake roberson wheel of fortune",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "electric forest",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "al-ittihad vs al-ahli",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "mark zuckerberg",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "anant ambani",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "সোনার দাম",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "al-ittihad vs al-ahli",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "ary digital",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "dar e nijaat episode 38",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "dar e nijaat",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ধর্মীয় পরামর্শদাতা",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "south africa cricket",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "মেহজাবীন চৌধুরী",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
         }
       ]
     }
