@@ -1,200 +1,35 @@
 {
-  "updatedAt": "2026-12-11T18:12:04.423827+00:00",
+  "updatedAt": "2026-12-12T09:40:09.467754+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 15,
+  "historySnapshots": 16,
   "feedErrors": [],
   "trends": [
     {
-      "title": "silver alert",
+      "title": "stock market today",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Fri, 11 Dec 2026 09:50:00 -0800",
+      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Silver Alert deactivated after missing Marysville woman located",
-          "source": "KRCR",
-          "url": "https://krcrtv.com/news/local/silver-alert-issued-for-missing-65-year-old-sherry-parks"
-        },
-        {
-          "title": "At-risk woman, 65, missing on foot in Marysville, police say",
-          "source": "Action News Now",
-          "url": "https://www.actionnewsnow.com/news/top-stories/at-risk-woman-65-missing-on-foot-in-marysville-police-say/article_870dc49d-b62e-48ef-9584-07f430157746.html"
-        },
-        {
-          "title": "Silver alert issued for 72-year-old man last seen on Milwaukee's northwest side",
-          "source": "Milwaukee Journal Sentinel",
-          "url": "https://www.jsonline.com/story/news/local/milwaukee/2026/12/11/silver-alert-issued-for-72-year-old-milwaukee-man/93188283007/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "snow storm weather forecast",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 11 Dec 2026 09:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "How much snow? Another sad snow storm means more gross weather for much of the East",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2026/12/11/weather/winter-storm-snow-midwest-rain-south-northeast-climate"
-        },
-        {
-          "title": "Developing storm could bring snow to central Illinois",
-          "source": "CIProud.com",
-          "url": "https://www.centralillinoisproud.com/weather-headlines/sunday-monday-winter-weather/"
-        },
-        {
-          "title": "Storm could bring first snow to Midwest late weekend",
-          "source": "The Weather Channel",
-          "url": "https://weather.com/2026/12/11/forecast/regional/video/midwest-first-snow-winter-east-storm"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "wisconsin volleyball",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 11 Dec 2026 09:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Wisconsin volleyball’s young roster ready for Sweet 16 challenge",
-          "source": "Channel 3000",
-          "url": "https://www.channel3000.com/sports/wisconsin-volleyball-s-young-roster-ready-for-sweet-16-challenge/article_220de8b1-a652-471c-b136-4d42463ae62e.html"
-        },
-        {
-          "title": "No. 7 Badgers prepare for NCAA Regionals",
-          "source": "Wisconsin Badgers",
-          "url": "https://uwbadgers.com/news/2026/12/9/volleyball-no-7-badgers-prepare-for-ncaa-regionals"
-        },
-        {
-          "title": "Where to watch Indiana-Wisconsin NCAA volleyball tournament game today: Live score, stats",
-          "source": "IndyStar",
-          "url": "https://www.indystar.com/story/sports/college/indiana/2026/12/11/indiana-wisconsin-ncaa-volleyball-tournament-score-player-stats-where-to-watch-espn-stream--live/93186153007/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "wake forest coach",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "20000+",
-      "trafficValue": 20000,
-      "publishedAt": "Fri, 11 Dec 2026 09:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Jake Dickert won't coach Wake Forest in CFP",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50752767/jake-dickert-coach-wake-forest-cfp"
-        },
-        {
-          "title": "Jake Dickert won’t coach Wake Forest in College Football Playoff after taking Michigan job",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7855150/2026/12/11/jake-dickert-michigan-wake-forest-player-meeting/"
-        },
-        {
-          "title": "Stop comparing Jake Dickert's move to Michigan to the mess Lane Kiffin made at Ole Miss",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/jake-dickert-michigan-lane-kiffin-ole-miss-comparison/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "pamela anderson",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 11 Dec 2026 09:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Pamela Anderson Swapped Her Marilyn Monroe Bob for the Hairstyle Everyone Will Want in 2027",
-          "source": "Grazia",
-          "url": "https://graziamagazine.com/us/articles/pamela-anderson-curly-bangs-70s-shag/"
-        },
-        {
-          "title": "I Can't Stop Thinking About Pamela Anderson's Curly Bangs—See the Photos",
-          "source": "Allure",
-          "url": "https://www.allure.com/story/pamela-anderson-70s-curly-bangs"
-        },
-        {
-          "title": "Pamela Anderson Updates Her Signature Bob With A Voluminous Shaggy Fringe: How To Recreate It",
-          "source": "ELLE",
-          "url": "https://www.elle.com/uk/beauty/hair/a74627359/pamela-anderson-shaggy-fringe/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "netflix stock",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 11 Dec 2026 09:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Netflix Says Subscribers Stuck Around After Its Latest Price Increase. Here's What I Think of the Stock Now.",
+          "title": "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/netflix-says-subscribers-stuck-around-160302787.html"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/mackenzie-scott-vowed-until-safe-024700497.html"
         },
         {
-          "title": "Netflix Stock Is Down 36%. Here Are 5 Reasons 2027 Could Be Better.",
-          "source": "The Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/11/netflix-stock-is-down-36-here-are-5-reasons-2027-could-be-better/"
+          "title": "In 2019, MacKenzie Scott Pledged to Give Away Most of Her Fortune. 7 Years Later, She Has Donated More Than $26 Billion and Is Still Worth More Than $27 Billion",
+          "source": "Grazia",
+          "url": "https://graziamagazine.com/us/articles/in-2019-mackenzie-scott-pledged-to-give-away-most-of-her-fortune-25497-c1/"
         },
         {
-          "title": "Netflix: Too Much Pessimism Reflected In Multiple (NASDAQ:NFLX)",
-          "source": "Seeking Alpha",
-          "url": "https://seekingalpha.com/article/4976873-netflix-too-much-pessimism-reflected-in-multiple"
+          "title": "The Amazon fortune funding what Trump defunded",
+          "source": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/07/opinion/amazon-bezos-scott-donation-nonprofits/"
         }
       ],
       "previousRank": null,
@@ -204,195 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "netflix world cup",
+      "title": "cardi b",
       "region": "Global",
       "geo": "US",
-      "rank": 7,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 11 Dec 2026 09:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources"
-        },
-        {
-          "title": "Netflix Scores U.S. Media Rights for 2030 and ’34 Men’s World Cup",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/netflix-us-media-rights-2030-2034-mens-world-cup-1236774868/"
-        },
-        {
-          "title": "Fox says they lost U.S. TV rights to the men’s World Cup in 2030, opening door for Netflix - The Athletic",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7855589/2026/12/11/netflix-fifa-world-cup-2030-tv-rights-deal/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "blake roberson wheel of fortune",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Fri, 11 Dec 2026 09:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "'Wheel of Fortune' winner has this message for his critics | Exclusive",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/10/wheel-of-fortune-winner-blake-roberson-record-winnings/93175391007/"
-        },
-        {
-          "title": "'Wheel of Fortune' winner's historic streak ends. How much did he win?",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/wheel-fortune-winners-historic-streak-015120552.html"
-        },
-        {
-          "title": "Teacher's winning streak brings holiday magic to 'Wheel of Fortune'",
-          "source": "ABC11 News",
-          "url": "https://abc11.com/story/wheel-fortune-secret-santa-giveaway-north-carolina-teacher-blake-roberson-wins-big/20139389/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "electric forest",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 11 Dec 2026 09:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Michigan’s biggest music festival just dropped a stacked 2027 lineup — here’s who’s on the bill",
-          "source": "MLive.com",
-          "url": "https://www.mlive.com/life/2026/12/michigans-biggest-music-festival-just-dropped-a-stacked-2027-lineup-heres-whos-on-the-bill.html"
-        },
-        {
-          "title": "Meet the handsome hunks headlining Electric Forest in 2027",
-          "source": "Out Magazine",
-          "url": "https://www.out.com/gay-music/electric-forest-2027-lineup"
-        },
-        {
-          "title": "Ellie Goulding, Martin Garrix, Kaskade and Pretty Lights Lead Electric Forest’s 100-Artist Summer 2027 Celebration",
-          "source": "That Eric Alper",
-          "url": "https://www.thatericalper.com/2026/12/09/ellie-goulding-martin-garrix-kaskade-and-pretty-lights-lead-electric-forests-100-artist-summer-2027-celebration/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "al-ittihad vs al-ahli",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 11 Dec 2026 09:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Al Ittihad vs Al Ahli: Saudi Pro League stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/crgj30l19g9nt"
-        },
-        {
-          "title": "Wijnaldum and Ibanez out: Ivan Toney leads Al-Ahli as En-Nesyri starts on the bench in the Jeddah derby",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/wijnaldum-and-ibanez-out-ivan-toney-leads-al-ahli-as-en-nesyri-starts-on-the-bench-in-the-jeddah-derby/blt4ffc92379d0a3e20"
-        },
-        {
-          "title": "Al-Ittihad FC vs Al-Ahli Jeddah Prediction: A Hot Spot in the Top Race",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/en/nhan-dinh-al-ittihad-fc-vs-al-ahli-jeddah-diem-nong-cuoc-dua-top-dau"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "mark zuckerberg",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 11 Dec 2026 09:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Mark Zuckerberg reveals wife Priscilla Chan is pregnant with the couple’s 4th child",
-          "source": "Page Six",
-          "url": "https://pagesix.com/2026/12/10/celebrity-news/mark-zuckerberg-reveals-wife-priscilla-chan-is-pregnant-with-the-couples-4th-child/"
-        },
-        {
-          "title": "#TSRFamilyAffairz: Congrats! #MarkZuckerberg and his wife, #PriscillaChan, shared a photo announcing that they’re expecting baby number 4.🤰🏻😍 ✍🏾:#TSRStaffJR",
-          "source": "Instagram",
-          "url": "https://www.instagram.com/p/DgyBrRhJ4MB/"
-        },
-        {
-          "title": "Mark Zuckerberg is Expecting His Fourth Child, But Being a Billionaire Doesn’t Mean His Kids Get Whatever They Want: ‘They Have Chores’",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/mark-zuckerberg-expecting-fourth-child-173221261.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "anant ambani",
-      "region": "Bangladesh",
-      "geo": "BD",
       "rank": 2,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Fri, 11 Dec 2026 09:20:00 -0800",
+      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "One-handed woman's viral video draws help from Anant Ambani, who offers job and home",
-          "source": "India.com",
-          "url": "https://www.india.com/viral/one-handed-womans-viral-video-draws-help-from-anant-ambani-who-offers-job-and-home-8552397/"
+          "title": "Cardi B Reveals Daughter Kulture Asked for a Birkin Bag for Christmas: ‘Your Daddy Got Money Too’",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/cardi-b-reveals-daughter-kulture-200519154.html"
         },
         {
-          "title": "Woman with one hand serves guests at wedding, wins praise",
-          "source": "Inshorts",
-          "url": "https://inshorts.com/en/news/woman-with-one-hand-serves-guests-at-wedding--wins-praise-1796812548057"
+          "title": "Cardi B Reveals Daughter Kulture’s Christmas List, Tells Her to Call Offset After Asking for a New Birkin: ‘Your Daddy Got Money Too’",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/music/rb-hip-hop/cardi-b-daughter-kulture-christmas-list-offset-1236400473/"
         },
         {
-          "title": "'Mehnat Ki Kamai Hai': Specially-abled Woman Serving Guests At Wedding With One Hand Wins Hearts | WATCH",
-          "source": "Asianet Newsable",
-          "url": "https://newsable.asianetnews.com/india/viral-video-mehnat-ki-kamai-hai-specially-abled-woman-serving-guests-at-wedding-with-one-hand-wins-hearts-watch-articleshow-1t5s2bf"
+          "title": "Cardi B reacts to daughter’s Christmas wish list",
+          "source": "KTLA",
+          "url": "https://ktla.com/entertainment/cardi-b-reacts-to-daughters-christmas-wish-list/"
         }
       ],
       "previousRank": null,
@@ -402,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সোনার দাম",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "costco stock",
+      "region": "Global",
+      "geo": "US",
       "rank": 3,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 11 Dec 2026 09:00:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "সোনার দাম ভরিতে একলাফে ৫ হাজার টাকা কমল",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/industry/ig7h9733v3"
+          "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html"
         },
         {
-          "title": "স্বর্ণের বাজারে বড় পতন, নতুন দাম জানাল বাজুস",
-          "source": "Dhakatimes24",
-          "url": "https://www.dhakatimes24.com/2026/12/11/418765"
+          "title": "Costco Higher Profit Driven by U.S. Sales Growth",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2"
         },
         {
-          "title": "সকালে কমে বিকালে বাড়ল স্বর্ণের দাম",
-          "source": "দৈনিক এদিন",
-          "url": "https://dailyadin.com/business/34001"
+          "title": "Costco Profit Gets Boost From Tariff Refunds, Doomsday Prepping",
+          "source": "The Seattle Times",
+          "url": "https://www.seattletimes.com/business/costco/costco-profit-tops-wall-street-estimates-on-tariff-refunds/"
         }
       ],
       "previousRank": null,
@@ -435,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "al-ittihad vs al-ahli",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "天气",
+      "region": "Global",
+      "geo": "US",
       "rank": 4,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 11 Dec 2026 08:50:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Absences hit Jeddah’s big two: six stars ruled out of Al-Ahli and Al-Ittihad derby",
-          "source": "شبكة تواصل الإخبارية",
-          "url": "https://twaslnews1.twaslnews.com/9328432/"
+          "title": "舊金山灣區週末迎今年2月以來最冷天氣 多地發布低溫警報",
+          "source": "大紀元",
+          "url": "https://www.epochtimes.com/gb/26/12/12/n14905571.htm"
         },
         {
-          "title": "\"They will concede six\": chilling warning for Al-Ittihad ahead of Al-Ahli derby",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/they-will-concede-six-chilling-warning-for-al-ittihad-ahead-of-al-ahli-derby/blt94d457141daf7192"
+          "title": "新一股冷空气又要来了 气温骤降需防范健康风险",
+          "source": "中华网",
+          "url": "https://news.china.com/socialgd/10000169/20261209/50021266.html"
         },
         {
-          "title": "Al Ittihad - Al Ahli Live - Saudi Arabian Premier League: Football Scores & Highlights - 11/12/2026",
-          "source": "TNT Sports",
-          "url": "https://www.tntsports.co.uk/football/saudi-arabian-premier-league/2026-2027/al-ittihad-al-ahli_mtc21923548/live.shtml"
+          "title": "低溫結冰特報 周末舊金山下探30度、鄉村地區剩20度",
+          "source": "世界新聞網",
+          "url": "https://www.worldjournal.com/wj/story/121472/9935844?zh-cn"
         }
       ],
       "previousRank": null,
@@ -468,25 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ary digital",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "jubilación",
+      "region": "Global",
+      "geo": "US",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 11 Dec 2026 08:50:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "No Dar-e-Nijaat today",
-          "source": "Daily Observer",
-          "url": "https://observerbd.com/news/612847"
+          "title": "Claves para preparar la jubilación 'boomer': pensión, salud y propósito",
+          "source": "65 y más",
+          "url": "https://www.65ymas.com/transicion-activa-fundacion-ibercaja/claves-preparar-jubilacion-boomer-pension-salud-proposito_87947_102.html"
         },
         {
-          "title": "Dar e Nijaat Episode 38 Not Aired as ARY Digital Moves Finale to January",
-          "source": "Reviewit.pk",
-          "url": "https://reviewit.pk/dar-e-nijaat-episode-38-not-aired-as-ary-digital-moves-finale-to-january/"
+          "title": "¿Cómo quieres vivir cuando te jubiles? La importancia de empezar a ahorrar hoy",
+          "source": "Arquitectura y Diseño",
+          "url": "https://www.arquitecturaydiseno.es/promocion/como-quieres-vivir-cuando-te-jubiles-importancia-empezar-a-ahorrar-hoy_14714"
+        },
+        {
+          "title": "Jubilación a tu medida: soluciones para hacer crecer el ahorro más allá del plan de pensiones",
+          "source": "65 y más",
+          "url": "https://www.65ymas.com/futuro-pensiones/jubilacion-medida-soluciones-ahorro-plan-pensiones_88084_102.html"
         }
       ],
       "previousRank": null,
@@ -496,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "dar e nijaat episode 38",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "napoli",
+      "region": "Global",
+      "geo": "US",
       "rank": 6,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 11 Dec 2026 08:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Despite ‘restrictions’, Pakistani dramas win over Indian viewers",
-          "source": "bdnews24.com",
-          "url": "https://bdnews24.com/entertainment/flh5qnnlho"
+          "title": "Allegri all'esame di storia: dal primo scudetto ai veleni con Ibra, contro il \"suo\" Milan si gioca Napoli",
+          "source": "La Gazzetta dello Sport",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/12-12-2026/napoli-milan-il-destino-di-allegri-lo-scudetto-il-bis-rossonero-e-i-veleni-con-ibra.shtml"
         },
         {
-          "title": "Opinion | India And The Sweet Irony Of Cheering Dhurandhar, Then Falling For Dar-E-Nijaat",
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/opinion/india-and-the-sweet-irony-of-cheering-dhurandhar-then-falling-for-dar-e-nijaat-12449850"
+          "title": "Napoli vs Milan | Info tornelli",
+          "source": "SSC Napoli",
+          "url": "https://sscnapoli.it/news/napoli-vs-milan-info-tornelli"
         },
         {
-          "title": "No Dar-e-Nijaat new episode tonight, here’s why",
-          "source": "The Siasat Daily",
-          "url": "https://www.siasat.com/no-dar-e-nijaat-new-episode-tonight-heres-why-3598749/"
+          "title": "Qui Castel Volturno, il report dell’11 dicembre",
+          "source": "Gol del Napoli",
+          "url": "https://www.goldelnapoli.it/qui-castel-volturno-il-report-dell11-dicembre/"
         }
       ],
       "previousRank": null,
@@ -529,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "dar e nijaat",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "iren stock",
+      "region": "Global",
+      "geo": "US",
       "rank": 7,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 11 Dec 2026 08:10:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 12 Dec 2026 01:10:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Wattpad writer Hayat Khan sends legal notice to Dar-e-Nijaat makers over alleged story plagiarism",
-          "source": "Minute Mirror",
-          "url": "https://minutemirror.com.pk/wattpad-writer-hayat-khan-sends-legal-notice-to-dar-e-nijaat-makers-over-alleged-story-plagiarism-672283/"
+          "title": "IREN’s 82% Selloff, Explained. Plus, Nic Carter on Bitcoin’s Security Threat and How Supertake Turns Predictions into Stock Portfolios",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/video/iren-82-selloff-explained-plus-204235469.html"
         },
         {
-          "title": "'Dar-e-Nijaat' faces plagiarism allegations as writer Hayat Khan serves legal notice",
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2645074/dar-e-nijaat-faces-plagiarism-allegations-as-writer-hayat-khan-serves-legal-notice"
+          "title": "Why IREN Stock Is Falling Again",
+          "source": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/11/why-iren-stock-is-falling-again/"
         },
         {
-          "title": "Dar-e-Nijaat faces plagiarism allegations as writer sends notice",
-          "source": "Bol News",
-          "url": "https://bolnews.com/entertainment/dar-e-nijaat-faces-plagiarism-allegations-as-writer-sends-notice"
+          "title": "IREN Stock Extends Downtrend as AI Data Center Financing Concerns Mount: What’s Happening?",
+          "source": "Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64088456/iren-stock-extends-downtrend-as-ai-data-center-financing-concerns-mount-whats-happening"
         }
       ],
       "previousRank": null,
@@ -562,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ধর্মীয় পরামর্শদাতা",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "dortmund",
+      "region": "Global",
+      "geo": "US",
       "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 11 Dec 2026 08:10:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 12 Dec 2026 01:10:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "বাংলাদেশ সেনাবাহিনীর একের পর এক পদক্ষেপে ইসলামিকরণের চেষ্টা নিয়ে চর্চা",
-          "source": "TheWall",
-          "url": "https://www.thewall.in/bangladesh/bangladesh-army-to-appoint-136-religious-advisors-islamic-values/tid/211484"
+          "title": "Bundesliga im Liveticker: Borussia Dortmund kann Tabellenführung ausbauen",
+          "source": "FOCUS online",
+          "url": "https://www.focus.de/sport/fussball/bundesliga-im-liveticker-borussia-dortmund-kann-tabellenfuehrung-ausbauen_ac861393-b6a8-4706-b5d9-f5f681c9e973.html"
         },
         {
-          "title": "কামিল পাসে সেনাবাহিনীতে চাকরির সুযোগ, বেতন ৪৪ থেকে ৯৬ হাজার টাকা",
-          "source": "Channel i Online",
-          "url": "https://www.channelionline.com/bangladesh-army-religious-counselling-officer-jobs/"
+          "title": "Was für den BVB spricht – und was Augsburg gefährlich macht",
+          "source": "BVB.de",
+          "url": "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/11/Was-fuer-den-BVB-spricht-und-was-Augsburg-gefaehrlich-macht.html"
         },
         {
-          "title": "সেনাবাহিনীর ধর্মীয় পরামর্শক পদে দাওরায়ে হাদিস উত্তীর্ণদের সুযোগ চায় খেলাফত আন্দোলন",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/politics/news/973204"
+          "title": "Fußball-Bundesliga: Baums Erinnerungen an ein Dortmunder Stadionhighlight",
+          "source": "DIE ZEIT",
+          "url": "https://www.zeit.de/news/2026-12/11/baums-erinnerungen-an-ein-dortmunder-stadionhighlight"
         }
       ],
       "previousRank": null,
@@ -595,30 +270,129 @@
       "previousTrafficValue": null
     },
     {
-      "title": "south africa cricket",
+      "title": "sabonis",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 12 Dec 2026 01:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "What If the Trail Blazers Traded for Domantas Sabonis?",
+          "source": "Blazer's Edge",
+          "url": "https://www.blazersedge.com/trail-blazers-analysis/119608/portland-trail-blazers-trades-domantas-sabonis-rumors-sacramento-kings-stats"
+        },
+        {
+          "title": "Blazers Mailbag: Domantas Sabonis Trade Fit Weighed Ahead of December 15",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/en/news/402092"
+        },
+        {
+          "title": "Kings reportedly open to Domantas Sabonis trade for these two big men",
+          "source": "NBC Sports Bay Area & California",
+          "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/domantas-sabonis-trade-speculation/1987346/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "coinbase",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 12 Dec 2026 01:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
+          "source": "TradingView",
+          "url": "https://www.tradingview.com/news/stocktwits:dab7e664a094b:0-coinbase-ceo-brian-armstrong-says-bitcoin-could-become-ai-s-preferred-currency-echoes-elon-musk-s-energy-thesis/"
+        },
+        {
+          "title": "Chamath Palihapitiya’s AI Trade Has A Crypto Short — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
+          "source": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg"
+        },
+        {
+          "title": "Coinbase CEO Says Blockchain Will Shift Cryptography Faster Than Traditional Finance",
+          "source": "bloomingbit",
+          "url": "https://en.bloomingbit.io/feed/news/126449"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "it takes two sequel",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 9,
+      "rank": 1,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 12 Dec 2026 01:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "‘It Takes Two’ Video Game Sequel Coming in 2028",
+          "source": "Variety",
+          "url": "https://variety.com/2026/gaming/news/it-takes-two-sequel-game-1236972144/"
+        },
+        {
+          "title": "Hazelight Announces Co-Op Sequel It Takes Another Two For 2028",
+          "source": "Game Informer",
+          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/hazelight-announces-co-op-sequel-it-takes-another-two-for-2028"
+        },
+        {
+          "title": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "sa-w vs indw",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Fri, 11 Dec 2026 08:00:00 -0800",
+      "publishedAt": "Sat, 12 Dec 2026 00:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
           "title": "Balance, nuance, mystery and a lot to play for",
           "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141237/balance-nuance-mystery-and-a-lot-to-play-for"
+          "url": "https://www.cricbuzz.com/cricket-news/141237/balance-nuance-mystery-and-a-lot-to-play-for-cricbuzzcom"
         },
         {
-          "title": "Wolvaardt, Candler cut South Africa's deficit",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141235/wolvaardt-candler-cut-south-africas-deficit"
-        },
-        {
-          "title": "All the little ways in which South Africa lost control of the Gqeberha Test to India",
+          "title": "Harmanpreet and a Test century that was worth the wait",
           "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/sa-vs-ind-women-s-test-all-the-little-ways-in-which-south-africa-lost-control-of-the-gqeberha-test-to-india-1566490"
+          "url": "https://www.cricinfo.com/story/sa-vs-ind-harmanpreet-kaur-and-a-test-century-that-was-worth-the-wait-1566621"
+        },
+        {
+          "title": "Record stand by Wolvaardt and Candler sparks Proteas fightback against India",
+          "source": "HeraldLIVE",
+          "url": "https://theherald.co.za/sport/cricket/2026-12-11-record-stand-sparks-proteas-fightback/"
         }
       ],
       "previousRank": null,
@@ -628,30 +402,261 @@
       "previousTrafficValue": null
     },
     {
-      "title": "মেহজাবীন চৌধুরী",
+      "title": "sa vs ban 1st t20i",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 10,
+      "rank": 3,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Fri, 11 Dec 2026 07:50:00 -0800",
+      "publishedAt": "Sat, 12 Dec 2026 00:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ব্রাইডাল লুকে নজর কাড়লেন মেহজাবীন",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/entertainment/tv/421112"
+          "title": "Jordan Hermann: Chasing 'personal milestones' cost Bangladesh at the death",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/sa-vs-ban-jordan-hermann-chasing-personal-milestones-cost-bangladesh-in-the-death-overs-after-tanzid-hasan-century-1566570"
         },
         {
-          "title": "ব্রাইডাল লুকে নজর কাড়লেন মেহজাবীন",
+          "title": "Match Forecast: South Africa vs Bangladesh, 2nd T20I",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-videos/223299/match-forecast-south-africa-vs-bangladesh-2nd-t20i"
+        },
+        {
+          "title": "Self over team, a question of culture?",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/sports/cricket/news/self-over-team-question-culture-4358511"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ফাইয়াজ আহমেদ ববি",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 11 Dec 2026 23:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "‘ও মানিক, কী বাত্তি লাগাইলি' বিজ্ঞাপনের অভিনেতা ববি মারা গেছেন",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/glitz/gssed8dcvi"
+        },
+        {
+          "title": "অভিনেতা ববি লাইফ সাপোর্টে",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/entertainment/dhallywood/vlduf70e7w"
+        },
+        {
+          "title": "চলে গেলেন জনপ্রিয় অভিনেতা ফাইয়াজ আহমেদ ববি",
+          "source": "The Daily Campus",
+          "url": "https://thedailycampus.com/entertainment-news/286697"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "steve smith",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 11 Dec 2026 23:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary"
+        },
+        {
+          "title": "Nicholls ton, Phillips-Blundell stand power New Zealand's push past Australia",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-news/141232/new-zealand-tour-of-australia-2026-27-1st-test-match-report-nicholls-ton-phillips-blundell-stand-power-new-zealands-push-past-australia-cricbuzzcom"
+        },
+        {
+          "title": "Australia v New Zealand: Pat Cummins takes superb catch but tourists lead",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/cricket/articles/c8wy50zxv9veo"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ছুটির দিন",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 11 Dec 2026 23:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "স্কুলে ৭০ দিনের ছুটি ঘোষণা হলেও বাস্তবের চিত্র অন্য! পুজোর কিছুটা গেল শীতে, বাড়ল গরম ও পালনীয় ছুটির সংখ্যা",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/education-career/despite-the-announcement-of-70-days-of-school-holidays-ground-reality-tells-a-different-story-teachers-urge-authorities-to-stop-such-publicity-dgtl/cid/1732161"
+        },
+        {
+          "title": "রাজ্যের স্কুলে ছুটি বাড়ল ৫টি, তবে পুজোয় টানা বন্ধ থাকবে না, ২০২৭ সালে ঠিক কবে কবে ছুটি থাকছে? রইল পুরো তালিকা | Hindustan Times Bangla",
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/bangla/bengal/school-holidays-goes-to-70-no-consecutive-holidays-during-durga-puja-wb-school-holiday-2027-list-271796910178736.html"
+        },
+        {
+          "title": "স্কুল শিক্ষকদের জন্য সুখবর! বাড়তে চলেছে ছুটির সংখ্যা",
+          "source": "BiswaBangla Sangbad",
+          "url": "https://biswabanglasangbad.com/state/good-news-for-school-teachers-the-number-of-holidays-is-set-to-increase"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "মিউজিক",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 11 Dec 2026 22:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "আকাশ-কনার গানে নজর কাড়লেন জেরিন",
+          "source": "Banglanews24",
+          "url": "https://www.banglanews24.com/entertainment/news/bd/1698897.details"
+        },
+        {
+          "title": "বছর শেষের পার্টি মাতাতে কনা-আকাশের ‘চিল করবো’",
+          "source": "Somoy News",
+          "url": "https://somoynews.com.bd/news/entertainment/ef2dfe54895b"
+        },
+        {
+          "title": "আসছে কনার আইটেম গান ‘মন বোঝে না শ্যাম’, টিজারেই মুগ্ধ দর্শক",
           "source": "nagorik tv",
-          "url": "https://nagorik.com/293457/"
+          "url": "https://nagorik.com/291036/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "angelina jolie",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 8,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Fri, 11 Dec 2026 22:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Nita Ambani hosted Angelina Jolie in Mumbai wearing a classic ivory-and-gold saree with stunning Indian jewellery and red bindi | Fashion Trends",
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/lifestyle/fashion/nita-ambani-hosted-angelina-jolie-in-mumbai-wearing-a-classic-ivory-and-gold-saree-with-stunning-indian-jewellery-and-red-bindi-101797049190084.html"
         },
         {
-          "title": "বিয়ের সাজে ভক্তদের নজর কাড়লেন মেহজাবীন",
-          "source": "Barta 24",
-          "url": "https://barta24.com/details/entertainment/352081"
+          "title": "Entertainment Buzz",
+          "source": "The Shillong Times",
+          "url": "https://theshillongtimes.com/2026/12/12/entertainment-buzz-597/"
+        },
+        {
+          "title": "Angelina Jolie tries her hand at weaving in Varanasi. Hollywood star explores Indian handlooms, meets Nita",
+          "source": "The Economic Times",
+          "url": "https://m.economictimes.com/entertainment/hollywood/angelina-jolie-tries-her-hand-at-weaving-in-varanasi-hollywood-star-explores-indian-handlooms-meets-nita-ambani-in-mumbai/articleshow/136675117.cms"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "mark zuckerberg priscilla chan",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 9,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 11 Dec 2026 22:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Mark Zuckerberg's Wife, Priscilla Chan Is Pregnant With 4th Child At 41: What Pregnancy Looks Like In Your 40s",
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/health/mark-zuckerbergs-wife-priscilla-chan-is-pregnant-with-4th-child-at-41-what-pregnancy-looks-like-in-your-40s-12449236"
+        },
+        {
+          "title": "Mark Zuckerberg Designs 3D-Printed Dresses for Daughters: Will Baby No. 4 Get One Too?",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/mark-zuckerberg-designs-3d-printed-160100167.html"
+        },
+        {
+          "title": "#TSRFamilyAffairz: Congrats! #MarkZuckerberg and his wife, #PriscillaChan, shared a photo announcing that they’re expecting baby number 4.🤰🏻😍 ✍🏾:#TSRStaffJR",
+          "source": "Instagram",
+          "url": "https://www.instagram.com/p/DgyBrRhJ4MB/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "তাসনিয়া ফারিণ",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 10,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 11 Dec 2026 21:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "বিরতি শেষে ব্যস্ত ফারিণ",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/entertainment/tv/bx5di0m2wd"
+        },
+        {
+          "title": "ডার্ক কমেডিতে প্রথমবার ফারিণ, আসছে ‘ডাকাতিয়া বাঁশি’",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/glitz/sz6jvrjeix"
+        },
+        {
+          "title": "ডার্ক কমেডি সিরিজ ‘ডাকাতিয়া বাঁশি’",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/entertainment/article/387726/%E0%A6%A1%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%95%E0%A6%AE%E0%A7%87%E0%A6%A1%E0%A6%BF-%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%9C-%E2%80%98%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%B6%E0%A6%BF%E2%80%99"
         }
       ],
       "previousRank": null,
