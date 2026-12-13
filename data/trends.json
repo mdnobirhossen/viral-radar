@@ -1,35 +1,233 @@
 {
-  "updatedAt": "2026-12-12T09:40:09.467754+00:00",
+  "updatedAt": "2026-12-13T01:36:11.190311+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 16,
+  "historySnapshots": 15,
   "feedErrors": [],
   "trends": [
     {
-      "title": "stock market today",
+      "title": "uconn basketball",
       "region": "Global",
       "geo": "US",
       "rank": 1,
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sat, 12 Dec 2026 17:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "UConn 86-78 Tennessee (Dec 12, 2026) Game Recap",
+          "source": "ESPN",
+          "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401911745"
+        },
+        {
+          "title": "How to Watch Tennessee vs. UConn Women's Basketball: TV Channel, Live Stream, Time",
+          "source": "FOX Sports",
+          "url": "https://www.foxsports.com/stories/womens-college-basketball/how-watch-tennessee-vs-uconn-womens-basketball-tv-channel-live-stream-time-dec-12-2026"
+        },
+        {
+          "title": "QUICK TAKE: Lady Vols come up short at UConn",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/tennessee/article/quick-take-lady-vols-huskies-294306518/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "jim caviezel",
+      "region": "Global",
+      "geo": "US",
+      "rank": 2,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sat, 12 Dec 2026 17:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "‘Zero A.D.: The Birth Of Christ’ Near $15M Opening Raises Angel Studios’ To First No. 1 Opening Weekend – Update",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
+        },
+        {
+          "title": "‘Zero A.D.’: Finally, a Good Nativity Movie",
+          "source": "The Gospel Coalition",
+          "url": "https://www.thegospelcoalition.org/article/zero-ad-christian-movie-review/"
+        },
+        {
+          "title": "Box Office: Zero A.D. Overtakes Hunger Games: Sunrise on the Reaping",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "liga mx femenil",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 12 Dec 2026 17:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Liga Femenil: Así se ve la final del Apertura 2026",
+          "source": "ESPN Deportes",
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17621071/liga-femenil-final-horarios-fechas-apertura-2026"
+        },
+        {
+          "title": "Rayadas vs. Chivas EN VIVO. Semifinal VUELTA Liga MX Femenil 2026 HOY",
+          "source": "Mediotiempo",
+          "url": "https://www.mediotiempo.com/futbol/liga-mx-femenil/rayadas-vs-chivas-a-que-hora-y-donde-ver-en-vivo-semifinal-vuelta-liga-mx-femenil-2026"
+        },
+        {
+          "title": "¿Quieres conocer la noticia en las convocadas de Chivas Femenil que la Nación Rojiblanca estaba esperando? Da CLICK AQUÍ",
+          "source": "Chivas Femenil",
+          "url": "https://www.chivasfemenil.mx/es/noticias/41948/Quieres-conocer-la-noticia-en-las-convocadas-de-Chivas-Femenil-que-la-Nacin-Rojiblanca-estaba-esperando-Da-CLICK-AQU-"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "sandra bullock",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 12 Dec 2026 17:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Forget Structured Purses! Sandra Bullock’s Slouchy Tote Looks Infinitely Cooler",
+          "source": "Yahoo",
+          "url": "https://shopping.yahoo.com/style/accessories/articles/forget-structured-purses-sandra-bullock-033004891.html"
+        },
+        {
+          "title": "‘It’s just the best Christmas film’: fans pay tribute to Michael Caine at screening of Muppets classic",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute"
+        },
+        {
+          "title": "Listen to Michael Caine’s cult 2007 chill-out compilation, ‘Cained’",
+          "source": "DJ Mag",
+          "url": "https://djmag.com/news/listen-michael-caines-cult-2007-chill-out-compilation-cained"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "blake baker",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 12 Dec 2026 17:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Louisiana Tech QB Blake Baker entering portal after coach leaves for New Mexico",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50762202/louisiana-tech-qb-blake-baker-entering-transfer-portal"
+        },
+        {
+          "title": "Louisiana Tech QB Blake Baker plans to enter NCAA transfer portal",
+          "source": "On3",
+          "url": "https://www.on3.com/news/louisiana-tech-qb-blake-baker-plans-to-enter-ncaa-transfer-portal/"
+        },
+        {
+          "title": "CLUTCH: How Blake Baker’s Decision-Making UNDERLINES His Value to Elite College Football Programs",
+          "source": "kens5.com",
+          "url": "https://www.kens5.com/video/sports/locked-on/lo-national/the-portal/clutch-how-blake-bakers-decision-making-underlines-his-value-to-elite-college-football-programs/535-ffd6cd0e-50b2-4bf8-a65e-0a0bc86f3afd"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "timberwolves vs suns",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sat, 12 Dec 2026 17:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Minnesota Timberwolves @ Phoenix Suns Odds",
+          "source": "FanDuel Sportsbook",
+          "url": "https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-phoenix-suns-36418355"
+        },
+        {
+          "title": "Game Preview #26: Wolves at Suns Game Thread",
+          "source": "Canis Hoopus",
+          "url": "https://www.canishoopus.com/timberwolves-game-previews/72968/game-preview-26-wolves-at-suns-game-thread"
+        },
+        {
+          "title": "Timberwolves vs. Suns Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/betting/timberwolves-vs-suns-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "capitals vs avalanche",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
+      "publishedAt": "Sat, 12 Dec 2026 17:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "MacKenzie Scott Vowed to Give ‘Until the Safe Is Empty’ as She Divorced Jeff Bezos. $26 Billion Later She Still Has $27 Billion. Here’s What Her Pace Would Have Done to a 67-Year-Old’s $1 Million",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mackenzie-scott-vowed-until-safe-024700497.html"
+          "title": "Clash with the Capitals",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/avalanche/news/game-preview-12-12-26"
         },
         {
-          "title": "In 2019, MacKenzie Scott Pledged to Give Away Most of Her Fortune. 7 Years Later, She Has Donated More Than $26 Billion and Is Still Worth More Than $27 Billion",
-          "source": "Grazia",
-          "url": "https://graziamagazine.com/us/articles/in-2019-mackenzie-scott-pledged-to-give-away-most-of-her-fortune-25497-c1/"
+          "title": "Open Thread: Washington Capitals at Colorado Avalanche (7:00 P.M. MST)",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/articles/open-thread-washington-capitals-colorado-010000853.html"
         },
         {
-          "title": "The Amazon fortune funding what Trump defunded",
-          "source": "The Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/07/opinion/amazon-bezos-scott-donation-nonprofits/"
+          "title": "Capitals morning skate: Chychrun joins road trip, Carbery compares Hutson to Makar, and Avalanche remain without MacKinnon",
+          "source": "RMNB",
+          "url": "https://russianmachineneverbreaks.com/2026/12/12/capitals-morning-skate-chychrun-joins-road-trip-hutson-makar-avalanche-mackinnon/"
         }
       ],
       "previousRank": null,
@@ -39,228 +237,25 @@
       "previousTrafficValue": null
     },
     {
-      "title": "cardi b",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Cardi B Reveals Daughter Kulture Asked for a Birkin Bag for Christmas: ‘Your Daddy Got Money Too’",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/cardi-b-reveals-daughter-kulture-200519154.html"
-        },
-        {
-          "title": "Cardi B Reveals Daughter Kulture’s Christmas List, Tells Her to Call Offset After Asking for a New Birkin: ‘Your Daddy Got Money Too’",
-          "source": "Billboard",
-          "url": "https://www.billboard.com/music/rb-hip-hop/cardi-b-daughter-kulture-christmas-list-offset-1236400473/"
-        },
-        {
-          "title": "Cardi B reacts to daughter’s Christmas wish list",
-          "source": "KTLA",
-          "url": "https://ktla.com/entertainment/cardi-b-reacts-to-daughters-christmas-wish-list/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "costco stock",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html"
-        },
-        {
-          "title": "Costco Higher Profit Driven by U.S. Sales Growth",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/business/earnings/costco-higher-profit-driven-by-u-s-sales-growth-2adc72a2"
-        },
-        {
-          "title": "Costco Profit Gets Boost From Tariff Refunds, Doomsday Prepping",
-          "source": "The Seattle Times",
-          "url": "https://www.seattletimes.com/business/costco/costco-profit-tops-wall-street-estimates-on-tariff-refunds/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "天气",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "舊金山灣區週末迎今年2月以來最冷天氣 多地發布低溫警報",
-          "source": "大紀元",
-          "url": "https://www.epochtimes.com/gb/26/12/12/n14905571.htm"
-        },
-        {
-          "title": "新一股冷空气又要来了 气温骤降需防范健康风险",
-          "source": "中华网",
-          "url": "https://news.china.com/socialgd/10000169/20261209/50021266.html"
-        },
-        {
-          "title": "低溫結冰特報 周末舊金山下探30度、鄉村地區剩20度",
-          "source": "世界新聞網",
-          "url": "https://www.worldjournal.com/wj/story/121472/9935844?zh-cn"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "jubilación",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Claves para preparar la jubilación 'boomer': pensión, salud y propósito",
-          "source": "65 y más",
-          "url": "https://www.65ymas.com/transicion-activa-fundacion-ibercaja/claves-preparar-jubilacion-boomer-pension-salud-proposito_87947_102.html"
-        },
-        {
-          "title": "¿Cómo quieres vivir cuando te jubiles? La importancia de empezar a ahorrar hoy",
-          "source": "Arquitectura y Diseño",
-          "url": "https://www.arquitecturaydiseno.es/promocion/como-quieres-vivir-cuando-te-jubiles-importancia-empezar-a-ahorrar-hoy_14714"
-        },
-        {
-          "title": "Jubilación a tu medida: soluciones para hacer crecer el ahorro más allá del plan de pensiones",
-          "source": "65 y más",
-          "url": "https://www.65ymas.com/futuro-pensiones/jubilacion-medida-soluciones-ahorro-plan-pensiones_88084_102.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "napoli",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 01:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Allegri all'esame di storia: dal primo scudetto ai veleni con Ibra, contro il \"suo\" Milan si gioca Napoli",
-          "source": "La Gazzetta dello Sport",
-          "url": "https://www.gazzetta.it/Calcio/Serie-A/Napoli/12-12-2026/napoli-milan-il-destino-di-allegri-lo-scudetto-il-bis-rossonero-e-i-veleni-con-ibra.shtml"
-        },
-        {
-          "title": "Napoli vs Milan | Info tornelli",
-          "source": "SSC Napoli",
-          "url": "https://sscnapoli.it/news/napoli-vs-milan-info-tornelli"
-        },
-        {
-          "title": "Qui Castel Volturno, il report dell’11 dicembre",
-          "source": "Gol del Napoli",
-          "url": "https://www.goldelnapoli.it/qui-castel-volturno-il-report-dell11-dicembre/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "iren stock",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 01:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "IREN’s 82% Selloff, Explained. Plus, Nic Carter on Bitcoin’s Security Threat and How Supertake Turns Predictions into Stock Portfolios",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/video/iren-82-selloff-explained-plus-204235469.html"
-        },
-        {
-          "title": "Why IREN Stock Is Falling Again",
-          "source": "The Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/11/why-iren-stock-is-falling-again/"
-        },
-        {
-          "title": "IREN Stock Extends Downtrend as AI Data Center Financing Concerns Mount: What’s Happening?",
-          "source": "Benzinga",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64088456/iren-stock-extends-downtrend-as-ai-data-center-financing-concerns-mount-whats-happening"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "dortmund",
+      "title": "chip ganassi racing",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 01:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 12 Dec 2026 17:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Bundesliga im Liveticker: Borussia Dortmund kann Tabellenführung ausbauen",
-          "source": "FOCUS online",
-          "url": "https://www.focus.de/sport/fussball/bundesliga-im-liveticker-borussia-dortmund-kann-tabellenfuehrung-ausbauen_ac861393-b6a8-4706-b5d9-f5f681c9e973.html"
+          "title": "Former NASCAR Team Puts Years of Racing History Up for Sale",
+          "source": "Heavy.com",
+          "url": "https://heavy.com/sports/nascar/chip-ganassi-racing-garage-sale/"
         },
         {
-          "title": "Was für den BVB spricht – und was Augsburg gefährlich macht",
-          "source": "BVB.de",
-          "url": "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/12/11/Was-fuer-den-BVB-spricht-und-was-Augsburg-gefaehrlich-macht.html"
-        },
-        {
-          "title": "Fußball-Bundesliga: Baums Erinnerungen an ein Dortmunder Stadionhighlight",
-          "source": "DIE ZEIT",
-          "url": "https://www.zeit.de/news/2026-12/11/baums-erinnerungen-an-ein-dortmunder-stadionhighlight"
+          "title": "Alessandro de Tullio Brings Winning Experience to CGR",
+          "source": "INDYCAR.com",
+          "url": "https://www.indycar.com/news/2026/12/12-10-detullio-feature"
         }
       ],
       "previousRank": null,
@@ -270,30 +265,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "sabonis",
+      "title": "steve spurrier",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 01:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 12 Dec 2026 17:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "What If the Trail Blazers Traded for Domantas Sabonis?",
-          "source": "Blazer's Edge",
-          "url": "https://www.blazersedge.com/trail-blazers-analysis/119608/portland-trail-blazers-trades-domantas-sabonis-rumors-sacramento-kings-stats"
+          "title": "One of one: Steve Spurrier 60 years after winning Florida's first Heisman",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50635298/steve-spurrier-heisman-florida-gators"
         },
         {
-          "title": "Blazers Mailbag: Domantas Sabonis Trade Fit Weighed Ahead of December 15",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/en/news/402092"
+          "title": "Tim Tebow Returns To The Heisman Trophy Spotlight Saturday Night: How To Watch",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/tim-tebow-returns-heisman-trophy-225400248.html"
         },
         {
-          "title": "Kings reportedly open to Domantas Sabonis trade for these two big men",
-          "source": "NBC Sports Bay Area & California",
-          "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/domantas-sabonis-trade-speculation/1987346/"
+          "title": "Florida Heisman history: A look back at all 3 Gator winners, from Steve Spurrier to Tim Tebow",
+          "source": "Hail Florida Hail",
+          "url": "https://hailfloridahail.com/florida-heisman-history-a-look-back-at-all-3-gator-winners-from-steve-spurrier-to-tim-tebow-01m9knya2848"
         }
       ],
       "previousRank": null,
@@ -303,30 +298,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "coinbase",
+      "title": "kansas vs uconn",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 01:10:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sat, 12 Dec 2026 17:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Coinbase CEO Brian Armstrong Says Bitcoin Could Become AI's Preferred Currency — Echoes Elon Musk's Energy Thesis",
-          "source": "TradingView",
-          "url": "https://www.tradingview.com/news/stocktwits:dab7e664a094b:0-coinbase-ceo-brian-armstrong-says-bitcoin-could-become-ai-s-preferred-currency-echoes-elon-musk-s-energy-thesis/"
+          "title": "UConn men’s basketball takes on Kansas in rare blueblood showdown in Storrs: How to watch",
+          "source": "Hartford Courant",
+          "url": "https://www.courant.com/2026/12/12/uconn-mens-basketball-takes-on-kansas-in-rare-blueblood-showdown-in-storrs-how-to-watch/"
         },
         {
-          "title": "Chamath Palihapitiya’s AI Trade Has A Crypto Short — Burry Points To NVDA Jitters And Says Bitcoin Isn’t Worth $1K",
-          "source": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/chamath-palihapitiya-bets-against-crypto-burry-nvda-jitters-bitcoin-worth/cN5W25lR9tg"
+          "title": "Kansas vs. UConn odds, picks: Betting preview, start time for Saturday college basketball matchup",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/kansas-uconn-odds-picks-betting-preview-start-time-saturday-college-basketball-matchup/"
         },
         {
-          "title": "Coinbase CEO Says Blockchain Will Shift Cryptography Faster Than Traditional Finance",
-          "source": "bloomingbit",
-          "url": "https://en.bloomingbit.io/feed/news/126449"
+          "title": "UConn students spend night inside Gampel Pavilion ahead of Kansas game",
+          "source": "WFSB",
+          "url": "https://www.wfsb.com/2026/12/12/uconn-students-spend-night-inside-gampel-pavilion-ahead-kansas-game/"
         }
       ],
       "previousRank": null,
@@ -336,30 +331,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "it takes two sequel",
+      "title": "weather dhaka",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 01:10:00 -0800",
+      "publishedAt": "Sat, 12 Dec 2026 17:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "‘It Takes Two’ Video Game Sequel Coming in 2028",
-          "source": "Variety",
-          "url": "https://variety.com/2026/gaming/news/it-takes-two-sequel-game-1236972144/"
+          "title": "Rain likely in parts of Bangladesh today",
+          "source": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/environment/climate-change/g6dfjofjd4"
         },
         {
-          "title": "Hazelight Announces Co-Op Sequel It Takes Another Two For 2028",
-          "source": "Game Informer",
-          "url": "https://gameinformer.com/the-game-awards-2026/2026/12/10/hazelight-announces-co-op-sequel-it-takes-another-two-for-2028"
+          "title": "Dry weather likely, mercury drops to 9.8°C in Srimangal",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/en/news/dry-weather-likely-mercury-drops-to-98c-in-srimangal-393054"
         },
         {
-          "title": "Josef Fares drops a couple F-bombs, announces It Takes Two sequel",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/puzzle/josef-fares-drops-a-couple-f-bombs-announces-it-takes-two-sequel/"
+          "title": "Five divisions and four districts face heavy downpours",
+          "source": "bdnews24.com",
+          "url": "https://bdnews24.com/bangladesh/hnyud536gv"
         }
       ],
       "previousRank": null,
@@ -369,30 +364,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "sa-w vs indw",
+      "title": "new england vs charlotte",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 12 Dec 2026 00:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 12 Dec 2026 16:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Balance, nuance, mystery and a lot to play for",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141237/balance-nuance-mystery-and-a-lot-to-play-for-cricbuzzcom"
+          "title": "New England vs Charlotte FC Live Stream – Kick-off Time, Line-ups & Live Score (MLS) | All Football",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/en/live/new-england-vs-charlotte-fc/50002006-50118791"
         },
         {
-          "title": "Harmanpreet and a Test century that was worth the wait",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/sa-vs-ind-harmanpreet-kaur-and-a-test-century-that-was-worth-the-wait-1566621"
+          "title": "MLS Conference Finals Preview: Four Teams Chase Glory",
+          "source": "SportsGrid",
+          "url": "https://www.sportsgrid.com/soccer/video/mls-conference-finals-preview-four-teams-chase-glory"
         },
         {
-          "title": "Record stand by Wolvaardt and Candler sparks Proteas fightback against India",
-          "source": "HeraldLIVE",
-          "url": "https://theherald.co.za/sport/cricket/2026-12-11-record-stand-sparks-proteas-fightback/"
+          "title": "MLS Charlotte Revolution Soccer",
+          "source": "Corsicana Daily Sun",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/mls-charlotte-revolution-soccer/image_2bcb4ed1-a1ce-57b8-a4cd-c73c9252af94.html"
         }
       ],
       "previousRank": null,
@@ -402,30 +397,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "sa vs ban 1st t20i",
+      "title": "weather",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 00:30:00 -0800",
+      "traffic": "50000+",
+      "trafficValue": 50000,
+      "publishedAt": "Sat, 12 Dec 2026 16:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Jordan Hermann: Chasing 'personal milestones' cost Bangladesh at the death",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/sa-vs-ban-jordan-hermann-chasing-personal-milestones-cost-bangladesh-in-the-death-overs-after-tanzid-hasan-century-1566570"
+          "title": "Late for Work: Pundits’ Predictions for Ravens-Buccaneers Game",
+          "source": "Baltimore Ravens",
+          "url": "https://www.baltimoreravens.com/news/ravens-buccaneers-game-predictions-preview-mock-draft-2026"
         },
         {
-          "title": "Match Forecast: South Africa vs Bangladesh, 2nd T20I",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-videos/223299/match-forecast-south-africa-vs-bangladesh-2nd-t20i"
+          "title": "Setting the Edge and Avoiding Penalties | By the Numbers, Week 14",
+          "source": "Tampa Bay Buccaneers",
+          "url": "https://www.buccaneers.com/news/setting-the-edge-and-avoiding-penalties-by-the-numbers-week-14"
         },
         {
-          "title": "Self over team, a question of culture?",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/sports/cricket/news/self-over-team-question-culture-4358511"
+          "title": "Vita Vea vs. Ravens: Predicted Stats Against Derrick Henry",
+          "source": "BVM Sports",
+          "url": "https://bvmsports.com/2026/12/12/vita-vea-vs-ravens-predicted-stats-against-derrick-henry/"
         }
       ],
       "previousRank": null,
@@ -435,63 +430,47 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ফাইয়াজ আহমেদ ববি",
+      "title": "কুকি-চিন ন্যাশনাল ফ্রন্ট",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 11 Dec 2026 23:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 12 Dec 2026 16:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "‘ও মানিক, কী বাত্তি লাগাইলি' বিজ্ঞাপনের অভিনেতা ববি মারা গেছেন",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/glitz/gssed8dcvi"
-        },
-        {
-          "title": "অভিনেতা ববি লাইফ সাপোর্টে",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/entertainment/dhallywood/vlduf70e7w"
-        },
-        {
-          "title": "চলে গেলেন জনপ্রিয় অভিনেতা ফাইয়াজ আহমেদ ববি",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/entertainment-news/286697"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "relatedNews": [],
+      "previousRank": 3,
+      "rankChange": -1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "500+",
+      "previousTrafficValue": 500
     },
     {
-      "title": "steve smith",
+      "title": "বাংলাদেশ জাতীয়তাবাদী যুবদল",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 11 Dec 2026 23:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 12 Dec 2026 16:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-1st-test-1528711/ball-by-ball-commentary"
+          "title": "যুবদলের পদ হারালেন মোস্তাফিজুর রহমান রুমি",
+          "source": "VOD Bangla",
+          "url": "https://www.vodbangla.com/news/61594/2zhTUZX3xH/"
         },
         {
-          "title": "Nicholls ton, Phillips-Blundell stand power New Zealand's push past Australia",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141232/new-zealand-tour-of-australia-2026-27-1st-test-match-report-nicholls-ton-phillips-blundell-stand-power-new-zealands-push-past-australia-cricbuzzcom"
+          "title": "পিরোজপুর জেলা যুবদলের সাবেক যুগ্ম আহ্বায়ক রুবেল বহিষ্কার",
+          "source": "Barta 24",
+          "url": "https://barta24.com/details/politics/351719"
         },
         {
-          "title": "Australia v New Zealand: Pat Cummins takes superb catch but tourists lead",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/cricket/articles/c8wy50zxv9veo"
+          "title": "পটুয়াখালী জেলা যুবদলের সভাপতি মোস্তাফিজুর রহমান রুমির পদ স্থগিত",
+          "source": "Dhaka Mail",
+          "url": "https://dhakamail.com/country/349338"
         }
       ],
       "previousRank": null,
@@ -501,63 +480,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ছুটির দিন",
+      "title": "নামাজের সময়সূচি",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 11 Dec 2026 23:10:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 12 Dec 2026 16:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "স্কুলে ৭০ দিনের ছুটি ঘোষণা হলেও বাস্তবের চিত্র অন্য! পুজোর কিছুটা গেল শীতে, বাড়ল গরম ও পালনীয় ছুটির সংখ্যা",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/education-career/despite-the-announcement-of-70-days-of-school-holidays-ground-reality-tells-a-different-story-teachers-urge-authorities-to-stop-such-publicity-dgtl/cid/1732161"
+          "title": "আজকের নামাজের সময়সূচি, ১৩ ডিসেম্বর ২০২৬",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/Islamic-lifestylie/2026/12/13/1779760"
         },
         {
-          "title": "রাজ্যের স্কুলে ছুটি বাড়ল ৫টি, তবে পুজোয় টানা বন্ধ থাকবে না, ২০২৭ সালে ঠিক কবে কবে ছুটি থাকছে? রইল পুরো তালিকা | Hindustan Times Bangla",
-          "source": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/bangla/bengal/school-holidays-goes-to-70-no-consecutive-holidays-during-durga-puja-wb-school-holiday-2027-list-271796910178736.html"
+          "title": "আজ শুক্রবার ঢাকা ও দিনাজপুরে নামাজের সময়সূচি",
+          "source": "Dinajpur TV",
+          "url": "https://www.dinajpurtv.com/religion/44530"
         },
         {
-          "title": "স্কুল শিক্ষকদের জন্য সুখবর! বাড়তে চলেছে ছুটির সংখ্যা",
-          "source": "BiswaBangla Sangbad",
-          "url": "https://biswabanglasangbad.com/state/good-news-for-school-teachers-the-number-of-holidays-is-set-to-increase"
+          "title": "আজকের নামাজের সময়সূচি",
+          "source": "RTV News",
+          "url": "https://rtvonline.com/religion/421140"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 5,
+      "rankChange": -1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
-      "title": "মিউজিক",
+      "title": "central vs river",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Fri, 11 Dec 2026 22:30:00 -0800",
+      "publishedAt": "Sat, 12 Dec 2026 16:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "আকাশ-কনার গানে নজর কাড়লেন জেরিন",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/entertainment/news/bd/1698897.details"
+          "title": "Central vs River: Four Key Subplots in the Argentine League Final as Two Angels Collide",
+          "source": "Opta Analyst",
+          "url": "https://theanalyst.com/articles/roasrio-central-vs-river-plate-argentine-final-four-key-subplots-angel-di-maria-correa"
         },
         {
-          "title": "বছর শেষের পার্টি মাতাতে কনা-আকাশের ‘চিল করবো’",
-          "source": "Somoy News",
-          "url": "https://somoynews.com.bd/news/entertainment/ef2dfe54895b"
+          "title": "Licensable picture: River Plate v Rosario Central - Primera Division final",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/river-plate-v-rosario-central-primera-division-final/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwTFFIQzE4"
         },
         {
-          "title": "আসছে কনার আইটেম গান ‘মন বোঝে না শ্যাম’, টিজারেই মুগ্ধ দর্শক",
-          "source": "nagorik tv",
-          "url": "https://nagorik.com/291036/"
+          "title": "River Plate face Rosario Central in Clausura final with 2027 Libertadores spot at stake",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/en/news/411353"
         }
       ],
       "previousRank": null,
@@ -567,32 +546,16 @@
       "previousTrafficValue": null
     },
     {
-      "title": "angelina jolie",
+      "title": "বাংলাদেশের শিক্ষামন্ত্রী",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 11 Dec 2026 22:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 12 Dec 2026 15:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Nita Ambani hosted Angelina Jolie in Mumbai wearing a classic ivory-and-gold saree with stunning Indian jewellery and red bindi | Fashion Trends",
-          "source": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/lifestyle/fashion/nita-ambani-hosted-angelina-jolie-in-mumbai-wearing-a-classic-ivory-and-gold-saree-with-stunning-indian-jewellery-and-red-bindi-101797049190084.html"
-        },
-        {
-          "title": "Entertainment Buzz",
-          "source": "The Shillong Times",
-          "url": "https://theshillongtimes.com/2026/12/12/entertainment-buzz-597/"
-        },
-        {
-          "title": "Angelina Jolie tries her hand at weaving in Varanasi. Hollywood star explores Indian handlooms, meets Nita",
-          "source": "The Economic Times",
-          "url": "https://m.economictimes.com/entertainment/hollywood/angelina-jolie-tries-her-hand-at-weaving-in-varanasi-hollywood-star-explores-indian-handlooms-meets-nita-ambani-in-mumbai/articleshow/136675117.cms"
-        }
-      ],
+      "relatedNews": [],
       "previousRank": null,
       "rankChange": 0,
       "trendStatus": "New",
@@ -600,63 +563,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "mark zuckerberg priscilla chan",
+      "title": "pakistan vs west indies",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 11 Dec 2026 22:20:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sat, 12 Dec 2026 15:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Mark Zuckerberg's Wife, Priscilla Chan Is Pregnant With 4th Child At 41: What Pregnancy Looks Like In Your 40s",
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/health/mark-zuckerbergs-wife-priscilla-chan-is-pregnant-with-4th-child-at-41-what-pregnancy-looks-like-in-your-40s-12449236"
+          "title": "WIW vs PAKW, 2nd T20I, Pakistan Women tour of West Indies, 2026 - Commentary",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/179432/wiw-vs-pakw-2nd-t20i-pakistan-women-tour-of-west-indies-2026"
         },
         {
-          "title": "Mark Zuckerberg Designs 3D-Printed Dresses for Daughters: Will Baby No. 4 Get One Too?",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/lifestyle/family-relationships/articles/mark-zuckerberg-designs-3d-printed-160100167.html"
+          "title": "All-round Pakistan level T20I series 1-1 after thrilling three-run triumph in second T20",
+          "source": "Pakistan Cricket Board (PCB)",
+          "url": "https://www.pcb.com.pk/news-detail/all-round-pakistan-level-t20i-series-1-1-after-thrilling-three-run-triumph-in-second-t20.html"
         },
         {
-          "title": "#TSRFamilyAffairz: Congrats! #MarkZuckerberg and his wife, #PriscillaChan, shared a photo announcing that they’re expecting baby number 4.🤰🏻😍 ✍🏾:#TSRStaffJR",
-          "source": "Instagram",
-          "url": "https://www.instagram.com/p/DgyBrRhJ4MB/"
+          "title": "Pakistan Women tour of West Indies 2026: 3rd T20I preview and predictions",
+          "source": "Cricket World",
+          "url": "https://www.cricketworld.com/match-predictions-pakistan-women-tour-of-west-indies-2026-3rd-t20i-match-west-indies-women-vs-pakistan-women-december-12th/114748.htm"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 3,
+      "rankChange": -6,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "500+",
+      "previousTrafficValue": 500
     },
     {
-      "title": "তাসনিয়া ফারিণ",
+      "title": "gil vicente vs sporting",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 11 Dec 2026 21:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 12 Dec 2026 14:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "বিরতি শেষে ব্যস্ত ফারিণ",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/entertainment/tv/bx5di0m2wd"
+          "title": "Capitão de crista levantada e um galo de asas caídas: notas do Gil Vicente",
+          "source": "A Bola",
+          "url": "https://www.abola.pt/noticias/capitao-de-crista-levantada-e-um-galo-de-asas-caidas-notas-do-gil-vicente-2026121222435443935"
         },
         {
-          "title": "ডার্ক কমেডিতে প্রথমবার ফারিণ, আসছে ‘ডাকাতিয়া বাঁশি’",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/glitz/sz6jvrjeix"
+          "title": "Jogo de sentido único, Zalazar e hierarquia: tudo o que disse Paulo Fonseca",
+          "source": "SAPO",
+          "url": "https://sapo.pt/artigo/jogo-de-sentido-unico-zalazar-e-hierarquia-tudo-o-que-disse-paulo-fonseca-6b1dd642fe173f2a746e7c4c"
         },
         {
-          "title": "ডার্ক কমেডি সিরিজ ‘ডাকাতিয়া বাঁশি’",
-          "source": "SAMAKAL",
-          "url": "https://samakal.com/entertainment/article/387726/%E0%A6%A1%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%95%E0%A6%AE%E0%A7%87%E0%A6%A1%E0%A6%BF-%E0%A6%B8%E0%A6%BF%E0%A6%B0%E0%A6%BF%E0%A6%9C-%E2%80%98%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A7%9F%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%81%E0%A6%B6%E0%A6%BF%E2%80%99"
+          "title": "Paulo Fonseca: jogadores \"não têm idade nem estatuto\", Kaique \"decisivo\" e os \"exageros\" dos extremos",
+          "source": "Record",
+          "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/em-direto-siga-a-conferencia-de-paulo-fonseca-apos-a-goleada-ao-gil-vicente"
         }
       ],
       "previousRank": null,
