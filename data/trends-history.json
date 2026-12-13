@@ -1,299 +1,9 @@
 {
-  "updatedAt": "2026-12-13T01:36:11.190311+00:00",
+  "updatedAt": "2026-12-13T15:02:46.144127+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 15,
+  "snapshotCount": 14,
   "snapshots": [
-    {
-      "timestamp": "2026-12-06T02:08:20.204728+00:00",
-      "trends": [
-        {
-          "title": "cameron diaz",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "black mirror",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "celtics score",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "joe pesci",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "holland roden",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "livvy dunne",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ucla head coach",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "joel klatt",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "jude law",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "olivia wilde",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "শিক্ষা",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "spain national under-17 football team",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "test",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "fifa world cup",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "নামাজের সময়সূচি",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "new england vs columbus",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "as monaco fc vs angers sco standings",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "বাংলাদেশ জামায়াতে ইসলামী",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "fc barcelona vs rc celta de vigo standings",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "20000+",
-          "trafficValue": 20000
-        },
-        {
-          "title": "brentford f.c. vs man city standings",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "20000+",
-          "trafficValue": 20000
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-12-06T10:24:30.577693+00:00",
-      "trends": [
-        {
-          "title": "cold opening snl tonight",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "as",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "gta 6 chapter 4 completion stats",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "nfl weather",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "arkansas tornado warning",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "valencia marathon 2026",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "malik nabers",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "charlie kirk",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "andrew garfield",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "cold weather advisory",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "ম্যানচেস্টার ইউনাইটেড ফুটবল ক্লাব",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "coloros",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "pakistani dramas",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "android 18 beta program",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "শুভেন্দু অধিকারী",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "অধ্যক্ষ",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "মূল্য",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "বিগ বস বাংলা",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "pakistan mine",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "javokhir sindarov",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-06T18:49:58.957824+00:00",
       "trends": [
@@ -2176,6 +1886,151 @@
           "rank": 10,
           "traffic": "100+",
           "trafficValue": 100
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-13T15:02:46.144127+00:00",
+      "trends": [
+        {
+          "title": "mainz vs freiburg",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "rahm emanuel",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "deportivo - athletic",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "maggie gyllenhaal",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "mikie sherrill",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "new york jets",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "usmnt",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "putin goals for nato",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "saddam hussein",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "jessica lange",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "weather tomorrow",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "50000+",
+          "trafficValue": 50000
+        },
+        {
+          "title": "আগামীকালের আবহাওয়া",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "mainz vs freiburg",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "deportivo vs athletic",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "rayan",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "lorient vs losc",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "atletico madrid",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "খেজুরের গুড়",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "rds",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "inter vs torino",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "10000+",
+          "trafficValue": 10000
         }
       ]
     }

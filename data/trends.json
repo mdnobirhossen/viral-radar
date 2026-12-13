@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-13T01:36:11.190311+00:00",
+  "updatedAt": "2026-12-13T15:02:46.144127+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 15,
+  "historySnapshots": 14,
   "feedErrors": [],
   "trends": [
     {
-      "title": "uconn basketball",
+      "title": "mainz vs freiburg",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Sat, 12 Dec 2026 17:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 06:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "UConn 86-78 Tennessee (Dec 12, 2026) Game Recap",
-          "source": "ESPN",
-          "url": "https://www.espn.com/womens-college-basketball/recap/_/gameId/401911745"
+          "title": "Liveticker | 1. FSV Mainz 05 - SC Freiburg : | 13. Spieltag | Bundesliga 2026/27",
+          "source": "Kicker",
+          "url": "https://www.kicker.de/mainz-gegen-freiburg-2026-bundesliga-5226920/ticker"
         },
         {
-          "title": "How to Watch Tennessee vs. UConn Women's Basketball: TV Channel, Live Stream, Time",
-          "source": "FOX Sports",
-          "url": "https://www.foxsports.com/stories/womens-college-basketball/how-watch-tennessee-vs-uconn-womens-basketball-tv-channel-live-stream-time-dec-12-2026"
+          "title": "Fußball-Bundesliga: FSV Mainz 05 - Sport-Club Freiburg ++ Alles zum Spiel HIER!",
+          "source": "RegioTrends.de",
+          "url": "https://www.regiotrends.de/de/sport/index.news.573381.html"
         },
         {
-          "title": "QUICK TAKE: Lady Vols come up short at UConn",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/tennessee/article/quick-take-lady-vols-huskies-294306518/"
+          "title": "Mainz – Freiburg im Live-Ticker: Matanović köpft platziert in die rechte Ecke – 1:1!",
+          "source": "Sport Bild",
+          "url": "https://sportbild.bild.de/fussball/1-bundesliga/mainz-freiburg-im-live-ticker-matanovic-koepft-platziert-in-die-rechte-ecke-1-1-6b1ea67dd86eb1fbaaa190a9"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,360 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jim caviezel",
+      "title": "rahm emanuel",
       "region": "Global",
       "geo": "US",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 06:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Rahm Emanuel, exploring 2028 bid, announces book on presidential friendship",
+          "source": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/"
+        },
+        {
+          "title": "Emanuel announces book amid 2028 White House speculation",
+          "source": "The Hill",
+          "url": "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/"
+        },
+        {
+          "title": "Rahm Emanuel hints at potential 2028 presidential run",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/video/6409528024112"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "deportivo - athletic",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 13 Dec 2026 06:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Con los pies en el suelo",
+          "source": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261213/1004262405/pies-suelo.html"
+        },
+        {
+          "title": "🚨 Depor-Athletic. Aubameyang y los Williams lideran los onces en Riazor",
+          "source": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/depor-athletic-aubameyang-williams-lideran-142500151.html"
+        },
+        {
+          "title": "RC Deportivo vs Athletic Club Bilbao: horario, alineaciones y minuto a minuto | J16 LaLiga EA Sports",
+          "source": "Radio Televisión Canaria",
+          "url": "https://rtvc.es/rc-deportivo-la-coruna-vs-athletic-club-bilbao-j16-laliga-ea-sports-26-27/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "maggie gyllenhaal",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 06:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-features/reimagining-marilyn-monroe-maggie-gyllenhaal-1236766658/"
+        },
+        {
+          "title": "“Flesh Impact”: Genesis, Maggie Gyllenhaal and Marilyn at 100",
+          "source": "Cool Hunting",
+          "url": "https://coolhunting.com/culture/flesh-impact-genesis-maggie-gyllenhaal-and-marilyn-at-100/"
+        },
+        {
+          "title": "Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film",
+          "source": "IMDb",
+          "url": "https://www.imdb.com/news/ni66151272/?ref_=tt_nwr_1"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "mikie sherrill",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 06:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Licensable picture: Governor Mikie Sherrill gets ready to introduce Shirley Emehelu as New Jersey’s new Lieutenant Governor, Monday, Nov. 9, 2026",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/governor-mikie-sherrill-gets-ready-to-introduce-shirley-emehelu-as-new-jerseys-new-lieutenant-governor-monday-nov-9-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjU5MjM"
+        },
+        {
+          "title": "Governor Mikie Sherrill gets ready to introduce Shirley Emehelu as New Jersey’s new Lieutenant Governor, Monday, Nov. 9, 2026, in Trenton.",
+          "source": "The Lufkin Daily News",
+          "url": "https://lufkindailynews.com/news_reuters/national/governor-mikie-sherrill-gets-ready-to-introduce-shirley-emehelu-as-new-jersey-s-new-lieutenant/image_84274184-b66c-5733-aa1f-61f23443a068.html"
+        },
+        {
+          "title": "Gov. Sherrill: The new Congress needs to deliver. N.J. can show them how.",
+          "source": "NJ.com",
+          "url": "https://www.nj.com/opinion/2026/12/gov-sherrill-the-new-congress-needs-to-deliver-nj-can-show-them-how.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "new york jets",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 13 Dec 2026 06:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Broncos Look To Improve On 3-3 Road Record Against Jets",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/broncos-look-improve-3-3-140323673.html"
+        },
+        {
+          "title": "4 bold predictions for Broncos’ game vs. Jets",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/4-bold-predictions-broncos-game-140138815.html"
+        },
+        {
+          "title": "Broncos-Jets scouting report: Will Denver’s improved run defense hold up against New York’s RB duo?",
+          "source": "The Denver Post",
+          "url": "https://www.denverpost.com/2026/12/11/broncos-jets-scouting-report-preview/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "usmnt",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 06:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Steve Cherundolo reveals ongoing talks but defers decision on USMNT future",
+          "source": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50761157/steve-cherundolo-usmnt-permanent-coach-jamaica"
+        },
+        {
+          "title": "USMNT projected lineup vs. Jamaica: Will Cavan Sullivan, Julian Hall start?",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/sports/soccer/usmnt/2026/12/13/usmnt-jamaica-lineup-starting-xi-december-2026/93206343007/"
+        },
+        {
+          "title": "USMNT’s Objectives Clear In Final Camp of 2026 Campaign",
+          "source": "US Soccer",
+          "url": "https://ussoccer.com/stories/2026/12/usmnt/coach-steve-cherundolo-december-camp-preview"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "putin goals for nato",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 13 Dec 2026 06:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf"
+        },
+        {
+          "title": "Russia’s Ukraine invasion: Europe is on the brink of war and nobody wants to admit it",
+          "source": "The Australian",
+          "url": "https://www.theaustralian.com.au/world/russias-ukraine-invasion-europe-is-on-brink-of-war-and-nobody-wants-to-admit-it/news-story/04ee819bbaedf9b1b3ca706820dddc73"
+        },
+        {
+          "title": "Russia’s Coming War on Europe",
+          "source": "The Atlantic",
+          "url": "https://www.theatlantic.com/international/2026/12/putin-russia-nato-us/689734/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "saddam hussein",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 06:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "On This Day: U.S. troops capture Saddam Hussein",
+          "source": "upi",
+          "url": "https://www.upi.com/Top_News/2026/12/13/thisday-dec13/6681797138624/"
+        },
+        {
+          "title": "This Day in History",
+          "source": "San Mateo Daily Journal",
+          "url": "https://www.smdailyjournal.com/lifestyle/this-day-in-history/article_e2c6288a-0ff9-4d9f-8314-c8291eea74c4.html"
+        },
+        {
+          "title": "\"We Got Him\": Operation Red Dawn, 23 Years Later",
+          "source": "SOFREP",
+          "url": "https://sofrep.com/news/we-got-him-operation-red-dawn-23-years-later/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "jessica lange",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 13 Dec 2026 06:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Scream Queens Inde Navarrette and Jessica Lange Go Deep on ‘Obsession’ and What Happens After Your Breakout Role: ‘I Was Dismissed as a No-Talent Dumb Blonde’",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/features/inde-navarrette-jessica-lange-obsession-breakout-roles-1236966512/"
+        },
+        {
+          "title": "Jessica Lange Says She Felt ‘Dismissed as a No-Talent Dumb Blonde’ After She Made Movie Debut in ‘70s King Kong",
+          "source": "People.com",
+          "url": "https://people.com/jessica-lange-says-she-was-called-a-dumb-blonde-after-her-movie-debut-12364718"
+        },
+        {
+          "title": "\"She Was So Over Her\": Hollywood Veteran's Interaction With Rising Star Ignites Chaos As Viewers Spot Body Language Detail",
+          "source": "Yahoo Lifestyle Canada",
+          "url": "https://ca.style.yahoo.com/she-over-her-hollywood-veterans-231912487.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "weather tomorrow",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "50000+",
+      "trafficValue": 50000,
+      "publishedAt": "Sun, 13 Dec 2026 06:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Licensable picture: A powerful storm system moving across the Gulf of Mexico could dump up to 6 inches of rain on parts of North Florida, triggering",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/a-powerful-storm-system-moving-across-the-gulf-of-mexico-could-dump-up-to-6-inches-of-rain-on-parts-of-north-florida-triggering/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1Nzg4OTQ"
+        },
+        {
+          "title": "Strong storms possible across the Palm Beaches and Treasure Coast tonight",
+          "source": "WPTV",
+          "url": "https://www.wptv.com/weather/strong-storms-possible-across-the-palm-beaches-and-treasure-coast-tonight"
+        },
+        {
+          "title": "Flood watch issued for Marion and Flagler counties through Monday night",
+          "source": "WFTV",
+          "url": "https://www.wftv.com/news/local/flood-watch-issued-marion-flagler-counties-through-monday-night/7YZSOZEK6NFVBBTJL5N64F2IWM/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "আগামীকালের আবহাওয়া",
+      "region": "Bangladesh",
+      "geo": "BD",
       "rank": 2,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Sat, 12 Dec 2026 17:20:00 -0800",
+      "publishedAt": "Sun, 13 Dec 2026 06:40:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "‘Zero A.D.: The Birth Of Christ’ Near $15M Opening Raises Angel Studios’ To First No. 1 Opening Weekend – Update",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/"
+          "title": "তিন ডিগ্রি বাড়ল কলকাতার তাপমাত্রা! রবিবার শহরে বৃষ্টির সম্ভাবনা, ভিজবে দক্ষিণের আর কোন জেলা? চলবে কত দিন",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/west-bengal/kolkata/temperature-rises-in-kolkata-and-surroundings-with-rain-forecast-on-sunday-dgtl/cid/1732698"
         },
         {
-          "title": "‘Zero A.D.’: Finally, a Good Nativity Movie",
-          "source": "The Gospel Coalition",
-          "url": "https://www.thegospelcoalition.org/article/zero-ad-christian-movie-review/"
+          "title": "৪১ বছরে ডিসেম্বরে উষ্ণতম রাত কলকাতায়, পূর্বাভাস অকাল বৃষ্টির, জাঁকিয়ে শীত কবে?",
+          "source": "Ei Samay",
+          "url": "https://eisamay.com/west-bengal-news/kolkata-news/weather-today-kolkata-warmest-night-december-in-41-years-rainfall-alert-when-does-winter-come/200579035.cms"
         },
         {
-          "title": "Box Office: Zero A.D. Overtakes Hunger Games: Sunrise on the Reaping",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/box-office/box-office-zero-ad-hunger-games-sunrise-on-the-reaping-1236973111/"
+          "title": "শীতের আমেজের মাঝেই দক্ষিণবঙ্গের তাপমাত্রায় বড় তারতম্য! আগামীকালের আবহাওয়া",
+          "source": "India Hood",
+          "url": "https://indiahood.in/news/weather/west-bengal-weather-tomorrow-check-the-minimum-temperature-forecast-anc-07-12/450927/"
         }
       ],
       "previousRank": null,
@@ -72,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "liga mx femenil",
-      "region": "Global",
-      "geo": "US",
+      "title": "mainz vs freiburg",
+      "region": "Bangladesh",
+      "geo": "BD",
       "rank": 3,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 12 Dec 2026 17:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 06:40:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Liga Femenil: Así se ve la final del Apertura 2026",
-          "source": "ESPN Deportes",
-          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17621071/liga-femenil-final-horarios-fechas-apertura-2026"
+          "title": "Bundesliga im Liveticker: Mainz mit breiter Brust gegen Freiburg",
+          "source": "FOCUS online",
+          "url": "https://www.focus.de/sport/fussball/bundesliga-im-liveticker-mainz-mit-breiter-brust-gegen-freiburg_7001f2ad-4226-4671-89d5-23153b6da56e.html"
         },
         {
-          "title": "Rayadas vs. Chivas EN VIVO. Semifinal VUELTA Liga MX Femenil 2026 HOY",
-          "source": "Mediotiempo",
-          "url": "https://www.mediotiempo.com/futbol/liga-mx-femenil/rayadas-vs-chivas-a-que-hora-y-donde-ver-en-vivo-semifinal-vuelta-liga-mx-femenil-2026"
+          "title": "Bundesliga: Nach Operation: Kohr vor Rückkehr in Mainzer Kader",
+          "source": "DIE ZEIT",
+          "url": "https://www.zeit.de/news/2026-12/11/nach-operation-kohr-vor-rueckkehr-in-mainzer-kader"
         },
         {
-          "title": "¿Quieres conocer la noticia en las convocadas de Chivas Femenil que la Nación Rojiblanca estaba esperando? Da CLICK AQUÍ",
-          "source": "Chivas Femenil",
-          "url": "https://www.chivasfemenil.mx/es/noticias/41948/Quieres-conocer-la-noticia-en-las-convocadas-de-Chivas-Femenil-que-la-Nacin-Rojiblanca-estaba-esperando-Da-CLICK-AQU-"
+          "title": "Fußball-Bundesliga: FSV Mainz 05 - Sport-Club Freiburg ++ Alles zum Spiel HIER!",
+          "source": "RegioTrends.de",
+          "url": "https://www.regiotrends.de/de/sport/index.news.573381.html"
         }
       ],
       "previousRank": null,
@@ -105,30 +435,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "sandra bullock",
-      "region": "Global",
-      "geo": "US",
+      "title": "deportivo vs athletic",
+      "region": "Bangladesh",
+      "geo": "BD",
       "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 12 Dec 2026 17:20:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sun, 13 Dec 2026 06:30:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Forget Structured Purses! Sandra Bullock’s Slouchy Tote Looks Infinitely Cooler",
-          "source": "Yahoo",
-          "url": "https://shopping.yahoo.com/style/accessories/articles/forget-structured-purses-sandra-bullock-033004891.html"
+          "title": "Con los pies en el suelo",
+          "source": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261213/1004262405/pies-suelo.html"
         },
         {
-          "title": "‘It’s just the best Christmas film’: fans pay tribute to Michael Caine at screening of Muppets classic",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/film/2026/dec/05/michael-caine-muppets-christmas-carol-fans-tribute"
+          "title": "Deportivo-Athletic Club: Visita de los leones en el 120 aniversario",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/es/noticias/deportivo-athletic-club-visita-de-los-leones-en-el-120-aniversario-43952034"
         },
         {
-          "title": "Listen to Michael Caine’s cult 2007 chill-out compilation, ‘Cained’",
-          "source": "DJ Mag",
-          "url": "https://djmag.com/news/listen-michael-caines-cult-2007-chill-out-compilation-cained"
+          "title": "Churrasco y mucho deportivismo en Riazor para despedir el 120 aniversario del Dépor",
+          "source": "El Español",
+          "url": "https://www.elespanol.com/quincemil/deporte/deportivo/20261213/churrasco-deportivismo-riazor-despedir-aniversario-depor/1003744492841_0.html"
         }
       ],
       "previousRank": null,
@@ -138,30 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "blake baker",
-      "region": "Global",
-      "geo": "US",
+      "title": "rayan",
+      "region": "Bangladesh",
+      "geo": "BD",
       "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 12 Dec 2026 17:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 06:20:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Louisiana Tech QB Blake Baker entering portal after coach leaves for New Mexico",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50762202/louisiana-tech-qb-blake-baker-entering-transfer-portal"
+          "title": "Vasco graduate Rayan tops CIES ranking, now worth over €130m",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/en/news/vasco-graduate-rayan-tops-cies-ranking-now-worth-over-130m-43952465"
         },
         {
-          "title": "Louisiana Tech QB Blake Baker plans to enter NCAA transfer portal",
-          "source": "On3",
-          "url": "https://www.on3.com/news/louisiana-tech-qb-blake-baker-plans-to-enter-ncaa-transfer-portal/"
+          "title": "Arsenal transfer: Club react to second Gunners bid for Brazilian in Rayan repeat",
+          "source": "Football365",
+          "url": "https://www.football365.com/news/arsenal-transfer-club-react-to-second-gunners-bid-for-brazilian-in-rayan-repeat"
         },
         {
-          "title": "CLUTCH: How Blake Baker’s Decision-Making UNDERLINES His Value to Elite College Football Programs",
-          "source": "kens5.com",
-          "url": "https://www.kens5.com/video/sports/locked-on/lo-national/the-portal/clutch-how-blake-bakers-decision-making-underlines-his-value-to-elite-college-football-programs/535-ffd6cd0e-50b2-4bf8-a65e-0a0bc86f3afd"
+          "title": "Arsenal join race for Vasco da Gama starlet Breno Sales as Arteta insists Gunners are hungrier than ever",
+          "source": "شبكة تواصل الإخبارية",
+          "url": "https://twaslnews1.twaslnews.com/9365199/"
         }
       ],
       "previousRank": null,
@@ -171,30 +501,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "timberwolves vs suns",
-      "region": "Global",
-      "geo": "US",
+      "title": "lorient vs losc",
+      "region": "Bangladesh",
+      "geo": "BD",
       "rank": 6,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Sat, 12 Dec 2026 17:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 06:00:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Minnesota Timberwolves @ Phoenix Suns Odds",
-          "source": "FanDuel Sportsbook",
-          "url": "https://sportsbook.fanduel.com/basketball/nba/minnesota-timberwolves-@-phoenix-suns-36418355"
+          "title": "Ethan Mbappé absent du groupe du LOSC à Lorient en Ligue 1",
+          "source": "L'Équipe",
+          "url": "https://www.lequipe.fr/Football/Actualites/Ethan-mbappe-absent-du-groupe-du-losc-a-lorient-en-ligue-1/1750630"
         },
         {
-          "title": "Game Preview #26: Wolves at Suns Game Thread",
-          "source": "Canis Hoopus",
-          "url": "https://www.canishoopus.com/timberwolves-game-previews/72968/game-preview-26-wolves-at-suns-game-thread"
+          "title": "FC Lorient - Lille : buts concédés, dégagements, courses… Les deux meilleures défenses de Ligue 1 en chiffres",
+          "source": "maville.com",
+          "url": "https://lorient.maville.com/sport/infos/detail_-fc-lorient-lille-buts-concedes-degagements-courses-les-deux-meilleures-defenses-de-ligue-1-en-chiffres_-7610848_actu.Htm"
         },
         {
-          "title": "Timberwolves vs. Suns Prediction, Odds and Best NBA Prop Bets for Saturday, Dec. 12",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/betting/timberwolves-vs-suns-prediction-odds-and-best-nba-prop-bets-for-saturday-dec-12-2026"
+          "title": "« Je dois tout au LOSC » : Gianni Bruno raconte son histoire avec les Dogues",
+          "source": "Le Petit Lillois",
+          "url": "https://lepetitlillois.com/2026/12/13/bruno-lorient-losc-lille-maison/"
         }
       ],
       "previousRank": null,
@@ -204,339 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "capitals vs avalanche",
-      "region": "Global",
-      "geo": "US",
+      "title": "atletico madrid",
+      "region": "Bangladesh",
+      "geo": "BD",
       "rank": 7,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Sat, 12 Dec 2026 17:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Clash with the Capitals",
-          "source": "NHL.com",
-          "url": "https://www.nhl.com/avalanche/news/game-preview-12-12-26"
-        },
-        {
-          "title": "Open Thread: Washington Capitals at Colorado Avalanche (7:00 P.M. MST)",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nhl/articles/open-thread-washington-capitals-colorado-010000853.html"
-        },
-        {
-          "title": "Capitals morning skate: Chychrun joins road trip, Carbery compares Hutson to Makar, and Avalanche remain without MacKinnon",
-          "source": "RMNB",
-          "url": "https://russianmachineneverbreaks.com/2026/12/12/capitals-morning-skate-chychrun-joins-road-trip-hutson-makar-avalanche-mackinnon/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "chip ganassi racing",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 12 Dec 2026 17:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Former NASCAR Team Puts Years of Racing History Up for Sale",
-          "source": "Heavy.com",
-          "url": "https://heavy.com/sports/nascar/chip-ganassi-racing-garage-sale/"
-        },
-        {
-          "title": "Alessandro de Tullio Brings Winning Experience to CGR",
-          "source": "INDYCAR.com",
-          "url": "https://www.indycar.com/news/2026/12/12-10-detullio-feature"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "steve spurrier",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 12 Dec 2026 17:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "One of one: Steve Spurrier 60 years after winning Florida's first Heisman",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50635298/steve-spurrier-heisman-florida-gators"
-        },
-        {
-          "title": "Tim Tebow Returns To The Heisman Trophy Spotlight Saturday Night: How To Watch",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/tim-tebow-returns-heisman-trophy-225400248.html"
-        },
-        {
-          "title": "Florida Heisman history: A look back at all 3 Gator winners, from Steve Spurrier to Tim Tebow",
-          "source": "Hail Florida Hail",
-          "url": "https://hailfloridahail.com/florida-heisman-history-a-look-back-at-all-3-gator-winners-from-steve-spurrier-to-tim-tebow-01m9knya2848"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "kansas vs uconn",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Sat, 12 Dec 2026 17:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "UConn men’s basketball takes on Kansas in rare blueblood showdown in Storrs: How to watch",
-          "source": "Hartford Courant",
-          "url": "https://www.courant.com/2026/12/12/uconn-mens-basketball-takes-on-kansas-in-rare-blueblood-showdown-in-storrs-how-to-watch/"
-        },
-        {
-          "title": "Kansas vs. UConn odds, picks: Betting preview, start time for Saturday college basketball matchup",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/kansas-uconn-odds-picks-betting-preview-start-time-saturday-college-basketball-matchup/"
-        },
-        {
-          "title": "UConn students spend night inside Gampel Pavilion ahead of Kansas game",
-          "source": "WFSB",
-          "url": "https://www.wfsb.com/2026/12/12/uconn-students-spend-night-inside-gampel-pavilion-ahead-kansas-game/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "weather dhaka",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 17:10:00 -0800",
+      "publishedAt": "Sun, 13 Dec 2026 05:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Rain likely in parts of Bangladesh today",
-          "source": "Prothom Alo English",
-          "url": "https://en.prothomalo.com/environment/climate-change/g6dfjofjd4"
+          "title": "Atlético vs Valencia Prediction: Atlético will have no trouble",
+          "source": "Telecom Asia Sport",
+          "url": "https://www.telecomasia.net/sports-betting/tips/football/spain-la-liga/atletico-vs-valencia-match-prediction-13-december-2026/"
         },
         {
-          "title": "Dry weather likely, mercury drops to 9.8°C in Srimangal",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/en/news/dry-weather-likely-mercury-drops-to-98c-in-srimangal-393054"
-        },
-        {
-          "title": "Five divisions and four districts face heavy downpours",
-          "source": "bdnews24.com",
-          "url": "https://bdnews24.com/bangladesh/hnyud536gv"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "new england vs charlotte",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 12 Dec 2026 16:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "New England vs Charlotte FC Live Stream – Kick-off Time, Line-ups & Live Score (MLS) | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/en/live/new-england-vs-charlotte-fc/50002006-50118791"
-        },
-        {
-          "title": "MLS Conference Finals Preview: Four Teams Chase Glory",
-          "source": "SportsGrid",
-          "url": "https://www.sportsgrid.com/soccer/video/mls-conference-finals-preview-four-teams-chase-glory"
-        },
-        {
-          "title": "MLS Charlotte Revolution Soccer",
-          "source": "Corsicana Daily Sun",
-          "url": "https://www.corsicanadailysun.com/sports/national_sports/mls-charlotte-revolution-soccer/image_2bcb4ed1-a1ce-57b8-a4cd-c73c9252af94.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "weather",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "50000+",
-      "trafficValue": 50000,
-      "publishedAt": "Sat, 12 Dec 2026 16:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Late for Work: Pundits’ Predictions for Ravens-Buccaneers Game",
-          "source": "Baltimore Ravens",
-          "url": "https://www.baltimoreravens.com/news/ravens-buccaneers-game-predictions-preview-mock-draft-2026"
-        },
-        {
-          "title": "Setting the Edge and Avoiding Penalties | By the Numbers, Week 14",
-          "source": "Tampa Bay Buccaneers",
-          "url": "https://www.buccaneers.com/news/setting-the-edge-and-avoiding-penalties-by-the-numbers-week-14"
-        },
-        {
-          "title": "Vita Vea vs. Ravens: Predicted Stats Against Derrick Henry",
-          "source": "BVM Sports",
-          "url": "https://bvmsports.com/2026/12/12/vita-vea-vs-ravens-predicted-stats-against-derrick-henry/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "কুকি-চিন ন্যাশনাল ফ্রন্ট",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 12 Dec 2026 16:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [],
-      "previousRank": 3,
-      "rankChange": -1,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "500+",
-      "previousTrafficValue": 500
-    },
-    {
-      "title": "বাংলাদেশ জাতীয়তাবাদী যুবদল",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 12 Dec 2026 16:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "যুবদলের পদ হারালেন মোস্তাফিজুর রহমান রুমি",
-          "source": "VOD Bangla",
-          "url": "https://www.vodbangla.com/news/61594/2zhTUZX3xH/"
-        },
-        {
-          "title": "পিরোজপুর জেলা যুবদলের সাবেক যুগ্ম আহ্বায়ক রুবেল বহিষ্কার",
-          "source": "Barta 24",
-          "url": "https://barta24.com/details/politics/351719"
-        },
-        {
-          "title": "পটুয়াখালী জেলা যুবদলের সভাপতি মোস্তাফিজুর রহমান রুমির পদ স্থগিত",
-          "source": "Dhaka Mail",
-          "url": "https://dhakamail.com/country/349338"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "নামাজের সময়সূচি",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 16:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "আজকের নামাজের সময়সূচি, ১৩ ডিসেম্বর ২০২৬",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/Islamic-lifestylie/2026/12/13/1779760"
-        },
-        {
-          "title": "আজ শুক্রবার ঢাকা ও দিনাজপুরে নামাজের সময়সূচি",
-          "source": "Dinajpur TV",
-          "url": "https://www.dinajpurtv.com/religion/44530"
-        },
-        {
-          "title": "আজকের নামাজের সময়সূচি",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/religion/421140"
-        }
-      ],
-      "previousRank": 5,
-      "rankChange": -1,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
-    },
-    {
-      "title": "central vs river",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 12 Dec 2026 16:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Central vs River: Four Key Subplots in the Argentine League Final as Two Angels Collide",
-          "source": "Opta Analyst",
-          "url": "https://theanalyst.com/articles/roasrio-central-vs-river-plate-argentine-final-four-key-subplots-angel-di-maria-correa"
-        },
-        {
-          "title": "Licensable picture: River Plate v Rosario Central - Primera Division final",
+          "title": "Licensable picture: SOCCER - LaLiga - Atlético Madrid vs. Valencia CF",
           "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/river-plate-v-rosario-central-primera-division-final/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwTFFIQzE4"
+          "url": "https://www.reutersconnect.com/item/soccer-laliga-atletico-madrid-vs-valencia-cf/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxSUdMWVU"
         },
         {
-          "title": "River Plate face Rosario Central in Clausura final with 2027 Libertadores spot at stake",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/en/news/411353"
+          "title": "Line-up confirmed! Cuti Romero starts, Arnau waits on the bench",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/en/news/line-up-confirmed-cuti-romero-starts-arnau-waits-on-the-bench-43953136"
         }
       ],
       "previousRank": null,
@@ -546,16 +567,32 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বাংলাদেশের শিক্ষামন্ত্রী",
+      "title": "খেজুরের গুড়",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 12 Dec 2026 15:40:00 -0800",
+      "publishedAt": "Sun, 13 Dec 2026 05:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [],
+      "relatedNews": [
+        {
+          "title": "মানিকগঞ্জের গুড়ের ঐতিহ্য বাঁচাতে ভোর পাঁচটায় বিভিন্ন গুড় পল্লীতে ভোক্তা অধিকারের হানা",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/bangladesh/news/972626"
+        },
+        {
+          "title": "বাজার থেকে কেনা গুড় খাঁটি কিনা বুঝবেন যেভাবে",
+          "source": "Daily Nabochatona",
+          "url": "https://dailynabochatona.com/32032"
+        },
+        {
+          "title": "মোহাম্মদপুরে জমে উঠেছে নতুন চাল আর খেজুরের গুড়ের পিঠার আসর, দাম ২৫ থেকে ৬০ টাকা",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/lifestyle/recipe/4f7532376d"
+        }
+      ],
       "previousRank": null,
       "rankChange": 0,
       "trendStatus": "New",
@@ -563,63 +600,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "pakistan vs west indies",
+      "title": "rds",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Sat, 12 Dec 2026 15:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 13 Dec 2026 05:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "WIW vs PAKW, 2nd T20I, Pakistan Women tour of West Indies, 2026 - Commentary",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/179432/wiw-vs-pakw-2nd-t20i-pakistan-women-tour-of-west-indies-2026"
+          "title": "Analyst Marc Denis does Canadiens games in both languages: ‘Is there anything more Montréal?’",
+          "source": "Montreal Gazette",
+          "url": "https://montrealgazette.com/sports/hockey/montreal-canadiens/analyst-marc-denis-canadiens-games-on-rds-and-tsn/"
         },
         {
-          "title": "All-round Pakistan level T20I series 1-1 after thrilling three-run triumph in second T20",
-          "source": "Pakistan Cricket Board (PCB)",
-          "url": "https://www.pcb.com.pk/news-detail/all-round-pakistan-level-t20i-series-1-1-after-thrilling-three-run-triumph-in-second-t20.html"
+          "title": "Sale shock leaves Leinster with little room for error in Champions Cup",
+          "source": "The 42",
+          "url": "https://www.the42.ie/leinster-sale-dan-sheehan-7257062-Dec2026/"
         },
         {
-          "title": "Pakistan Women tour of West Indies 2026: 3rd T20I preview and predictions",
-          "source": "Cricket World",
-          "url": "https://www.cricketworld.com/match-predictions-pakistan-women-tour-of-west-indies-2026-3rd-t20i-match-west-indies-women-vs-pakistan-women-december-12th/114748.htm"
+          "title": "Courtney Lawes among two returning England stars for daunting Dublin mission",
+          "source": "Rugbypass.com",
+          "url": "https://www.rugbypass.com/news/sale-welcome-back-england-duo-for-daunting-dublin-mission/"
         }
       ],
-      "previousRank": 3,
-      "rankChange": -6,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "500+",
-      "previousTrafficValue": 500
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "gil vicente vs sporting",
+      "title": "inter vs torino",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 12 Dec 2026 14:10:00 -0800",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sun, 13 Dec 2026 05:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Capitão de crista levantada e um galo de asas caídas: notas do Gil Vicente",
-          "source": "A Bola",
-          "url": "https://www.abola.pt/noticias/capitao-de-crista-levantada-e-um-galo-de-asas-caidas-notas-do-gil-vicente-2026121222435443935"
+          "title": "Inter vs Torino Prediction, Betting Tips, Odds & Lineups (13 Dec 2026)",
+          "source": "FootballPredictions.com",
+          "url": "https://footballpredictions.com/footballpredictions/serieapredictions/inter-vs-torino-prediction-13-12-2026/"
         },
         {
-          "title": "Jogo de sentido único, Zalazar e hierarquia: tudo o que disse Paulo Fonseca",
-          "source": "SAPO",
-          "url": "https://sapo.pt/artigo/jogo-de-sentido-unico-zalazar-e-hierarquia-tudo-o-que-disse-paulo-fonseca-6b1dd642fe173f2a746e7c4c"
+          "title": "Serie A - Inter Milan v Torino",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/serie-a-inter-milan-v-torino/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxM0o1QzA"
         },
         {
-          "title": "Paulo Fonseca: jogadores \"não têm idade nem estatuto\", Kaique \"decisivo\" e os \"exageros\" dos extremos",
-          "source": "Record",
-          "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/em-direto-siga-a-conferencia-de-paulo-fonseca-apos-a-goleada-ao-gil-vicente"
+          "title": "Duvan Zapata faces Inter at San Siro two years after his injury",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/duvan-zapata-faces-inter-at-san-siro-two-years-after-his-8e7966"
         }
       ],
       "previousRank": null,
