@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-14T05:41:20.788398+00:00",
+  "updatedAt": "2026-12-14T23:30:26.916299+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 13,
   "snapshots": [
-    {
-      "timestamp": "2026-12-07T09:51:40.460147+00:00",
-      "trends": [
-        {
-          "title": "prince harry, duke of sussex",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "megan fox",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "harrison ford",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "ryan cornelius",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "al pacino",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "severe thunderstorm warning",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "evercold benchmark",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "covid symptoms 2026",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "ajax",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "baltimore weather",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ভারত",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "bangladesh national cricket team",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "14",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ব্রাজিল জাতীয় ফুটবল দল",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "weather forecast",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "বাংলাদেশের পররাষ্ট্র প্রতিমন্ত্রী",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "সীমান্ত",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "brazil vs italy",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "ব্র্যাক",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "বাংলাদেশ জাতীয় ক্রিকেট দল",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-07T23:38:50.972421+00:00",
       "trends": [
@@ -1886,6 +1741,151 @@
           "rank": 10,
           "traffic": "500+",
           "trafficValue": 500
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-14T23:30:26.916299+00:00",
+      "trends": [
+        {
+          "title": "kick",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "76ers vs magic",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "raptors vs hornets",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "nets vs pistons",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "jacksonville jaguars",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "panthers vs flyers",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "chipotle grill coating change",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "janelle brown",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "oscar shortlist forecasts 2027",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "nicolás maduro",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "jaya",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "silver palace codes",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "benfica",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "binance",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "benfica vs braga",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "hull vs spurs",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "espanyol vs celta",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "juventus vs monza",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "00",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "dubai capitals vs abu dhabi knight riders standings",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
         }
       ]
     }
