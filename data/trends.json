@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-13T15:02:46.144127+00:00",
+  "updatedAt": "2026-12-14T05:41:20.788398+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 14,
+  "historySnapshots": 13,
   "feedErrors": [],
   "trends": [
     {
-      "title": "mainz vs freiburg",
+      "title": "jakobi meyers",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sun, 13 Dec 2026 06:40:00 -0800",
+      "publishedAt": "Sun, 13 Dec 2026 21:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Liveticker | 1. FSV Mainz 05 - SC Freiburg : | 13. Spieltag | Bundesliga 2026/27",
-          "source": "Kicker",
-          "url": "https://www.kicker.de/mainz-gegen-freiburg-2026-bundesliga-5226920/ticker"
+          "title": "Fantasy Football Week 14 Start ‘Em, Sit ‘Em: Josh Downs vs. Jakobi Meyers",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-14-start-em-sit-em-josh-downs-vs-jakobi-meyers"
         },
         {
-          "title": "Fußball-Bundesliga: FSV Mainz 05 - Sport-Club Freiburg ++ Alles zum Spiel HIER!",
-          "source": "RegioTrends.de",
-          "url": "https://www.regiotrends.de/de/sport/index.news.573381.html"
+          "title": "Fantasy Football Start/Sit: Josh Downs, Rashee Rice, KC Concepcion Jr.",
+          "source": "FantasyPros",
+          "url": "https://www.fantasypros.com/2026/12/fantasy-football-start-sit-josh-downs-rashee-rice-kc-concepcion-jr-week-14-2026/"
         },
         {
-          "title": "Mainz – Freiburg im Live-Ticker: Matanović köpft platziert in die rechte Ecke – 1:1!",
-          "source": "Sport Bild",
-          "url": "https://sportbild.bild.de/fussball/1-bundesliga/mainz-freiburg-im-live-ticker-matanovic-koepft-platziert-in-die-rechte-ecke-1-1-6b1ea67dd86eb1fbaaa190a9"
+          "title": "Josh Downs or Joe Milton",
+          "source": "FantasySP",
+          "url": "https://www.fantasysp.com/start/nfl/881831/josh-downs-or-joe-milton"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rahm emanuel",
+      "title": "willer ditta",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 13 Dec 2026 06:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 13 Dec 2026 21:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Rahm Emanuel, exploring 2028 bid, announces book on presidential friendship",
-          "source": "The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/08/rahm-emanuel-exploring-2028-bid-announces-book-presidential-friendship/"
+          "title": "Cruz Azul: afición da emotiva despedida de La Noria",
+          "source": "ESPN Deportes",
+          "url": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17632631/cruz-azul-aficion-emotiva-despedida-la-noria-final-chivas"
         },
         {
-          "title": "Emanuel announces book amid 2028 White House speculation",
-          "source": "The Hill",
-          "url": "https://thehill.com/homenews/campaign/6266721-rahm-emanuel-announces-book/"
+          "title": "Ditta deja emotiva carta a su padre: \"Desde el cielo me enviarás tu fuerza\"",
+          "source": "TUDN",
+          "url": "https://www.tudn.com/futbol/liga-mx/willer-ditta-deja-una-conmovedora-carta-a-su-padre-desde-cielo-me-enviaras-fuerza"
         },
         {
-          "title": "Rahm Emanuel hints at potential 2028 presidential run",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/video/6409528024112"
+          "title": "Banderazo en la Noria rumbo al bicampeonato de Cruz Azul",
+          "source": "Telemundo",
+          "url": "https://www.telemundo.com/deportes/futbol-estelar-liga-mx/banderazo-en-la-noria-rumbo-al-bicampeonato-de-cruz-azul-rcna614181"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "deportivo - athletic",
+      "title": "instagram crash",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 13 Dec 2026 06:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 21:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Con los pies en el suelo",
-          "source": "Mundo Deportivo",
-          "url": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261213/1004262405/pies-suelo.html"
+          "title": "Meta outage as Facebook, Instagram go down amid cyberattacks",
+          "source": "PerthNow",
+          "url": "https://www.perthnow.com.au/news/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107"
         },
         {
-          "title": "🚨 Depor-Athletic. Aubameyang y los Williams lideran los onces en Riazor",
-          "source": "Yahoo",
-          "url": "https://es-us.noticias.yahoo.com/deportes/depor-athletic-aubameyang-williams-lideran-142500151.html"
+          "title": "Breaking News Live Updates, December 14: WA, Insta & FB down: Users report disruption across Meta platforms",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/breaking-news-live-updates-december-14/liveblog/136708196.cms"
         },
         {
-          "title": "RC Deportivo vs Athletic Club Bilbao: horario, alineaciones y minuto a minuto | J16 LaLiga EA Sports",
-          "source": "Radio Televisión Canaria",
-          "url": "https://rtvc.es/rc-deportivo-la-coruna-vs-athletic-club-bilbao-j16-laliga-ea-sports-26-27/"
+          "title": "WhatsApp, Instagram, Facebook Down: Users Flags Issue With Messaging, App, Feeds On Downdetector",
+          "source": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/technology/whatsapp-instagram-facebook-down-users-flags-issue-with-messaging-app-feeds-on-downdetector-12460171"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "maggie gyllenhaal",
+      "title": "whatsapp business",
       "region": "Global",
       "geo": "US",
       "rank": 4,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sun, 13 Dec 2026 06:30:00 -0800",
+      "publishedAt": "Sun, 13 Dec 2026 21:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/reimagining-marilyn-monroe-maggie-gyllenhaal-1236766658/"
+          "title": "Meta To Ban Third-Party AI Agents From WhatsApp Business API 12/14/2026",
+          "source": "MediaPost",
+          "url": "https://www.mediapost.com/publications/article/420055/meta-to-ban-third-party-ai-agents-from-whatsapp-bu.html"
         },
         {
-          "title": "“Flesh Impact”: Genesis, Maggie Gyllenhaal and Marilyn at 100",
-          "source": "Cool Hunting",
-          "url": "https://coolhunting.com/culture/flesh-impact-genesis-maggie-gyllenhaal-and-marilyn-at-100/"
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-agent-instinct-rolls-own-074120503.html"
         },
         {
-          "title": "Maggie Gyllenhaal on Why She Chose Dakota Johnson and Ellen Burstyn As Her Two Marilyn Monroes in ‘Flesh Impact’ Short Film",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66151272/?ref_=tt_nwr_1"
+          "title": "Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
         }
       ],
       "previousRank": null,
@@ -138,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "mikie sherrill",
+      "title": "muse outage",
       "region": "Global",
       "geo": "US",
       "rank": 5,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sun, 13 Dec 2026 06:30:00 -0800",
+      "publishedAt": "Sun, 13 Dec 2026 21:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Licensable picture: Governor Mikie Sherrill gets ready to introduce Shirley Emehelu as New Jersey’s new Lieutenant Governor, Monday, Nov. 9, 2026",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/governor-mikie-sherrill-gets-ready-to-introduce-shirley-emehelu-as-new-jerseys-new-lieutenant-governor-monday-nov-9-2026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1NjU5MjM"
+          "title": "The Fourth Party: The People AI Agents Remember Without Asking",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/10/the-fourth-party-the-people-ai-agents-remember-without-asking/"
         },
         {
-          "title": "Governor Mikie Sherrill gets ready to introduce Shirley Emehelu as New Jersey’s new Lieutenant Governor, Monday, Nov. 9, 2026, in Trenton.",
-          "source": "The Lufkin Daily News",
-          "url": "https://lufkindailynews.com/news_reuters/national/governor-mikie-sherrill-gets-ready-to-introduce-shirley-emehelu-as-new-jersey-s-new-lieutenant/image_84274184-b66c-5733-aa1f-61f23443a068.html"
+          "title": "Meta platforms Facebook, WhatsApp, and personal AI agent Muse suffer outage",
+          "source": "Dimsum Daily",
+          "url": "https://www.dimsumdaily.hk/meta-platforms-facebook-awhatsapp-and-personal-ai-agent-muse-suffer-outage/"
         },
         {
-          "title": "Gov. Sherrill: The new Congress needs to deliver. N.J. can show them how.",
-          "source": "NJ.com",
-          "url": "https://www.nj.com/opinion/2026/12/gov-sherrill-the-new-congress-needs-to-deliver-nj-can-show-them-how.html"
+          "title": "Meta Muse and personal AI Agents raise data control concerns for businesses",
+          "source": "Lehigh Valley Business",
+          "url": "https://lvb.com/meta-muse-personal-ai-agents-data-control-businesses/"
         }
       ],
       "previousRank": null,
@@ -171,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "new york jets",
+      "title": "nfl standings packers",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 13 Dec 2026 06:20:00 -0800",
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "publishedAt": "Sun, 13 Dec 2026 20:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Broncos Look To Improve On 3-3 Road Record Against Jets",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/broncos-look-improve-3-3-140323673.html"
+          "title": "Seahawks playoff picture: Seattle moves into Wild Card spot after epic Packers collapse",
+          "source": "Field Gulls",
+          "url": "https://www.fieldgulls.com/seattle-seahawks-nfl-playoffs/182209/seahawks-playoff-picture-seattle-wild-card-nfc-standings-packers-loss"
         },
         {
-          "title": "4 bold predictions for Broncos’ game vs. Jets",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/4-bold-predictions-broncos-game-140138815.html"
+          "title": "What Does This Loss Mean For The Packers?",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/watch/nfl/video/what-does-this-loss-mean-for-the-packers"
         },
         {
-          "title": "Broncos-Jets scouting report: Will Denver’s improved run defense hold up against New York’s RB duo?",
-          "source": "The Denver Post",
-          "url": "https://www.denverpost.com/2026/12/11/broncos-jets-scouting-report-preview/"
+          "title": "Where are the Packers in the NFC Wild Card race after Sunday?",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/where-packers-nfc-wild-card-045002634.html"
         }
       ],
       "previousRank": null,
@@ -204,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "usmnt",
+      "title": "bills nfl standings",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 13 Dec 2026 06:20:00 -0800",
+      "traffic": "200000+",
+      "trafficValue": 200000,
+      "publishedAt": "Sun, 13 Dec 2026 20:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Steve Cherundolo reveals ongoing talks but defers decision on USMNT future",
+          "title": "NFL Week 14: Big takeaways, questions and fantasy spin from Sunday's games",
           "source": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50761157/steve-cherundolo-usmnt-permanent-coach-jamaica"
+          "url": "https://www.espn.com/nfl/story/_/id/50770979/week-14-sunday-games-takeaways-questions-2026"
         },
         {
-          "title": "USMNT projected lineup vs. Jamaica: Will Cavan Sullivan, Julian Hall start?",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/sports/soccer/usmnt/2026/12/13/usmnt-jamaica-lineup-starting-xi-december-2026/93206343007/"
+          "title": "NFL experts’ Week 14 takeaways: Can anyone beat the 49ers? Are the Bills still AFC’s best? - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7858020/2026/12/13/nfl-takeaways-week-14-results-scores/"
         },
         {
-          "title": "USMNT’s Objectives Clear In Final Camp of 2026 Campaign",
-          "source": "US Soccer",
-          "url": "https://ussoccer.com/stories/2026/12/usmnt/coach-steve-cherundolo-december-camp-preview"
+          "title": "NFL Week 14 grades for every team: Giants fail in showdown with Seahawks, Browns earn 'A-' for big win",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-14-grades-every-team-browns-colts-new-life-eagles-f-early-slate/"
         }
       ],
       "previousRank": null,
@@ -237,30 +237,96 @@
       "previousTrafficValue": null
     },
     {
-      "title": "putin goals for nato",
+      "title": "deportes",
       "region": "Global",
       "geo": "US",
       "rank": 8,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 20:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Violencia y heridos antes de la final entre Alianza Lima y Universitario Deportes en Perú",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/mx/internacional/violencia-y-heridos-antes-de-la-final-entre-alianza-lima-y-universitario-deportes-en-peru"
+        },
+        {
+          "title": "Los Olivos: sujeto disparó contra presuntos barristas en violento enfrentamiento antes del Alianza Lima vs. Universitario",
+          "source": "RPP Noticias",
+          "url": "https://rpp.pe/lima/actualidad/los-olivos-sujeto-disparo-contra-presuntos-barristas-en-violento-enfrentamiento-antes-del-alianza-lima-vs-universitario-noticia-1722614"
+        },
+        {
+          "title": "Policía intensifica operaciones para capturar a responsables de ataque armado en Los Olivos",
+          "source": "El Peruano",
+          "url": "https://elperuano.pe/noticia/310934-policia-intensifica-operaciones-para-capturar-a-responsables-de-ataque-armado-en-los-olivos"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "la granja vip",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 20:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "¿Cómo votar en La Granja VIP? Link para apoyar a tu granjero hoy sábado 12 de diciembre antes de la eliminación",
+          "source": "TV Azteca",
+          "url": "https://www.tvazteca.com/aztecauno/la-granja-vip/link-para-votar-en-la-granja-vip-hoy-sabado-12-de-diciembre-y-salvar-a-tu-granjero-favorito-de-ser-el-ultimo-eliminado/"
+        },
+        {
+          "title": "La Granja VIP: Luis Roberto es eliminado e Ivonne Montero queda nominada en La Asamblea",
+          "source": "Acustik Noticias",
+          "url": "https://acustiknoticias.com/2026/12/la-granja-vip-luis-roberto-es-eliminado-e-ivonne-montero-queda-nominada-en-la-asamblea/"
+        },
+        {
+          "title": "Semifinal de La Granja VIP 2: ¿a qué hora verla hoy 13 de diciembre? \n\nhttps://mile.io/4D1rEn2",
+          "source": "Facebook",
+          "url": "https://www.facebook.com/MilenioDiario/posts/semifinal-de-la-granja-vip-2-a-qu%C3%A9-hora-verla-hoy-13-de-diciembre/1719658626858268/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "mvp race nfl",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Sun, 13 Dec 2026 06:10:00 -0800",
+      "publishedAt": "Sun, 13 Dec 2026 20:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Europe Is On the Brink of War. Nobody Wants To Admit It.",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/world/europe/russia-shadow-war-europe-ukraine-4889acdf"
+          "title": "NFL MVP power rankings: Caleb Williams keeps climbing as 2026 race intensifies",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/sports/nfl/2026/12/09/nfl-mvp-odds-power-rankings-week-14-purdy-burrow-williams/93136883007/"
         },
         {
-          "title": "Russia’s Ukraine invasion: Europe is on the brink of war and nobody wants to admit it",
-          "source": "The Australian",
-          "url": "https://www.theaustralian.com.au/world/russias-ukraine-invasion-europe-is-on-brink-of-war-and-nobody-wants-to-admit-it/news-story/04ee819bbaedf9b1b3ca706820dddc73"
+          "title": "Joe Burrow Holds Steady on Kevin Patra’s MVP Leaderboard",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/videos/joe-burrow-holds-steady-on-kevin-patra-s-mvp-leaderboard"
         },
         {
-          "title": "Russia’s Coming War on Europe",
-          "source": "The Atlantic",
-          "url": "https://www.theatlantic.com/international/2026/12/putin-russia-nato-us/689734/"
+          "title": "Why This Is Joe Burrow's Last Shot at MVP",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/watch/nfl/video/why-this-is-joe-burrows-last-shot-at-mvp"
         }
       ],
       "previousRank": null,
@@ -270,96 +336,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "saddam hussein",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 13 Dec 2026 06:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "On This Day: U.S. troops capture Saddam Hussein",
-          "source": "upi",
-          "url": "https://www.upi.com/Top_News/2026/12/13/thisday-dec13/6681797138624/"
-        },
-        {
-          "title": "This Day in History",
-          "source": "San Mateo Daily Journal",
-          "url": "https://www.smdailyjournal.com/lifestyle/this-day-in-history/article_e2c6288a-0ff9-4d9f-8314-c8291eea74c4.html"
-        },
-        {
-          "title": "\"We Got Him\": Operation Red Dawn, 23 Years Later",
-          "source": "SOFREP",
-          "url": "https://sofrep.com/news/we-got-him-operation-red-dawn-23-years-later/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "jessica lange",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 13 Dec 2026 06:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Scream Queens Inde Navarrette and Jessica Lange Go Deep on ‘Obsession’ and What Happens After Your Breakout Role: ‘I Was Dismissed as a No-Talent Dumb Blonde’",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/features/inde-navarrette-jessica-lange-obsession-breakout-roles-1236966512/"
-        },
-        {
-          "title": "Jessica Lange Says She Felt ‘Dismissed as a No-Talent Dumb Blonde’ After She Made Movie Debut in ‘70s King Kong",
-          "source": "People.com",
-          "url": "https://people.com/jessica-lange-says-she-was-called-a-dumb-blonde-after-her-movie-debut-12364718"
-        },
-        {
-          "title": "\"She Was So Over Her\": Hollywood Veteran's Interaction With Rising Star Ignites Chaos As Viewers Spot Body Language Detail",
-          "source": "Yahoo Lifestyle Canada",
-          "url": "https://ca.style.yahoo.com/she-over-her-hollywood-veterans-231912487.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "weather tomorrow",
+      "title": "telegram",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "50000+",
-      "trafficValue": 50000,
-      "publishedAt": "Sun, 13 Dec 2026 06:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 21:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Licensable picture: A powerful storm system moving across the Gulf of Mexico could dump up to 6 inches of rain on parts of North Florida, triggering",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/a-powerful-storm-system-moving-across-the-gulf-of-mexico-could-dump-up-to-6-inches-of-rain-on-parts-of-north-florida-triggering/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA1Nzg4OTQ"
+          "title": "EXCLUSIVE: India backs down from SIM-binding rule for WhatsApp and others after industry pushback",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/india/india-drops-plan-mandating-whatsapp-other-apps-link-sim-card-or-app-will-stop-2026-12-10/"
         },
         {
-          "title": "Strong storms possible across the Palm Beaches and Treasure Coast tonight",
-          "source": "WPTV",
-          "url": "https://www.wptv.com/weather/strong-storms-possible-across-the-palm-beaches-and-treasure-coast-tonight"
+          "title": "India Requires SIM Binding for New Accounts on Major Messaging Apps",
+          "source": "Securities.io",
+          "url": "https://www.securities.io/india-requires-sim-binding-for-new-accounts-on-major-messaging-apps/"
         },
         {
-          "title": "Flood watch issued for Marion and Flagler counties through Monday night",
-          "source": "WFTV",
-          "url": "https://www.wftv.com/news/local/flood-watch-issued-marion-flagler-counties-through-monday-night/7YZSOZEK6NFVBBTJL5N64F2IWM/"
+          "title": "WhatsApp, Telegram must enforce SIM binding for new accounts from January 1, 2027: DoT",
+          "source": "Storyboard18",
+          "url": "https://www.storyboard18.com/digital/whatsapp-telegram-must-enforce-sim-binding-for-new-accounts-from-january-1-2027-dot-116676.htm"
         }
       ],
       "previousRank": null,
@@ -369,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "আগামীকালের আবহাওয়া",
+      "title": "ইয়ার লাপিদ",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 13 Dec 2026 06:40:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 13 Dec 2026 21:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "তিন ডিগ্রি বাড়ল কলকাতার তাপমাত্রা! রবিবার শহরে বৃষ্টির সম্ভাবনা, ভিজবে দক্ষিণের আর কোন জেলা? চলবে কত দিন",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/west-bengal/kolkata/temperature-rises-in-kolkata-and-surroundings-with-rain-forecast-on-sunday-dgtl/cid/1732698"
+          "title": "পশ্চিম তীরের সহিংস বসতি স্থাপনকারীরা সন্ত্রাসী: ইসরায়েলের পররাষ্ট্রমন্ত্রী লাপিদ",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/middle-east/q7uzjs0wcp"
         },
         {
-          "title": "৪১ বছরে ডিসেম্বরে উষ্ণতম রাত কলকাতায়, পূর্বাভাস অকাল বৃষ্টির, জাঁকিয়ে শীত কবে?",
-          "source": "Ei Samay",
-          "url": "https://eisamay.com/west-bengal-news/kolkata-news/weather-today-kolkata-warmest-night-december-in-41-years-rainfall-alert-when-does-winter-come/200579035.cms"
+          "title": "ফিলিস্তিনিদের রক্ষায় ইহুদিদের জন্য আটকাদেশ চালুর ঘোষণা ইসরায়েলের প্রতিরক্ষামন্ত্রীর",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/international/news/973482"
         },
         {
-          "title": "শীতের আমেজের মাঝেই দক্ষিণবঙ্গের তাপমাত্রায় বড় তারতম্য! আগামীকালের আবহাওয়া",
-          "source": "India Hood",
-          "url": "https://indiahood.in/news/weather/west-bengal-weather-tomorrow-check-the-minimum-temperature-forecast-anc-07-12/450927/"
+          "title": "'শত্রু'দের নিয়ে নীতি বদল ইজরায়েলের? 'প্যালেস্তিনীয়দের ওপর হামলাকারীদের নিশ্চিহ্ন করা হবে', দাবি ইজরায়েলী বিদেশ মন্ত্রীর",
+          "source": "Aajkaal",
+          "url": "https://www.aajkaal.in/international/has-israel-shifted-its-policy-regarding-its-enemies-those-who-attack-palestinians-will-be-wiped-out-asserts-the-israeli-foreign-minister-524166"
         }
       ],
       "previousRank": null,
@@ -402,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "mainz vs freiburg",
+      "title": "downdetector",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 13 Dec 2026 06:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 13 Dec 2026 21:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Bundesliga im Liveticker: Mainz mit breiter Brust gegen Freiburg",
-          "source": "FOCUS online",
-          "url": "https://www.focus.de/sport/fussball/bundesliga-im-liveticker-mainz-mit-breiter-brust-gegen-freiburg_7001f2ad-4226-4671-89d5-23153b6da56e.html"
+          "title": "Meta outage as Facebook, Instagram go down amid cyberattacks",
+          "source": "PerthNow",
+          "url": "https://www.perthnow.com.au/news/technology/meta-outage-facebook-instagram-whatsapp-down-with-users-unable-to-access-accounts-c-23296107"
         },
         {
-          "title": "Bundesliga: Nach Operation: Kohr vor Rückkehr in Mainzer Kader",
-          "source": "DIE ZEIT",
-          "url": "https://www.zeit.de/news/2026-12/11/nach-operation-kohr-vor-rueckkehr-in-mainzer-kader"
+          "title": "Breaking News Live Updates, December 14: WA, Insta & FB down: Users report disruption across Meta platforms",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/india/breaking-news-live-updates-december-14/liveblog/136708196.cms"
         },
         {
-          "title": "Fußball-Bundesliga: FSV Mainz 05 - Sport-Club Freiburg ++ Alles zum Spiel HIER!",
-          "source": "RegioTrends.de",
-          "url": "https://www.regiotrends.de/de/sport/index.news.573381.html"
+          "title": "Meta's Instagram, Facebook, WhatsApp down for thousands of US users, Downdetector shows",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/us/articles/metas-instagram-facebook-whatsapp-down-045937046.html"
         }
       ],
       "previousRank": null,
@@ -435,30 +435,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "deportivo vs athletic",
+      "title": "নাসীরুদ্দীন পাটওয়ারী",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sun, 13 Dec 2026 06:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 21:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Con los pies en el suelo",
-          "source": "Mundo Deportivo",
-          "url": "https://www.mundodeportivo.com/futbol/athletic-bilbao/20261213/1004262405/pies-suelo.html"
+          "title": "সরকারের কাছে ফ্যামিলি কার্ডসহ বিভিন্ন কার্ডের প্রকল্প ব্যয়ের হিসাব চাইলেন পাটোয়ারী",
+          "source": "OTN Bangla",
+          "url": "https://otnbangla.com.au/news/83909"
         },
         {
-          "title": "Deportivo-Athletic Club: Visita de los leones en el 120 aniversario",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/es/noticias/deportivo-athletic-club-visita-de-los-leones-en-el-120-aniversario-43952034"
+          "title": "সরকারের কাছে হিসাব চাইলেন নাসীরুদ্দীন পাটওয়ারী",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/politics/news/974491"
         },
         {
-          "title": "Churrasco y mucho deportivismo en Riazor para despedir el 120 aniversario del Dépor",
-          "source": "El Español",
-          "url": "https://www.elespanol.com/quincemil/deporte/deportivo/20261213/churrasco-deportivismo-riazor-despedir-aniversario-depor/1003744492841_0.html"
+          "title": "‘নারায়ে তাকবির’ স্লোগান বিএনপির দুই এমপির; জামায়াতের এমপি বললেন, ‘বাংলাদেশ জিন্দাবাদ’",
+          "source": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/current-politics/2026/12/13/1338538"
         }
       ],
       "previousRank": null,
@@ -468,30 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rayan",
+      "title": "bank",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 13 Dec 2026 06:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 13 Dec 2026 21:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Vasco graduate Rayan tops CIES ranking, now worth over €130m",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/news/vasco-graduate-rayan-tops-cies-ranking-now-worth-over-130m-43952465"
+          "title": "12 banks at risk if top borrowers default",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/business/economy/news/12-banks-risk-if-top-borrowers-default-4360146"
         },
         {
-          "title": "Arsenal transfer: Club react to second Gunners bid for Brazilian in Rayan repeat",
-          "source": "Football365",
-          "url": "https://www.football365.com/news/arsenal-transfer-club-react-to-second-gunners-bid-for-brazilian-in-rayan-repeat"
+          "title": "Banks face triple threat of bad loans, capital erosion and deposit flight: BB report",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/economy/banking/banks-face-triple-threat-bad-loans-capital-erosion-and-deposit-flight-bb-report"
         },
         {
-          "title": "Arsenal join race for Vasco da Gama starlet Breno Sales as Arteta insists Gunners are hungrier than ever",
-          "source": "شبكة تواصل الإخبارية",
-          "url": "https://twaslnews1.twaslnews.com/9365199/"
+          "title": "Moody’s rates Bangladesh’s macroeconomic position as ‘Very Weak+’",
+          "source": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/business/426956/moody%E2%80%99s-rates-bd-macroeconomic-position-very-weak"
         }
       ],
       "previousRank": null,
@@ -501,96 +501,96 @@
       "previousTrafficValue": null
     },
     {
-      "title": "lorient vs losc",
+      "title": "সঞ্চয়",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 13 Dec 2026 06:00:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 13 Dec 2026 20:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Ethan Mbappé absent du groupe du LOSC à Lorient en Ligue 1",
-          "source": "L'Équipe",
-          "url": "https://www.lequipe.fr/Football/Actualites/Ethan-mbappe-absent-du-groupe-du-losc-a-lorient-en-ligue-1/1750630"
+          "title": "সঞ্চয়পত্রের অনলাইন সার্ভার কবে চালু হবে, এ নিয়ে যা জানা গেল",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/economics/5a45xrwx62"
         },
         {
-          "title": "FC Lorient - Lille : buts concédés, dégagements, courses… Les deux meilleures défenses de Ligue 1 en chiffres",
-          "source": "maville.com",
-          "url": "https://lorient.maville.com/sport/infos/detail_-fc-lorient-lille-buts-concedes-degagements-courses-les-deux-meilleures-defenses-de-ligue-1-en-chiffres_-7610848_actu.Htm"
+          "title": "রাতেই চালু হতে পারে সঞ্চয়পত্রের সার্ভার, সোমবার থেকে স্বাভাবিক কার্যক্রমের আশা",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/savings-certificate-server-may-be-back-online-tonight-normal-operations-expected-from-monday-393422"
         },
         {
-          "title": "« Je dois tout au LOSC » : Gianni Bruno raconte son histoire avec les Dogues",
-          "source": "Le Petit Lillois",
-          "url": "https://lepetitlillois.com/2026/12/13/bruno-lorient-losc-lille-maison/"
+          "title": "ডেটা সেন্টারে সাইবার হামলা, সোমবার থেকে সঞ্চয়পত্রের সেবা চালুর আশা",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/economics/article/388131/%E0%A6%86%E0%A6%9C-%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87%E0%A6%87-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%81-%E0%A6%B9%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A6%AF%E0%A6%BC%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A7%8B%E0%A6%AE%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B6%E0%A6%BE"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 9,
+      "rankChange": 3,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "1000+",
+      "previousTrafficValue": 1000
     },
     {
-      "title": "atletico madrid",
+      "title": "angelina jolie",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sun, 13 Dec 2026 05:50:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 13 Dec 2026 20:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Atlético vs Valencia Prediction: Atlético will have no trouble",
-          "source": "Telecom Asia Sport",
-          "url": "https://www.telecomasia.net/sports-betting/tips/football/spain-la-liga/atletico-vs-valencia-match-prediction-13-december-2026/"
+          "title": "Angelina Jolie’s Decadent Silk Kaftan Is Shimmering With Gold Embroidery",
+          "source": "Harper's BAZAAR",
+          "url": "https://www.harpersbazaar.com/celebrity/latest/a74688483/angelina-jolie-time-100-next-india-gala-red-carpet-photos/"
         },
         {
-          "title": "Licensable picture: SOCCER - LaLiga - Atlético Madrid vs. Valencia CF",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/soccer-laliga-atletico-madrid-vs-valencia-cf/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxSUdMWVU"
+          "title": "TIME100 Next India Honorees Celebrate Innovation and Impact in Mumbai",
+          "source": "Time Magazine",
+          "url": "https://time.com/article/2026/12/12/time100-next-india-toasts/"
         },
         {
-          "title": "Line-up confirmed! Cuti Romero starts, Arnau waits on the bench",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/news/line-up-confirmed-cuti-romero-starts-arnau-waits-on-the-bench-43953136"
+          "title": "Fashion designer Manish Malhotra and actor Taapsee Pannu, Alia Bhatt, and filmmaker Aryan Khan during the inaugural TIME100 Next India gala in Mumbai on Saturday. (PIT)",
+          "source": "The Shillong Times",
+          "url": "https://theshillongtimes.com/2026/12/14/fashion-designer-manish-malhotra-and-actor-taapsee-pannu-alia-bhatt-and-filmmaker-aryan-khan-during-the-inaugural-time100-next-india-gala-in-mumbai-on-saturday-pit/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 8,
+      "rankChange": 1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
-      "title": "খেজুরের গুড়",
+      "title": "নাইজেরিয়া",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sun, 13 Dec 2026 05:50:00 -0800",
+      "publishedAt": "Sun, 13 Dec 2026 20:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "মানিকগঞ্জের গুড়ের ঐতিহ্য বাঁচাতে ভোর পাঁচটায় বিভিন্ন গুড় পল্লীতে ভোক্তা অধিকারের হানা",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/bangladesh/news/972626"
+          "title": "Hack Appears to Expose Passports of World Leaders and Royals",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html"
         },
         {
-          "title": "বাজার থেকে কেনা গুড় খাঁটি কিনা বুঝবেন যেভাবে",
-          "source": "Daily Nabochatona",
-          "url": "https://dailynabochatona.com/32032"
+          "title": "Nigeria immigration system breach: What happened and what travellers need to know",
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/c6wy4erev2rxo"
         },
         {
-          "title": "মোহাম্মদপুরে জমে উঠেছে নতুন চাল আর খেজুরের গুড়ের পিঠার আসর, দাম ২৫ থেকে ৬০ টাকা",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/lifestyle/recipe/4f7532376d"
+          "title": "Harry and Meghan among millions whose passport data apparently hacked",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/passport-hack-harry-world-leaders-nigeria/"
         }
       ],
       "previousRank": null,
@@ -600,30 +600,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rds",
+      "title": "পণ্য",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 13 Dec 2026 05:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 13 Dec 2026 20:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Analyst Marc Denis does Canadiens games in both languages: ‘Is there anything more Montréal?’",
-          "source": "Montreal Gazette",
-          "url": "https://montrealgazette.com/sports/hockey/montreal-canadiens/analyst-marc-denis-canadiens-games-on-rds-and-tsn/"
+          "title": "ডাকযোগে যেসব পণ্য পাঠানো যাবে না",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/national/2026/12/13/1779920"
         },
         {
-          "title": "Sale shock leaves Leinster with little room for error in Champions Cup",
-          "source": "The 42",
-          "url": "https://www.the42.ie/leinster-sale-dan-sheehan-7257062-Dec2026/"
+          "title": "ওষুধ, তরল ও খাদ্যপণ্যসহ ১১ ধরনের পণ্য বিদেশে পাঠানো যাবে না ডাকযোগে",
+          "source": "https://citizensvoicebd.com/",
+          "url": "https://citizensvoicebd.com/economy/164478/"
         },
         {
-          "title": "Courtney Lawes among two returning England stars for daunting Dublin mission",
-          "source": "Rugbypass.com",
-          "url": "https://www.rugbypass.com/news/sale-welcome-back-england-duo-for-daunting-dublin-mission/"
+          "title": "ডাকযোগে যেসব পণ্য দেশের বাইরে পাঠানো যাবে না",
+          "source": "Jagonews24",
+          "url": "https://www.jagonews24.com/national/news/1189981"
         }
       ],
       "previousRank": null,
@@ -633,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "inter vs torino",
+      "title": "বাংলাদেশ–ভারত সম্পর্ক",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Sun, 13 Dec 2026 05:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 13 Dec 2026 20:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Inter vs Torino Prediction, Betting Tips, Odds & Lineups (13 Dec 2026)",
-          "source": "FootballPredictions.com",
-          "url": "https://footballpredictions.com/footballpredictions/serieapredictions/inter-vs-torino-prediction-13-12-2026/"
+          "title": "বাংলাদেশ-ভারত সম্পর্ক | বাংলাদেশ-ভারত উত্তেজনা দীর্ঘায়িত হওয়ার মাশুল বিপজ্জনক",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/opinion/views/news-3989971"
         },
         {
-          "title": "Serie A - Inter Milan v Torino",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/serie-a-inter-milan-v-torino/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0QxM0o1QzA"
+          "title": "দেশের আকাশে অজ্ঞাত উড়ন্ত বস্তু, ভূপাতিত করল বিমানবাহিনী",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/air-force-shoots-down-unidentified-flying-object-in-the-countrys-airspace-393310"
         },
         {
-          "title": "Duvan Zapata faces Inter at San Siro two years after his injury",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/duvan-zapata-faces-inter-at-san-siro-two-years-after-his-8e7966"
+          "title": "বাংলাদেশের আকাশসীমায় ট্রান্সপন্ডারসহ একটি গোয়েন্দা বেলুন পাঠিয়েছে ভারত: জুলকারনাইন সায়ের",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/826006/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%B0%E0%A6%B8%E0%A6%B9-%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF"
         }
       ],
       "previousRank": null,
