@@ -1,299 +1,9 @@
 {
-  "updatedAt": "2026-12-14T23:30:26.916299+00:00",
+  "updatedAt": "2026-12-15T17:04:05.265249+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 13,
+  "snapshotCount": 12,
   "snapshots": [
-    {
-      "timestamp": "2026-12-07T23:38:50.972421+00:00",
-      "trends": [
-        {
-          "title": "seahawk",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "was there an earthquake just now",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "jensen huang estate tax strategy",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "heat vs pacers",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "20000+",
-          "trafficValue": 20000
-        },
-        {
-          "title": "devils vs rangers",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "blue jackets vs lightning",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "post cereal recall",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "iowa basketball",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "trump dc golf course injunction battle",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "la earthquake now",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "sevilla fc vs málaga cf standings",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "gulf giants",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "vivo s70",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "আজকের স্বর্ণের দাম ২২ ক্যারেট ভরি",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "jo bachay hain sang samait lo netflix",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "sevilla vs málaga",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "iphone 20",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "fiorentina vs cagliari",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "চুক্তি",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "al-hilal vs al ain",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-12-08T08:37:20.510235+00:00",
-      "trends": [
-        {
-          "title": "cyber attack",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "swimming",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "jeff bezos",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "fitness",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "price of oil",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "india",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "sndk",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "tennis",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "kon knueppel injury",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "price of gold today",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "billionaire",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "fc barcelona vs man city",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "13",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ভারতের পররাষ্ট্র সচিব",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "নিম্নচাপ এলাকা",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "নিবন্ধন",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "northern lights",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "real madrid vs arsenal",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "euro 2028 qualifying draw",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "aston villa vs psg prediction",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-08T20:53:44.076649+00:00",
       "trends": [
@@ -1886,6 +1596,151 @@
           "rank": 10,
           "traffic": "2000+",
           "trafficValue": 2000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-15T17:04:05.265249+00:00",
+      "trends": [
+        {
+          "title": "al-ahli vs al-ettifaq",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "product recall",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "naperville shooting",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ufc rankings",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "otto warmbier",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ncis cbs mark harmon news",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "curt cignetti comments on sec",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "sherrod brown",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "heidi klum avengers doomsday premiere",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "south carolina gamecocks football",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "al-ahli vs al-ettifaq",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "16 december bangladesh",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "gambia vs mali",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "বিজয় দিবসের শুভেচ্ছা",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "new nissan skyline gtr",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "skydive chatgpt",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "শাবনূর",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "bijoy dibosh",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "manchester united f.c.",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "class 1 lottery results",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
