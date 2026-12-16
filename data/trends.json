@@ -1,332 +1,35 @@
 {
-  "updatedAt": "2026-12-15T17:04:05.265249+00:00",
+  "updatedAt": "2026-12-16T08:04:13.216372+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 12,
+  "historySnapshots": 11,
   "feedErrors": [],
   "trends": [
     {
-      "title": "al-ahli vs al-ettifaq",
+      "title": "nvidia ceo jensen huang",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 08:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Al-Ahli Jeddah vs Al-Ettifaq Live Stream – Where to Watch Saudi Pro League Free in HD | All Football",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/en/live/4599675"
-        },
-        {
-          "title": "\"I'm not satisfied\": Pušić admits Al-Ahli Saudi's form has been inconsistent ahead of Al-Ettifaq clash",
-          "source": "LiveScore",
-          "url": "https://www.livescore.com/en/news/football/more/im-not-satisfied-pui-admits-al-ahli-saudis-form-has-been-inconsistent-ahead-of-al-ettifaq-clash-goal/"
-        },
-        {
-          "title": "Al Ahli - Al Ettifaq Live - Saudi Arabian Premier League: Football Scores & Highlights - 15/12/2026",
-          "source": "TNT Sports",
-          "url": "https://www.tntsports.co.uk/football/saudi-arabian-premier-league/2026-2027/al-ahli-al-ettifaq_mtc21923689/live.shtml"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "product recall",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Tue, 15 Dec 2026 08:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Sliced breads sold at ShopRite, Wegmans recalled over aluminum contamination",
-          "source": "Fox Business",
-          "url": "https://www.foxbusiness.com/economy/sliced-breads-sold-shoprite-wegmans-recalled-over-aluminum-contamination"
-        },
-        {
-          "title": "Popular bread brands sold in NY, NJ, CT recalled over aluminum fears",
-          "source": "NBC New York",
-          "url": "https://www.nbcnewyork.com/news/recall-alert/bread-recall-flower-foods-daves-killer-country-kitchen-list/6584972/"
-        },
-        {
-          "title": "11 Popular Bread Products Recalled for Potential Aluminum Contamination",
-          "source": "Allrecipes",
-          "url": "https://www.allrecipes.com/daves-killer-bread-natures-own-bread-recall-dec-2026-12379650"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "naperville shooting",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 08:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Naperville shooting, today: 4 shot in 1500-block of Fairway Drive, police say",
-          "source": "ABC7 Chicago",
-          "url": "https://abc7chicago.com/post/naperville-shooting-today-4-shot-1500-block-fairway-drive-police-say/20165453/"
-        },
-        {
-          "title": "Police: 4 shot in Naperville",
-          "source": "WGN-TV",
-          "url": "https://wgntv.com/western-suburbs/police-4-shot-in-naperville/"
-        },
-        {
-          "title": "Four shot at apartment complex in Naperville, Illinois",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/chicago/news/naperville-illinois-apartment-shooting/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ufc rankings",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Tue, 15 Dec 2026 08:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Sherdog's official mixed martial arts rankings: Diego Lopes & Alex Pereira make big moves at UFC 335",
-          "source": "Sherdog",
-          "url": "https://www.sherdog.com/news/rankings/1/Sherdogs-official-mixed-martial-arts-rankings-Diego-Lopes-Alex-Pereira-make-big-moves-at-UFC-335-203982"
-        },
-        {
-          "title": "UFC 335 Stars Lined Up for Potential Title Fights in Latest UFC Rankings Update",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/fannation/mma/news/ufc-335-stars-lined-up-title-fights-latest-ufc-rankings-update"
-        },
-        {
-          "title": "Diego Lopes becomes No. 1 lightweight contender in Meta UFC rankings",
-          "source": "Bloody Elbow",
-          "url": "https://bloodyelbow.com/2026/12/15/diego-lopes-leapfrogs-ilia-topuria-and-arman-tsarukyan-in-lightweight-rankings-after-ufc-335/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "otto warmbier",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 15 Dec 2026 08:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Otto Warmbier’s family secures another $3.27M in funds linked to North Korea",
-          "source": "NK News",
-          "url": "https://www.nknews.org/2026/12/otto-warmbiers-family-secures-another-3-27m-in-funds-linked-to-north-korea/"
-        },
-        {
-          "title": "US court orders $3.27m in N. Korea-linked assets transferred to deceased American student",
-          "source": "The Korea Herald",
-          "url": "https://www.koreaherald.com/article/10970554"
-        },
-        {
-          "title": "Otto Warmbier’s family awarded another $3M from North Korea",
-          "source": "Modern Ghana",
-          "url": "https://www.modernghana.com/videonews/cnn/1/772269"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ncis cbs mark harmon news",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 15 Dec 2026 08:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Mark Harmon’s NCIS Future Officially Addressed by CBS Boss",
-          "source": "Collider",
-          "url": "https://collider.com/mark-harmon-ncis-future-addressed-cbs-boss/"
-        },
-        {
-          "title": "Mark Harmon’s NCIS: Origins Season 4 Future After Gibbs Return Gets Official CBS Update",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66148820/?ref_=nmnw_art_perm"
-        },
-        {
-          "title": "CBS Is Cutting Mark Harmon's NCIS Comeback Short After Just 10 Episodes",
-          "source": "Comic Book Resources",
-          "url": "https://www.cbr.com/ncis-origins-season-3-ending-after-10-episodes-cbs/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "curt cignetti comments on sec",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 08:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Curt Cignetti takes another shot at the SEC, but he does take note of Georgia",
-          "source": "DawgNation",
-          "url": "https://www.dawgnation.com/football/around-the-dawghouse/curt-cignetti-takes-another-shot-sec-he-does-take-note-georgia/G3FW2BERXJC7PCUOKYE3UZ57HQ/"
-        },
-        {
-          "title": "Curt Cignetti calls out CFP strength of schedule: USC would be second best team in SEC",
-          "source": "On3",
-          "url": "https://www.on3.com/news/curt-cignetti-calls-out-cfp-strength-of-schedule-usc-would-be-second-best-team-in-sec/"
-        },
-        {
-          "title": "Georgia, Indiana presidents eager for a potential Peach Bowl matchup",
-          "source": "Sports Business Journal",
-          "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/13/georgia-indiana-presidents-eager-for-a-potential-peach-bowl-matchup/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "sherrod brown",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 15 Dec 2026 07:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Brown sworn in for remainder of Vance’s Senate term",
-          "source": "The Hill",
-          "url": "https://thehill.com/homenews/senate/6279720-brown-ohio-senate-sworn-in/"
-        },
-        {
-          "title": "Sherrod Brown sworn in as Ohio senator in early return to Congress",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/news/sherrod-brown-sworn-in-ohio-senator/"
-        },
-        {
-          "title": "Sen. Sherrod Brown Ceremonial Swearing-In",
-          "source": "C-SPAN",
-          "url": "https://www.c-span.org/program/public-affairs-event/sen-sherrod-brown-ceremonial-swearing-in/688982"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "heidi klum avengers doomsday premiere",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 15 Dec 2026 07:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Heidi Klum’s Rarely Seen Teen Daughter Lou Joins Her on the Red Carpet",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/heidi-klum-rarely-seen-teen-151110460.html"
-        },
-        {
-          "title": "Heidi Klum and Daughter Lou Samuel, 17, Step Out in Contrasting Looks at Avengers: Doomsday Premiere",
-          "source": "People.com",
-          "url": "https://people.com/heidi-klum-steps-out-with-daughter-lou-samuel-17-at-avengers-doomsday-premiere-12381331"
-        },
-        {
-          "title": "Heidi Klum’s Daughter Lou, 17, Is Just as Tall as Her as They Get Dolled Up in Contrasting Gowns",
-          "source": "InStyle",
-          "url": "https://www.instyle.com/heidi-klum-daughter-lou-wear-contrasting-gowns-avengers-doomsday-premiere-12381954"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "south carolina gamecocks football",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
       "traffic": "5000+",
       "trafficValue": 5000,
-      "publishedAt": "Tue, 15 Dec 2026 07:40:00 -0800",
+      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Sources -- QB Sellers to return to South Carolina for fifth year",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50782136/sources-qb-sellers-return-south-carolina-fifth-year"
+          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
         },
         {
-          "title": "Everything Shane Beamer said on Sellers return, Kendal Briles and more",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/south-carolina/longformarticle/south-carolina-gamecocks-football-shane-beamer-media-availability-december-15-2026-294415340/"
+          "title": "Nvidia CEO Jensen Huang’s Reported Admission Of More Affairs Triggers Scrutiny Of Congressional Testimony",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/jensen-huangs-sworn-testimony-under-scrutiny-after-reported-revelations-of-more-affairs/"
         },
         {
-          "title": "LaNorris Sellers will not declare for 2027 draft, agrees to return to South Carolina",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lanorris-sellers-will-not-declare-for-2027-draft-agrees-to-return-to-south-carolina"
+          "title": "The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7"
         }
       ],
       "previousRank": null,
@@ -336,30 +39,327 @@
       "previousTrafficValue": null
     },
     {
-      "title": "al-ahli vs al-ettifaq",
+      "title": "anya taylor joy",
+      "region": "Global",
+      "geo": "US",
+      "rank": 2,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Zendaya and Anya Taylor-Joy Join Law Roach at FIT to Discuss ‘Anatomy of a Press Tour’ for ‘Dune: Part Three’",
+          "source": "WWD",
+          "url": "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/"
+        },
+        {
+          "title": "Law Roach on Why He Avoids Watching Zendaya’s Movies Before Press Tours, Styling Anya Taylor-Joy for ‘Dune 3’ and Fighting for That Archival McQueen Moment",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/"
+        },
+        {
+          "title": "Extra: Zendaya and Anya Taylor-Joy make a surprise ‘Dune: Part Three’ stop at FIT",
+          "source": "Digg",
+          "url": "https://digg.com/entertainment/n4x6y0sn"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "hugh jackman",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Hugh Jackman Seals the Deal on the $28.75 Million Sale of His Manhattan Apartment",
+          "source": "Mansion Global",
+          "url": "https://www.mansionglobal.com/articles/hugh-jackman-seals-the-deal-on-the-28-75-million-sale-of-his-manhattan-apartment-8ac2f3de"
+        },
+        {
+          "title": "Hugh Jackman and ex Deborra-Lee Furness sell New York apartment for $43m",
+          "source": "Real Estate",
+          "url": "https://www.realestate.com.au/news/hugh-jackman-and-ex-deborralee-furness-sell-new-york-apartment-for-43m/"
+        },
+        {
+          "title": "Hugh Jackman's Perry Street triplex sells for $28.75M",
+          "source": "Secret NYC",
+          "url": "https://secretnyc.co/hugh-jackman-deborra-lee-perry-triplex/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "nba trade rumors",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
+        },
+        {
+          "title": "NBA rumors: Knicks, Nuggets ready to move while Pacers bide their time, plus what's going on in Cleveland?",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/nba-rumors-knicks-nuggets-pacers-cavaliers/"
+        },
+        {
+          "title": "Anthony Davis, Julius Randle among 14 players to watch as NBA trade season opens",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/article/anthony-davis-julius-randle-among-14-players-to-watch-as-nba-trade-season-opens-153322790.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "sa-w vs indw",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 15 Dec 2026 23:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "A thriller for the sake of it, as Test draw leaves women wanting more",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/sa-vs-ind-women-s-test-a-thriller-for-the-sake-of-it-as-test-draw-leaves-women-wanting-more-1566762"
+        },
+        {
+          "title": "Harmanpreet's historic hundred puts India in command in Gqeberha",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-news/141223/harmanpreets-historic-hundred-puts-india-in-command-in-gqeberha"
+        },
+        {
+          "title": "India survive late Proteas onslaught to secure draw",
+          "source": "HeraldLIVE",
+          "url": "https://theherald.co.za/sport/cricket/2026-12-12-india-survive-late-proteas-onslaught-to-secure-draw/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "bear bachmeier",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 15 Dec 2026 23:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "BYU Football Game Week 2026 — CFP First Round: BYU vs. Indiana",
+          "source": "BYU Athletics",
+          "url": "https://byucougars.com/news/2026/12/14/byu-football-game-week-2026-cfp-first-round-byu-vs-indiana"
+        },
+        {
+          "title": "IU Athletics Announces Rally Towel and Spirit Poster Pick-Up Ahead of CFP First-Round Matchup Against BYU",
+          "source": "Indiana University Athletics",
+          "url": "https://iuhoosiers.com/news/2026/12/15/football-iu-athletics-announces-rally-towel-and-spirit-poster-pick-up-ahead-of-cfp-first-round-matchup-against-byu"
+        },
+        {
+          "title": "BYU is OVERCONFIDENT vs Indiana in College Football Playoff Matchup? Georgia Waits for Winner!",
+          "source": "newscentermaine.com",
+          "url": "https://www.newscentermaine.com/video/sports/locked-on/lo-national/big-10-show/byu-is-overconfident-vs-indiana-in-college-football-playoff-matchup-georgia-waits-for-winner/535-5678a00e-24d7-4aeb-84a9-4f5c21f7fead"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "wandavision",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 15 Dec 2026 23:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "'Avengers: Doomsday' stars debate which cast member could save the world",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/videos/entertainment/movies/2026/12/16/doomsday-cast-reveals-who-would-save-the-world-in-real-life/93257415007/"
+        },
+        {
+          "title": "Wanda Maximoff's Return In Avengers: Doomsday Hyped By MCU Star",
+          "source": "ScreenRant",
+          "url": "https://screenrant.com/avengers-doomsday-wanda-maximoff-return-vanessa-kirby-reaction/"
+        },
+        {
+          "title": "Avengers: Doomsday Press Tour: Kirby's Wanda Slip and Marsden's Cyclops Comments",
+          "source": "Around Prague",
+          "url": "https://aroundprague.cz/en/news/us/avengers-doomsday-press-tour-kirby-s-wanda-slip-and-marsden-s-cyclops-comments"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "plummer",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 15 Dec 2026 23:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "James Fredrick Plummer Obituary Dec 7, 2026 - Altogether",
+          "source": "Altogether Funeral",
+          "url": "https://www.altogetherfuneral.com/obituaries/crown-cremation-services/portland-oregon/james-plummer/december-2026?ttm_pid=212983731&ttm_affiliate=legacypro&ttm_affiliatetype=standard&ttm_campaign=legacy"
+        },
+        {
+          "title": "Plummer, Furstenberg lead Fort Hill to first win",
+          "source": "The Cumberland Times-News",
+          "url": "https://www.times-news.com/sports/plummer-furstenberg-lead-fort-hill-to-first-win/article_e10e56d0-902d-483a-9ea7-7b63ab648881.html"
+        },
+        {
+          "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals — Task Manager creator Dave Plummer explains how Microsoft bundled games to showcase functions and stress-test new featu",
+          "source": "Tom's Hardware",
+          "url": "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "covid test",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 15 Dec 2026 23:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "COVID Test Positivity More Than Doubled in Chicago to 6.2% as Health Officials Track a Winter Rise",
+          "source": "Medical Daily",
+          "url": "https://www.medicaldaily.com/chicago-covid-positivity-winter-rise-482388"
+        },
+        {
+          "title": "What Is the 'Mystery Virus' That's Going Around?",
+          "source": "Time Magazine",
+          "url": "https://time.com/article/2026/12/14/mystery-virus-going-around/"
+        },
+        {
+          "title": "What's really behind the \"mystery cold\" making everyone sick",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/12/mystery-cold-cough-sick-covid-flu"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "xqc",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 15 Dec 2026 23:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "xQc Builds Game with AI Swarms and Zero Code",
+          "source": "X",
+          "url": "https://x.com/i/trending/2131792954289422681"
+        },
+        {
+          "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
+          "source": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/ai/chatgpt/articles/xqc-rage-coding-session-shows-223200670.html"
+        },
+        {
+          "title": "OpenAI Demonstrates Codex Deployment of Up to 128 Agents With xQc",
+          "source": "gadget.qoo10.co.id",
+          "url": "https://gadget.qoo10.co.id/en/news/openai-codex-128-agents-xqc/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "india vs south africa",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 08:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Al Ahli vs Al Ettifaq LIVE streaming, TV channel, kick-off time & where to watch Saudi Pro League 2026-27",
-          "source": "Khel Now",
-          "url": "https://khelnow.com/football/al-ahli-vs-al-ettifaq-where-to-watch-saudi-pro-league-202612"
+          "title": "SA, India clash in ODIs for the first time since 2025 World Cup final",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview"
         },
         {
-          "title": "Marino Pusic warns fatigue could affect Al-Ahli Saudi against Al-Ettifaq",
-          "source": "AfricaSoccer.com",
-          "url": "https://africasoccer.com/marino-pusic-warns-fatigue-could-affect-al-ahli-saudi-against-al-ettifaq/"
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-match-forecast/169750/rsaw-vs-indw-1st-odi-india-women-tour-of-south-africa-2026"
         },
         {
-          "title": "Al-Ahli SFC vs Al-Ettifaq FC goals prediction: about 3.0 goals expected",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/en/news/420896"
+          "title": "Match Predictions: India Women Tour of South Africa 2026 - 1st ODI Match - South Africa Women vs India Women - December 16th",
+          "source": "Cricket World",
+          "url": "https://www.cricketworld.com/match-predictions-india-women-tour-of-south-africa-2026-1st-odi-match-south-africa-women-vs-india-women-december-16th/114815.htm"
         }
       ],
       "previousRank": null,
@@ -369,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "16 december bangladesh",
+      "title": "ব্লু",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 08:30:00 -0800",
+      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Rain likely in 2 divisions, cold wave expected despite less fog today",
-          "source": "Prothom Alo English",
-          "url": "https://en.prothomalo.com/environment/climate-change/3pzs7myd55"
+          "title": "বাংলাদেশ-মালদ্বীপের যৌথ গবেষণা ও সহযোগিতা বাড়ানোর আহ্বান রাষ্ট্রপতির",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/i3gpx4kx2i"
         },
         {
-          "title": "Sunshine returns to Dhaka after unseasonal rain",
-          "source": "bdnews24.com",
-          "url": "https://bdnews24.com/bangladesh/0fj1avfia8"
+          "title": "বাংলাদেশ-মালদ্বীপ দুই দেশের সম্পর্ক আরও সুদৃঢ় করতে পারে শিক্ষা: শিক্ষামন্ত্রী",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/education-can-further-strengthen-the-relationship-between-bangladesh-and-the-maldives-education-minister-393556"
         },
         {
-          "title": "Temperatures may drop by up to 2°C",
-          "source": "Banglanews24",
-          "url": "https://en.banglanews24.com/national/news/bd/198708.details"
+          "title": "মালদ্বীপের প্রেসিডেন্টকে বিমানবন্দরে বিদায় জানালেন প্রধানমন্ত্রী | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
+          "source": "Bangladesh Sangbad Sangstha (BSS)",
+          "url": "https://www.bssnews.net/bangla/news-flash/370458"
         }
       ],
       "previousRank": null,
@@ -402,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "gambia vs mali",
+      "title": "ঋণ",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 07:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 15 Dec 2026 23:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/live-score/cricket/gambia-mali-live-cricket-scorecard-275899"
+          "title": "ব্যাংক থেকে সরকারের ঋণ নেওয়ার রেকর্ড উল্লম্ফন",
+          "source": "24 Live Newspaper",
+          "url": "https://www.bangla.24livenewspaper.com/post-165735"
         },
         {
-          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/live-score/cricket/gambia-mali-live-cricket-scorecard-275897"
+          "title": "রাজস্ব ঘাটতির প্রায় সমান দেশীয় ঋণ",
+          "source": "জাতীয় অর্থনীতি",
+          "url": "https://jatiyoarthoniti.com/2026/12/16/rajsw-ghattir-pray-sman-deseey-rrin"
         },
         {
-          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/live-score/cricket/gambia-mali-live-cricket-scorecard-275898"
+          "title": "সরকারের অভ্যন্তরীণ ঋণ ১২ লাখ কোটি টাকা ছাড়াল",
+          "source": "Amar Desh",
+          "url": "https://www.dailyamardesh.com/business/amdxz4yzt3svf"
         }
       ],
       "previousRank": null,
@@ -435,96 +435,96 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বিজয় দিবসের শুভেচ্ছা",
+      "title": "13",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 07:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 15 Dec 2026 23:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "বুড়িচংয়ে ইউপি চেয়ারম্যান পদে প্রার্থী হিসেবে দলীয় মনোনয়ন ফরম জমা দিলেন জহিরুল ইসলাম",
-          "source": "বাংলার আলো নিউজ",
-          "url": "https://banglaralonews.com/news/x11nwqxmcn"
+          "title": "Franklin County community calls for action against bullying after 13-year-old’s death",
+          "source": "WSLS",
+          "url": "https://www.wsls.com/video/news/2026/12/16/franklin-county-community-calls-for-action-against-bullying-after-13-year-olds-death/"
         },
         {
-          "title": "মহান বিজয় দিবসের শুভেচ্ছা ও আনুষ্ঠানিক বিবৃতি",
-          "source": "দৈনিক সরেজমিন বার্তা",
-          "url": "https://sorejominbarta.com/country/article/1002295"
+          "title": "Franklin County community calls for action against bullying after 13-year-old’s death",
+          "source": "WSLS",
+          "url": "https://www.wsls.com/news/local/2026/12/15/franklin-county-13-year-old-bullying/"
         },
         {
-          "title": "বিজয় দিবসে নারায়ণগঞ্জ জেলা প্রশাসনের নানা কর্মসূচি",
-          "source": "Press Narayanganj",
-          "url": "https://www.pressnarayanganj24.net/history-liberation-war/news/48282"
+          "title": "Sports Broadcasting Hall of Fame inducts former Disney CEO Bob Iger",
+          "source": "ABC7 New York",
+          "url": "https://abc7ny.com/videoClip/20167494/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 5,
+      "rankChange": 1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
-      "title": "new nissan skyline gtr",
+      "title": "dune 3",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 07:30:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 15 Dec 2026 22:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "See Exterior Photos of the New 2027 Nissan Skyline",
-          "source": "Car and Driver",
-          "url": "https://www.caranddriver.com/photos/a74687379/2027-nissan-skyline-revealed-exterior-gallery/"
+          "title": "Zendaya, Timothée Chalamet say goodbye to ‘Dune’",
+          "source": "Everett Post",
+          "url": "https://www.everettpost.com/music/rock/zendaya-timothee-chalamet-say-goodbye-to-dune/"
         },
         {
-          "title": "Twin-turbo V6, six-speed manual, rear-drive: welcome to the new Nissan Skyline",
-          "source": "Top Gear",
-          "url": "https://www.topgear.com/car-news/first-look/twin-turbo-v6-six-speed-manual-rear-drive-welcome-new-nissan-skyline"
+          "title": "Timothée Chalamet Shares an Adorable Video of His and Zendaya’s First Read Together for Dune in Their Early 20s",
+          "source": "People.com",
+          "url": "https://people.com/timothee-chalamet-shares-video-zendaya-first-read-together-dune-12383363"
         },
         {
-          "title": "The Nissan Skyline Is Officially Revealed, and It’s the Blueprint for North America’s Infiniti Q50",
-          "source": "MotorTrend",
-          "url": "https://www.motortrend.com/news/2028-nissan-skyline-unveil-infiniti-q50-us"
+          "title": "Zendaya talks 'Dune: Part Three,' says it's 'bittersweet' to wrap trilogy",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/GMA/Culture/zendaya-talks-dune-part-bittersweet-wrap-trilogy/story?id=138912756"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 4,
+      "rankChange": -1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
-      "title": "skydive chatgpt",
+      "title": "বাংলাদেশ বিমান বাহিনী",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 15 Dec 2026 07:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 15 Dec 2026 22:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Meet Skydive",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/meet-skydive/"
+          "title": "আন্তঃঘাঁটি অ্যাথলেটিক্সে চ্যাম্পিয়ন জহুরুল হক",
+          "source": "Somoy News",
+          "url": "https://somoynews.com.bd/news/sports/cf26045932cd"
         },
         {
-          "title": "OpenAI launches AI tool allowing users to control their computer by voice",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice"
+          "title": "বাংলাদেশের আকাশসীমায় অজ্ঞাত উড়ন্ত বস্তু শনাক্ত ও ভূপাতিত করার তথ্য জানালো আইএসপিআর",
+          "source": "BBC",
+          "url": "https://www.bbc.com/bengali/articles/c94gn6p06yyxo"
         },
         {
-          "title": "Is OpenAI's New Blockbuster Really That Expensive at the Equivalent of 286 Yuan Per Hour?",
-          "source": "36Kr",
-          "url": "https://eu.36kr.com/en/p/4113369868633858"
+          "title": "সেন্ট মার্টিনে শনাক্ত উড়ন্ত বস্তু পরিযায়ী পাখি নয়, ড্রোন ছিল: প্রধানমন্ত্রীর উপদেষ্টা",
+          "source": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/national/2026/12/15/1339245"
         }
       ],
       "previousRank": null,
@@ -534,30 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "শাবনূর",
+      "title": "dune",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Tue, 15 Dec 2026 07:30:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 15 Dec 2026 22:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "যে কারণে সজলের নায়িকা হননি, জানালেন শাবনূর",
-          "source": "Jagonews24",
-          "url": "https://www.jagonews24.com/entertainment/news/1190674"
+          "title": "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/"
         },
         {
-          "title": "'মুটিয়ে গেছি, আমিও স্বীকার করি'",
-          "source": "NewsNow24",
-          "url": "https://newsnow24.com/dhallywood/X3BrnGyJIJ"
+          "title": "“Dune: Part Three”: A haunting finale to the Dune trilogy",
+          "source": "The Chicago Crusader",
+          "url": "https://chicagocrusader.com/dune-part-three-a-haunting-finale-to-the-dune-trilogy/"
         },
         {
-          "title": "সজলের দুঃখ শাবনূরের সঙ্গে সিনেমা করা হয়নি, অভিনেত্রীর ভাষ্য: ‘আমি মুটিয়ে গেছি’",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/entertainment/news/975033"
+          "title": "‘Dune’ warns against messiahs. Jainism built a religion without one.",
+          "source": "Religion News Service",
+          "url": "https://religionnews.com/2026/12/15/dune-warns-against-messiahs-jainism-built-a-religion-without-one/"
         }
       ],
       "previousRank": null,
@@ -567,47 +567,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "bijoy dibosh",
+      "title": "বাংলাদেশ সরকারি কর্ম কমিশন",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 07:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "manchester united f.c.",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 07:30:00 -0800",
+      "publishedAt": "Tue, 15 Dec 2026 21:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Thomas Frank warns Man United's Mauricio Pochettino 'it can take time' for things to improve",
-          "source": "ESPN India",
-          "url": "https://www.espn.in/football/story/_/id/50779132/thomas-frank-mauricio-pochettino-crystal-palace-manchester-united"
+          "title": "৫০তম বিসিএসের ফল ১ বছর ১৯ দিনে: ক্যাডার ১৪৩৪, ৪৪৫ পদ শূন্য, প্রকাশ করেনি নন–ক্যাডার",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/chakri/employment/4kj9ws14rb"
         },
         {
-          "title": "Crystal Palace 2-1 Man Utd: Eagles win battle between bottom two clubs",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cj5y1rqxl027t"
+          "title": "৫০তম বিসিএসের ফল প্রকাশ",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/results-of-the-50th-bcs-published-393599"
         },
         {
-          "title": "Mateta double deepens Pochettino’s relegation fears as Crystal Palace beat Manchester United",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/13/crystal-palace-manchester-united-premier-league-match-report"
+          "title": "৪৫-এ শিক্ষা, ৪৭-এ এএসপি, ৫০-এ এডমিন ক্যাডার হলেন ঢাবির হুমায়ুন, বললেন—‘দ্বিধা-দ্বন্দ্বে পড়ে গেলাম’",
+          "source": "ঢাকা ডায়েরি",
+          "url": "https://thedhakadiary.com/news/33397/45-e-siksha-47-e-eespi-50-e-edmin-kzadar-hlen-dhabir-humayun-bllen-dwidha-dwndwe-pre-gelam"
         }
       ],
       "previousRank": null,
@@ -617,30 +600,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "class 1 lottery results",
+      "title": "ipl auction",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 07:10:00 -0800",
+      "rank": 9,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Tue, 15 Dec 2026 21:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Digital lottery for school admissions begins; here’s how to check results",
-          "source": "Prothom Alo English",
-          "url": "https://en.prothomalo.com/youth/education/3ypqbwlhuc"
+          "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-news/141306/mi-make-pathirana-most-expensive-ipl-buy-at-inr-28-crore"
         },
         {
-          "title": "School admission lottery today: Here’s how to check the results",
-          "source": "Jagonews24",
-          "url": "https://www.jagonews24.com/en/education/news/99584"
+          "title": "IPL Auction 2027 Live Updates: Pathirana sold to MI for a record Rs. 28 crore; KKR signs Ben Stokes for Rs. 14 crore; Boult goes to PBKS for Rs. 5.20 crore",
+          "source": "Sportstar",
+          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/ipl-mini-auction-2027-live-updates-december-16/article71820832.ece"
         },
         {
-          "title": "Class 1 admission lottery on Tuesday, 7 applicants per seat at govt schools",
-          "source": "bdnews24.com",
-          "url": "https://bdnews24.com/education/d2sxpa1is4"
+          "title": "IPL mini-auction 2027 | Matheesha Pathirana becomes most expensive buy, Stokes bought by KKR for 14 cr",
+          "source": "Deccan Herald",
+          "url": "https://www.deccanherald.com/sports/cricket/ipl-mini-auction-2027-matheesha-pathirana-becomes-most-expensive-buy-stokes-bought-by-kkr-for-14-cr-4256110"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "vijay hazare trophy",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 10,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 15 Dec 2026 21:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Vijay Hazare Trophy LIVE SCORE: Round 2 — Bengal smacks 355/7 vs Karnataka; Delhi 323/9 vs Punjab",
+          "source": "Sportstar",
+          "url": "https://sportstar.thehindu.com/cricket/domestic/vijay-hazare-trophy-2026-27-live-score-vht-round-2-latest-updates-highlights-vidarbha-defending-champion/article71820872.ece"
+        },
+        {
+          "title": "Vijay Hazare Trophy Matches",
+          "source": "BCCI",
+          "url": "https://www.bcci.tv/series/domestic/ced75ae2-abed-493c-b104-54961536f0b8/vijay-hazare-trophy-elite-9249"
+        },
+        {
+          "title": "Is Maharashtra vs Rajasthan VHT Live Streaming Available? Watch Prithvi Shaw Face Deepak Chahar",
+          "source": "Sportsdunia",
+          "url": "https://www.sportsdunia.com/cricket-news/maharashtra-vs-rajasthan-vht-live-streaming-elite-group-c-2026-27"
         }
       ],
       "previousRank": null,

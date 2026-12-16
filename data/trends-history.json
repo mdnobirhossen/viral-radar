@@ -1,299 +1,9 @@
 {
-  "updatedAt": "2026-12-15T17:04:05.265249+00:00",
+  "updatedAt": "2026-12-16T08:04:13.216372+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 12,
+  "snapshotCount": 11,
   "snapshots": [
-    {
-      "timestamp": "2026-12-08T20:53:44.076649+00:00",
-      "trends": [
-        {
-          "title": "psg",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "bayern munich",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "bill belichick",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "pep guardiola",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "fcb",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "bayern",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "enzo fernández",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "meghan, duchess of sussex",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "sean murray",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "nancy pelosi",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "fermín lópez",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "psg",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "elliot anderson",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "erling haaland",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "barcelona",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "fcb",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "barca vs",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "spotify",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "enzo fernández",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ayyoub bouaddi",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-12-09T05:22:17.619641+00:00",
-      "trends": [
-        {
-          "title": "tiger",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "widows bay",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "de'aaron fox",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "turki alalshikh",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "wow forever hotfix",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "only murders cast",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "round 6 nfr results",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "the game awards",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "stephen root",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "jeremy renner ex wife",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "book",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "godzilla x kong supernova trailer",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "ক্যারেট",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "uganda vs jersey",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "কর্মকর্তা",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "cloud",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "canada vs italy",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "australia vs new zealand",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "20000+",
-          "trafficValue": 20000
-        },
-        {
-          "title": "আর্জেন্টিনা জাতীয় ফুটবল দল",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "শিক্ষা মন্ত্রণালয়",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-09T19:16:59.067423+00:00",
       "trends": [
@@ -1741,6 +1451,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T08:04:13.216372+00:00",
+      "trends": [
+        {
+          "title": "nvidia ceo jensen huang",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "anya taylor joy",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "hugh jackman",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "nba trade rumors",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "sa-w vs indw",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "bear bachmeier",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "wandavision",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "plummer",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "covid test",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "xqc",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "india vs south africa",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "ব্লু",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "ঋণ",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "13",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "dune 3",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "বাংলাদেশ বিমান বাহিনী",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "dune",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "বাংলাদেশ সরকারি কর্ম কমিশন",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ipl auction",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "vijay hazare trophy",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
         }
       ]
     }
