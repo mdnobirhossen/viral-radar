@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-16T08:04:13.216372+00:00",
+  "updatedAt": "2026-12-16T18:57:04.521445+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 11,
+  "historySnapshots": 12,
   "feedErrors": [],
   "trends": [
     {
-      "title": "nvidia ceo jensen huang",
+      "title": "palace vs sunderland",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 16 Dec 2026 10:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html"
+          "title": "Crystal Palace vs Sunderland LIVE! Carabao Cup quarter-final match updates, news, score and how to stream and watch",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/13624371/crystal-palace-vs-sunderland-live-carabao-cup-quarter-final-match-updates-news-score-and-how-to-stream-and-watch"
         },
         {
-          "title": "Nvidia CEO Jensen Huang’s Reported Admission Of More Affairs Triggers Scrutiny Of Congressional Testimony",
-          "source": "Forbes",
-          "url": "https://www.forbes.com/sites/siladityaray/2026/12/16/jensen-huangs-sworn-testimony-under-scrutiny-after-reported-revelations-of-more-affairs/"
+          "title": "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland"
         },
         {
-          "title": "The Morning Risk Report: Capitol Hill Plans Deeper Scrutiny of Trump Administration Over Nvidia",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-capitol-hill-plans-deeper-scrutiny-of-trump-policies-over-nvidia-b81167c7"
+          "title": "Two games in a week, but is cup or league priority for Palace and Sunderland?",
+          "source": "The Times",
+          "url": "https://www.thetimes.com/sport/football/article/crystal-palace-sunderland-league-cup-premier-league-frank-score-vs7hzt802"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "anya taylor joy",
+      "title": "carson hocevar",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 16 Dec 2026 10:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Zendaya and Anya Taylor-Joy Join Law Roach at FIT to Discuss ‘Anatomy of a Press Tour’ for ‘Dune: Part Three’",
-          "source": "WWD",
-          "url": "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459/"
+          "title": "Roush Fenway Racing enters next phase with rebrand",
+          "source": "NASCAR.com",
+          "url": "https://www.nascar.com/news-media/2026/12/15/roush-fenway-racing-enters-next-phase-with-rebrand/"
         },
         {
-          "title": "Law Roach on Why He Avoids Watching Zendaya’s Movies Before Press Tours, Styling Anya Taylor-Joy for ‘Dune 3’ and Fighting for That Archival McQueen Moment",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/fashion/law-roach-zendaya-dune-3-press-looks-mcqueen-anya-taylor-joy-1236975374/"
+          "title": "RFK Racing rebrands as Roush Fenway Racing, unveils new look",
+          "source": "Jayski",
+          "url": "https://www.jayski.com/2026/12/15/rfk-racing-rebrands-as-roush-fenway-racing-unveils-new-look/"
         },
         {
-          "title": "Extra: Zendaya and Anya Taylor-Joy make a surprise ‘Dune: Part Three’ stop at FIT",
-          "source": "Digg",
-          "url": "https://digg.com/entertainment/n4x6y0sn"
+          "title": "NASCAR Fans Don’t Hold Back After RFK Racing Unveils New Identity",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nascar/articles/nascar-fans-don-t-hold-170241463.html"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "hugh jackman",
+      "title": "harlan coben",
       "region": "Global",
       "geo": "US",
       "rank": 3,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
+      "publishedAt": "Wed, 16 Dec 2026 10:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Hugh Jackman Seals the Deal on the $28.75 Million Sale of His Manhattan Apartment",
-          "source": "Mansion Global",
-          "url": "https://www.mansionglobal.com/articles/hugh-jackman-seals-the-deal-on-the-28-75-million-sale-of-his-manhattan-apartment-8ac2f3de"
+          "title": "'Chilling' new Harlan Coben thriller will have Netflix fans completely hooked",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/chilling-harlan-coben-thriller-netflix-114630522.html"
         },
         {
-          "title": "Hugh Jackman and ex Deborra-Lee Furness sell New York apartment for $43m",
-          "source": "Real Estate",
-          "url": "https://www.realestate.com.au/news/hugh-jackman-and-ex-deborralee-furness-sell-new-york-apartment-for-43m/"
+          "title": "Netflix shares first look at Michelle Keegan in ‘gripping’ new Harlan Coben thriller",
+          "source": "The Independent",
+          "url": "https://www.the-independent.com/bulletin/culture/michelle-keegan-netflix-thriller-first-look-b3104007.html"
         },
         {
-          "title": "Hugh Jackman's Perry Street triplex sells for $28.75M",
-          "source": "Secret NYC",
-          "url": "https://secretnyc.co/hugh-jackman-deborra-lee-perry-triplex/"
+          "title": "The Woods Reportedly Lined Up for April 2027",
+          "source": "tbreak.com",
+          "url": "https://tbreak.com/the-woods-netflix-harlan-coben-2027/"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "nba trade rumors",
+      "title": "weather forecast snow storm",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
+      "traffic": "200000+",
+      "trafficValue": 200000,
+      "publishedAt": "Wed, 16 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities"
+          "title": "Potentially powerful Christmas week storms threaten millions with heavy rain, severe weather and snow",
+          "source": "FOX Weather",
+          "url": "https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow"
         },
         {
-          "title": "NBA rumors: Knicks, Nuggets ready to move while Pacers bide their time, plus what's going on in Cleveland?",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/nba/news/nba-rumors-knicks-nuggets-pacers-cavaliers/"
+          "title": "Cross-country storm threatens widespread travel delays during Christmas week",
+          "source": "AccuWeather",
+          "url": "https://www.accuweather.com/en/travel/cross-country-storm-threatens-widespread-travel-delays-during-christmas-week/1974882"
         },
         {
-          "title": "Anthony Davis, Julius Randle among 14 players to watch as NBA trade season opens",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/article/anthony-davis-julius-randle-among-14-players-to-watch-as-nba-trade-season-opens-153322790.html"
+          "title": "Christmas week storm system to deliver big changes to Southeast Georgia, Lowcountry",
+          "source": "WJCL",
+          "url": "https://www.wjcl.com/article/christmas-week-travel-forecast-includes-big-temperature-swings-rain-chances/74714762"
         }
       ],
       "previousRank": null,
@@ -138,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "sa-w vs indw",
+      "title": "owen wilson",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 23:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 16 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "A thriller for the sake of it, as Test draw leaves women wanting more",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/sa-vs-ind-women-s-test-a-thriller-for-the-sake-of-it-as-test-draw-leaves-women-wanting-more-1566762"
+          "title": "'Stick' Renewed For Season 3 At Apple TV; Owen Wilson Golf Comedy",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/stick-renewed-season-3-apple-tv-owen-wilson-golf-comedy-1237251230/"
         },
         {
-          "title": "Harmanpreet's historic hundred puts India in command in Gqeberha",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141223/harmanpreets-historic-hundred-puts-india-in-command-in-gqeberha"
+          "title": "Popular Owen Wilson TV Show Gets Renewed Weeks Before Season 2 Finale Even Airs",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/popular-owen-wilson-tv-show-170041739.html"
         },
         {
-          "title": "India survive late Proteas onslaught to secure draw",
-          "source": "HeraldLIVE",
-          "url": "https://theherald.co.za/sport/cricket/2026-12-12-india-survive-late-proteas-onslaught-to-secure-draw/"
+          "title": "Apple TV Officially Decides the Fate of Owen Wilson's 'Ted Lasso' Replacement Before Season 2's Finale",
+          "source": "Collider",
+          "url": "https://collider.com/stick-season-3-renewed-apple-tv-owen-wilson/"
         }
       ],
       "previousRank": null,
@@ -171,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "bear bachmeier",
+      "title": "girona fc",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 23:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 16 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "BYU Football Game Week 2026 — CFP First Round: BYU vs. Indiana",
-          "source": "BYU Athletics",
-          "url": "https://byucougars.com/news/2026/12/14/byu-football-game-week-2026-cfp-first-round-byu-vs-indiana"
+          "title": "Quique: \"El Girona nos va a meter una apretada importantísima\"",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/en/video/quique-el-girona-nos-va-a-meter-una-apretada-importantisima-43968645"
         },
         {
-          "title": "IU Athletics Announces Rally Towel and Spirit Poster Pick-Up Ahead of CFP First-Round Matchup Against BYU",
-          "source": "Indiana University Athletics",
-          "url": "https://iuhoosiers.com/news/2026/12/15/football-iu-athletics-announces-rally-towel-and-spirit-poster-pick-up-ahead-of-cfp-first-round-matchup-against-byu"
+          "title": "Girona vs Alaves Preview: Copa del Rey Prediction",
+          "source": "Football.com",
+          "url": "https://www.football.com/gh/news/176550"
         },
         {
-          "title": "BYU is OVERCONFIDENT vs Indiana in College Football Playoff Matchup? Georgia Waits for Winner!",
-          "source": "newscentermaine.com",
-          "url": "https://www.newscentermaine.com/video/sports/locked-on/lo-national/big-10-show/byu-is-overconfident-vs-indiana-in-college-football-playoff-matchup-georgia-waits-for-winner/535-5678a00e-24d7-4aeb-84a9-4f5c21f7fead"
+          "title": "Girona seeks the Copa del Rey round of 16 against Alavés",
+          "source": "Girona FC",
+          "url": "https://www.gironafc.cat/en/news/girona-seeks-the-copa-del-rey-round-of-16-against-alaves"
         }
       ],
       "previousRank": null,
@@ -204,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "wandavision",
+      "title": "al-fayha vs al-nassr standings",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 23:30:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Wed, 16 Dec 2026 10:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "'Avengers: Doomsday' stars debate which cast member could save the world",
+          "title": "Al-Fayha FC vs. Al-Nassr FC - Final Score - December 16, 2026",
+          "source": "FOX Sports",
+          "url": "https://www.foxsports.com/soccer/saudi-pro-league-al-fayha-fc-vs-al-nassr-fc-dec-16-2026-game-boxscore-1101134"
+        },
+        {
+          "title": "Cristiano Ronaldo moves closer to 1,000 goals, with double in Al-Nassr away win",
           "source": "USA Today",
-          "url": "https://www.usatoday.com/videos/entertainment/movies/2026/12/16/doomsday-cast-reveals-who-would-save-the-world-in-real-life/93257415007/"
+          "url": "https://www.usatoday.com/story/sports/soccer/2026/12/16/cristiano-ronaldo-goal-highlights-1000-goal-milestone-goals-990-991/93263827007/"
         },
         {
-          "title": "Wanda Maximoff's Return In Avengers: Doomsday Hyped By MCU Star",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/avengers-doomsday-wanda-maximoff-return-vanessa-kirby-reaction/"
-        },
-        {
-          "title": "Avengers: Doomsday Press Tour: Kirby's Wanda Slip and Marsden's Cyclops Comments",
-          "source": "Around Prague",
-          "url": "https://aroundprague.cz/en/news/us/avengers-doomsday-press-tour-kirby-s-wanda-slip-and-marsden-s-cyclops-comments"
+          "title": "Cristiano Ronaldo scores goal No. 989, adds assist as Al Nassr go level at the top",
+          "source": "ESPN",
+          "url": "https://africa.espn.com/football/story/_/id/50761904/cristiano-ronaldo-goal-989-al-nassr-al-shabab"
         }
       ],
       "previousRank": null,
@@ -237,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "plummer",
+      "title": "riley green on ella langley",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 23:20:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 16 Dec 2026 10:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "James Fredrick Plummer Obituary Dec 7, 2026 - Altogether",
-          "source": "Altogether Funeral",
-          "url": "https://www.altogetherfuneral.com/obituaries/crown-cremation-services/portland-oregon/james-plummer/december-2026?ttm_pid=212983731&ttm_affiliate=legacypro&ttm_affiliatetype=standard&ttm_campaign=legacy"
+          "title": "This song spent a record-setting 30 weeks at No. 1 on the Hot 100. You still might not have heard it.",
+          "source": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/15/arts/ella-langley-phantom-no-1-song/"
         },
         {
-          "title": "Plummer, Furstenberg lead Fort Hill to first win",
-          "source": "The Cumberland Times-News",
-          "url": "https://www.times-news.com/sports/plummer-furstenberg-lead-fort-hill-to-first-win/article_e10e56d0-902d-483a-9ea7-7b63ab648881.html"
+          "title": "Riley Green says watching Ella Langley's rise in country music has been 'pretty amazing' | OutKick",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/outkick-culture/riley-green-watching-ella-langley-rise-country-music-pretty-amazing"
         },
         {
-          "title": "Classic Windows games like Minesweeper were secretly used to train users on its operating system, legendary developer reveals — Task Manager creator Dave Plummer explains how Microsoft bundled games to showcase functions and stress-test new featu",
-          "source": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/software/windows/classic-windows-games-like-minesweeper-were-secretly-used-to-train-users-on-its-operating-system-legendary-developer-reveals-task-manager-creator-dave-plummer-explains-how-microsoft-bundled-games-to-showcase-functions-and-stress-test-new-features"
+          "title": "Riley Green Recalls How He Helped Shape Ella Langley’s ‘you look like you love me’: “In What Way Can I Help?’",
+          "source": "Holler Country",
+          "url": "https://holler.country/news/breaking/riley-green-recalls-how-he-helped-shape-ella-langleys-you-look-like-you-love-me-in-what-way-can-i-help/"
         }
       ],
       "previousRank": null,
@@ -270,30 +270,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "covid test",
+      "title": "reus fcr vs real sociedad",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 23:00:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Wed, 16 Dec 2026 09:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "COVID Test Positivity More Than Doubled in Chicago to 6.2% as Health Officials Track a Winter Rise",
-          "source": "Medical Daily",
-          "url": "https://www.medicaldaily.com/chicago-covid-positivity-winter-rise-482388"
+          "title": "🚨 Reus v Real Sociedad: the line-ups for the Copa del Rey last 32",
+          "source": "Yahoo",
+          "url": "https://ca.sports.yahoo.com/news/reus-v-real-sociedad-line-165000940.html"
         },
         {
-          "title": "What Is the 'Mystery Virus' That's Going Around?",
-          "source": "Time Magazine",
-          "url": "https://time.com/article/2026/12/14/mystery-virus-going-around/"
+          "title": "Real Sociedad's opponents combine football with their day jobs",
+          "source": "İdman.Biz",
+          "url": "https://www.idman.biz/en/news/world-football/172113"
         },
         {
-          "title": "What's really behind the \"mystery cold\" making everyone sick",
-          "source": "Axios",
-          "url": "https://www.axios.com/2026/12/12/mystery-cold-cough-sick-covid-flu"
+          "title": "Reus FC Reddis Real Sociedad 16 December 2026 Live Score and Match Summary",
+          "source": "Yeni Safak English",
+          "url": "https://en.yenisafak.com/sports/football/live-match/reus-fc-reddis-real-sociedad-2128026"
         }
       ],
       "previousRank": null,
@@ -303,30 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "xqc",
+      "title": "reus fcr - real sociedad",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 23:00:00 -0800",
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "publishedAt": "Wed, 16 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "xQc Builds Game with AI Swarms and Zero Code",
-          "source": "X",
-          "url": "https://x.com/i/trending/2131792954289422681"
+          "title": "Kaelyn Flowers hits the shot vs. South Carolina Upstate Spartans",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50800538/kaelyn-flowers-hits-shot-vs-south-carolina-upstate-spartans"
         },
         {
-          "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-          "source": "Yahoo Tech",
-          "url": "https://tech.yahoo.com/ai/chatgpt/articles/xqc-rage-coding-session-shows-223200670.html"
+          "title": "Bryanna Preston hits the shot vs. Little Rock Trojans",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50800476/bryanna-preston-hits-shot-vs-little-rock-trojans"
         },
         {
-          "title": "OpenAI Demonstrates Codex Deployment of Up to 128 Agents With xQc",
-          "source": "gadget.qoo10.co.id",
-          "url": "https://gadget.qoo10.co.id/en/news/openai-codex-128-agents-xqc/"
+          "title": "Kaelyn Flowers knocks down basket",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50800342/kaelyn-flowers-knocks-basket"
         }
       ],
       "previousRank": null,
@@ -336,30 +336,294 @@
       "previousTrafficValue": null
     },
     {
-      "title": "india vs south africa",
+      "title": "palace vs sunderland",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 16 Dec 2026 10:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "SA, India clash in ODIs for the first time since 2025 World Cup final",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-odi-1543893/match-preview"
+          "title": "Crystal Palace vs Sunderland: League Cup stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cq20xjg545d4t"
+        },
+        {
+          "title": "Licensable picture: Carabao Cup - Quarter Final - Liverpool v AFC Bournemouth",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/carabao-cup-quarter-final-liverpool-v-afc-bournemouth/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxRFlOOUc"
+        },
+        {
+          "title": "Football Bet of the Day: Dan Childs has an 11-10 selection from the EFL Cup",
+          "source": "Racing Post",
+          "url": "https://www.racingpost.com/sport/football-tips/football-bet-of-the-day-for-wednesday-december-16-aLhff2a2yMcp/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "al-fayha vs al-nassr standings",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Wed, 16 Dec 2026 10:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Ronaldo closes in on 1,000-goal milestone with 989th strike",
+          "source": "bdnews24.com",
+          "url": "https://bdnews24.com/sport/8sgi0i3vpf"
+        },
+        {
+          "title": "Al Fayha 2-4 Al Nassr: Five key takeaways from Saudi Pro League 2026-27 match",
+          "source": "Khel Now",
+          "url": "https://khelnow.com/football/al-fayha-al-nassr-key-takeaways-saudi-pro-league-202612"
+        },
+        {
+          "title": "Licensable picture: Al-Nassr v Al-Shabab - Saudi Pro League",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/al-nassr-v-al-shabab-saudi-pro-league/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMUFOQURMMDAwVVQwQUYx"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "al nassr match",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 16 Dec 2026 10:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Al Fayha vs Al Nassr: Saudi Pro League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cre3dqlegepwt"
+        },
+        {
+          "title": "Licensable picture: Saudi Pro League - Al Fayha v Al Nassr",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-fayha-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ0cxOFFHNzU"
+        },
+        {
+          "title": "Will Cristiano Ronaldo play tonight in Al Fayha vs Al Nassr Saudi Pro League 2026-27 clash?",
+          "source": "Khel Now",
+          "url": "https://khelnow.com/football/will-cristiano-ronaldo-play-al-fayha-vs-al-nassr-saudi-pro-league-202612"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "reus fcr vs real sociedad",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Wed, 16 Dec 2026 09:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Why Stephen A. sees Rams as a bigger disappointment than the Cowboys",
+          "source": "ESPN",
+          "url": "https://www.espn.com.au/video/clip/_/id/50799946/why-stephen-sees-rams-bigger-disappointment-cowboys"
+        },
+        {
+          "title": "Kaelyn Flowers hits the shot vs. South Carolina Upstate Spartans",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50800538/kaelyn-flowers-hits-shot-vs-south-carolina-upstate-spartans"
+        },
+        {
+          "title": "Real Zaragoza 0-3 Barcelona (16 Dec, 2026) Final Score",
+          "source": "ESPN India",
+          "url": "https://www.espn.in/football/match/_/gameId/401938080/barcelona-real-zaragoza"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "girona vs alavés",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Wed, 16 Dec 2026 09:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Quique: \"El Girona nos va a meter una apretada importantísima\"",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/en/video/quique-el-girona-nos-va-a-meter-una-apretada-importantisima-43968645"
+        },
+        {
+          "title": "Girona vs Alavés Prediction: Previous encounters were tight, but the current squads play differently",
+          "source": "Telecom Asia Sport",
+          "url": "https://www.telecomasia.net/sports-betting/tips/football/girona-vs-alaves-match-prediction-16-december-2026/"
+        },
+        {
+          "title": "Girona seeks the Copa del Rey round of 16 against Alavés",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/en/news/girona-seeks-the-copa-del-rey-round-of-16-against-alaves-43970474"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "maldives",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 16 Dec 2026 09:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Bangladesh, Maldives sign deal to start direct cargo shipping",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/business/news/bangladesh-maldives-sign-deal-start-direct-cargo-shipping-4361426"
+        },
+        {
+          "title": "DU confers honorary doctorate on Maldives president",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/en/news/du-confers-honorary-doctorate-on-maldives-president-393598"
+        },
+        {
+          "title": "PM sees off Maldivian president",
+          "source": "en.bd-pratidin.com",
+          "url": "https://en.bd-pratidin.com/national/2026/12/16/74857"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "al-nassr fc",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 16 Dec 2026 09:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Ronaldo reacts after teammate denies him chance to close in on 1,000 goals",
+          "source": "Vanguard News",
+          "url": "https://www.vanguardngr.com/2026/12/ronaldo-reacts-after-teammate-denies-him-chance-to-close-in-on-1000-goals/"
+        },
+        {
+          "title": "Star scores first-ever goal, has to apologise",
+          "source": "News.com.au",
+          "url": "https://www.news.com.au/sport/football/alnassr-star-apologises-for-scoring-first-goal-of-senior-footballing-career-over-cristiano-ronaldo-detail/news-story/35b54ae6f69353d40bfbf599320206de"
+        },
+        {
+          "title": "Ronaldo reacts as Al-Ghamdi scores Al-Nassr's late clincher in 3-1 win over Al-Gharafa",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/en/news/373646"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "psg",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 8,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Wed, 16 Dec 2026 08:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Ferran, l'homme des finales : l'Espagnol donne l'avantage au PSG face aux Sundowns",
+          "source": "BeSoccer Livescore",
+          "url": "https://fr.besoccer.com/info/ferran-lhomme-des-finales-lespagnol-donne-lavantage-au-psg-face-aux-sundowns-1448001"
+        },
+        {
+          "title": "PSG-Mamelodi Sundowns : Mayulu dans les bons coups, Paris en gestion, les Sud-Africains sans espoir... Les tops et flops",
+          "source": "Le Figaro",
+          "url": "https://www.lefigaro.fr/sports/football/ligue-des-champions/psg-mamelodi-sundowns-mayulu-dans-les-bons-coups-paris-en-gestion-les-sud-africains-sans-espoir-les-tops-et-flops-20261216"
+        },
+        {
+          "title": "Vidéo : Ferran Torres entre dans l'histoire avec Paris, la barre des 100 buts et trois records le soir du sacre",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/fr/news/video-ferran-torres-entre-dans-l-histoire-avec-paris-la-barre-des-100-buts-et-trois-records-le-soir-du-sacre/bltb7d4afc490bff4cf"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "jason holder",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 16 Dec 2026 08:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Holder, Ahmad lead Knight Riders to ILT20 playoffs",
+          "source": "Caribbean Life News",
+          "url": "https://www.caribbeanlife.com/holder-bowls-knight-riders-ilt20-playoffs/"
+        },
+        {
+          "title": "HOLDER'S ADKR BEAT VIPERS",
+          "source": "tv6tnt.com",
+          "url": "https://www.tv6tnt.com/news/7pmnews/holders-adkr-beat-vipers/article_91155662-1083-466f-9d0b-9a27d14b25da.html"
         },
         {
           "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
           "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-match-forecast/169750/rsaw-vs-indw-1st-odi-india-women-tour-of-south-africa-2026"
-        },
-        {
-          "title": "Match Predictions: India Women Tour of South Africa 2026 - 1st ODI Match - South Africa Women vs India Women - December 16th",
-          "source": "Cricket World",
-          "url": "https://www.cricketworld.com/match-predictions-india-women-tour-of-south-africa-2026-1st-odi-match-south-africa-women-vs-india-women-december-16th/114815.htm"
+          "url": "https://www.cricbuzz.com/player-match-performance/match/175430/player/11130/bowling?inningsId=2"
         }
       ],
       "previousRank": null,
@@ -369,294 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ব্লু",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 23:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "বাংলাদেশ-মালদ্বীপের যৌথ গবেষণা ও সহযোগিতা বাড়ানোর আহ্বান রাষ্ট্রপতির",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/i3gpx4kx2i"
-        },
-        {
-          "title": "বাংলাদেশ-মালদ্বীপ দুই দেশের সম্পর্ক আরও সুদৃঢ় করতে পারে শিক্ষা: শিক্ষামন্ত্রী",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/education-can-further-strengthen-the-relationship-between-bangladesh-and-the-maldives-education-minister-393556"
-        },
-        {
-          "title": "মালদ্বীপের প্রেসিডেন্টকে বিমানবন্দরে বিদায় জানালেন প্রধানমন্ত্রী | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
-          "source": "Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/news-flash/370458"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ঋণ",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 23:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "ব্যাংক থেকে সরকারের ঋণ নেওয়ার রেকর্ড উল্লম্ফন",
-          "source": "24 Live Newspaper",
-          "url": "https://www.bangla.24livenewspaper.com/post-165735"
-        },
-        {
-          "title": "রাজস্ব ঘাটতির প্রায় সমান দেশীয় ঋণ",
-          "source": "জাতীয় অর্থনীতি",
-          "url": "https://jatiyoarthoniti.com/2026/12/16/rajsw-ghattir-pray-sman-deseey-rrin"
-        },
-        {
-          "title": "সরকারের অভ্যন্তরীণ ঋণ ১২ লাখ কোটি টাকা ছাড়াল",
-          "source": "Amar Desh",
-          "url": "https://www.dailyamardesh.com/business/amdxz4yzt3svf"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "13",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 23:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Franklin County community calls for action against bullying after 13-year-old’s death",
-          "source": "WSLS",
-          "url": "https://www.wsls.com/video/news/2026/12/16/franklin-county-community-calls-for-action-against-bullying-after-13-year-olds-death/"
-        },
-        {
-          "title": "Franklin County community calls for action against bullying after 13-year-old’s death",
-          "source": "WSLS",
-          "url": "https://www.wsls.com/news/local/2026/12/15/franklin-county-13-year-old-bullying/"
-        },
-        {
-          "title": "Sports Broadcasting Hall of Fame inducts former Disney CEO Bob Iger",
-          "source": "ABC7 New York",
-          "url": "https://abc7ny.com/videoClip/20167494/"
-        }
-      ],
-      "previousRank": 5,
-      "rankChange": 1,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
-    },
-    {
-      "title": "dune 3",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 22:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Zendaya, Timothée Chalamet say goodbye to ‘Dune’",
-          "source": "Everett Post",
-          "url": "https://www.everettpost.com/music/rock/zendaya-timothee-chalamet-say-goodbye-to-dune/"
-        },
-        {
-          "title": "Timothée Chalamet Shares an Adorable Video of His and Zendaya’s First Read Together for Dune in Their Early 20s",
-          "source": "People.com",
-          "url": "https://people.com/timothee-chalamet-shares-video-zendaya-first-read-together-dune-12383363"
-        },
-        {
-          "title": "Zendaya talks 'Dune: Part Three,' says it's 'bittersweet' to wrap trilogy",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://abcnews.com/GMA/Culture/zendaya-talks-dune-part-bittersweet-wrap-trilogy/story?id=138912756"
-        }
-      ],
-      "previousRank": 4,
-      "rankChange": -1,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
-    },
-    {
-      "title": "বাংলাদেশ বিমান বাহিনী",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 22:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "আন্তঃঘাঁটি অ্যাথলেটিক্সে চ্যাম্পিয়ন জহুরুল হক",
-          "source": "Somoy News",
-          "url": "https://somoynews.com.bd/news/sports/cf26045932cd"
-        },
-        {
-          "title": "বাংলাদেশের আকাশসীমায় অজ্ঞাত উড়ন্ত বস্তু শনাক্ত ও ভূপাতিত করার তথ্য জানালো আইএসপিআর",
-          "source": "BBC",
-          "url": "https://www.bbc.com/bengali/articles/c94gn6p06yyxo"
-        },
-        {
-          "title": "সেন্ট মার্টিনে শনাক্ত উড়ন্ত বস্তু পরিযায়ী পাখি নয়, ড্রোন ছিল: প্রধানমন্ত্রীর উপদেষ্টা",
-          "source": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/national/2026/12/15/1339245"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "dune",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 22:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "‘Dune: Part Three’ Review: Timothée Chalamet and Zendaya Impress but Denis Villeneuve’s Trilogy Capper Favors Majestic Spectacle Over Story",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/dune-part-three-review-timothee-chalamet-zendaya-1236772979/"
-        },
-        {
-          "title": "“Dune: Part Three”: A haunting finale to the Dune trilogy",
-          "source": "The Chicago Crusader",
-          "url": "https://chicagocrusader.com/dune-part-three-a-haunting-finale-to-the-dune-trilogy/"
-        },
-        {
-          "title": "‘Dune’ warns against messiahs. Jainism built a religion without one.",
-          "source": "Religion News Service",
-          "url": "https://religionnews.com/2026/12/15/dune-warns-against-messiahs-jainism-built-a-religion-without-one/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "বাংলাদেশ সরকারি কর্ম কমিশন",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 15 Dec 2026 21:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "৫০তম বিসিএসের ফল ১ বছর ১৯ দিনে: ক্যাডার ১৪৩৪, ৪৪৫ পদ শূন্য, প্রকাশ করেনি নন–ক্যাডার",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/chakri/employment/4kj9ws14rb"
-        },
-        {
-          "title": "৫০তম বিসিএসের ফল প্রকাশ",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/results-of-the-50th-bcs-published-393599"
-        },
-        {
-          "title": "৪৫-এ শিক্ষা, ৪৭-এ এএসপি, ৫০-এ এডমিন ক্যাডার হলেন ঢাবির হুমায়ুন, বললেন—‘দ্বিধা-দ্বন্দ্বে পড়ে গেলাম’",
-          "source": "ঢাকা ডায়েরি",
-          "url": "https://thedhakadiary.com/news/33397/45-e-siksha-47-e-eespi-50-e-edmin-kzadar-hlen-dhabir-humayun-bllen-dwidha-dwndwe-pre-gelam"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ipl auction",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Tue, 15 Dec 2026 21:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "MI make Pathirana most expensive IPL buy at INR 28 Crore",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141306/mi-make-pathirana-most-expensive-ipl-buy-at-inr-28-crore"
-        },
-        {
-          "title": "IPL Auction 2027 Live Updates: Pathirana sold to MI for a record Rs. 28 crore; KKR signs Ben Stokes for Rs. 14 crore; Boult goes to PBKS for Rs. 5.20 crore",
-          "source": "Sportstar",
-          "url": "https://sportstar.thehindu.com/cricket/ipl/ipl-news/ipl-mini-auction-2027-live-updates-december-16/article71820832.ece"
-        },
-        {
-          "title": "IPL mini-auction 2027 | Matheesha Pathirana becomes most expensive buy, Stokes bought by KKR for 14 cr",
-          "source": "Deccan Herald",
-          "url": "https://www.deccanherald.com/sports/cricket/ipl-mini-auction-2027-matheesha-pathirana-becomes-most-expensive-buy-stokes-bought-by-kkr-for-14-cr-4256110"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "vijay hazare trophy",
+      "title": "senny mayulu",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 15 Dec 2026 21:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 16 Dec 2026 08:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Vijay Hazare Trophy LIVE SCORE: Round 2 — Bengal smacks 355/7 vs Karnataka; Delhi 323/9 vs Punjab",
-          "source": "Sportstar",
-          "url": "https://sportstar.thehindu.com/cricket/domestic/vijay-hazare-trophy-2026-27-live-score-vht-round-2-latest-updates-highlights-vidarbha-defending-champion/article71820872.ece"
+          "title": "100th match in Rouge et Bleu for Senny Mayulu",
+          "source": "Paris Saint-Germain",
+          "url": "https://www.psg.fr/en/content/100th-match-in-rouge-et-bleu-for-senny-mayulu-paris-saint-germain-mamelodi-sundowns-fc-intercontinental-cup-20262027/"
         },
         {
-          "title": "Vijay Hazare Trophy Matches",
-          "source": "BCCI",
-          "url": "https://www.bcci.tv/series/domestic/ced75ae2-abed-493c-b104-54961536f0b8/vijay-hazare-trophy-elite-9249"
+          "title": "Paris St-Germain 2-0 Mamelodi Sundowns: European champions win Intercontinental Cup",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/crz9d77wkvyxt"
         },
         {
-          "title": "Is Maharashtra vs Rajasthan VHT Live Streaming Available? Watch Prithvi Shaw Face Deepak Chahar",
-          "source": "Sportsdunia",
-          "url": "https://www.sportsdunia.com/cricket-news/maharashtra-vs-rajasthan-vht-live-streaming-elite-group-c-2026-27"
+          "title": "African champs Mamelodi Sundowns eye Intercontinental Cup shock over PSG",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/2026/12/15/african-champs-mamelodi-sundowns-eye-intercontinental-cup-shock-over-psg"
         }
       ],
       "previousRank": null,

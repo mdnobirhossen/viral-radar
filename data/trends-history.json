@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-16T08:04:13.216372+00:00",
+  "updatedAt": "2026-12-16T18:57:04.521445+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 11,
+  "snapshotCount": 12,
   "snapshots": [
     {
       "timestamp": "2026-12-09T19:16:59.067423+00:00",
@@ -1596,6 +1596,151 @@
           "rank": 10,
           "traffic": "100+",
           "trafficValue": 100
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-16T18:57:04.521445+00:00",
+      "trends": [
+        {
+          "title": "palace vs sunderland",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "carson hocevar",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "harlan coben",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "weather forecast snow storm",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200000+",
+          "trafficValue": 200000
+        },
+        {
+          "title": "owen wilson",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "girona fc",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "al-fayha vs al-nassr standings",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "riley green on ella langley",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "reus fcr vs real sociedad",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "reus fcr - real sociedad",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "palace vs sunderland",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "al-fayha vs al-nassr standings",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "al nassr match",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "reus fcr vs real sociedad",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "girona vs alavés",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "maldives",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "al-nassr fc",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "psg",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "jason holder",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "senny mayulu",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
