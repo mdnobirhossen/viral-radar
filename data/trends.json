@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-17T06:54:54.127431+00:00",
+  "updatedAt": "2026-12-17T14:00:10.418525+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 13,
   "feedErrors": [],
   "trends": [
     {
-      "title": "spacex",
+      "title": "anthony mackie",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 22:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Thu, 17 Dec 2026 05:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Musk gives update on SpaceX shares for Trump Accounts",
-          "source": "Fox Business",
-          "url": "https://www.foxbusiness.com/markets/musk-gives-update-spacex-shares-trump-accounts"
+          "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/during-avengers-doomsday-press-tour-163039817.html"
         },
         {
-          "title": "Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child",
-          "source": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-17/elon-musk-spacex-lock-up-waiver-stock-every-us-child"
+          "title": "Avengers: Doomsday Star Anthony Mackie Says He Played GTA 6 Months Before Release",
+          "source": "GameRant",
+          "url": "https://gamerant.com/anthony-mackie-played-gta-6-before-release/"
         },
         {
-          "title": "SpaceX says Musk can gift shares to kids' Trump Accounts after Goldman Sach waiver",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/spacex-eases-musk-lock-up-restrictions-so-he-can-fund-child-trump-accounts-2026-12-17/"
+          "title": "Anthony Mackie has been playing GTA 6 longer than his Avengers Doomsday co-stars",
+          "source": "Khel Now",
+          "url": "https://khelnow.com/gaming/anthony-mackie-played-gta-6-before-release-202612"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "uhaul",
+      "title": "disney+",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 22:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 05:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "15 bodies found inside stolen U-Haul truck in Los Angeles County",
-          "source": "KTLA",
-          "url": "https://ktla.com/news/local-news/stolen-uhaul-human-remains-torrance/"
+          "title": "How to watch Star Wars: The Mandalorian and Grogu movie on Disney+",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/shopping/entertainment/streaming/2026/12/17/stream-star-wars-mandalorian-grogu-disney-plus/93250222007/"
         },
         {
-          "title": "Questions swirl after 28 people's remains found in stolen U-Haul in Torrance; 15 bodies, 13 cremated remains",
-          "source": "ABC7 Los Angeles",
-          "url": "https://abc7.com/story/questions-swirl-28-peoples-remains-found-stolen-haul-torrance-15-bodies-13-cremated/20164129/"
+          "title": "Charlie Cox Says ‘Daredevil: Born Again’ Being Canceled Differs From Netflix Axing the Original Series: ‘We Ended on Our Terms’",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/charlie-cox-says-daredevil-born-144219239.html"
         },
         {
-          "title": "28 sets of human remains found inside U-Haul in Torrance, almost double initial estimate",
-          "source": "Los Angeles Times",
-          "url": "https://www.latimes.com/california/story/2026-12-15/28-sets-of-human-remains-found-inside-u-haul-in-torrance"
+          "title": "Marvel star says Disney show is ending ‘on our own terms’",
+          "source": "The Independent",
+          "url": "https://www.the-independent.com/arts-entertainment/tv/news/daredevil-born-again-season-3-marvel-disney-b3104270.html"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "spacex launch",
+      "title": "world chess",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 17 Dec 2026 05:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force",
-          "source": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/16/live-coverage-spacex-falcon-to-launch-data-satellites-for-the-u-s-space-force/"
+          "title": "Vishy Anand's Final Verdict On The Gukesh-Sindarov World Championship Match",
+          "source": "Chess.com",
+          "url": "https://www.chess.com/news/view/vishy-anand-gukesh-sindarov-world-championship-verdict"
         },
         {
-          "title": "SpaceX launches classified Space Force mission from California (video, photos)",
-          "source": "Space",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-classified-space-force-launch-ussf-321"
+          "title": "Javokhir Sindarov, world chess champion: ‘I want to be like Carlsen, enjoying chess and life’",
+          "source": "EL PAÍS English",
+          "url": "https://english.elpais.com/sports/2026-12-14/javokhir-sindarov-world-chess-champion-i-want-to-be-like-carlsen-enjoying-chess-and-life.html"
         },
         {
-          "title": "SpaceX scheduled to launch Falcon 9 rocket from Vandenberg Space Force Base",
-          "source": "KSBY News",
-          "url": "https://www.ksby.com/news/launch-tracker/spacex-scheduled-to-launch-falcon-9-rocket-from-vandenberg-space-force-base"
+          "title": "Nikita Vitiugov on six months as Javokhir Sindarov's second",
+          "source": "ChessBase",
+          "url": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026"
         }
       ],
       "previousRank": null,
@@ -105,294 +105,294 @@
       "previousTrafficValue": null
     },
     {
-      "title": "xqc",
+      "title": "monica barbaro",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Thu, 17 Dec 2026 05:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "xQc Dons Motion Capture Suit for AI Ping Pong Game",
-          "source": "X",
-          "url": "https://x.com/i/trending/2132984213984915670"
+          "title": "Best movies of 2026 in the US: No 2 – Artificial",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino"
         },
         {
-          "title": "Streamer xQc Is ‘Rage-Prompting’ a Video Game With OpenAI’s Help. He Should Probably Relax",
-          "source": "AOL.com",
-          "url": "https://www.aol.com/articles/streamer-xqc-rage-prompting-video-202058000.html"
+          "title": "‘Artificial’ Screenwriter Simon Rich on ChatGPT and the AI Apocalypse: “It’s Already Too Late”",
+          "source": "Vanity Fair",
+          "url": "https://www.vanityfair.com/story/simon-rich-artificial-script"
         },
         {
-          "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-          "source": "Decrypt",
-          "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead"
+          "title": "Andrew Garfield and Monica Barbaro Keep Close on a Romantic Stroll in New York City",
+          "source": "People.com",
+          "url": "https://people.com/andrew-garfield-and-monica-barbaro-keep-close-on-a-romantic-stroll-in-new-york-city-12384125"
         }
       ],
-      "previousRank": 10,
-      "rankChange": 6,
-      "trendStatus": "Rising",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "covid test",
+      "title": "jenny lim",
       "region": "Global",
       "geo": "US",
       "rank": 5,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 05:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Is it a Mystery Virus, or Are You Taking Your Covid Test Wrong?",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/16/well/covid-tests.html"
+          "title": "Limoges: Aneta Kucmova vs Jenny Lim",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/predict/limoges-aneta-kucmova-vs-jenny-lim--pxh8d"
         },
         {
-          "title": "Still sick after a negative COVID or flu test? Here’s when you should test again",
-          "source": "Cleveland.com",
-          "url": "https://www.cleveland.com/news/2026/12/still-sick-after-a-negative-covid-or-flu-test-heres-when-you-should-test-again.html"
+          "title": "Jenny Lim vs Aneta Kucmova prediction (Dec. 17, 2026)",
+          "source": "OG Prediction Markets",
+          "url": "https://og.com/learn/lim-vs-kucmova-prediction-december-2026"
         },
         {
-          "title": "Your COVID or Flu Test Came Back Negative. Here’s Why You May Need Another Test",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/news/videos/covid-flu-test-came-back-193948294.html"
+          "title": "Jenny Lim: December 17 round of 16 match vs Aneta Kucmova",
+          "source": "شبكة تواصل الإخبارية",
+          "url": "https://twaslnews1.twaslnews.com/9782893/"
         }
       ],
-      "previousRank": 9,
-      "rankChange": 4,
-      "trendStatus": "Rising",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "sara duterte impeachment update",
+      "title": "disney plus",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 16 Dec 2026 22:10:00 -0800",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Thu, 17 Dec 2026 05:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Philippines impeachment live: Vice President Sara Duterte could be removed as Senate votes",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/live/philippines-impeachment-live-vice-president-sara-duterte-could-be-removed-senate-2026-12-17/"
-        },
-        {
-          "title": "LOOK: How senator-judges voted on Sara Duterte’s impeachment case",
-          "source": "Inquirer.net",
-          "url": "https://newsinfo.inquirer.net/2359025/look-how-senator-judges-voted-on-sara-dutertes-impeachment-case"
-        },
-        {
-          "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "insurance",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Wed, 16 Dec 2026 22:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Exclusive | Mark Walter and TWG Global Are in Talks to Resolve Criminal Probe",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/finance/regulation/mark-walter-and-twg-global-are-in-talks-to-resolve-criminal-probe-66619a74"
-        },
-        {
-          "title": "Dodgers owner told two of his companies no longer under investigation",
-          "source": "ESPN",
-          "url": "https://www.espn.com/mlb/story/_/id/50801424/dodgers-owner-told-two-companies-no-longer-being-investigated"
-        },
-        {
-          "title": "Federal Prosecutors Narrow Investigation Into Dodgers Owner Mark Walter",
+          "title": "‘Avengers: Doomsday’ Review: Action-Packed but Tough to Follow",
           "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/16/business/mark-walter-dodgers-criminal-investigation.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "jonah hill",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 22:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Fans Concerned About Jonah Hill's Health After Recent Photo Shows Dramatic Transformation",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/fans-concerned-jonah-hills-health-154333430.html"
+          "url": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html"
         },
         {
-          "title": "Jonah Hill Joins Alex Moss' Star-Studded Hip-Hop Client List With Custom Iced-Out Chain",
-          "source": "Complex",
-          "url": "https://www.complex.com/style/a/markelibert/jonah-hill-alex-moss-custom-iced-out-chain"
-        },
-        {
-          "title": "Jonah Hill: photo shows notably thin appearance",
-          "source": "شبكة تواصل الإخبارية",
-          "url": "https://twaslnews1.twaslnews.com/9749803/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "portos",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 22:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "4º Workshop de Prevenção e Salvamento Aquático (Operação Verão 2026/2027)",
-          "source": "Corpo de Bombeiros do Paraná",
-          "url": "https://www.bombeiros.pr.gov.br/Galeria-de-Imagens/4o-Workshop-de-Prevencao-e-Salvamento-Aquatico-Operacao-Verao-20262027"
-        },
-        {
-          "title": "Ações de inteligência e revistas marcam a participação do Paraná na 14ª fase da Operação Mute",
-          "source": "Polícia Penal do Paraná",
-          "url": "https://www.policiapenal.pr.gov.br/Noticia/Acoes-de-inteligencia-e-revistas-marcam-participacao-do-Parana-na-14a-fase-da-Operacao-Mute"
-        },
-        {
-          "title": "Polícia Penal do Tocantins conclui 14ª fase da Operação Mute com foco no enfrentamento ao crime organizado",
-          "source": "Portal Agora Tocantins",
-          "url": "https://agora-to.com.br/policia-penal-do-tocantins-conclui-14a-fase-da-operacao-mute-com-foco-no-enfrentamento-ao-crime-organizado/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "mitch marner",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 22:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Podcaster Exposes Alleged Toronto Human Trafficking Bust With NBA & NHL Players Involved, Names 2 Big-Time Superstars That Have Everyone In Shock [VIDEO]",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5073953021508-podcaster-exposes-alleged-toronto-human-trafficking-bust-with-nba-nhl-players-involved-names-2-big-time-superstars-that-have-everyone-in-shock-video"
-        },
-        {
-          "title": "DJ Akademiks Teases Major Scandal Involving Married Top-10 NBA Star",
-          "source": "Yardbarker",
-          "url": "https://www.yardbarker.com/nba/articles/dj_akademiks_teases_major_scandal_involving_married_top_10_nba_star/s1_17759_44716047"
-        },
-        {
-          "title": "Podcaster Names Embiid and Marner in Unverified Toronto Case Claims",
-          "source": "Demokratis.co.id",
-          "url": "https://demokratis.co.id/en/podcaster-names-embiid-marner-toronto"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "avengers doomsday movie",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 16 Dec 2026 22:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "'Avengers: Doomsday' Review: Messy but Diverting Dystopian Fan Service",
-          "source": "Variety",
-          "url": "https://variety.com/2026/film/reviews/avengers-doomsday-review-robert-downey-jr-chris-hemsworth-1236974335/"
+          "title": "‘Avengers: Doomsday’ Is Apocalyptic—Just Not the Way Marvel Intended",
+          "source": "The Ringer",
+          "url": "https://www.theringer.com/2026/12/17/movies/avengers-doomsday-review-doctor-doom-robert-downey-jr-chris-evans"
         },
         {
           "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
           "source": "IndieWire",
           "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Review: Everything the Russo Brothers Learned on the Unexpectedly Satisfying ‘Endgame’ Has Been Discarded in Another Universe",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-reviews/avengers-doomsday-review-robert-downey-jr-chris-evans-1236777702/"
         }
       ],
-      "previousRank": 7,
-      "rankChange": 6,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "central provident fund",
+      "title": "acn stock",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 17 Dec 2026 05:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Accenture Reports First-Quarter Fiscal 2027 Results",
+          "source": "Business Wire",
+          "url": "https://www.businesswire.com/news/home/20261217903480/en/Accenture-Reports-First-Quarter-Fiscal-2027-Results"
+        },
+        {
+          "title": "Accenture Earnings Preview: Options Traders Brace for a 9% Swing in ACN Stock",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/options/articles/accenture-earnings-preview-options-traders-190200689.html"
+        },
+        {
+          "title": "Accenture Stock Rallies on Key Shift as Consulting Bookings Overtake Managed Services",
+          "source": "Barron's",
+          "url": "https://www.barrons.com/articles/accenture-earnings-stock-price-d846c475"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "christmas music",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Thu, 17 Dec 2026 05:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Finding Light in the Dark: Christmas Songs and Grief",
+          "source": "Bakken Young Funeral Home",
+          "url": "https://bakken-young.com/christmas-songs-and-grief/"
+        },
+        {
+          "title": "Five ways to navigate grief at Christmas, according to a memory scientist",
+          "source": "Medical Xpress",
+          "url": "https://medicalxpress.com/news/2026-12-ways-grief-christmas-memory-scientist.html"
+        },
+        {
+          "title": "Bakken Young Explains How Christmas Music Affects Grief",
+          "source": "Peradaban.id",
+          "url": "https://peradaban.id/en/christmas-music-grief-holiday"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "fortnite winterfest 2026",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 17 Dec 2026 05:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "All 14 Fortnite Winterfest 2026 Presents Revealed – What’s Inside Every Gift",
+          "source": "VICE",
+          "url": "https://www.vice.com/en/article/fortnite-winterfest-2026-presents-all-gifts-free-rewards/"
+        },
+        {
+          "title": "Fortnite Winterfest Officially Goes Live with Free Presents for Every Player",
+          "source": "Polygon.com",
+          "url": "https://www.polygon.com/fortnite-winterfest-2026-update-free-skins/"
+        },
+        {
+          "title": "Epic Games Launches Fortnite Winterfest 2026 With Free Presents and Gameplay Changes",
+          "source": "재경일보",
+          "url": "https://news.jkn.co.kr/editions/english/post/1174498"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "house speaker mike johnson",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Thu, 17 Dec 2026 05:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html"
+        },
+        {
+          "title": "Speaker Johnson tells us how his faith sustained him — and his views on Trump’s beliefs",
+          "source": "Deseret News",
+          "url": "https://www.deseret.com/politics/2026/12/17/how-religion-dictated-speaker-johnson-leadership/"
+        },
+        {
+          "title": "Johnson says goodbye as House speaker amid hints he may not complete next term",
+          "source": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/15/mike-johnson-says-goodbye-house-speakership-farewell-speech/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "redmi note 18",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 17 Dec 2026 05:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Redmi Note 18 series to debut next week, will include a Pro Max variant - GSMArena.com news",
+          "source": "GSMArena.com",
+          "url": "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php"
+        },
+        {
+          "title": "This budget phone lineup gets a launch date, with an 8,888 mAh battery tipped for the base model",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/This-budget-phone-lineup-gets-a-launch-date-with-an-8-888-mAh-battery-tipped-for-the-base-model.1480308.0.html"
+        },
+        {
+          "title": "Xiaomi unveils REDMI Note 17 Series, built for years with REDMI Titan Quality",
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453737"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "harry brook",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 05:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "MediSave Basic Healthcare Sum to rise to $83,000 in 2027",
-          "source": "Singapore Business Review",
-          "url": "https://sbr.com.sg/news/medisave-basic-healthcare-sum-rise-83000-in-2027"
+          "title": "Licensable picture: Belgian parliament holds a plenary session after government collapse",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/belgian-parliament-holds-a-plenary-session-after-government-collapse/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlA5UEEzTkVFTQ"
         },
         {
-          "title": "Singapore raises Medisave healthcare savings cap to S$83,000 for members under 65; CPF interest rates unchanged",
-          "source": "Malay Mail",
-          "url": "https://www.malaymail.com/news/singapore/2026/12/15/singapore-raises-medisave-healthcare-savings-cap-to-s83000-for-members-under-65-cpf-interest-rates-unchanged/247297"
+          "title": "Licensable picture: MBank headquarters in Bishkek",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/mbank-headquarters-in-bishkek/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk05UEEzV1BYSw"
         },
         {
-          "title": "CPF INTEREST RATES FROM 1 JANUARY TO 31 MARCH 2027 AND BASIC HEALTHCARE SUM FOR 2027",
-          "source": "Ministry of Health",
-          "url": "https://www.moh.gov.sg/newsroom/cpf-interest-rates-from-1-january-to-31-march-2027-and-basic-healthcare-sum-for-2027/"
+          "title": "Licensable picture: Belgian parliament holds a plenary session after government collapse",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/belgian-parliament-holds-a-plenary-session-after-government-collapse/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlA5UEEwNFE4Sw"
         }
       ],
       "previousRank": null,
@@ -402,63 +402,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "অবকাশ",
+      "title": "সঞ্চয়",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 16 Dec 2026 22:20:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 05:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সাত বছরে শিক্ষাপ্রতিষ্ঠানে ছুটি ৮৫ থেকে ৬৭ দিন, ২০২৭ খ্রিষ্টাব্দে কী থাকছে?",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/holidays-in-educational-institutions-have-decreased-from-85-to-67-days-over-seven-years-what-will-the-situation-be-like-in-2027-393748"
+          "title": "সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/economics/7cyu3rbp0n"
         },
         {
-          "title": "৭ বছরে স্কুলের ছুটিতে বড় ওঠানামা, বদলে যেতে পারে ২০২৭ সালের ছুটির তালিকা",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/national/1200160"
+          "title": "প্রথমবার সঞ্চয়পত্র কিনতে লাগবে ১০০ টাকা, নতুন মাশুল চালুর উদ্যোগ",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/business/2026/12/17/1781612"
         },
         {
-          "title": "টানা ২২ দিনের শীতকালীন ছুটিতে যাচ্ছে ঢাকা কলেজ | | বাংলাদেশ প্রতিদিন",
-          "source": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/campus-online/2026/12/15/1339235"
+          "title": "সঞ্চয়পত্র নিয়ে হঠাৎ সরকারের নতুন সিদ্ধান্ত",
+          "source": "NewsNow24",
+          "url": "https://newsnow24.com/business/DgSuUKAUQj"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 6,
+      "rankChange": 3,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "1000+",
+      "previousTrafficValue": 1000
     },
     {
-      "title": "mitchell starc",
+      "title": "যুবলীগ",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 16 Dec 2026 22:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 05:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Mitchell Starc scripts Test history, equals James Anderson's world record with another first-over strike",
-          "source": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/mitchell-starc-scripts-test-history-equals-james-andersons-world-record-with-another-first-over-strike/articleshow/136614865.cms"
+          "title": "কার্যক্রম নিষিদ্ধ যুবলীগের মিছিল থেকে আটক ১৭, মাইক্রোবাস ভর্তি লগি-বৈঠা-লাঠি উদ্ধার",
+          "source": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/country/chitagong/987964/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%9F%E0%A6%95-%E0%A7%A7%E0%A7%AD"
         },
         {
-          "title": "34 in a row! Starc’s incredible longevity",
-          "source": "CODE Sports",
-          "url": "https://www.codesports.com.au/cricket/34-in-a-row-starcs-incredible-longevity/video/c9380218d2d8a191387c144b2772eea4"
+          "title": "মশাল মিছিলের ঘটনায় নাফিসা কামালসহ ২৭ জনের মামলা",
+          "source": "দৈনিক এদিন",
+          "url": "https://dailyadin.com/country/34350"
         },
         {
-          "title": "Mitchell Starc Becomes First Bowler to Take 250 Wickets in WTC History: Which Indian Bowler is Closest to the Record?",
-          "source": "Jagran Josh",
-          "url": "https://www.jagranjosh.com/general-knowledge/mitchell-starc-becomes-first-bowler-250-wickets-wtc-history-how-far-is-jasprit-bumrah-1820014671-1"
+          "title": "কুমিল্লায় ৪৮ ঘণ্টার অ/ভিযানে আ/টক ২৭৯ l Cumilla | Deepto News",
+          "source": "দীপ্ত নিউজ",
+          "url": "https://deeptonews.com/video/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A7%AA%E0%A7%AE-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%85-%E0%A6%AD%E0%A6%BF/"
         }
       ],
       "previousRank": null,
@@ -468,30 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "fc",
+      "title": "সাঁতার",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 16 Dec 2026 21:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 04:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Top 10 Ways for Austin FC to Become an MLS Cup Contender",
-          "source": "The Austin Chronicle",
-          "url": "https://www.austinchronicle.com/sports/the-verde-report/top-10-ways-for-austin-fc-to-become-an-mls-cup-contender/"
+          "title": "কোমরের ব্যথায় আক্রান্ত ৯ কোটি ভারতীয়, মহিলাদের সমস্যাই বেশি! কেন? গবেষণায় উঠে এল ৩ কারণ",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/health-and-wellness/scientist-detects-3-reason-for-back-pain-problem-of-indian-women-as-90-million-indian-mostly-women-suffering-from-it-dgtl/cid/1733408"
         },
         {
-          "title": "DON’T USE",
-          "source": "The Austin Chronicle",
-          "url": "https://www.austinchronicle.com/sports/the-verde-report/dummy-column/"
+          "title": "বিশ্বে প্রায় ৬৪ কোটি মানুষ কোমরের ব্যথায় ভুগছেন! ঝুঁকি কমাতে কী করবেন?",
+          "source": "TheWall",
+          "url": "https://www.thewall.in/health/low-back-pain-risk-prevention-tips-lancet-rheumatology-who/tid/211850"
         },
         {
-          "title": "FC Bayern Munchen (THREAT) v Atletico De Madrid (EDEN) Odds",
-          "source": "FanDuel Sportsbook",
-          "url": "https://sportsbook.fanduel.com/soccer/esoccer-h2h-gg-league-2x4mins/fc-bayern-munchen-(threat)-v-atletico-de-madrid-(eden)-36443585"
+          "title": "হাঁচি-কাশি দিলেই কোমরে ব্যথা, পিএলআইডির লক্ষণ নয় তো?",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/life-living/wellness/news-3989786"
         }
       ],
       "previousRank": null,
@@ -501,30 +501,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "honor tablet x10 note",
+      "title": "weather forecast",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 20:30:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 04:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Honor Tablet X10 Note to debut soon with a 7.5-inch display, pre-orders go live - GSMArena.com news",
-          "source": "GSMArena.com",
-          "url": "https://www.gsmarena.com/honor_tablet_x10_note_to_debut_soon_with_a_75inch_display_preorders_go_live-news-75898.php"
+          "title": "Gusty to strong winds through Saturday; Heavy mountain snow this weekend",
+          "source": "KRTV",
+          "url": "https://www.krtv.com/weather/todays-forecast/gusty-to-strong-winds-through-saturday-heavy-mountain-snow-this-weekend"
         },
         {
-          "title": "An affordable wide phone? The Honor X10 Note goes on sale soon in China with rumored entry-level specs",
-          "source": "Android Central",
-          "url": "https://www.androidcentral.com/phones/honor-phones/an-affordable-wide-phone-the-honor-x10-note-goes-on-sale-soon-in-china-with-rumored-entry-level-specs"
+          "title": "Major winter storm to impact Montana starting Friday, travel impacts expected",
+          "source": "Nonstop Local News Montana",
+          "url": "https://www.montanarightnow.com/weather/major-winter-storm-to-impact-montana-starting-friday-travel-impacts-expected/article_0a37aa0c-d61a-554d-b024-3c93a208af9b.html"
         },
         {
-          "title": "Compact entry-level tablet with 8,800mAh battery stars in new photos ahead of official launch",
-          "source": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/Compact-entry-level-tablet-with-8-800mAh-battery-stars-in-new-photos-ahead-of-official-launch.1473828.0.html"
+          "title": "Q2 Billings Area Weather: A cloudy, chilly, and breezy to windy Thursday",
+          "source": "KTVQ",
+          "url": "https://www.ktvq.com/weather/todays-forecast/q2-billings-area-weather-a-cloudy-chilly-and-breezy-to-windy-thursday"
         }
       ],
       "previousRank": null,
@@ -534,30 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "শেখ মুজিবুর রহমান",
+      "title": "বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন কর্তৃপক্ষ",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Wed, 16 Dec 2026 20:30:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "‘মুক্তিযুদ্ধের প্রকৃত ইতিহাস জাতির সামনে তুলে ধরতে হবে’",
-          "source": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/country/2026/12/16/1339821"
+          "title": "বদলি নিয়ে বড় সুখবর দিলেন শিক্ষামন্ত্রী",
+          "source": "The Daily Campus",
+          "url": "https://thedailycampus.com/education-ministry/287606"
         },
         {
-          "title": "ব্যর্থ হলে চারদিকের হায়েনারা দেশ গিলে খাবে: মনিরুল হক চৌধুরী",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/826682/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%B0%E0%A7%8D%E0%A6%A5-%E0%A6%B9%E0%A6%B2%E0%A7%87-%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%A6%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%B0%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%97%E0%A6%BF%E0%A6%B2%E0%A7%87-%E0%A6%96%E0%A6%BE%E0%A6%AC%E0%A7%87"
+          "title": "NTRCA‘র নতুন শিক্ষক নিয়োগ নিয়ে যা জানালেন শিক্ষামন্ত্রী",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/what-the-education-minister-said-regarding-the-new-ntrca-teacher-recruitment-circular-393812"
         },
         {
-          "title": "বঙ্গবন্ধু উপাধি প্রদানের সভার সংগঠক ছিলাম: এমপি মনিরুল হক চৌধুরী",
-          "source": "agrajatrapratidin.com",
-          "url": "https://www.agrajatrapratidin.com/country/news/32498"
+          "title": "শিক্ষকতার যোগ্যতা নিয়ে যা বললেন শিক্ষামন্ত্রী",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/what-the-education-minister-said-regarding-teaching-qualifications-393811"
         }
       ],
       "previousRank": null,
@@ -567,32 +567,16 @@
       "previousTrafficValue": null
     },
     {
-      "title": "dse",
+      "title": "জাতীয় বিশ্ববিদ্যালয়",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 20:30:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Thu, 17 Dec 2026 04:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "2026年DSE報告出爐：逾2.1萬人達大學門檻 有重考生英文「1變5」",
-          "source": "dotdotnews",
-          "url": "https://www.dotdotnews.com/a/202612/16/AP6b226d54e4b076e7d573188a.html"
-        },
-        {
-          "title": "DSE 2026｜今屆逾6500人重考 有考生「大翻身」 中文科2級變5**",
-          "source": "星島頭條",
-          "url": "https://www.stheadline.com/edu-insights/3648709/DSE-2026%E4%BB%8A%E5%B1%86%E9%80%BE6500%E4%BA%BA%E9%87%8D%E8%80%83-%E6%9C%89%E8%80%83%E7%94%9F%E4%B8%AD%E6%96%87%E7%A7%91%E5%A4%A7%E7%BF%BB%E8%BA%AB-2%E7%B4%9A%E8%AE%8A5"
-        },
-        {
-          "title": "擅上載DSE答題簿自首 女監考員囚兩周",
-          "source": "on.cc東網",
-          "url": "https://hk.on.cc/hk/bkn/cnt/news/20261215/bkn-20261215034018324-1215_00822_001.html"
-        }
-      ],
+      "relatedNews": [],
       "previousRank": null,
       "rankChange": 0,
       "trendStatus": "New",
@@ -600,30 +584,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "dhaka stock exchange",
+      "title": "mumbai city vs mohun bagan",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 20:30:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 03:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Building a stock market Bangladesh can trust",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/thoughts/building-stock-market-bangladesh-can-trust-1635191"
+          "title": "ISL 2026-27: Mohun Bagan drops points against Mumbai City, moves top of the table",
+          "source": "Sportstar",
+          "url": "https://sportstar.thehindu.com/football/indian-football/isl-2026-27-mohun-bagan-draw-mumbai-city-top-table/article71827302.ece"
         },
         {
-          "title": "Getting MNCs into the capital market",
-          "source": "The Financial Express",
-          "url": "https://thefinancialexpress.com.bd/columns/getting-mncs-into-the-capital-market"
+          "title": "ISL 2026-27: Ashvir Singh Johal backs Mumbai City FC to turn their season around ahead of Mohun Bagan clash",
+          "source": "Khel Now",
+          "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-vs-mohun-bagan-ashvir-singh-johal-pre-pc"
         },
         {
-          "title": "Weak policy push leaves major MNCs outside stock market",
-          "source": "New Age BD",
-          "url": "https://www.newagebd.net/post/trade-commerce/326490/weak-policy-push-leaves-major-mncs-outside-stock-market"
+          "title": "Miguel’s return offers Mohun Bagan relief, but Apuia concern remains ahead of Mumbai City FC test",
+          "source": "Revsportz",
+          "url": "https://revsportz.in/miguels-return-offers-mohun-bagan-relief-but-apuia-concern-remains-ahead-of-mumbai-city-fc-test/"
         }
       ],
       "previousRank": null,
@@ -633,30 +617,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "arosa sc vs atlético madrid stats",
+      "title": "simon harmer",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Wed, 16 Dec 2026 20:20:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 03:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Arosa vs. Atlético Madrid - Game Highlights",
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50802466/arosa-vs-atletico-madrid-game-highlights"
+          "title": "Simon Harmer wants to be South Africa's Renaissance man",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/simon-harmer-wants-to-be-south-africa-s-renaissance-man-1566447"
         },
         {
-          "title": "Lee Kang-in provides two assists as Atletico advances in Copa del Rey",
-          "source": "The Korea Herald",
-          "url": "https://www.koreaherald.com/article/10972665"
+          "title": "Will India prepare rank turners for Australia?",
+          "source": "Rediff.com",
+          "url": "https://www.rediff.com/cricket/report/will-india-prepare-rank-turners-for-australia/20261209.htm"
         },
         {
-          "title": "Atlético run riot with 5-0 win in Copa del Rey debut",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/video/atletico-run-riot-with-5-0-win-in-copa-del-rey-debut-43975437"
+          "title": "The art of off-spin is starting to fade away, says Simon Harmer",
+          "source": "CricTracker",
+          "url": "https://www.crictracker.com/cricket-news/the-art-of-off-spin-is-starting-to-fade-away-says-simon-harmer-5894/"
         }
       ],
       "previousRank": null,
