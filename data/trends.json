@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-17T19:01:19.592867+00:00",
+  "updatedAt": "2026-12-17T22:49:03.977986+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 14,
+  "historySnapshots": 15,
   "feedErrors": [],
   "trends": [
     {
-      "title": "tommy tuberville",
+      "title": "nasdaq composite",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Thu, 17 Dec 2026 10:30:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 14:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Governor-elect Tommy Tuberville says ‘goodbye’ to Washington, D.C. one month before becoming Alabama’s 55th governor",
-          "source": "WSFA",
-          "url": "https://www.wsfa.com/2026/12/17/governor-elect-tommy-tuberville-says-goodbye-washington-dc-one-month-before-becoming-alabamas-55th-governor/"
+          "title": "Nasdaq analysis after yesterday's breakout - for investors, swing traders and prop traders",
+          "source": "investingLive",
+          "url": "https://investinglive.com/technical-analysis/nasdaq-analysis-after-yesterday-s-breakout-for-investors-swing-traders-and-prop-traders/"
         },
         {
-          "title": "Tuberville chokes up recognizing family as he gives farewell speech",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/news/politics/2026/12/16/tuberville-recognized-family-tears-up-in-farewell-speech/93262224007/"
+          "title": "Buyers in the Nasdaq Composite and Nasdaq 100 are trying to give buyers some hope.",
+          "source": "TradingView",
+          "url": "https://www.tradingview.com/news/forexlive:77b16698a094b:0-buyers-in-the-nasdaq-composite-and-nasdaq-100-are-trying-to-give-buyers-some-hope/"
         },
         {
-          "title": "Katie Britt honors Tommy Tuberville’s time in the Senate: ‘Thank you for all you’ve done’",
-          "source": "AL.com",
-          "url": "https://www.al.com/news/2026/12/katie-britt-honors-tommy-tubervilles-time-in-the-senate-thank-you-for-all-youve-done.html"
+          "title": "Nasdaq 100 Forecast: NDX Set For Weekly Fall As AI Financing Worries Hit",
+          "source": "InsuranceNewsNet",
+          "url": "https://insurancenewsnet.com/oarticle/nasdaq-100-forecast-ndx-set-for-weekly-fall-as-ai-financing-worries-hit"
         }
       ],
       "previousRank": null,
@@ -39,20 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "oliver stark",
+      "title": "kaliningrad",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 10:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 17 Dec 2026 14:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Fox's Best Chance To Replace 9-1-1 Is Just Three Weeks Away",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/foxs-best-chance-replace-9-203019204.html"
+          "title": "„Es hat bereits begonnen“: NATO-Spezialeinheit wappnet sich für spontanen Einsatz – Putin schickt Tausende Soldaten",
+          "source": "Frankfurter Rundschau",
+          "url": "https://www.fr.de/politik/nato-spezialeinheit-bereitet-sich-auf-spontanen-einsatz-vor-94634779.html"
+        },
+        {
+          "title": "Russlands Kaliningrad-Pläne: Litauens Präsident hält ukrainische Warnungen für „übertrieben“",
+          "source": "Berliner Zeitung",
+          "url": "https://www.berliner-zeitung.de/article/russlands-kaliningrad-plaene-litauens-praesident-haelt-ukrainische-warnungen-fuer-uebertrieben-10704865"
+        },
+        {
+          "title": "Schmaler Korridor: Für Putins Truppen ist der Landweg versperrt",
+          "source": "Merkur.de",
+          "url": "https://www.merkur.de/politik/versperrt-fuer-putins-truppen-ist-der-landweg-94634996.html"
         }
       ],
       "previousRank": null,
@@ -62,454 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "tuberville",
+      "title": "49ers injury report",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 10:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Governor-elect Tuberville names Nick Moore as Secretary of Workforce: 'Stays with a problem until it's solved'",
-          "source": "Yellowhammer News",
-          "url": "https://yellowhammernews.com/governor-elect-tuberville-names-nick-moore-as-secretary-of-workforce-stays-with-a-problem-until-its-solved/"
-        },
-        {
-          "title": "Tuberville names Alabama’s next workforce secretary",
-          "source": "AL.com",
-          "url": "https://www.al.com/politics/2026/12/tuberville-names-alabamas-next-workforce-secretary.html"
-        },
-        {
-          "title": "Enterprise Native Named Alabama Workforce Secretary",
-          "source": "Wiregrass Daily News",
-          "url": "https://wiregrassdailynews.com/featured-news/2026-12-17/enterprise-native-named-alabama-workforce-secretary/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "michael durrell",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 10:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "'Beverly Hills, 90210' Star Michael Durrell Dead at 87",
-          "source": "TMZ",
-          "url": "https://www.tmz.com/2026/12/17/michael-durrell-dead/"
-        },
-        {
-          "title": "‘Beverly Hills, 90210’ and ‘Matlock’ Actor Michael Durrell Dead at 87",
-          "source": "People.com",
-          "url": "https://people.com/michael-durrell-dead-87-beverly-hills-90210-matlock-12389786"
-        },
-        {
-          "title": "Michael Durrell, ‘Beverly Hills, 90210’ Actor, Dies at 87",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/tv/tv-news/michael-durrell-dead-beverly-hills-90210-matlock-1236779372/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "savannah chrisley comments chase baby",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Thu, 17 Dec 2026 10:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Savannah Chrisley addresses parents' silence following brother's baby news",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/savannah-chrisley-knows-best-chase-baby-news/93276717007/"
-        },
-        {
-          "title": "Chase Chrisley Welcomes His First Baby After Quietly Tying the Knot with Wife Sarah: ‘Grateful and Blessed’",
-          "source": "People.com",
-          "url": "https://people.com/chase-chrisley-welcomes-his-first-baby-after-quietly-tying-the-knot-with-wife-12377807"
-        },
-        {
-          "title": "Chase Chrisley reveals secret wedding and surprise newborn",
-          "source": "FOX 5 Atlanta",
-          "url": "https://www.fox5atlanta.com/news/chase-chrisley-reveals-secret-wedding-surprise-newborn"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "al hilal sfc vs abha club standings",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 10:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Video: Al-Hilal team-mates come to blows after Abha win in a first for the club",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/video-al-hilal-team-mates-come-to-blows-after-abha-win-in-a-first-for-the-club/blt04585cada2a4a8ea"
-        },
-        {
-          "title": "Video: Al-Hilal avoid another slip-up and reclaim top spot with late win over Abha",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/video-al-hilal-avoid-another-slip-up-and-reclaim-top-spot-with-late-winner/blt74d15d94540a0bab"
-        },
-        {
-          "title": "Video: an unusual moment. Did Salem Al-Dawsari cause Watkins to miss a penalty?",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/video-an-unusual-moment-did-salem-al-dawsari-cause-watkins-to-miss-a-penalty/blt26929ee74ea80027"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "cj gardner johnson",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Thu, 17 Dec 2026 10:10:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 14:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "C.J. Gardner-Johnson Hired as DC at New Smyrna Beach HS After Bills Release",
-          "source": "Bleacher Report",
-          "url": "https://bleacherreport.com/articles/25546385-cj-gardner-johnson-hired-dc-new-smyrna-beach-hs-after-bills-release"
+          "title": "Lenoir Ruled OUT, Four Questionable vs. Chargers | Practice Report #SFvsLAC",
+          "source": "San Francisco 49ers",
+          "url": "https://www.49ers.com/news/lenoir-ruled-out-four-questionable-vs-chargers-practice-report-sfvslac"
         },
         {
-          "title": "Two Former Gators Football Defenders Hired as High School Coaches",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/college/florida/football/two-former-gators-football-defenders-hired-as-high-school-coaches"
-        },
-        {
-          "title": "Super Bowl champ CJ Gardner-Johnson hired as New Smyrna Beach football assistant",
-          "source": "Daytona Beach News-Journal",
-          "url": "https://www.news-journalonline.com/story/sports/high-school/football/2026/12/17/cj-gardner-johnson-retired-coach-new-smyrna-beach-football/93278332007/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "west indies vs pakistan",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 10:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Fatima Sana does it with ball and bat as Pakistan go 1-0 up against West Indies",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-odi-1564611/match-report"
-        },
-        {
-          "title": "Fatima Sana leads from front with 3-47 and 77* as Pakistan begin ODI series on winning note",
-          "source": "Pakistan Cricket Board (PCB)",
-          "url": "https://www.pcb.com.pk/news-detail/fatima-sana-leads-from-front-with-3-47-and-77-as-pakistan-begin-odi-series-on-winning-note.html"
-        },
-        {
-          "title": "WI LET IT SLIP",
-          "source": "Trinidad Express Newspapers",
-          "url": "https://trinidadexpress.com/sports/local/wi-let-it-slip/article_fc6404fb-5ea4-4be4-9bfa-0714b316c467.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "new braunfels high school",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 09:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "New Braunfels High School placed on ‘hold’ protocol over reported threat, district says",
-          "source": "KSAT",
-          "url": "https://www.ksat.com/news/local/2026/12/17/new-braunfels-high-school-placed-on-hold-protocol-over-reported-threat/"
-        },
-        {
-          "title": "New Braunfels High School students evacuated by bus under police escort after threat",
-          "source": "WOAI",
-          "url": "https://news4sanantonio.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff"
-        },
-        {
-          "title": "New Braunfels HS evacuating due to reported threat",
-          "source": "Herald-Zeitung",
-          "url": "https://herald-zeitung.com/news/new-braunfels-hs-evacuating-due-to-reported-threat/article_c91c45a4-f975-494b-9e7c-2091c9e9ee83.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "wsl",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Thu, 17 Dec 2026 09:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "The World Surf League’s New Format Has Produced Exactly What Everyone Wanted",
-          "source": "The Inertia",
-          "url": "https://www.theinertia.com/surf/world-surf-league-new-format-produced-exactly-what-everyone-wanted/"
-        },
-        {
-          "title": "World Surf League Announces 2027 Championship Tour Schedule",
-          "source": "Surf News Network",
-          "url": "https://www.surfnewsnetwork.com/world-surf-league-announces-2027-championship-tour-schedule/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "real madrid fc",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 10:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Roma vs Real Madrid Femenino prediction and betting tips 16 December 2026",
-          "source": "Dailysports",
-          "url": "https://dailysports.net/predictions/roma-are-building-momentum-ahead-of-clash-with-the-favorites-roma-w-vs-real-madrid-w-prediction/"
-        },
-        {
-          "title": "Licensable picture: Italy: AS Roma v Real Madrid, Champions League, Football",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/italy-as-roma-v-real-madrid-champions-league-football/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWEgzT0o"
-        },
-        {
-          "title": "Pau Quesada slams Real Madrid's late return from Vitoria",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/pau-quesada-slams-real-madrid-s-late-return-from-vitoria-2357a7"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "al hilal sfc vs abha club standings",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Thu, 17 Dec 2026 10:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Video: Al-Hilal team-mates come to blows after Abha win in a first for the club",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/video-al-hilal-team-mates-come-to-blows-after-abha-win-in-a-first-for-the-club/blt04585cada2a4a8ea"
-        },
-        {
-          "title": "Video: Al-Hilal avoid another slip-up and reclaim top spot with late win over Abha",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/video-al-hilal-avoid-another-slip-up-and-reclaim-top-spot-with-late-winner/blt74d15d94540a0bab"
-        },
-        {
-          "title": "Video: an unusual moment. Did Salem Al-Dawsari cause Watkins to miss a penalty?",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/video-an-unusual-moment-did-salem-al-dawsari-cause-watkins-to-miss-a-penalty/blt26929ee74ea80027"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "bayern munich",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 17 Dec 2026 10:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Is Vincent Kompany killing Bayern Munich with too much running?",
-          "source": "Bavarian Football Works",
-          "url": "https://www.bavarianfootballworks.com/bayern-munich-coaches/295162/is-vincent-kompany-killing-bayern-munich-with-too-much-running"
-        },
-        {
-          "title": "Kompany: 'It's Bayern football, not Kompany football'",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/it/video/kompany-its-bayern-football-not-kompany-football-3NbZcjhMbJuyGe2APS8ppwxLjg3"
-        },
-        {
-          "title": "Kompany's failings: Where the Bayern Munich coach must urgently take a hard look at himself",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/kompany-s-failings-where-the-bayern-munich-coach-must-urgently-take-a-hard-look-at-himself/blt83d6d26cee4a266e"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "west indies vs pakistan",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 10:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "WIW vs PAKW, 1st T20I, Pakistan Women tour of West Indies, 2026 - Commentary",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/179424/wiw-vs-pakw-1st-t20i-pakistan-women-tour-of-west-indies-2026"
-        },
-        {
-          "title": "Fatima Sana leads from front with 3-47 and 77* as Pakistan begin ODI series on winning note",
-          "source": "Pakistan Cricket Board (PCB)",
-          "url": "https://www.pcb.com.pk/news-detail/fatima-sana-leads-from-front-with-3-47-and-77-as-pakistan-begin-odi-series-on-winning-note.html"
-        },
-        {
-          "title": "Match Predictions: Pakistan Women Tour of West Indies 2026 - 2nd ODI - West Indies Women vs Pakistan Women - December 17th",
-          "source": "Cricket World",
-          "url": "https://www.cricketworld.com/match-predictions-pakistan-women-tour-of-west-indies-2026-2nd-odi-west-indies-women-vs-pakistan-women-december-17th/114850.htm"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "সেনাপ্রধান",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 17 Dec 2026 10:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "দেশে ফিরেছেন সেনাপ্রধান",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/975875"
-        },
-        {
-          "title": "হাসিনার দেশে ফেরার কাউন্টডাউনের মাঝে হঠাৎই বাংলাদেশের সেনাপ্রধান পৌঁছলেন সিঙ্গাপুর, জল্পনা তুঙ্গে | Hindustan Times Bangla",
-          "source": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/bangla/news/bangladesh-army-chief-heading-for-singapore-amid-hasina-return-deadline-starts-271797352875548.html"
-        },
-        {
-          "title": "এবার ভারতীয় গণমাধ্যমে সেনাপ্রধান জে. ওয়াকারকে নিয়ে অপপ্রচার",
-          "source": "Amar Desh",
-          "url": "https://www.dailyamardesh.com/national/amdkbi9ewrlcm"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "al-riyadh vs al-ittihad club standings",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 17 Dec 2026 09:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "How Matthijs de Ligt shrugged off Anfield horror show to begin redemption arc",
-          "source": "The Independent",
-          "url": "https://www.the-independent.com/sport/football/matthijs-de-ligt-man-utd-mauricio-pochettino-leipzig-b3099479.html"
-        },
-        {
-          "title": "Mauricio Pochettino Already Doing What Amorim & Carrick Couldn't As Boss Pushes For Major Coup",
+          "title": "49ers Officially Rule Out Key Starter Against Chargers Thursday Night",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/mauricio-pochettino-already-doing-amorim-150436046.html"
+          "url": "https://sports.yahoo.com/nfl/articles/49ers-officially-rule-key-starter-005802752.html"
         },
         {
-          "title": "Loudoun County Commissioner of Revenue Tax Relief 121726",
-          "source": "LoudounNow.com",
-          "url": "https://www.loudounnow.com/public_notices/loudoun-county-commissioner-of-revenue-tax-relief-121726/pdf_006dec2a-ac97-496b-af7c-443fea98a808.html"
+          "title": "49ers injury report: Deommodore Lenoir out vs. Chargers as Mike Evans, Deebo Samuel stay questionable",
+          "source": "Lyndy's Sports Annuals",
+          "url": "https://lindyssports.com/nfl/san-francisco-49ers/49ers-injury-report-deommodore-lenoir-out-vs-chargers-as-mike-evans-deebo-samuel-stay-questionable"
         }
       ],
       "previousRank": null,
@@ -519,30 +105,129 @@
       "previousTrafficValue": null
     },
     {
-      "title": "পে স্কেল",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "brock purdy stats",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 14:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Week 15 NFL MVP tracker: Brock Purdy's award to lose heading into final month of 2026 season",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/week-15-nfl-mvp-tracker-brock-purdy-s-award-to-lose-heading-into-final-month-of-2026-season"
+        },
+        {
+          "title": "Josh Allen jumps, but Brock Purdy is running away as favorite in NFL MVP odds - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7664501/2026/12/14/nfl-mvp-odds-tracker-favorites/"
+        },
+        {
+          "title": "Brock Purdy's NFL MVP case validated by stats of former winners after 12 games",
+          "source": "NBC Sports Bay Area & California",
+          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/brock-purdy-stats-2026-mvp-case/1989242/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "oreo",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 17 Dec 2026 14:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Everyone's hating on the new OREO logo – but I kind of love it",
+          "source": "Creative Bloq",
+          "url": "https://www.creativebloq.com/news/everyones-hating-on-the-new-oreo-logo-but-i-kind-of-love-it"
+        },
+        {
+          "title": "New OREO Logo Leaks Before 2027 Rollout and the Internet Has Thoughts",
+          "source": "Parade Magazine",
+          "url": "https://parade.com/food/new-oreo-logo-leaks-before-2027-rollout-and-the-internet-has-thoughts"
+        },
+        {
+          "title": "Oreo Leaked Logo: Fans Say Soulless, Writer Disagrees",
+          "source": "freeyork",
+          "url": "https://freeyork.org/branding/oreo-leaked-logo/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "chargers schedule",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Chargers star safety Derwin James activated from IR",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50812237/chargers-safety-derwin-james-activated-ir"
+        },
+        {
+          "title": "Chargers activate S Derwin James before Thursday’s game vs. 49ers",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chargers-activate-s-derwin-james-before-thursdays-game-vs-49ers"
+        },
+        {
+          "title": "Derwin James Jr. Activated from IR",
+          "source": "Fantasy Footballers Podcast",
+          "url": "https://www.thefantasyfootballers.com/news/653750/-activated-from-ir/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "arkansas supreme court",
+      "region": "Global",
+      "geo": "US",
       "rank": 7,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Thu, 17 Dec 2026 09:00:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 14:10:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "এমপিও শিক্ষকদের পে-স্কেল নিয়ে শিক্ষামন্ত্রীর নতুন বার্তা",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/education-ministers-new-message-regarding-the-pay-scale-for-mpo-listed-teachers-393819"
+          "title": "Arkansas Supreme Court Suspends Chief Justice for ‘Irreparable Harm’",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/us/arkansas-supreme-court-suspend-chief-justice-karen-baker.html"
         },
         {
-          "title": "এমপিওভুক্ত শিক্ষকরা কবে থেকে নতুন পে স্কেল পাবেন?",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781614"
+          "title": "Arkansas Supreme Court suspends chief justice amid fallout from tampered bar exam scandal",
+          "source": "AP News",
+          "url": "https://apnews.com/article/arkansas-bar-exam-tampering-57a16a837a01bdb9475fe424965f486f"
         },
         {
-          "title": "গেজেট না হওয়ায় ডিসেম্বরেও নতুন পে-স্কেলে বেতন পাচ্ছেন না এমপিওভুক্ত শিক্ষক-কর্মচারীরা",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/826536/%E0%A6%97%E0%A7%87%E0%A6%9C%E0%A7%87%E0%A6%9F-%E0%A6%A8%E0%A6%BE-%E0%A6%B9%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%93-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%A4%E0%A6%A8"
+          "title": "Arkansas chief justice faces bipartisan calls to resign over bar exam scandal",
+          "source": "Arkansas Advocate",
+          "url": "https://arkansasadvocate.com/2026/12/17/arkansas-chief-justice-plans-to-empanel-grand-jury-to-probe-bar-exam-scores-scandal/"
         }
       ],
       "previousRank": null,
@@ -552,30 +237,360 @@
       "previousTrafficValue": null
     },
     {
-      "title": "international league t20",
+      "title": "when does secret wars come out",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Kevin Feige Confirms 'Avengers: Secret Wars' Already Filmed Scenes Ahead of 2027 Production Start",
+          "source": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/kevin-feige-confirms-avengers-secret-wars-already-filmed-scenes-ahead-of-2027-production-start"
+        },
+        {
+          "title": "Kevin Feige says Marvel filmed some of Avengers: Secret Wars at the same time as Doomsday",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/kevin-feige-says-marvel-filmed-115517854.html"
+        },
+        {
+          "title": "Marvel Boss Reveals ‘Avengers: Secret Wars’ Has Already Started Filming",
+          "source": "Collider",
+          "url": "https://collider.com/marvel-avengers-secret-wars-production-update/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "st. louis cardinals",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Top 50 St. Louis Cardinals of All Time: #42 Jack Clark",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/top-50-st-louis-cardinals-200000857.html"
+        },
+        {
+          "title": "National offseason grades completely miss the point of Chaim Bloom’s Cardinals plan",
+          "source": "Redbird Rants",
+          "url": "https://redbirdrants.com/national-offseason-grades-completely-miss-the-point-of-chaim-bloom-s-cardinals-plan"
+        },
+        {
+          "title": "Will Chaim Bloom's STRATEGY Actually Save the St. Louis Cardinals Franchise?",
+          "source": "WHAS11",
+          "url": "https://www.whas11.com/video/sports/locked-on/lo-st-louis/stl-cardinals-show/will-chaim-blooms-strategy-actually-save-the-st-louis-cardinals-franchise/535-f513094b-eaee-4921-a610-708b63bf54f5"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "imax",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Marvel's Secret Wars Already Has One Big Advantage Over Avengers: Doomsday",
+          "source": "IMDb",
+          "url": "https://www.imdb.com/news/ni66157254/?ref_=nwc_art_perm"
+        },
+        {
+          "title": "Don't worry, Avengers: Secret Wars will have IMAX exclusivity",
+          "source": "A.V. Club",
+          "url": "https://www.avclub.com/avengers-secret-wars-imax-exclusivity-2027-the-hunt-for-gollum"
+        },
+        {
+          "title": "After losing out to Dune 3, Avengers: Secret Wars is confirmed for an IMAX release next year",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/losing-dune-3-avengers-secret-155553949.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "bangladesh vs new zealand",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Match Predictions: Bangladesh Women Tour of New Zealand 2026 - 1st ODI Match - New Zealand Women vs Bangladesh Women - December 17th",
+          "source": "Cricket World",
+          "url": "https://www.cricketworld.com/match-predictions-bangladesh-women-tour-of-new-zealand-2026-1st-odi-match-new-zealand-women-vs-bangladesh-women-december-17th/114851.htm"
+        },
+        {
+          "title": "Sharp to the fore again as New Zealand canter to T20I series sweep",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/bangladesh-women-tour-of-new-zealand-2026-27-1539518/new-zealand-women-vs-bangladesh-women-3rd-t20i-1539523/match-report"
+        },
+        {
+          "title": "Cricket: In Izzy Sharp, the White Ferns have found their next big hitter",
+          "source": "RNZ",
+          "url": "https://www.rnz.co.nz/news/sport/3225877/cricket-in-izzy-sharp-the-white-ferns-have-found-their-next-big-hitter"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "oneplus turbo 7 pro",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Thu, 17 Dec 2026 14:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "OnePlus Turbo 7 is official with a 10,000mAh battery - GSMArena.com news",
+          "source": "GSMArena.com",
+          "url": "https://www.gsmarena.com/oneplus_turbo_7_is_official_with_a_10000mah_battery-news-75960.php"
+        },
+        {
+          "title": "OnePlus teases new multiport charger with foldable plugs; to launch alongside Turbo 7 series",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/OnePlus-teases-new-multiport-charger-with-foldable-plugs-to-launch-alongside-Turbo-7-series.1480849.0.html"
+        },
+        {
+          "title": "OnePlus Turbo 7 Pro Brings 185Hz Gaming, External Cooling Fan and 9,000mAh Battery",
+          "source": "nokiapoweruser.com",
+          "url": "https://nokiapoweruser.com/oneplus-turbo-7-pro-turbo-7-launch-specifications/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "oscar naasei",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Thu, 17 Dec 2026 13:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "\"Barefoot, with a mother who sold charcoal\": the fairytale story of Oscar Naasei, Mourinho's latest weapon",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en-za/news/barefoot-with-a-mother-who-sold-charcoal-the-fairytale-story-of-oscar-naasei-mourinho-s-latest-weapon/blt47f2a00890b9de82"
+        },
+        {
+          "title": "Ghana defender in line for Copa del Rey starting XI as Mourinho names match day squad",
+          "source": "Ghana Sports Online",
+          "url": "https://ghanasportsonline.com/ghana-defender-in-line-for-copa-del-rey-starting-xi-as-mourinho-names-match-day-squad/"
+        },
+        {
+          "title": "Óscar Naasei, from unloading trucks to Mourinho's squad",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/oscar-naasei-from-unloading-trucks-to-mourinho-s-squad-ea2038"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "benfica vs tondela",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "FOTOS: as melhores imagens do duelo para a Taça de Portugal entre Benfica e Tondela",
+          "source": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/fotos/fotos-as-melhores-imagens-do-duelo-para-a-taca-de-portugal-entre-benfica-e-tondela/6b246066d34e08e17ee2e144"
+        },
+        {
+          "title": "Benfica-Tondela: 81' golo de Pavlidis (3-1)",
+          "source": "Site Oficial do Sport Lisboa e Benfica",
+          "url": "https://www.slbenfica.pt/pt-pt/agora/media-list/videos/2026/12/17/futebol-benfica-tondela-golo-pavlidis-81-minutos-oitavos-de-final-da-taca-de-portugal"
+        },
+        {
+          "title": "Prestianni entrou e fez estragos: o golo do empate do Benfica (vídeo)",
+          "source": "SAPO",
+          "url": "https://sapo.pt/artigo/prestianni-entrou-e-fez-estragos-o-golo-do-empate-do-benfica-video-6b245d223decd983fb57af10"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "real madrid match",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 17 Dec 2026 12:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Real Avila - Real Madrid : où regarder le match de Coupe du Roi ce jeudi soir ?",
+          "source": "Football365",
+          "url": "https://www.football365.fr/real-avila-real-madrid-ou-regarder-le-match-de-coupe-du-roi-ce-jeudi-soir-10333904.html"
+        },
+        {
+          "title": "\"J'ai dit à Cucurella de se méfier\"",
+          "source": "Real France",
+          "url": "https://real-france.fr/jai-dit-a-cucurella-de-se-mefier/"
+        },
+        {
+          "title": "« Pieds nus, avec une mère vendeuse de charbon » : l'histoire digne d'un conte d'Oscar Naasei, nouvelle arme de Mourinho",
+          "source": "Yahoo Actualités",
+          "url": "https://fr.news.yahoo.com/sport/pieds-nus-m%C3%A8re-vendeuse-charbon-131125228.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "denzel dumfries",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Real Madrid beat semi-pro Avila to reach last 16",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/real-madrid-beat-semi-pro-215534063.html"
+        },
+        {
+          "title": "Real Madrid won't lack respect for Avila in Copa game, says Mourinho",
+          "source": "bdnews24.com",
+          "url": "https://bdnews24.com/sport/v8uxzshgm4"
+        },
+        {
+          "title": "Confirmed: Real Madrid squad list to face Real Avila | Copa del Rey",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/confirmed-real-madrid-squad-list-105900892.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "atalanta vs mjällby",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 11:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Preview: Atalanta BC vs Mjallby AIF - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-mjallby-aif-prediction-team-news-lineups_611263.html"
+        },
+        {
+          "title": "Atalanta vs Mjällby: UEFA Conference League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cmj4rkkxeprdt"
+        },
+        {
+          "title": "Sarri: ‘Atalanta focus on here and now with Conference League’ top 8 at stake",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/sarri-atalanta-focus-now-conference-192400751.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "europa conference league",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Thu, 17 Dec 2026 08:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 17 Dec 2026 11:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "source": "Cricbuzz",
-          "url": "https://m.cricbuzz.com/player-match-performance/match/175263/player/7825/batting?inningsId=1"
+          "title": "Licensable picture: Real Madrid v Valencia Basket - Euroleague in Madrid, Spain.",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/real-madrid-v-valencia-basket-euroleague-in-madrid-spain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWjE4V0I"
         },
         {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "source": "Cricbuzz",
-          "url": "https://m.cricbuzz.com/player-match-performance/match/175263/player/10863/batting?inningsId=2"
+          "title": "Licensable picture: Real Madrid v Valencia Basket - Euroleague in Madrid, Spain.",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/real-madrid-v-valencia-basket-euroleague-in-madrid-spain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWjE4Q00"
         },
         {
-          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Scorecard",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/live-cricket-scorecard/175463/mie-vs-dcp-eliminator-international-league-t20-2026"
+          "title": "Licensable picture: Real Madrid v Valencia Basket - Euroleague in Madrid, Spain.",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/real-madrid-v-valencia-basket-euroleague-in-madrid-spain/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWjE4WEM"
         }
       ],
       "previousRank": null,
@@ -585,30 +600,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "dubai capitals vs mi emirates match scorecard",
+      "title": "panathinaikos vs brighton",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 08:50:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Thu, 17 Dec 2026 11:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Commentary",
-          "source": "Cricbuzz",
-          "url": "https://m.cricbuzz.com/live-cricket-scores/175463/dcp-vs-mie-eliminator-ilt20-026"
+          "title": "Panathinaikos 1-1 Brighton & Hove Albion: Hurzeler's side reach Conference League last 16",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cjn50nnrkpvlt"
         },
         {
-          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Scorecard",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/live-cricket-scorecard/175463/mie-vs-dcp-eliminator-international-league-t20-2026"
+          "title": "Kostoulas scores on Greece return as Albion draw 1-1 with Panathinaikos",
+          "source": "The Argus",
+          "url": "https://www.theargus.co.uk/sport/26828413.kostoulas-scores-greece-return-albion-draw-1-1/"
         },
         {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/175463/player/19767/batting"
+          "title": "Brighton starting line-up and team news against Panathinaikos",
+          "source": "news.bet365.com",
+          "url": "https://news.bet365.com/en-gb/article/brighton-starting-line-up-and-team-news-against-panathinaikos/2026121715534853916"
         }
       ],
       "previousRank": null,
@@ -618,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "টিভিতে আজকের খেলা",
+      "title": "ajax vs getafe",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 11:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "আজ টিভিতে যা দেখবেন (১৭ ডিসেম্বর ২০২৬)",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/mzhwfyth7b"
+          "title": "Ajax 1-2 Getafe: Zaid Romero heads home a late winner",
+          "source": "Sofascore",
+          "url": "https://www.sofascore.com/news/ajax-1-2-getafe-zaid-romero-heads-home-a-late-winner"
         },
         {
-          "title": "টিভি সূচি (বৃহস্পতিবার, ১৭ ডিসেম্বর ২০২৬)",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/sport/yroeosl1mi"
+          "title": "Míchel rings the changes and makes Ter Stegen decision",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/michel-rings-the-changes-and-makes-ter-stegen-decision/bltb4097f5b670949f2"
         },
         {
-          "title": "টিভিতে আজকের খেলা (১৭ ডিসেম্বর, ২০২৬)",
-          "source": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/sport/other-sports/987859/%E0%A6%9F%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%9C%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A7%A7%E0%A7%AD-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC"
+          "title": "Pick from Conference League Phase: Accumulator Tips for December 17th, 2026",
+          "source": "Telecom Asia Sport",
+          "url": "https://www.telecomasia.net/sports-betting/tips/accumulator/accumulator-tip-for-17-december-2026/"
         }
       ],
       "previousRank": null,
