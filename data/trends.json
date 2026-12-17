@@ -1,68 +1,35 @@
 {
-  "updatedAt": "2026-12-17T14:00:10.418525+00:00",
+  "updatedAt": "2026-12-17T19:01:19.592867+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 13,
+  "historySnapshots": 14,
   "feedErrors": [],
   "trends": [
     {
-      "title": "anthony mackie",
+      "title": "tommy tuberville",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Thu, 17 Dec 2026 05:40:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "During the Avengers: Doomsday press tour Anthony Mackie revealed that he had GTA 6 'months before it came out'",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/during-avengers-doomsday-press-tour-163039817.html"
+          "title": "Governor-elect Tommy Tuberville says ‘goodbye’ to Washington, D.C. one month before becoming Alabama’s 55th governor",
+          "source": "WSFA",
+          "url": "https://www.wsfa.com/2026/12/17/governor-elect-tommy-tuberville-says-goodbye-washington-dc-one-month-before-becoming-alabamas-55th-governor/"
         },
         {
-          "title": "Avengers: Doomsday Star Anthony Mackie Says He Played GTA 6 Months Before Release",
-          "source": "GameRant",
-          "url": "https://gamerant.com/anthony-mackie-played-gta-6-before-release/"
-        },
-        {
-          "title": "Anthony Mackie has been playing GTA 6 longer than his Avengers Doomsday co-stars",
-          "source": "Khel Now",
-          "url": "https://khelnow.com/gaming/anthony-mackie-played-gta-6-before-release-202612"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "disney+",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 05:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "How to watch Star Wars: The Mandalorian and Grogu movie on Disney+",
+          "title": "Tuberville chokes up recognizing family as he gives farewell speech",
           "source": "USA Today",
-          "url": "https://www.usatoday.com/story/shopping/entertainment/streaming/2026/12/17/stream-star-wars-mandalorian-grogu-disney-plus/93250222007/"
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/16/tuberville-recognized-family-tears-up-in-farewell-speech/93262224007/"
         },
         {
-          "title": "Charlie Cox Says ‘Daredevil: Born Again’ Being Canceled Differs From Netflix Axing the Original Series: ‘We Ended on Our Terms’",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/charlie-cox-says-daredevil-born-144219239.html"
-        },
-        {
-          "title": "Marvel star says Disney show is ending ‘on our own terms’",
-          "source": "The Independent",
-          "url": "https://www.the-independent.com/arts-entertainment/tv/news/daredevil-born-again-season-3-marvel-disney-b3104270.html"
+          "title": "Katie Britt honors Tommy Tuberville’s time in the Senate: ‘Thank you for all you’ve done’",
+          "source": "AL.com",
+          "url": "https://www.al.com/news/2026/12/katie-britt-honors-tommy-tubervilles-time-in-the-senate-thank-you-for-all-youve-done.html"
         }
       ],
       "previousRank": null,
@@ -72,30 +39,53 @@
       "previousTrafficValue": null
     },
     {
-      "title": "world chess",
+      "title": "oliver stark",
+      "region": "Global",
+      "geo": "US",
+      "rank": 2,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 10:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Fox's Best Chance To Replace 9-1-1 Is Just Three Weeks Away",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/foxs-best-chance-replace-9-203019204.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "tuberville",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Thu, 17 Dec 2026 05:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Vishy Anand's Final Verdict On The Gukesh-Sindarov World Championship Match",
-          "source": "Chess.com",
-          "url": "https://www.chess.com/news/view/vishy-anand-gukesh-sindarov-world-championship-verdict"
+          "title": "Governor-elect Tuberville names Nick Moore as Secretary of Workforce: 'Stays with a problem until it's solved'",
+          "source": "Yellowhammer News",
+          "url": "https://yellowhammernews.com/governor-elect-tuberville-names-nick-moore-as-secretary-of-workforce-stays-with-a-problem-until-its-solved/"
         },
         {
-          "title": "Javokhir Sindarov, world chess champion: ‘I want to be like Carlsen, enjoying chess and life’",
-          "source": "EL PAÍS English",
-          "url": "https://english.elpais.com/sports/2026-12-14/javokhir-sindarov-world-chess-champion-i-want-to-be-like-carlsen-enjoying-chess-and-life.html"
+          "title": "Tuberville names Alabama’s next workforce secretary",
+          "source": "AL.com",
+          "url": "https://www.al.com/politics/2026/12/tuberville-names-alabamas-next-workforce-secretary.html"
         },
         {
-          "title": "Nikita Vitiugov on six months as Javokhir Sindarov's second",
-          "source": "ChessBase",
-          "url": "https://en.chessbase.com/post/nikita-vitiugov-interview-post-wch-2026"
+          "title": "Enterprise Native Named Alabama Workforce Secretary",
+          "source": "Wiregrass Daily News",
+          "url": "https://wiregrassdailynews.com/featured-news/2026-12-17/enterprise-native-named-alabama-workforce-secretary/"
         }
       ],
       "previousRank": null,
@@ -105,30 +95,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "monica barbaro",
+      "title": "michael durrell",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Thu, 17 Dec 2026 05:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 10:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Best movies of 2026 in the US: No 2 – Artificial",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/film/2026/dec/17/best-movies-2026-us-no-2-artificial-garfield-luca-guadagnino"
+          "title": "'Beverly Hills, 90210' Star Michael Durrell Dead at 87",
+          "source": "TMZ",
+          "url": "https://www.tmz.com/2026/12/17/michael-durrell-dead/"
         },
         {
-          "title": "‘Artificial’ Screenwriter Simon Rich on ChatGPT and the AI Apocalypse: “It’s Already Too Late”",
-          "source": "Vanity Fair",
-          "url": "https://www.vanityfair.com/story/simon-rich-artificial-script"
-        },
-        {
-          "title": "Andrew Garfield and Monica Barbaro Keep Close on a Romantic Stroll in New York City",
+          "title": "‘Beverly Hills, 90210’ and ‘Matlock’ Actor Michael Durrell Dead at 87",
           "source": "People.com",
-          "url": "https://people.com/andrew-garfield-and-monica-barbaro-keep-close-on-a-romantic-stroll-in-new-york-city-12384125"
+          "url": "https://people.com/michael-durrell-dead-87-beverly-hills-90210-matlock-12389786"
+        },
+        {
+          "title": "Michael Durrell, ‘Beverly Hills, 90210’ Actor, Dies at 87",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/michael-durrell-dead-beverly-hills-90210-matlock-1236779372/"
         }
       ],
       "previousRank": null,
@@ -138,30 +128,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jenny lim",
+      "title": "savannah chrisley comments chase baby",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 17 Dec 2026 05:30:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 17 Dec 2026 10:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Limoges: Aneta Kucmova vs Jenny Lim",
-          "source": "Decrypt",
-          "url": "https://decrypt.co/predict/limoges-aneta-kucmova-vs-jenny-lim--pxh8d"
+          "title": "Savannah Chrisley addresses parents' silence following brother's baby news",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/17/savannah-chrisley-knows-best-chase-baby-news/93276717007/"
         },
         {
-          "title": "Jenny Lim vs Aneta Kucmova prediction (Dec. 17, 2026)",
-          "source": "OG Prediction Markets",
-          "url": "https://og.com/learn/lim-vs-kucmova-prediction-december-2026"
+          "title": "Chase Chrisley Welcomes His First Baby After Quietly Tying the Knot with Wife Sarah: ‘Grateful and Blessed’",
+          "source": "People.com",
+          "url": "https://people.com/chase-chrisley-welcomes-his-first-baby-after-quietly-tying-the-knot-with-wife-12377807"
         },
         {
-          "title": "Jenny Lim: December 17 round of 16 match vs Aneta Kucmova",
-          "source": "شبكة تواصل الإخبارية",
-          "url": "https://twaslnews1.twaslnews.com/9782893/"
+          "title": "Chase Chrisley reveals secret wedding and surprise newborn",
+          "source": "FOX 5 Atlanta",
+          "url": "https://www.fox5atlanta.com/news/chase-chrisley-reveals-secret-wedding-surprise-newborn"
         }
       ],
       "previousRank": null,
@@ -171,30 +161,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "disney plus",
+      "title": "al hilal sfc vs abha club standings",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Thu, 17 Dec 2026 05:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 10:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "‘Avengers: Doomsday’ Review: Action-Packed but Tough to Follow",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html"
+          "title": "Video: Al-Hilal team-mates come to blows after Abha win in a first for the club",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/video-al-hilal-team-mates-come-to-blows-after-abha-win-in-a-first-for-the-club/blt04585cada2a4a8ea"
         },
         {
-          "title": "‘Avengers: Doomsday’ Is Apocalyptic—Just Not the Way Marvel Intended",
-          "source": "The Ringer",
-          "url": "https://www.theringer.com/2026/12/17/movies/avengers-doomsday-review-doctor-doom-robert-downey-jr-chris-evans"
+          "title": "Video: Al-Hilal avoid another slip-up and reclaim top spot with late win over Abha",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/video-al-hilal-avoid-another-slip-up-and-reclaim-top-spot-with-late-winner/blt74d15d94540a0bab"
         },
         {
-          "title": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-          "source": "IndieWire",
-          "url": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/"
+          "title": "Video: an unusual moment. Did Salem Al-Dawsari cause Watkins to miss a penalty?",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/video-an-unusual-moment-did-salem-al-dawsari-cause-watkins-to-miss-a-penalty/blt26929ee74ea80027"
         }
       ],
       "previousRank": null,
@@ -204,30 +194,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "acn stock",
+      "title": "cj gardner johnson",
       "region": "Global",
       "geo": "US",
       "rank": 7,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Thu, 17 Dec 2026 05:10:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 10:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Accenture Reports First-Quarter Fiscal 2027 Results",
-          "source": "Business Wire",
-          "url": "https://www.businesswire.com/news/home/20261217903480/en/Accenture-Reports-First-Quarter-Fiscal-2027-Results"
+          "title": "C.J. Gardner-Johnson Hired as DC at New Smyrna Beach HS After Bills Release",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25546385-cj-gardner-johnson-hired-dc-new-smyrna-beach-hs-after-bills-release"
         },
         {
-          "title": "Accenture Earnings Preview: Options Traders Brace for a 9% Swing in ACN Stock",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/options/articles/accenture-earnings-preview-options-traders-190200689.html"
+          "title": "Two Former Gators Football Defenders Hired as High School Coaches",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/college/florida/football/two-former-gators-football-defenders-hired-as-high-school-coaches"
         },
         {
-          "title": "Accenture Stock Rallies on Key Shift as Consulting Bookings Overtake Managed Services",
-          "source": "Barron's",
-          "url": "https://www.barrons.com/articles/accenture-earnings-stock-price-d846c475"
+          "title": "Super Bowl champ CJ Gardner-Johnson hired as New Smyrna Beach football assistant",
+          "source": "Daytona Beach News-Journal",
+          "url": "https://www.news-journalonline.com/story/sports/high-school/football/2026/12/17/cj-gardner-johnson-retired-coach-new-smyrna-beach-football/93278332007/"
         }
       ],
       "previousRank": null,
@@ -237,30 +227,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "christmas music",
+      "title": "west indies vs pakistan",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Thu, 17 Dec 2026 05:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 10:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Finding Light in the Dark: Christmas Songs and Grief",
-          "source": "Bakken Young Funeral Home",
-          "url": "https://bakken-young.com/christmas-songs-and-grief/"
+          "title": "Fatima Sana does it with ball and bat as Pakistan go 1-0 up against West Indies",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/pakistan-women-in-west-indies-2026-27-1564605/west-indies-women-vs-pakistan-women-1st-odi-1564611/match-report"
         },
         {
-          "title": "Five ways to navigate grief at Christmas, according to a memory scientist",
-          "source": "Medical Xpress",
-          "url": "https://medicalxpress.com/news/2026-12-ways-grief-christmas-memory-scientist.html"
+          "title": "Fatima Sana leads from front with 3-47 and 77* as Pakistan begin ODI series on winning note",
+          "source": "Pakistan Cricket Board (PCB)",
+          "url": "https://www.pcb.com.pk/news-detail/fatima-sana-leads-from-front-with-3-47-and-77-as-pakistan-begin-odi-series-on-winning-note.html"
         },
         {
-          "title": "Bakken Young Explains How Christmas Music Affects Grief",
-          "source": "Peradaban.id",
-          "url": "https://peradaban.id/en/christmas-music-grief-holiday"
+          "title": "WI LET IT SLIP",
+          "source": "Trinidad Express Newspapers",
+          "url": "https://trinidadexpress.com/sports/local/wi-let-it-slip/article_fc6404fb-5ea4-4be4-9bfa-0714b316c467.html"
         }
       ],
       "previousRank": null,
@@ -270,30 +260,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "fortnite winterfest 2026",
+      "title": "new braunfels high school",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 17 Dec 2026 05:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "All 14 Fortnite Winterfest 2026 Presents Revealed – What’s Inside Every Gift",
-          "source": "VICE",
-          "url": "https://www.vice.com/en/article/fortnite-winterfest-2026-presents-all-gifts-free-rewards/"
+          "title": "New Braunfels High School placed on ‘hold’ protocol over reported threat, district says",
+          "source": "KSAT",
+          "url": "https://www.ksat.com/news/local/2026/12/17/new-braunfels-high-school-placed-on-hold-protocol-over-reported-threat/"
         },
         {
-          "title": "Fortnite Winterfest Officially Goes Live with Free Presents for Every Player",
-          "source": "Polygon.com",
-          "url": "https://www.polygon.com/fortnite-winterfest-2026-update-free-skins/"
+          "title": "New Braunfels High School students evacuated by bus under police escort after threat",
+          "source": "WOAI",
+          "url": "https://news4sanantonio.com/news/local/new-braunfels-high-school-evacuated-after-reported-threat-police-investigating-texas-comal-county-investigation-students-teachers-staff"
         },
         {
-          "title": "Epic Games Launches Fortnite Winterfest 2026 With Free Presents and Gameplay Changes",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/editions/english/post/1174498"
+          "title": "New Braunfels HS evacuating due to reported threat",
+          "source": "Herald-Zeitung",
+          "url": "https://herald-zeitung.com/news/new-braunfels-hs-evacuating-due-to-reported-threat/article_c91c45a4-f975-494b-9e7c-2091c9e9ee83.html"
         }
       ],
       "previousRank": null,
@@ -303,30 +293,25 @@
       "previousTrafficValue": null
     },
     {
-      "title": "house speaker mike johnson",
+      "title": "wsl",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 17 Dec 2026 05:00:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Thu, 17 Dec 2026 09:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Mike Johnson’s Tumultuous Run as House Speaker Concludes",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/16/us/politics/mike-johnson-speakership.html"
+          "title": "The World Surf League’s New Format Has Produced Exactly What Everyone Wanted",
+          "source": "The Inertia",
+          "url": "https://www.theinertia.com/surf/world-surf-league-new-format-produced-exactly-what-everyone-wanted/"
         },
         {
-          "title": "Speaker Johnson tells us how his faith sustained him — and his views on Trump’s beliefs",
-          "source": "Deseret News",
-          "url": "https://www.deseret.com/politics/2026/12/17/how-religion-dictated-speaker-johnson-leadership/"
-        },
-        {
-          "title": "Johnson says goodbye as House speaker amid hints he may not complete next term",
-          "source": "The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/15/mike-johnson-says-goodbye-house-speakership-farewell-speech/"
+          "title": "World Surf League Announces 2027 Championship Tour Schedule",
+          "source": "Surf News Network",
+          "url": "https://www.surfnewsnetwork.com/world-surf-league-announces-2027-championship-tour-schedule/"
         }
       ],
       "previousRank": null,
@@ -336,30 +321,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "redmi note 18",
+      "title": "real madrid fc",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Thu, 17 Dec 2026 05:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Redmi Note 18 series to debut next week, will include a Pro Max variant - GSMArena.com news",
-          "source": "GSMArena.com",
-          "url": "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php"
+          "title": "Roma vs Real Madrid Femenino prediction and betting tips 16 December 2026",
+          "source": "Dailysports",
+          "url": "https://dailysports.net/predictions/roma-are-building-momentum-ahead-of-clash-with-the-favorites-roma-w-vs-real-madrid-w-prediction/"
         },
         {
-          "title": "This budget phone lineup gets a launch date, with an 8,888 mAh battery tipped for the base model",
-          "source": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/This-budget-phone-lineup-gets-a-launch-date-with-an-8-888-mAh-battery-tipped-for-the-base-model.1480308.0.html"
+          "title": "Licensable picture: Italy: AS Roma v Real Madrid, Champions League, Football",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/italy-as-roma-v-real-madrid-champions-league-football/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWEgzT0o"
         },
         {
-          "title": "Xiaomi unveils REDMI Note 17 Series, built for years with REDMI Titan Quality",
-          "source": "Business Recorder",
-          "url": "https://www.brecorder.com/news/40453737"
+          "title": "Pau Quesada slams Real Madrid's late return from Vitoria",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/pau-quesada-slams-real-madrid-s-late-return-from-vitoria-2357a7"
         }
       ],
       "previousRank": null,
@@ -369,30 +354,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "harry brook",
+      "title": "al hilal sfc vs abha club standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 17 Dec 2026 05:30:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Thu, 17 Dec 2026 10:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Licensable picture: Belgian parliament holds a plenary session after government collapse",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/belgian-parliament-holds-a-plenary-session-after-government-collapse/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlA5UEEzTkVFTQ"
+          "title": "Video: Al-Hilal team-mates come to blows after Abha win in a first for the club",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/video-al-hilal-team-mates-come-to-blows-after-abha-win-in-a-first-for-the-club/blt04585cada2a4a8ea"
         },
         {
-          "title": "Licensable picture: MBank headquarters in Bishkek",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/mbank-headquarters-in-bishkek/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMk05UEEzV1BYSw"
+          "title": "Video: Al-Hilal avoid another slip-up and reclaim top spot with late win over Abha",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/video-al-hilal-avoid-another-slip-up-and-reclaim-top-spot-with-late-winner/blt74d15d94540a0bab"
         },
         {
-          "title": "Licensable picture: Belgian parliament holds a plenary session after government collapse",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/belgian-parliament-holds-a-plenary-session-after-government-collapse/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlA5UEEwNFE4Sw"
+          "title": "Video: an unusual moment. Did Salem Al-Dawsari cause Watkins to miss a penalty?",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/video-an-unusual-moment-did-salem-al-dawsari-cause-watkins-to-miss-a-penalty/blt26929ee74ea80027"
         }
       ],
       "previousRank": null,
@@ -402,63 +387,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সঞ্চয়",
+      "title": "bayern munich",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 05:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 17 Dec 2026 10:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সঞ্চয়পত্র কিনলে ১০০ টাকা করে ফি দিতে হবে, শিগগিরই প্রজ্ঞাপন",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/economics/7cyu3rbp0n"
+          "title": "Is Vincent Kompany killing Bayern Munich with too much running?",
+          "source": "Bavarian Football Works",
+          "url": "https://www.bavarianfootballworks.com/bayern-munich-coaches/295162/is-vincent-kompany-killing-bayern-munich-with-too-much-running"
         },
         {
-          "title": "প্রথমবার সঞ্চয়পত্র কিনতে লাগবে ১০০ টাকা, নতুন মাশুল চালুর উদ্যোগ",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/business/2026/12/17/1781612"
+          "title": "Kompany: 'It's Bayern football, not Kompany football'",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/it/video/kompany-its-bayern-football-not-kompany-football-3NbZcjhMbJuyGe2APS8ppwxLjg3"
         },
         {
-          "title": "সঞ্চয়পত্র নিয়ে হঠাৎ সরকারের নতুন সিদ্ধান্ত",
-          "source": "NewsNow24",
-          "url": "https://newsnow24.com/business/DgSuUKAUQj"
+          "title": "Kompany's failings: Where the Bayern Munich coach must urgently take a hard look at himself",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/kompany-s-failings-where-the-bayern-munich-coach-must-urgently-take-a-hard-look-at-himself/blt83d6d26cee4a266e"
         }
       ],
-      "previousRank": 6,
-      "rankChange": 3,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "1000+",
-      "previousTrafficValue": 1000
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "যুবলীগ",
+      "title": "west indies vs pakistan",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 05:10:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 10:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "কার্যক্রম নিষিদ্ধ যুবলীগের মিছিল থেকে আটক ১৭, মাইক্রোবাস ভর্তি লগি-বৈঠা-লাঠি উদ্ধার",
-          "source": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/chitagong/987964/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%AF%E0%A7%81%E0%A6%AC%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BF%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%9F%E0%A6%95-%E0%A7%A7%E0%A7%AD"
+          "title": "WIW vs PAKW, 1st T20I, Pakistan Women tour of West Indies, 2026 - Commentary",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/179424/wiw-vs-pakw-1st-t20i-pakistan-women-tour-of-west-indies-2026"
         },
         {
-          "title": "মশাল মিছিলের ঘটনায় নাফিসা কামালসহ ২৭ জনের মামলা",
-          "source": "দৈনিক এদিন",
-          "url": "https://dailyadin.com/country/34350"
+          "title": "Fatima Sana leads from front with 3-47 and 77* as Pakistan begin ODI series on winning note",
+          "source": "Pakistan Cricket Board (PCB)",
+          "url": "https://www.pcb.com.pk/news-detail/fatima-sana-leads-from-front-with-3-47-and-77-as-pakistan-begin-odi-series-on-winning-note.html"
         },
         {
-          "title": "কুমিল্লায় ৪৮ ঘণ্টার অ/ভিযানে আ/টক ২৭৯ l Cumilla | Deepto News",
-          "source": "দীপ্ত নিউজ",
-          "url": "https://deeptonews.com/video/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A7%AA%E0%A7%AE-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%85-%E0%A6%AD%E0%A6%BF/"
+          "title": "Match Predictions: Pakistan Women Tour of West Indies 2026 - 2nd ODI - West Indies Women vs Pakistan Women - December 17th",
+          "source": "Cricket World",
+          "url": "https://www.cricketworld.com/match-predictions-pakistan-women-tour-of-west-indies-2026-2nd-odi-west-indies-women-vs-pakistan-women-december-17th/114850.htm"
         }
       ],
       "previousRank": null,
@@ -468,30 +453,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সাঁতার",
+      "title": "সেনাপ্রধান",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 04:50:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Thu, 17 Dec 2026 10:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "কোমরের ব্যথায় আক্রান্ত ৯ কোটি ভারতীয়, মহিলাদের সমস্যাই বেশি! কেন? গবেষণায় উঠে এল ৩ কারণ",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/health-and-wellness/scientist-detects-3-reason-for-back-pain-problem-of-indian-women-as-90-million-indian-mostly-women-suffering-from-it-dgtl/cid/1733408"
+          "title": "দেশে ফিরেছেন সেনাপ্রধান",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/975875"
         },
         {
-          "title": "বিশ্বে প্রায় ৬৪ কোটি মানুষ কোমরের ব্যথায় ভুগছেন! ঝুঁকি কমাতে কী করবেন?",
-          "source": "TheWall",
-          "url": "https://www.thewall.in/health/low-back-pain-risk-prevention-tips-lancet-rheumatology-who/tid/211850"
+          "title": "হাসিনার দেশে ফেরার কাউন্টডাউনের মাঝে হঠাৎই বাংলাদেশের সেনাপ্রধান পৌঁছলেন সিঙ্গাপুর, জল্পনা তুঙ্গে | Hindustan Times Bangla",
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/bangla/news/bangladesh-army-chief-heading-for-singapore-amid-hasina-return-deadline-starts-271797352875548.html"
         },
         {
-          "title": "হাঁচি-কাশি দিলেই কোমরে ব্যথা, পিএলআইডির লক্ষণ নয় তো?",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/life-living/wellness/news-3989786"
+          "title": "এবার ভারতীয় গণমাধ্যমে সেনাপ্রধান জে. ওয়াকারকে নিয়ে অপপ্রচার",
+          "source": "Amar Desh",
+          "url": "https://www.dailyamardesh.com/national/amdkbi9ewrlcm"
         }
       ],
       "previousRank": null,
@@ -501,30 +486,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "weather forecast",
+      "title": "al-riyadh vs al-ittihad club standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Thu, 17 Dec 2026 04:40:00 -0800",
+      "publishedAt": "Thu, 17 Dec 2026 09:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Gusty to strong winds through Saturday; Heavy mountain snow this weekend",
-          "source": "KRTV",
-          "url": "https://www.krtv.com/weather/todays-forecast/gusty-to-strong-winds-through-saturday-heavy-mountain-snow-this-weekend"
+          "title": "How Matthijs de Ligt shrugged off Anfield horror show to begin redemption arc",
+          "source": "The Independent",
+          "url": "https://www.the-independent.com/sport/football/matthijs-de-ligt-man-utd-mauricio-pochettino-leipzig-b3099479.html"
         },
         {
-          "title": "Major winter storm to impact Montana starting Friday, travel impacts expected",
-          "source": "Nonstop Local News Montana",
-          "url": "https://www.montanarightnow.com/weather/major-winter-storm-to-impact-montana-starting-friday-travel-impacts-expected/article_0a37aa0c-d61a-554d-b024-3c93a208af9b.html"
+          "title": "Mauricio Pochettino Already Doing What Amorim & Carrick Couldn't As Boss Pushes For Major Coup",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/mauricio-pochettino-already-doing-amorim-150436046.html"
         },
         {
-          "title": "Q2 Billings Area Weather: A cloudy, chilly, and breezy to windy Thursday",
-          "source": "KTVQ",
-          "url": "https://www.ktvq.com/weather/todays-forecast/q2-billings-area-weather-a-cloudy-chilly-and-breezy-to-windy-thursday"
+          "title": "Loudoun County Commissioner of Revenue Tax Relief 121726",
+          "source": "LoudounNow.com",
+          "url": "https://www.loudounnow.com/public_notices/loudoun-county-commissioner-of-revenue-tax-relief-121726/pdf_006dec2a-ac97-496b-af7c-443fea98a808.html"
         }
       ],
       "previousRank": null,
@@ -534,30 +519,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন কর্তৃপক্ষ",
+      "title": "পে স্কেল",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 17 Dec 2026 04:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 17 Dec 2026 09:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "বদলি নিয়ে বড় সুখবর দিলেন শিক্ষামন্ত্রী",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/education-ministry/287606"
+          "title": "এমপিও শিক্ষকদের পে-স্কেল নিয়ে শিক্ষামন্ত্রীর নতুন বার্তা",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/education-ministers-new-message-regarding-the-pay-scale-for-mpo-listed-teachers-393819"
         },
         {
-          "title": "NTRCA‘র নতুন শিক্ষক নিয়োগ নিয়ে যা জানালেন শিক্ষামন্ত্রী",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/what-the-education-minister-said-regarding-the-new-ntrca-teacher-recruitment-circular-393812"
+          "title": "এমপিওভুক্ত শিক্ষকরা কবে থেকে নতুন পে স্কেল পাবেন?",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/national/2026/12/17/1781614"
         },
         {
-          "title": "শিক্ষকতার যোগ্যতা নিয়ে যা বললেন শিক্ষামন্ত্রী",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/what-the-education-minister-said-regarding-teaching-qualifications-393811"
+          "title": "গেজেট না হওয়ায় ডিসেম্বরেও নতুন পে-স্কেলে বেতন পাচ্ছেন না এমপিওভুক্ত শিক্ষক-কর্মচারীরা",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/826536/%E0%A6%97%E0%A7%87%E0%A6%9C%E0%A7%87%E0%A6%9F-%E0%A6%A8%E0%A6%BE-%E0%A6%B9%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%87%E0%A6%93-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%AA%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A7%87%E0%A6%A4%E0%A6%A8"
         }
       ],
       "previousRank": null,
@@ -567,47 +552,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "জাতীয় বিশ্ববিদ্যালয়",
+      "title": "international league t20",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 17 Dec 2026 04:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "mumbai city vs mohun bagan",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 17 Dec 2026 03:50:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Thu, 17 Dec 2026 08:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ISL 2026-27: Mohun Bagan drops points against Mumbai City, moves top of the table",
-          "source": "Sportstar",
-          "url": "https://sportstar.thehindu.com/football/indian-football/isl-2026-27-mohun-bagan-draw-mumbai-city-top-table/article71827302.ece"
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "source": "Cricbuzz",
+          "url": "https://m.cricbuzz.com/player-match-performance/match/175263/player/7825/batting?inningsId=1"
         },
         {
-          "title": "ISL 2026-27: Ashvir Singh Johal backs Mumbai City FC to turn their season around ahead of Mohun Bagan clash",
-          "source": "Khel Now",
-          "url": "https://khelnow.com/football/indian-football-isl-2026-27-mumbai-city-fc-vs-mohun-bagan-ashvir-singh-johal-pre-pc"
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "source": "Cricbuzz",
+          "url": "https://m.cricbuzz.com/player-match-performance/match/175263/player/10863/batting?inningsId=2"
         },
         {
-          "title": "Miguel’s return offers Mohun Bagan relief, but Apuia concern remains ahead of Mumbai City FC test",
-          "source": "Revsportz",
-          "url": "https://revsportz.in/miguels-return-offers-mohun-bagan-relief-but-apuia-concern-remains-ahead-of-mumbai-city-fc-test/"
+          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Scorecard",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/live-cricket-scorecard/175463/mie-vs-dcp-eliminator-international-league-t20-2026"
         }
       ],
       "previousRank": null,
@@ -617,30 +585,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "simon harmer",
+      "title": "dubai capitals vs mi emirates match scorecard",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 17 Dec 2026 03:50:00 -0800",
+      "rank": 9,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 17 Dec 2026 08:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Simon Harmer wants to be South Africa's Renaissance man",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/simon-harmer-wants-to-be-south-africa-s-renaissance-man-1566447"
+          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Commentary",
+          "source": "Cricbuzz",
+          "url": "https://m.cricbuzz.com/live-cricket-scores/175463/dcp-vs-mie-eliminator-ilt20-026"
         },
         {
-          "title": "Will India prepare rank turners for Australia?",
-          "source": "Rediff.com",
-          "url": "https://www.rediff.com/cricket/report/will-india-prepare-rank-turners-for-australia/20261209.htm"
+          "title": "MIE vs DCP, Eliminator, International League T20 2026 - Scorecard",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/live-cricket-scorecard/175463/mie-vs-dcp-eliminator-international-league-t20-2026"
         },
         {
-          "title": "The art of off-spin is starting to fade away, says Simon Harmer",
-          "source": "CricTracker",
-          "url": "https://www.crictracker.com/cricket-news/the-art-of-off-spin-is-starting-to-fade-away-says-simon-harmer-5894/"
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/player-match-performance/match/175463/player/19767/batting"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "টিভিতে আজকের খেলা",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 10,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Thu, 17 Dec 2026 08:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "আজ টিভিতে যা দেখবেন (১৭ ডিসেম্বর ২০২৬)",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/mzhwfyth7b"
+        },
+        {
+          "title": "টিভি সূচি (বৃহস্পতিবার, ১৭ ডিসেম্বর ২০২৬)",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/sport/yroeosl1mi"
+        },
+        {
+          "title": "টিভিতে আজকের খেলা (১৭ ডিসেম্বর, ২০২৬)",
+          "source": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/sport/other-sports/987859/%E0%A6%9F%E0%A6%BF%E0%A6%AD%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%9C%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A7%A7%E0%A7%AD-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC"
         }
       ],
       "previousRank": null,
