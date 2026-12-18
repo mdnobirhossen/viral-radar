@@ -1,20 +1,449 @@
 {
-  "updatedAt": "2026-12-18T19:32:28.854397+00:00",
+  "updatedAt": "2026-12-18T23:07:06.782031+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 17,
+  "historySnapshots": 18,
   "feedErrors": [],
   "trends": [
     {
-      "title": "lecce vs inter",
+      "title": "ps5 pro",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Fri, 18 Dec 2026 11:00:00 -0800",
+      "publishedAt": "Fri, 18 Dec 2026 14:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "The Veyra profile with two DLSS 5 passes improves GTA VI detail on PS5 Pro.",
+          "source": "GameGPU",
+          "url": "https://en.gamegpu.com/news/igry/profil-veyra-s-dvumya-prokhodami-dlss-5-uluchshil-detalizatsiyu-gta-vi-na-ps5-pro"
+        },
+        {
+          "title": "I'm tracking the final PS5 and PS5 Pro stock before Christmas — live news and updates on the latest console availability",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/live/news/ps5-stock-live-2026-dec-14"
+        },
+        {
+          "title": "PS5 restock tracker: where to check for Sony's sold-out console before Christmas",
+          "source": "Tom's Guide",
+          "url": "https://www.tomsguide.com/gaming/playstation/ps5-restocks-latest-updates-where-to-buy"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "is steph curry playing tonight",
+      "region": "Global",
+      "geo": "US",
+      "rank": 2,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 18 Dec 2026 14:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Steph Curry ‘feeling better,' per Steve Kerr, questionable for Warriors-Raptors",
+          "source": "NBC Sports Bay Area & California",
+          "url": "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/steph-curry-elbow-injury-update-raptors/1989335/"
+        },
+        {
+          "title": "Stephen Curry out for Wednesday's game with right elbow soreness",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/stephen-curry-out-vs-pacers-with-right-elbow-soreness"
+        },
+        {
+          "title": "Warriors get encouraging Steph Curry injury update as Steve Kerr gives fans sigh of relief",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/warriors-encouraging-steph-curry-injury-022820355.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "is curry playing tonight",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 18 Dec 2026 14:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Injury updates: Draymond Green out, De’Anthony Melton & Steph Curry questionable",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/injury-updates-draymond-green-anthony-185605249.html"
+        },
+        {
+          "title": "Warriors rule out Draymond Green vs. Raptors, await Steph Curry call",
+          "source": "Sacramento Bee",
+          "url": "https://www.sacbee.com/sports/article318630167.html"
+        },
+        {
+          "title": "Western Notes: Draymond, Bassey, Doncic, Bailey, Pullin",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/western-notes-draymond-bassey-doncic-bailey-pullin.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ashton kutcher",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 18 Dec 2026 14:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Morgan Wallen, Ashton Kutcher set charity wager for Iowa-Tennessee",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50820801/morgan-wallen-ashton-kutcher-wager-iowa-tennessee"
+        },
+        {
+          "title": "Morgan Wallen, Ashton Kutcher pledge $350,000 to children’s hospitals ahead of Tennessee-Iowa playoff game",
+          "source": "KCRG",
+          "url": "https://www.kcrg.com/2026/12/18/morgan-wallen-ashton-kutcher-pledge-350000-childrens-hospitals-ahead-tennessee-iowa-playoff-game/"
+        },
+        {
+          "title": "Dolly Parton Children’s Hospital raising money with parking for playoff game",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/articles/dolly-parton-children-hospital-raising-205841663.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ray gunn cast",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 18 Dec 2026 14:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "‘Ray Gunn’ Review: Welcome to the Future",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/17/movies/ray-gunn-review.html"
+        },
+        {
+          "title": "Scarlett Johansson's New Netflix Sci-Fi Action Movie Is Near-Perfect on Rotten Tomatoes",
+          "source": "MovieWeb",
+          "url": "https://movieweb.com/ray-gunn-scarlett-johansson-rotten-tomatoes-audience-score/"
+        },
+        {
+          "title": "A film noir of the future",
+          "source": "The Economist",
+          "url": "https://www.economist.com/the-world-in-brief/2026/12/17/e50ef014-a65a-4c8b-a549-a8483b75c12a"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "lawsuit",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Fri, 18 Dec 2026 14:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Epstein files bill becomes law after Congress overrides Trump veto",
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cqj9mmre7v1mo"
+        },
+        {
+          "title": "Trump says lawmakers called him to apologize for overriding veto on Epstein bill",
+          "source": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6291975-lawmakers-apologize-trump-epstein-bill/"
+        },
+        {
+          "title": "Trump’s 11th-hour veto gives his biggest Republican foe the last laugh",
+          "source": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/17/trumps-11th-hour-veto-gives-his-biggest-republican-foe-last-laugh/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "cfp playoff schedule",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 18 Dec 2026 14:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "2026-27 College Football Playoff schedule, dates, TV channel, sites",
+          "source": "NCAA.com",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-18/2026-27-college-football-playoff-schedule-dates-tv-channel-sites"
+        },
+        {
+          "title": "What bowl games are today? Previewing the CFP and two college football bowls on Dec. 18",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/sports/ncaaf/2026/12/18/what-college-football-bowl-games-are-today-dec-18/93267232007/"
+        },
+        {
+          "title": "College Football Picks, Best Bets: Our Top 4 Predictions for Friday, Dec. 18",
+          "source": "Action Network",
+          "url": "https://www.actionnetwork.com/ncaaf/college-football-picks-best-bets-predictions-ncaaf-friday-dec-18"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "maría elvira salazar",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 18 Dec 2026 14:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "“Cada día ponen un impedimento más”: cubanos con peticiones aprobadas exigen reunificación familiar",
+          "source": "Telemundo Miami (51)",
+          "url": "https://www.telemundo51.com/video/noticiero-t51/cada-dia-ponen-un-impedimento-mas-cubanos-con-peticiones-aprobadas-exigen-reunificacion-familiar/2860235/"
+        },
+        {
+          "title": "Yordenis Ugás critica apatía en Miami hacia los presos políticos en Cuba: «El exilio otra vez lo veo más...",
+          "source": "CiberCuba",
+          "url": "https://www.cibercuba.com/noticias/2026-12-13-u1-e43231-s27061-nid348033-yordenis-ugas-critica-apatia-miami-hacia-presos"
+        },
+        {
+          "title": "Cubanos se manifiestan en Tampa en el Día Internacional de los Derechos Humanos",
+          "source": "Telemundo Tampa (49)",
+          "url": "https://www.telemundo49.com/video/noticias/cuba/cubanos-se-manifiestran-en-tampa-en-el-dia-internacional-de-los-derechos-humanos/2425286/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "vanderbilt basketball",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 18 Dec 2026 14:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Undefeated No. 8 Vanderbilt chases 12-0 start vs. Southern Indiana",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/college-basketball/news/undefeated-no-8-vanderbilt-chases-12-0-start-vs-southern-indiana/"
+        },
+        {
+          "title": "Southern Indiana vs Vanderbilt Prediction, Picks & Odds | 18 Dec 2026",
+          "source": "Sportsgambler",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/southern-indiana-screaming-eagles-vs-vanderbilt-commodores-prediction-odds-2026-12-18/"
+        },
+        {
+          "title": "Game 12: Southern Indiana Screamin’ Eagles at Vanderbilt Commodores – Open Game Thread",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-sports/articles/game-12-southern-indiana-screamin-215650493.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "missouri vs indiana",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Fri, 18 Dec 2026 14:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Tiger Tip-Off Preview: Indiana",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/missouri/article/mizzou-basketball-tiger-tip-off-preview-indiana-294538908/"
+        },
+        {
+          "title": "Open Thread: Discuss IU basketball’s matchup against Missouri",
+          "source": "Inside the Hall",
+          "url": "https://www.insidethehall.com/2026/12/18/open-thread-discuss-iu-basketballs-matchup-against-missouri/"
+        },
+        {
+          "title": "MBB Preview: Mizzou Travels to Face Formidable Hoosiers Squad",
+          "source": "Rock M Nation",
+          "url": "https://www.rockmnation.com/missouri-tigers-basketball/167768/mbb-preview-mizzou-travels-to-face-formidable-hoosiers-squad"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "bayern munich vs sv werder bremen standings",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 18 Dec 2026 14:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Bayern Munich 2-0 Werder Bremen: Luis Diaz among goalscorers as Bayern end 2026 with victory",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c6vg2y8v72vyt"
+        },
+        {
+          "title": "Aleksandar Pavlović out for Bayern Munich vs. Werder Bremen",
+          "source": "Bavarian Football Works",
+          "url": "https://www.bavarianfootballworks.com/bayern-munich-bundesliga/295680/breaking-aleksandar-pavlovic-out-for-bayern-munich-vs-werder-bremen"
+        },
+        {
+          "title": "Licensable picture: GER, FC Bayern Muenchen vs. SV Werder Bremen, Fussball, Bundesliga, 14. Spieltag, Spielzeit 2026/2027, 18.12.2026.",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/ger-fc-bayern-muenchen-vs-sv-werder-bremen-fussball-bundesliga-14-spieltag-spielzeit-20262027-18122026/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWlBKOEo"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "serie a",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 18 Dec 2026 13:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Lecce-Inter, le pagelle: Barella doppietta da urlo, 8. Gaspar da film horror, 4",
+          "source": "La Gazzetta dello Sport",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/18-12-2026/lecce-inter-le-pagelle-i-voti-gazzetta.shtml"
+        },
+        {
+          "title": "Chivu: \"Si vede l'amore dei giocatori per questa squadra\"",
+          "source": "Inter.it",
+          "url": "https://www.inter.it/it/notizie/intervista-chivu-lecce-inter-serie-a-2026-27"
+        },
+        {
+          "title": "Pio Esposito apre le danze, Bonny le chiude: l'Inter schiaffeggia il Lecce con una manita",
+          "source": "Tuttosport",
+          "url": "https://www.tuttosport.com/foto/calcio/serie-a/2026/12/18-153393647/pio_esposito_apre_le_danze_bonny_le_chiude_l_inter_schiaffeggia_il_lecce_con_una_manita"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "west brom vs sheffield united",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 18 Dec 2026 11:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "West Brom vs Sheffield United LIVE! Championship match updates, score, stream and free highlights",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/13623716/west-brom-vs-sheffield-united-live-championship-match-updates-score-stream-and-free-highlights"
+        },
+        {
+          "title": "West Brom v Sheffield United confirmed lineups and team news",
+          "source": "news.bet365.com",
+          "url": "https://news.bet365.com/en-gb/article/west-brom-v-sheffield-united-confirmed-lineups-and-team-news/2026121818301649064"
+        },
+        {
+          "title": "West Brom Lose Townsend for Up to Four Weeks",
+          "source": "Peradaban.id",
+          "url": "https://peradaban.id/en/west-brom-townsend-ankle-injury"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "lecce vs inter",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Fri, 18 Dec 2026 11:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
           "title": "Lecce vs Inter Milan: Italian Serie A stats & head-to-head",
@@ -22,357 +451,27 @@
           "url": "https://www.bbc.com/sport/football/live/cqx2xz4rn868t"
         },
         {
-          "title": "Preview: Lecce vs Inter Milan - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html"
-        },
-        {
-          "title": "\"We have to win the league again\": Chivu sets Inter's target despite setbacks",
+          "title": "Inter player ratings vs Lecce: Nicolo Barella shines as Nerazzurri cruise to five-goal victory",
           "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/we-have-to-win-the-league-again-chivu-sets-inter-s-target-despite-setbacks/blt35ba4c93b8fb9488"
+          "url": "https://www.goal.com/en-us/news/inter-player-ratings-lecce-nicolo-barella-inter-win/blt5fd7f3bb7f2427a6"
+        },
+        {
+          "title": "Licensable picture: US Lecce v FC Internazionale, Serie A, Football",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/us-lecce-v-fc-internazionale-serie-a-football/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDMDZPWVU"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "lecce - inter",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 18 Dec 2026 11:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Lecce-Inter, le probabili formazioni: torna Bisseck, ma Chivu cambia a centrocampo",
-          "source": "La Gazzetta dello Sport",
-          "url": "https://video.gazzetta.it/video-lecce-inter-le-probabili-formazioni-torna-bisseck-ma-chivu-cambia-a-centrocampo/23d392cb-f3e8-4c05-92c2-c4bfc6b69xlk"
-        },
-        {
-          "title": "Serie A, oggi Lecce-Inter – Diretta",
-          "source": "Startupbusiness.it",
-          "url": "https://www.startupbusiness.it/serie-a-oggi-lecce-inter-diretta/227437/"
-        },
-        {
-          "title": "Lecce-Inter, le formazioni ufficiali: la scelta su Thuram, Provedel, T. Gabriel, Bastoni, Sucic, Gaspar e Stones",
-          "source": "SOS Fanta",
-          "url": "https://www.sosfanta.com/squadra/inter/lecce-inter-le-formazioni-ufficiali-la-scelta-su-thuram-provedel-t-gabriel-bastoni-sucic-gaspar-e-stones/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "astartes 2",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 18 Dec 2026 11:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Watch Astartes II on Warhammer TV right now",
-          "source": "Warhammer Community",
-          "url": "https://www.warhammer-community.com/en-gb/articles/jpg4yvfa/watch-astartes-ii-on-warhammer-tv-right-now/"
-        },
-        {
-          "title": "Astartes II Final Trailer",
-          "source": "Warhammer Community",
-          "url": "https://www.warhammer-community.com/en-gb/videos/p88et8ju/astartes-ii-coming-next-week-official-trailer/"
-        },
-        {
-          "title": "Astartes II Final Trailer Drops Ahead of December 18 Warhammer+ Premiere",
-          "source": "Bubbleblabber",
-          "url": "https://www.bubbleblabber.com/2026/12/astartes-ii-final-trailer-drops-ahead-of-december-18-warhammer-premiere/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "bayern vs werder",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Fri, 18 Dec 2026 10:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "FC Bayern: Verletzungs-Seuche immer schlimmer – Aleksandar Pavlovic fällt gegen Bremen aus!",
-          "source": "BILD",
-          "url": "https://www.bild.de/sport/fussball/fc-bayern-verletzungsseuche-immer-schlimmer-naechster-bayern-star-faellt-kurzfristig-aus-6b25306f4a81c74d09009942"
-        },
-        {
-          "title": "Nächster Bayern-Ausfall: Pavlovic fehlt gegen Bremen",
-          "source": "Kicker",
-          "url": "https://www.kicker.de/naechster-bayern-ausfall-pavlovic-fehlt-gegen-bremen-1282318/artikel"
-        },
-        {
-          "title": "FC Bayern vor dem Spiel gegen Werder Bremen: Kompany trotzt den Besserwissern - Sport - SZ.de",
-          "source": "SZ.de",
-          "url": "https://www.sueddeutsche.de/sport/fc-bayern-kompany-bundesliga-bremen-lewandowski-li.3597647"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "blackhawks",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 18 Dec 2026 10:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Stutzle, Senators seek home-ice edge vs. Blackhawks in Global Series opener",
-          "source": "NHL.com",
-          "url": "https://www.nhl.com/news/senators-stutzle-look-for-home-ice-edge-against-blackhawks-in-nhl-global-series-germany-opener"
-        },
-        {
-          "title": "Tim Stützle is the toast of Germany, Ottawa and the NHL: ‘He can really do it all’",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7848135/2026/12/18/tim-stutzle-nhl-germany-senators/"
-        },
-        {
-          "title": "thn green",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/general/videos/thn-green-154932781.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "trey hendrickson",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 18 Dec 2026 10:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Trey Hendrickson heads to IR with elbow injury, ending his season",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/trey-hendrickson-heads-to-ir-with-elbow-injury-ending-his-season"
-        },
-        {
-          "title": "Ravens Place Trey Hendrickson on Injured Reserve, Ending His Season",
-          "source": "Baltimore Ravens",
-          "url": "https://www.baltimoreravens.com/news/trey-hendrickson-injured-reserve-ravens-elbow-injury-ending-season"
-        },
-        {
-          "title": "Disappointing season now over for DE Ravens signed over Maxx Crosby trade",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/disappointing-season-now-over-ravens-190748871.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "bear alexander",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 18 Dec 2026 10:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Former transfer DT Bear Alexander: ‘I never should’ve left Georgia’",
-          "source": "DawgNation",
-          "url": "https://www.dawgnation.com/football/bear-alexander-regrets-leaving-georgia-shares-how-kirby-smart-still-helped-him/IPKHWDLPPBFAJINTPNZJRX46DE/"
-        },
-        {
-          "title": "Oregon DL Bear Alexander makes surprising admission: 'I should have never left Georgia'",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/oregon-dl-bear-alexander-makes-183851234.html"
-        },
-        {
-          "title": "Former Georgia Football Player Gets Honest About His Bulldog Career: \"I Regret Leaving\"",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/college/georgia/football/former-georgia-football-player-gets-honest-about-his-bulldog-career-i-regret-leaving-01ma55e4v9sv"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "cincinnati vs alabama",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "50000+",
-      "trafficValue": 50000,
-      "publishedAt": "Fri, 18 Dec 2026 10:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Alabama roster for Gasparilla Bowl: Who is expected to play against Cincinnati?",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/alabama/article/alabama-roster-for-gasparilla-bowl-who-is-expected-to-play-against-cincinnati-294471097/"
-        },
-        {
-          "title": "Alabama Football Returns To Action At Unusual Time Friday: How To Watch",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/alabama-football-returns-action-unusual-170708117.html"
-        },
-        {
-          "title": "Novig promo code CBSSPORTS: Claim $50 bonus for Alabama-Cincinnati, BYU-Indiana, college football predictions",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/prediction/news/novig-promo-code-cbssports-claim-50-bonus-cincinnati-alabama-byu-indiana-college-football-predictions/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "madison brooks",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 18 Dec 2026 10:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "LIVE: Casen Carver acquitted of rape charges, convicted of video voyeurism in Madison Brooks case",
-          "source": "WAFB",
-          "url": "https://www.wafb.com/2026/12/17/judge-deliver-verdict-friday-casen-carvers-trial-madison-brooks-case/"
-        },
-        {
-          "title": "Judge finds driver not guilty of rape charges in Madison Brooks case as first trial wraps up",
-          "source": "The Advocate",
-          "url": "https://www.theadvocate.com/baton_rouge/news/madison-brooks-rape-not-guilty/article_c5f7411d-b575-43f8-bbc7-ebe3184ba932.html"
-        },
-        {
-          "title": "'This case is about rape, not race': Defense clashes with DA as arguments wrap in Casen Carver trial",
-          "source": "WBRZ",
-          "url": "https://www.wbrz.com/news/this-case-is-about-rape-not-race-defense-clashes-with-da-as-arguments-wrap-in-casen-carver-trial/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "wsl",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 18 Dec 2026 10:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Arsenal appoint WSL-winner Nick Cushing as head coach",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50816524/arsenal-wsl-nick-cushing-head-coach"
-        },
-        {
-          "title": "Arsenal women hire coach Nick Cushing from NWSL's Denver Summit",
-          "source": "AOL.com",
-          "url": "https://www.aol.com/articles/arsenal-women-hire-coach-nick-183504000.html"
-        },
-        {
-          "title": "Arsenal Women appoint former Man City boss Cushing as new coach",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/sports/soccer/arsenal-women-appoint-former-man-city-boss-cushing-new-coach-2026-12-18/"
-        }
-      ],
-      "previousRank": 10,
-      "rankChange": 0,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "1000+",
-      "previousTrafficValue": 1000
-    },
-    {
-      "title": "lecce vs inter",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Fri, 18 Dec 2026 11:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Preview: Lecce vs Inter Milan - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/lecce/preview/lecce-vs-inter-milan-prediction-team-news-lineups_611304.html"
-        },
-        {
-          "title": "Chivu brings back Bisseck and Bastoni as winless Inter head to Lecce",
-          "source": "LiveScore",
-          "url": "https://www.livescore.com/en/news/football/serie-a/chivu-brings-back-bisseck-and-bastoni-as-winless-inter-head-to-lecce-sempreinter/"
-        },
-        {
-          "title": "Di Francesco recovers Gaspar for Inter clash: 24 called up",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/di-francesco-recovers-gaspar-for-inter-clash-24-called-up-c113d5"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 1,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "2000+",
+      "previousTrafficValue": 2000
     },
     {
       "title": "polymarket",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 2,
+      "rank": 5,
       "traffic": "100+",
       "trafficValue": 100,
       "publishedAt": "Fri, 18 Dec 2026 11:00:00 -0800",
@@ -380,75 +479,75 @@
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Kawakami: Threat levels and solutions to all the 49ers’ minor/major vulnerabilities",
-          "source": "The San Francisco Standard",
-          "url": "https://sfstandard.com/2026/12/18/49ers-super-bowl-threats-pineiro-kicking-injuries/"
+          "title": "Maduro raid soldier accused of misusing classified info to make $400,000 on Polymarket takes the stand in his own defense",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/15/us/maduro-polymarket-trial-soldier-takes-stand"
         },
         {
-          "title": "Don’t let perfect be the enemy of great",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/don-t-let-perfect-enemy-141500687.html"
+          "title": "Insider Trading Enters Prediction Markets",
+          "source": "marketscreener.com",
+          "url": "https://www.marketscreener.com/news/insider-trading-enters-prediction-markets-ce7850d2d881ff20"
         },
         {
-          "title": "Brock Purdy throws for 3 TDs as the 49ers beat the Chargers 31-21 for a 13-1 start",
-          "source": "WANE 15",
-          "url": "https://www.wane.com/sports/ap-sports/ap-brock-purdy-throws-for-3-tds-as-the-49ers-beat-the-chargers-31-21-for-a-13-1-start/"
+          "title": "He placed his last bet before the raid. Now he’s on trial",
+          "source": "Deseret News",
+          "url": "https://www.deseret.com/u-s-world/2026/12/18/what-a-soldier-knew-before-maduros-capture-is-now-before-a-jury/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 2,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
       "title": "bayern vs werder",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 3,
-      "traffic": "2000+",
-      "trafficValue": 2000,
+      "rank": 6,
+      "traffic": "5000+",
+      "trafficValue": 5000,
       "publishedAt": "Fri, 18 Dec 2026 10:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Alle Infos und Aufstellungen zum 14. Spieltag: Jetzt fällt dieser Bundesliga-Star aus!",
-          "source": "BILD",
-          "url": "https://www.bild.de/sport/fussball/alle-infos-und-aufstellungen-zum-14-spieltag-jetzt-faellt-dieser-bundesliga-star-aus-6b24f4a26c464769a4e83831"
+          "title": "Werder Bremen verliert unglücklich mit 0:2 beim FC Bayern München",
+          "source": "NDR.de",
+          "url": "https://www.ndr.de/sport/fussball/Bundesliga-Werder-Bremen,werder-782.html"
         },
         {
-          "title": "FC Bayern: Pavlovic fehlt – Urbig und Gnabry starten",
-          "source": "SPORT1",
-          "url": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-pavlovic-fehlt-urbig-und-gnabry-starten"
+          "title": "Die Trainerstimmen zum 14. Spieltag",
+          "source": "Bundesliga | official website",
+          "url": "https://www.bundesliga.com/de/bundesliga/news/trainer-stimmen-spieltag-ubersicht-40478"
         },
         {
-          "title": "Im Ligaportal-LIVETICKER! FC Bayern München gegen Werder Bremen! Grüll in Startelf, Pavlovic fehlt!",
-          "source": "Ligaportal",
-          "url": "https://www.ligaportal.at/international/deutsche-bundesliga/96393-fc-bayern-vs-werder-bremen-im-ligaportal-liveticker-ausfall-von-dfb-teamspieler"
+          "title": "Nach Auswärtsniederlage: Bremens Lynen - \"Die Qualität war nicht da\"",
+          "source": "sportschau.de",
+          "url": "https://www.sportschau.de/fussball/bundesliga/spieltag/bremens-lynen-die-qualitaet-war-nicht-da,interview-bayern-bremen-106.html"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 3,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "2000+",
+      "previousTrafficValue": 2000
     },
     {
       "title": "নাহিদ রানা",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
+      "rank": 7,
+      "traffic": "500+",
+      "trafficValue": 500,
       "publishedAt": "Fri, 18 Dec 2026 10:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "১৫ কোটি রুপিতে রাজস্থানে বাংলাদেশি পেসার নাহিদ",
+          "title": "ফিটনেস টেস্টে পাস নাহিদ রানা, এখন ফেরার পথ কী",
           "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/cricket/15-kotti-rupite-raajsthaane-baanlaadeshi-pesaar-naahid"
+          "url": "https://www.prothomalo.com/sports/cricket/pwai2sl4r7"
         },
         {
           "title": "নাহিদের রেকর্ড চুক্তি আঞ্চলিক ক্রিকেটে কী বার্তা দিচ্ছে?",
@@ -456,22 +555,22 @@
           "url": "https://bangla.bdnews24.com/opinion/bkpldm52v1"
         },
         {
-          "title": "আইপিএলে নাহিদ: ভারত-বাংলাদেশ ক্রিকেটীয় সম্পর্কে বরফ গলার আভাস বিসিসিআইয়ের",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/sports/cricket/news-3990956"
+          "title": "১৫ কোটি রুপির নাহিদের আইপিএলে খেলা নিয়ে ধোঁয়াশা",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/826931/%E0%A7%A7%E0%A7%AB-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%B0%E0%A7%81%E0%A6%AA%E0%A6%BF%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%87%E0%A6%AA%E0%A6%BF%E0%A6%8F%E0%A6%B2%E0%A7%87-%E0%A6%96%E0%A7%87%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A7%E0%A7%8B%E0%A6%81%E0%A7%9F%E0%A6%BE%E0%A6%B6%E0%A6%BE"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 4,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
       "title": "সারজিস আলম",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 5,
+      "rank": 8,
       "traffic": "200+",
       "trafficValue": 200,
       "publishedAt": "Fri, 18 Dec 2026 10:00:00 -0800",
@@ -479,32 +578,32 @@
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সারজিসের বাড়িতে অগ্নিসংযোগ পরিকল্পিত নাশকতা: প্রতিমন্ত্রী ফরহাদ",
+          "title": "এনসিপি নেতা সারজিসের বাড়িতে অগ্নিসংযোগের মামলায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগ–ছাত্রলীগের দুই নেতা গ্রেপ্তার",
           "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/xc7wnqmmlv"
+          "url": "https://www.prothomalo.com/bangladesh/district/44pullv8rv"
         },
         {
-          "title": "সারজিসের বাড়িতে অগ্নিসংযোগের ঘটনায় ছাত্রলীগ-আওয়ামী লীগের দুই নেতা গ্রেপ্তার",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/826980/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%98%E0%A6%9F%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%9B%E0%A6%BE%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80"
+          "title": "সারজিসের বাসায় অগ্নিসংযোগের ঘটনায় নিষিদ্ধ সংগঠনের দুই নেতা গ্রেফতার",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/976349"
         },
         {
-          "title": "সারজিস আলমের বাসায় অগ্নিসংযোগের ঘটনায় গ্রেপ্তার ২",
-          "source": "দৈনিক এদিন",
-          "url": "https://dailyadin.com/cuntry/34878"
+          "title": "পঞ্চগড়ে অগ্নিসংযোগে জড়িতদের শাস্তি নিশ্চিত করা হবে: পানি সম্পদ প্রতিমন্ত্রী",
+          "source": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/minister-speech/2026/12/16/1339634"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 5,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
       "title": "udta teer",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 6,
+      "rank": 9,
       "traffic": "100+",
       "trafficValue": 100,
       "publishedAt": "Fri, 18 Dec 2026 09:50:00 -0800",
@@ -522,22 +621,22 @@
           "url": "https://www.telegraphindia.com/entertainment/ayushmann-khurranas-udta-teer-to-release-on-netflix-this-december/cid/2194867"
         },
         {
-          "title": "'Udta Teer' Ending Explained, What Is Truth About Vikrant's Real Identity, Will There Be A Sequel?",
-          "source": "BollywoodShaadis",
-          "url": "https://www.bollywoodshaadis.com/articles/udta-teer-ending-explained-87775"
+          "title": "Udta Teer Arrives on Netflix Following Rs 50 Crore Theatrical Run",
+          "source": "gadget.qoo10.co.id",
+          "url": "https://gadget.qoo10.co.id/en/news/udta-teer-netflix-rs-50-crore-theatrical-run/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 6,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
       "title": "মেডিকেল ভর্তি পরীক্ষা",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 7,
+      "rank": 10,
       "traffic": "500+",
       "trafficValue": 500,
       "publishedAt": "Fri, 18 Dec 2026 09:20:00 -0800",
@@ -545,9 +644,9 @@
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "দুই দিনের মধ্যে মেডিক্যাল ভর্তি পরীক্ষার ফল",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/medical-admission-test-results-within-two-days-393881"
+          "title": "মেডিকেল-ডেন্টালে ভর্তি পরীক্ষা কাল, স্বাস্থ্য শিক্ষা অধিদপ্তরের ৫ নির্দেশনা",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/education/examination/ndor0ej3uq"
         },
         {
           "title": "প্রশ্নফাঁস ও ব্যাকডোরে ফল প্রভাবিত করার সুযোগ নেই: স্বাস্থ্য প্রতিমন্ত্রী",
@@ -555,115 +654,16 @@
           "url": "https://www.bd-pratidin.com/minister-speech/2026/12/18/1340372"
         },
         {
-          "title": "মেডিকেল এবং ডেন্টাল কলেজে ভর্তি পরীক্ষা ২০২৬: মডেল টেস্ট ২",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/education/examination/6v3oqspw42"
+          "title": "ডাক্তার হওয়ার আশায় ভর্তি পরীক্ষা দিলেন ৯৩ হাজার শিক্ষার্থী, ফল প্রকাশ ‘দুই দিনে’",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/campus/epspyrblc6"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "al ain vs al sadd",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 18 Dec 2026 09:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "How to buy Al Ain vs Al Sadd tickets: Super Shield Dates, ticket prices & more",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-za/tickets-travel/match/super-shield-tickets/A~blt195875dc7e34547d"
-        },
-        {
-          "title": "Ivic and Lucescu set sights on Super Shield glory as Al Ain meet Al Sadd",
-          "source": "Magzter",
-          "url": "https://www.magzter.com/stories/newspaper/Gulf-Today/IVIC-AND-LUCESCU-SET-SIGHTS-ON-SUPER-SHIELD-GLORY-AS-AL-AIN-MEET-AL-SADD"
-        },
-        {
-          "title": "Al Ain wrap final training ahead of Al Sadd Super Shield clash",
-          "source": "Toowoomba Chronicle",
-          "url": "https://www.thechronicle.com.au/sport/al-ain-wrap-final-training-ahead-of-al-sadd-super-shield-clash/video/f356ecd5a7da4429c9cf8069822bf262"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "frosinone vs lazio",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Fri, 18 Dec 2026 08:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Frosinone vs Lazio: Italian Serie A stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/ckx28z35nzg3t"
-        },
-        {
-          "title": "Preview: Frosinone vs Lazio - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html"
-        },
-        {
-          "title": "Licensable picture: Frosinone Calcio v SS Lazio - Serie A Enilive",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/frosinone-calcio-v-ss-lazio-serie-a-enilive/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMFVMVlZYMQ"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "gukesh chess player",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 10,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 18 Dec 2026 08:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "'Calm through the storm': FIDE shares Gukesh's viral post, offers glimpse into his free time",
-          "source": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/sports/chess/calm-through-the-storm-fide-shares-gukeshs-viral-post-offers-glimpse-into-his-free-time/articleshow/136850902.cms"
-        },
-        {
-          "title": "D Gukesh's Love Story Is Going Viral On The Internet. And Chess Lovers Are Taking Notice",
-          "source": "NDTV Sports",
-          "url": "https://sports.ndtv.com/chess/d-gukeshs-love-story-is-going-viral-on-the-internet-and-chess-lovers-are-taking-notice-12482374"
-        },
-        {
-          "title": "Hungarian GM Sends Special Message To D Gukesh After His Viral Post: 'Follow Your Heart'",
-          "source": "News18",
-          "url": "https://www.news18.com/sports/chess/hungarian-gm-sends-special-message-to-d-gukesh-after-his-viral-post-with-rumoured-girlfriend-10473861.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 7,
+      "rankChange": -3,
+      "trendStatus": "Falling",
+      "previousTraffic": "500+",
+      "previousTrafficValue": 500
     }
   ]
 }
