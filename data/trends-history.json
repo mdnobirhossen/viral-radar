@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-18T01:58:20.148249+00:00",
+  "updatedAt": "2026-12-18T07:59:55.825332+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 16,
   "snapshots": [
-    {
-      "timestamp": "2026-12-11T02:02:17.033688+00:00",
-      "trends": [
-        {
-          "title": "capitals vs kraken",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "morgan moses",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "fallout season 3",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "new godzilla movie",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "drake maye",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "robert kraft",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "rhamondre stevenson",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "christian elliss",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "tommy cutlets",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "where to watch chivas vs cruz azul",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "getafe cf vs inter club d'escaldes standings",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "israeli elections netanyahu",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "pakistan vs west indies",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "brighton & hove albion f.c. vs as monaco fc standings",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "afc bournemouth vs viktoria plzeň standings",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "benfica vs ofi crete f.c. standings",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "real sociedad vs torreense standings",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "ac milan vs sunderland a.f.c. standings",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "riga fc vs atalanta bc standings",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "hapoel be'er sheva f.c. vs juventus fc standings",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-11T18:12:04.423827+00:00",
       "trends": [
@@ -2321,6 +2176,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-18T07:59:55.825332+00:00",
+      "trends": [
+        {
+          "title": "florence pugh",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "sicario",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "guardians of the galaxy",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "trump approval rating",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "rivals",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "peter thiel",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "michael b jordan",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "荣梓杉",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "skydive chatgpt price",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "why does doom look like tony stark",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ইশরাক হোসেন",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "honor x90 pro max",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "travis head",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "পদ্মা সেতু",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ক্রিস্তিয়ানো রোনালদো",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "australia women's national cricket team vs sri lanka women's national cricket team match scorecard",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "বাংলাদেশ প্রতিদিন",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "jacob duffy",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "australia vs sri lanka",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "redmi pad 3",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
         }
       ]
     }
