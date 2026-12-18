@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T07:59:55.825332+00:00",
+  "updatedAt": "2026-12-18T14:54:09.734602+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 16,
+  "snapshotCount": 17,
   "snapshots": [
     {
       "timestamp": "2026-12-11T18:12:04.423827+00:00",
@@ -2317,6 +2317,151 @@
         },
         {
           "title": "redmi pad 3",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-18T14:54:09.734602+00:00",
+      "trends": [
+        {
+          "title": "richard allen",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "nick cannon",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "marlo thomas moves after phil donahue",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "apple settlement claim",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "today show",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "japan earthquake",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "the handmaid's tale",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "cbc kids",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "world chess",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "netflix",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "nubia z90 ultra",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "ভারত",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "বরিশাল বিশ্ববিদ্যালয়",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "জিম্মি",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "sri lanka national cricket team",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "সৌদি আরবের যুবরাজ",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "শিক্ষার্থী",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "করণ জোহর",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "roblox replay",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "kagiso rabada",
           "geo": "BD",
           "rank": 10,
           "traffic": "500+",
