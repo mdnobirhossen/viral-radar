@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-17T22:49:03.977986+00:00",
+  "updatedAt": "2026-12-18T01:58:20.148249+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 15,
+  "snapshotCount": 16,
   "snapshots": [
     {
       "timestamp": "2026-12-11T02:02:17.033688+00:00",
@@ -2176,6 +2176,151 @@
           "rank": 10,
           "traffic": "500+",
           "trafficValue": 500
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-18T01:58:20.148249+00:00",
+      "trends": [
+        {
+          "title": "servicio de control de inmigración y aduanas",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "keenan allen",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "khalil mack",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "san francisco",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "john harbaugh",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "hilary duff",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "wisconsin volleyball",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "mccaffrey",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "hillary duff",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "keandre lambert-smith",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "mitchell starc",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "রিয়াল মাদ্রিদ",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "benfica vs c.d. tondela",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "গ্রেনেড",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "andriy lunin",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "maryam nasim",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "দৈনিক যুগান্তর",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "ajax amsterdam vs getafe standings",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "video",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "বাংলাদেশের শিক্ষামন্ত্রী",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
