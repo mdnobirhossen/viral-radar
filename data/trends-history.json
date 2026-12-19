@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T18:15:53.126271+00:00",
+  "updatedAt": "2026-12-19T21:35:56.951060+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 21,
+  "snapshotCount": 22,
   "snapshots": [
     {
       "timestamp": "2026-12-13T01:36:11.190311+00:00",
@@ -3046,6 +3046,151 @@
           "rank": 10,
           "traffic": "10000+",
           "trafficValue": 10000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-19T21:35:56.951060+00:00",
+      "trends": [
+        {
+          "title": "colin simmons",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "rosie o'donnell",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "jack nicklaus",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "cam coleman",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "stephenville football",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "bryan battle",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "rasean jones",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "wisconsin vs auburn",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "harding football",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "will muschamp",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "pakistanis",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "gerard martín",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "fc barcelona vs real sociedad lineups",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "barca match",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "raphinha",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "mikel oyarzabal",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "rb leipzig vs borussia dortmund standings",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "saint-pierre milizac vs psg",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "serie a",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "french cup",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }

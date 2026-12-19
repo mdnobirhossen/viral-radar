@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-19T18:15:53.126271+00:00",
+  "updatedAt": "2026-12-19T21:35:56.951060+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 21,
+  "historySnapshots": 22,
   "feedErrors": [],
   "trends": [
     {
-      "title": "south carolina vs maryland",
+      "title": "colin simmons",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 10:00:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 13:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Countdown to tipoff: South Carolina at Maryland",
+          "title": "Texas' Colin Simmons and Rasheem Biles named Unanimous All-Americans",
+          "source": "On3",
+          "url": "https://www.on3.com/teams/texas-longhorns/news/texas-colin-simmons-rasheem-biles-named-unanimous-all-americans-2026/"
+        },
+        {
+          "title": "Horns247 Roundtable: Naming our players of the year for the Texas Longhorns",
           "source": "247Sports",
-          "url": "https://247sports.com/college/south-carolina/article/preview-south-carolina-gamecocks-basketball-maryland-terrapins-294585394/"
+          "url": "https://247sports.com/college/texas/longformarticle/horns247-roundtable-naming-our-players-of-the-year-for-the-texas-longhorns-294366630/"
         },
         {
-          "title": "South Carolina Faces Maryland in Battle in Baltimore",
-          "source": "University of South Carolina Athletics",
-          "url": "https://gamecocksonline.com/news/2026/12/18/south-carolina-faces-maryland-in-battle-in-baltimore/"
-        },
-        {
-          "title": "Maryland men’s basketball vs. South Carolina preview",
-          "source": "Testudo Times",
-          "url": "https://www.testudotimes.com/maryland-terps-basketball/97168/maryland-mens-basketball-vs-south-carolina-preview"
+          "title": "Longhorns Daily News: Texas lands three Walter Camp first-team All-Americans for first time since 2009",
+          "source": "Burnt Orange Nation",
+          "url": "https://www.burntorangenation.com/texas-longhorns-football/108911/texas-longhorns-walter-camp-all-americans"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "montana tech football",
+      "title": "rosie o'donnell",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sat, 19 Dec 2026 09:50:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sat, 19 Dec 2026 13:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Know Before You Go: 2026 NAIA Football National Championship Game in Fort Worth",
-          "source": "NAIA",
-          "url": "https://www.naia.org/news/football/know-before-you-go-2026-naia-football-national-championship-game-in-fort-worth/"
+          "title": "Rosie O’Donnell Says She’s ‘So Proud’ of Daughter Chelsea After She Is Released from Prison",
+          "source": "People.com",
+          "url": "https://people.com/rosie-odonnell-says-so-proud-daughter-chelsea-after-she-is-released-from-prison-12395461"
         },
         {
-          "title": "'Here for one reason': Montana Tech football locked in on eve of national championship",
-          "source": "MontanaSports.com",
-          "url": "https://www.montanasports.com/college/frontier-conference/here-for-one-reason-montana-tech-football-locked-in-on-eve-of-national-championship"
+          "title": "Chelsea O'Donnell released from prison after drug conviction, probation violation",
+          "source": "WLUK",
+          "url": "https://fox11online.com/news/local/northwoods/chelsea-odonnell-released-from-prison-after-drug-conviction-probation-violation-rosie-odonnell-marinette-county"
         },
         {
-          "title": "How to watch the Montana State and Montana Tech football games on Saturday, Dec. 19",
-          "source": "KPAX News",
-          "url": "https://www.kpax.com/college/how-to-watch-the-montana-state-and-montana-tech-football-games-on-saturday-dec-19"
+          "title": "Rosie O’Donnell Reacts After Daughter Chelsea’s Prison Release",
+          "source": "E! News",
+          "url": "https://www.eonline.com/news/1438959/rosie-odonnell-shares-reaction-after-daughter-chelseas-prison-release"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "virgil van dijk",
+      "title": "jack nicklaus",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 09:50:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sat, 19 Dec 2026 13:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Virgil van Dijk unlikely to make Liverpool injury return against Tottenham, says Andoni Iraola",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7872892/2026/12/18/van-dijk-injury-liverpool-tottenham-gravenberch/"
+          "title": "Cam Young claims Jack Nicklaus gives him a hard time when he plays poorly at one PGA Tour event",
+          "source": "Yahoo",
+          "url": "https://uk.sports.yahoo.com/news/cam-young-claims-jack-nicklaus-183000233.html"
         },
         {
-          "title": "Iraola on Tottenham Test, Van Dijk & Gravenberch Fitness and January Transfers",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/iraola-tottenham-test-van-dijk-143323389.html"
+          "title": "Cam Young claims Jack Nicklaus gives him a hard time when he plays poorly at one PGA Tour event",
+          "source": "HITC",
+          "url": "https://www.hitc.com/cam-young-claims-jack-nicklaus-gives-him-a-hard-time-when-he-plays-poorly-at-one-pga-tour-event/"
         },
         {
-          "title": "Iraola on injuries, Nyoni and Spurs",
-          "source": "AOL.com",
-          "url": "https://www.aol.com/articles/iraola-injuries-nyoni-spurs-143308000.html"
+          "title": "Five years of dominance: How Scottie Scheffler’s run stacks up against Tiger Woods",
+          "source": "PGA Tour",
+          "url": "https://www.pgatour.com/article/news/latest/2026/12/16/how-do-scottie-scheffler-and-tiger-woods-dominant-runs-compare"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "christian pulisic",
+      "title": "cam coleman",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 09:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 13:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Christian Pulisic set to make history with next goal after 151 appearances for Milan and stunning resurgenc...",
-          "source": "World Soccer Talk",
-          "url": "https://worldsoccertalk.com/news/christian-pulisic-set-to-make-history-with-next-goal-after-151-appearances-for-milan-and-stunning-resurgence-under-ruben-amorim/"
+          "title": "Steve Sarkisian believes the dam is about to break for Texas WR Cam Coleman",
+          "source": "Burnt Orange Nation",
+          "url": "https://www.burntorangenation.com/texas-longhorns-football/109095/cam-coleman-steve-sarkisian-college-football-playoff"
         },
         {
-          "title": "Pulisic Gives AC Milan 1-0 Lead Against Como at San Siro",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/pulisic-milan-como-san-siro"
+          "title": "Sarkisian: \"The dam's about to break\" with Cam Coleman",
+          "source": "On3",
+          "url": "https://www.on3.com/teams/texas-longhorns/news/sarkisian-the-dams-about-to-break-with-cam-coleman/"
         },
         {
-          "title": "🇺🇸 Pulisic rises to occasion again against top competition",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/pulisic-rises-occasion-again-against-180200437.html"
+          "title": "'Look Out!' Texas Longhorns Need Star Receiver To 'Break The Dam' In Playoffs",
+          "source": "roundtable.io",
+          "url": "https://roundtable.io/sports/ncaa/texas-longhorns/football/look-out-texas-longhorns-need-star-receiver-to-break-the-dam-in-playoffs"
         }
       ],
       "previousRank": null,
@@ -138,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "flames vs panthers",
+      "title": "stephenville football",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 13:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Flames at Panthers projected lineups",
-          "source": "NHL.com",
-          "url": "https://www.nhl.com/news/calgary-flames-florida-panthers-game-preview-december-19-2026"
+          "title": "Lindale fans show team spirit ahead of Eagles state championship game",
+          "source": "KETK.com",
+          "url": "https://www.ketk.com/sports/local-sports/lindale-fans-show-team-spirit-ahead-of-eagles-state-championship-game/"
         },
         {
-          "title": "Calgary Flames vs Florida Panthers Prediction, Picks & Odds | 19 Dec 2026",
-          "source": "Sportsgambler",
-          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/calgary-flames-vs-florida-panthers-prediction-odds-2026-12-19/"
+          "title": "How to watch Lindale vs. Stephenville in 4A Division I football state championship",
+          "source": "KXAN Austin",
+          "url": "https://www.kxan.com/news/texas/how-to-watch-lindale-vs-stephenville-in-4a-division-i-football-state-championship/"
         },
         {
-          "title": "Friday Clowder Chat: Panthers Open Forum",
-          "source": "Litter Box Cats",
-          "url": "https://www.litterboxcats.com/florida-panthers-friday-clowder-chat-prospects-nhl-2/"
+          "title": "Meet the Coordinators: Matt Cochran leads the Lindale offense, Chad Cooper guides the Eagle defense",
+          "source": "Tyler Morning Telegraph",
+          "url": "https://tylerpaper.com/2026/12/16/meet-the-coordinators-matt-cochran-leads-the-lindale-offense-chad-cooper-guides-the-eagle-defense/"
         }
       ],
       "previousRank": null,
@@ -171,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "taylor sheridan new streaming show",
+      "title": "bryan battle",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 19 Dec 2026 13:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "He’s One of the Biggest Names in TV. His Shows Are a Hit With One Demographic in Particular. I Think I Know Why.",
-          "source": "Slate",
-          "url": "https://slate.com/culture/2026/12/tulsa-king-frisco-yellowstone-landman-1923-taylor-sheridan-tv-shows.html"
+          "title": "Boris Mbarga Atangana eyes finish as Bryan Battle seeks a statement at PFL Lyon",
+          "source": "Sherdog",
+          "url": "https://www.sherdog.com/news/news/Boris-Mbarga-Atangana-eyes-finish-as-Bryan-Battle-seeks-a-statement-at-PFL-Lyon-204051"
         },
         {
-          "title": "‘Frisco King’ Review: Samuel L. Jackson Comes to Texas",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/arts-culture/television/frisco-king-review-samuel-l-jackson-comes-to-texas-b9074445"
+          "title": "Prediction, pick for Boris Atangana vs. Bryan Battle at PFL Lyon",
+          "source": "DraftKings Network",
+          "url": "https://dknetwork.draftkings.com/2026/12/19/prediction-pick-for-boris-atangana-vs-bryan-battle-at-pfl-lyon/"
         },
         {
-          "title": "‘Landman’ Can Wait, Taylor Sheridan Has a New No. 1 Show on Streaming",
-          "source": "Collider",
-          "url": "https://collider.com/taylor-sheridan-frisco-king-paramount-plus-number-1-streaming-debut/"
+          "title": "Bryan Battle Submits, Ends Unbeaten Record of Boris Atangana",
+          "source": "MMANews.com",
+          "url": "https://www.mmanews.com/article/bryan-battle-submits-unbeaten-boris-atangana"
         }
       ],
       "previousRank": null,
@@ -204,58 +204,91 @@
       "previousTrafficValue": null
     },
     {
-      "title": "wsl",
+      "title": "rasean jones",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 19 Dec 2026 13:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Olympic Gold Medalist Earns 2026 WSL Rookie of the Year",
-          "source": "SURFER Magazine",
-          "url": "https://www.surfer.com/news/olympic-gold-medalist-kauli-vaast-2026-wsl-rookie-of-the-year"
+          "title": "Rasean Jones: The person behind Boise State's rising star",
+          "source": "KTVB",
+          "url": "https://www.ktvb.com/video/sports/ncaa/ncaaf/boise-state-football/rasean-jones-the-person-behind-boise-states-rising-star/277-ac7837c9-a7f0-4594-999b-b6a4ceb1f82c"
         },
         {
-          "title": "World Surf League announces 2027 Championship Tour schedule, ending at Pipeline",
-          "source": "KHON2",
-          "url": "https://www.khon2.com/sports/world-surf-league-announces-2027-championship-tour-schedule-ending-at-pipeline/"
+          "title": "The Boise State Freshman Texas Can't Afford to Lose Sight Of",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/boise-state-freshman-texas-cant-173001338.html"
         },
         {
-          "title": "World Surf League Announces 2027 Championship Tour Schedule",
-          "source": "Surf News Network",
-          "url": "https://www.surfnewsnetwork.com/world-surf-league-announces-2027-championship-tour-schedule/"
+          "title": "ESPN tabs former Baker football star Rasean Jones as a top freshman",
+          "source": "Baker City Herald",
+          "url": "https://bakercityherald.com/2026/12/15/espn-tabs-former-baker-football-star-rasean-jones-as-a-top-freshman/"
         }
       ],
-      "previousRank": 10,
-      "rankChange": 3,
-      "trendStatus": "Rising",
-      "previousTraffic": "500+",
-      "previousTrafficValue": 500
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "ferris state football game today",
+      "title": "wisconsin vs auburn",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sat, 19 Dec 2026 13:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
+        {
+          "title": "Bad Boy Mowers Series Preview: Wisconsin Badgers vs. Auburn Tigers",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/wisconsin/article/wisconsin-badgers-greg-gard-auburn-tigers-bad-boy-mowers-series-294541634/"
+        },
+        {
+          "title": "Five Things to Know: Wisconsin to play Auburn in Nashville",
+          "source": "Wisconsin Badgers",
+          "url": "https://uwbadgers.com/news/2026/12/17/mens-basketball-five-things-to-know-wisconsin-to-play-auburn-in-nashville"
+        },
+        {
+          "title": "Watch Wisconsin vs Auburn basketball today; time, TV, streaming",
+          "source": "Milwaukee Journal Sentinel",
+          "url": "https://www.jsonline.com/story/sports/college/uw/2026/12/19/watch-wisconsin-vs-auburn-basketball-today-time-tv-streaming/93302945007/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "harding football",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sat, 19 Dec 2026 13:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "DII football championship: Live updates, score for Ferris State-Harding",
+          "source": "NCAA.com",
+          "url": "https://www.ncaa.com/live-updates/football/d2/dii-football-championship-live-updates-score-ferris-state-harding"
+        },
         {
           "title": "Detroit Cass Tech alum front and center as Ferris State goes for fifth title",
           "source": "The Detroit News",
           "url": "https://www.detroitnews.com/story/sports/college/2026/12/18/ferris-state-detroit-jarvis-windom-division-2-national-championship-game-harding/93291019007/"
-        },
-        {
-          "title": "How Ferris State, Harding set up a rematch for the DII football championship",
-          "source": "NCAA.com",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-12/how-ferris-state-harding-set-rematch-dii-football-championship"
         },
         {
           "title": "Planes, buses and Bulldog pride: Ferris State superfans head to Texas for title game",
@@ -270,63 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "l.j. phillips jr.",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sat, 19 Dec 2026 09:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Licensable picture: Iowa running backs L.J. Phillips Jr. (21) and Iowa and Braeden Jackson (22) celebrate Phillips Jr.’s touchdown against Tennessee",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/iowa-running-backs-lj-phillips-jr-21-and-iowa-and-braeden-jackson-22-celebrate-phillips-jrs-touchdown-against-tennessee/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MjY1MjQ"
-        },
-        {
-          "title": "Licensable picture: NCAA Basketball: Hall of Fame Series-Boston-Syracuse at Providence",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/ncaa-basketball-hall-of-fame-series-boston-syracuse-at-providence/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MjY0Njk"
-        },
-        {
-          "title": "Licensable picture: Tennessee players warm up before a College Football Playoff first-round game between Tennessee and Iowa in Neyland Stadium in",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/tennessee-players-warm-up-before-a-college-football-playoff-first-round-game-between-tennessee-and-iowa-in-neyland-stadium-in/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MjY0NTc"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "lj phillips",
+      "title": "will muschamp",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 09:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 13:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Why L.J. Phillips Jr. embodies Iowa football's 2026 comeback story",
-          "source": "Hawk Central",
-          "url": "https://www.hawkcentral.com/story/sports/college/iowa/football/2026/12/18/iowa-football-lj-phillips-college-football-playoff-hawkeyes-tennessee/93222575007/"
+          "title": "Will Muschamp says 'I'm good' on being a head coach again, compares coaching under Sark to Mack Brown days",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/texas/article/will-muschamp-says-im-good-on-being-a-head-coach-again-compares-coaching-under-sark-to-mack-brown-days-294437015/"
         },
         {
-          "title": "Nebraska Iowa Football",
-          "source": "TelegraphHerald.com",
-          "url": "https://www.telegraphherald.com/upload_photos/image_7a389939-473d-5fa1-94b8-bb586a51c615.html"
-        },
-        {
-          "title": "Phillips knows ground game will be key against Vols",
+          "title": "Ten defensive freshmen or sophomores Will Muschamp is excited about at Texas",
           "source": "On3",
-          "url": "https://www.on3.com/teams/iowa-hawkeyes/news/phillips-iowa-football-tennessee-vols-key/"
+          "url": "https://www.on3.com/teams/texas-longhorns/news/ten-defensive-freshmen-or-sophomores-will-muschamp-is-excited-about-at-texas/"
+        },
+        {
+          "title": "What Steve Sarkisian learned about Will Muschamp this year",
+          "source": "Burnt Orange Nation",
+          "url": "https://www.burntorangenation.com/texas-longhorns-football/108978/will-muschamp-steve-sarksian-texas-longhorns"
         }
       ],
       "previousRank": null,
@@ -336,30 +336,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সোনার দাম",
+      "title": "pakistanis",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sat, 19 Dec 2026 10:00:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 19 Dec 2026 13:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "দেশে আজ যে দামে বিক্রি হচ্ছে সোনার ভরি",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/business/2026/12/19/1782214"
+          "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels"
         },
         {
-          "title": "ভরিতে ৩ হাজার ১৫০ টাকা কমল স্বর্ণের দাম",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/976412"
+          "title": "Pakistan Must Confront The India–Taliban Terror Nexus In Balochistan",
+          "source": "The Friday Times",
+          "url": "https://www.thefridaytimes.com/17-Dec-2026/pakistan-must-confront-india-taliban-terror-nexus-balochistan"
         },
         {
-          "title": "দেশে স্বর্ণের দামে বড় পতন, ভরিতে ৩ হাজার ১৫০ টাকা",
-          "source": "The Bangladesh Today",
-          "url": "https://thebangladeshtoday.com/bangla/bangladesh/2026/12/19/176701"
+          "title": "Bugti says evidence of India-Afghanistan terror nexus exists",
+          "source": "Minute Mirror",
+          "url": "https://minutemirror.com.pk/bugti-says-evidence-of-india-afghanistan-terror-nexus-exists-673406/"
         }
       ],
       "previousRank": null,
@@ -369,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "altrincham vs boreham wood",
+      "title": "gerard martín",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 13:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Altrincham vs Boreham Wood – Match Preview & Live Updates",
-          "source": "Fan Banter",
-          "url": "https://fanbanter.co.uk/altrincham-vs-boreham-wood-match-preview-live-updates/"
+          "title": "📸 ¡Antes Dortmund, ahora Barça! Roja a un crack por patada en la cara",
+          "source": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/dortmund-bar%C3%A7a-roja-crack-patada-211300101.html"
         },
         {
-          "title": "Boreham Wood Visit Altrincham as National League Leaders",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/boreham-wood-visit-altrincham"
+          "title": "Roja directa: así fue la expulsión de Gerard Martin en el Barca vs Real Sociedad",
+          "source": "365Scores",
+          "url": "https://www.365scores.com/es/news/roja-directa-barca-gerard-martin/"
         },
         {
-          "title": "Boreham Wood Carry Strong Form Into Altrincham Clash",
-          "source": "BeritaJejaring.co.id",
-          "url": "https://beritajejaring.co.id/en/boreham-wood-altrincham-clash"
+          "title": "Gerard Martín es expulsado por una patada en la cara a Gorrotxategi que le manda al hospital",
+          "source": "OkDiario",
+          "url": "https://okdiario.com/deportes/var-salva-hernandez-maeso-expulsa-gerard-martin-patada-cara-gorrotxategi-21436441"
         }
       ],
       "previousRank": null,
@@ -402,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "gemini helium ai",
+      "title": "fc barcelona vs real sociedad lineups",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 12:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Google introduces Gemini Helium, a faster and cheaper model for heavy workloads - GSMArena.com news",
-          "source": "GSMArena.com",
-          "url": "https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php"
+          "title": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et"
         },
         {
-          "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
-          "source": "9to5Google",
-          "url": "https://9to5google.com/2026/12/18/gemini-helium/"
+          "title": "Barcelona v Real Sociedad LIVE - La Liga build-up and team news as league top scorer Raphinha starts for Barca",
+          "source": "TNT Sports",
+          "url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/fc-barcelona-real-sociedad_mtc21891313/live-commentary.shtml"
         },
         {
-          "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
-          "source": "SiliconANGLE",
-          "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
+          "title": "Why Barcelona inviting Catalonia’s separatist ex-president is a big deal in Spain - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7872619/2026/12/19/barcelona-puigdemont-invite-catalonia-independence/"
         }
       ],
       "previousRank": null,
@@ -435,30 +435,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "nico paz",
+      "title": "barca match",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 09:30:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 12:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Nico Paz: el cierre de un año fantástico a nivel personal y la chance de terminar en zona de Champions con el Como",
-          "source": "Olé",
-          "url": "https://www.ole.com.ar/futbol-internacional/italia/nico-paz-milan-seleccion-argentina-ano-serie-partido_0_NXoTZo7ZIq.html"
+          "title": "Bayern 4-2 Barça: Tough night in Munich",
+          "source": "FC Barcelona",
+          "url": "https://www.fcbarcelona.com/en/football/womens-football/news/4624944/bayern-4-2-barca-tough-night-in-munich"
         },
         {
-          "title": "Vota en la encuesta, ¿venderías a Endrick para fichar a Nico Paz con ese dinero?",
-          "source": "Defensa Central",
-          "url": "https://defensacentral.com/actualidad/vota-en-encuesta-venderias-endrick-fichar-nico-paz-con-ese-dinero_348164_102.html"
+          "title": "Bayern Munich 4-2 Barcelona, Women’s Champions League: Barça Femení suffer tough defeat in league phase finale",
+          "source": "Barca Blaugranes",
+          "url": "https://www.barcablaugranes.com/barcelona-women/141123/bayern-munich-barcelona-womens-champions-league-final-score-match-report-recap-reactions"
         },
         {
-          "title": "Nico Paz reveló por qué rechazó a Real Madrid",
-          "source": "El Crack Deportivo",
-          "url": "https://elcrackdeportivo.com.ar/futbolinternacional/nico-paz-revelo-por-que-rechazo-a-real-madrid-20261219-0023.html"
+          "title": "Licensable picture: GER, München, FC Bayern München vs FC Barcelona, Womens Champions League, Fussball, UEFA, Spielzeit 2026/2027, uhlsport Park, 6. Spieltag",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/ger-munchen-fc-bayern-munchen-vs-fc-barcelona-womens-champions-league-fussball-uefa-spielzeit-20262027-uhlsport-park-6-spieltag/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBCWEVKT1A"
         }
       ],
       "previousRank": null,
@@ -468,30 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ac milan",
+      "title": "raphinha",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 19 Dec 2026 09:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 12:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Milan vs Como Prediction, Betting Tips, Odds & Lineups (19 Dec 2026)",
-          "source": "FootballPredictions.com",
-          "url": "https://footballpredictions.com/footballpredictions/serieapredictions/milan-vs-como-prediction-19-12-2026/"
+          "title": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et"
         },
         {
-          "title": "Preview: AC Milan vs Como - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-como-prediction-team-news-lineups_611313.html"
+          "title": "Gerard Martín sent off and out of the Espanyol derby",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/gerard-martin-sent-off-and-out-of-the-espanyol-derby-ae3a5a"
         },
         {
-          "title": "'People said Leicester would fall away' - Cesc Fabregas talks up Lazio's Scudetto hopes and praises Ruben Amorim's AC Milan before Serie A showdown",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-us/news/cesc-fabregas-lazio-title-race-ac-milan-serie-a-como/bltcd5915e9fadfb76a"
+          "title": "😒 Barça's week of red cards could undo Raphinha's brilliant blitz",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/en/news/barcas-week-of-red-cards-could-undo-raphinhas-brilliant-blitz-43993607"
         }
       ],
       "previousRank": null,
@@ -501,30 +501,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "afc bournemouth vs coventry city fc standings",
+      "title": "mikel oyarzabal",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Sat, 19 Dec 2026 09:10:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 19 Dec 2026 12:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Bournemouth vs. Coventry (19 Dec, 2026) Live Score",
-          "source": "ESPN India",
-          "url": "https://www.espn.in/football/match/_/gameId/401878740"
+          "title": "Reus se rindió al campeón del Mundo",
+          "source": "MARCA",
+          "url": "https://www.marca.com/futbol/copa-rey/2026/12/17/reus-rindio-campeon-mundo.html"
         },
         {
-          "title": "Bournemouth 1-1 Coventry: Tatsuhiro Sakamoto's late header earns Sky Blues first away point of season",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/13623819/bournemouth-1-1-coventry-tatsuhiro-sakamotos-late-header-earns-sky-blues-first-away-point-of-season"
+          "title": "El alcalde de Antequera quiere hacer un homenaje a Mikel Oyarzabal",
+          "source": "Noticias de Gipuzkoa",
+          "url": "https://www.noticiasdegipuzkoa.eus/reala/2026/12/19/alcalde-antequera-quiere-homenaje-mikel-11874140.html"
         },
         {
-          "title": "Bournemouth vs Coventry Prediction, Betting Tips, Odds & Lineups (19 Dec 2026)",
-          "source": "FootballPredictions.com",
-          "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/bournemouth-vs-coventry-prediction-19-12-2026/"
+          "title": "El campeón del mundo de fútbol con España que acabó ovacionado en el Estadi Municipal de Reus",
+          "source": "Diari de Tarragona",
+          "url": "https://www.diaridetarragona.com/deportes/reus-fc-reddis/278486/campeon-mundo-futbol-espana-acabo-ovacionado-estadi-municipal-reus.html"
         }
       ],
       "previousRank": null,
@@ -534,30 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "osasuna vs villarreal",
+      "title": "rb leipzig vs borussia dortmund standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sat, 19 Dec 2026 09:00:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 19 Dec 2026 11:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Preview: Osasuna vs Villarreal - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html"
+          "title": "RB Leipzig 2-0 Borussia Dortmund: Leverkusen top Bundesliga going into 2027",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c3j4rjrj7qqxt"
         },
         {
-          "title": "Osasuna-Villarreal, Saturday: Villarreal arrive with four absences",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/osasuna-villarreal-saturday-villarreal-arrive-with-four-43d292"
+          "title": "BVB Falls at Leipzig, Loses Top Spot in the Table",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/bvb-falls-leipzig-loses-top-192000457.html"
         },
         {
-          "title": "Osasuna Hosts Villarreal After Copa del Rey Exits in Spain",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/osasuna-hosts-villarreal-copa-exits"
+          "title": "Match Preview: Borussia Dortmund travel to RB Leipzig",
+          "source": "Fear The Wall",
+          "url": "https://www.fearthewall.com/bvb-league/25643/match-preview-borussia-dortmund-travel-to-rb-leipzig"
         }
       ],
       "previousRank": null,
@@ -567,30 +567,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rb leipzig vs dortmund",
+      "title": "saint-pierre milizac vs psg",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Sat, 19 Dec 2026 08:50:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 11:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Bundesliga-Liveticker: RB Leipzig trifft auf Borussia Dortmund - Alle Highlights!",
-          "source": "ZDFheute",
-          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/rb-leipzig-borussia-dortmund-liveticker-bundesliga-highlights-saison-2026-27-102.html"
+          "title": "Saint-Pierre Milizac vs Paris Saint-Germain: Coupe de France stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c933gkgkxmpnt"
         },
         {
-          "title": "Zwei kranke Spieler, zwei Überraschungen gegen den BVB",
-          "source": "RBLive",
-          "url": "https://rblive.de/news/rb-aufstellung-gegen-den-bvb-zwei-kranke-spieler-zwei-uberraschungen-gegen-den-bvb-4377037"
+          "title": "Saint-Pierre Milizac vs. PSG Lineups, Live Stream, How & Where to Watch Coupe de France on TV",
+          "source": "Athlon Sports",
+          "url": "https://athlonsports.com/soccer/saint-pierre-milizac-vs-psg-lineups-live-stream-how-where-to-watch-coupe-de-france-on-tv"
         },
         {
-          "title": "Borussia Dortmund trifft auf Leipzig: Demichelis wartet seit 13 Jahren auf seine Rache am BVB",
-          "source": "DerWesten",
-          "url": "https://www.derwesten.de/sport/fussball/bvb/borussia-dortmund-bvb-martin-demichelis-rb-leipzig-malaga-id302217448.html"
+          "title": "Hakimi leads PSG absentees for Coupe de France tie",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/hakimi-leads-psg-absentees-for-coupe-de-france-tie/bltd99158393f16a601"
         }
       ],
       "previousRank": null,
@@ -600,63 +600,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "laura wolvaardt",
+      "title": "serie a",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 19 Dec 2026 08:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 19 Dec 2026 11:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "South Africa fined for slow over-rate in first Women's ODI against India",
-          "source": "CricTracker",
-          "url": "https://www.crictracker.com/cricket-news/south-africa-fined-for-slow-over-rate-in-first-womens-odi-against-india-4045/"
+          "title": "Roma-Juventus, le formazioni ufficiali: Hermoso c'è, Yildiz no",
+          "source": "365Scores",
+          "url": "https://www.365scores.com/it/news/serie-a/roma-juventus-le-formazioni-ufficiali-hermoso-c-e-yildiz-no/"
         },
         {
-          "title": "South Africa women fined 10 percent of match fee for slow over-rate against India",
-          "source": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/south-africa-women-fined-10-percent-of-match-fee-for-slow-over-rate-against-india/articleshow/136848912.cms"
+          "title": "Roma: Rensch convocato per la Juve, tifosi contro Figc e Aia",
+          "source": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/19/roma-rensch-convocato-per-la-juve-tifosi-contro-figc-e-aia_2bf38e1f-78fb-4498-a45c-53a617643c69.html"
         },
         {
-          "title": "SOUTH AFRICA FINED FOR SLOW OVER-RATE IN FIRST WOMEN’S ODI AGAINST INDIA",
-          "source": "ICC",
-          "url": "https://www.icc-cricket.com/media-releases/south-africa-fined-for-slow-over-rate-in-first-women-s-odi-against-india"
+          "title": "Calciomercato Roma, prima dei rinforzi Gasperini chiede più gol a Dybala",
+          "source": "DiariodelWeb.it",
+          "url": "https://diariodelweb.it/sport/calcio/calciomercato/calciomercato-roma-gasperini-dybala-gol-gennaio/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 2,
+      "rankChange": -7,
+      "trendStatus": "Falling",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
-      "title": "liverpool vs spurs",
+      "title": "french cup",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Sat, 19 Dec 2026 08:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 19 Dec 2026 11:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Liverpool v Tottenham LIVE: Match stats, score updates & live text commentary from the Premier League",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t"
+          "title": "Match : Milizac/PSG (0-1), le but d'Akliouche en video",
+          "source": "CulturePSG",
+          "url": "https://www.culturepsg.com/news/match/milizac-psg-0-1-le-but-d-akliouche-en-video/61966"
         },
         {
-          "title": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur"
+          "title": "Onze de départ à Francis Le Blé",
+          "source": "Paris Saint-Germain",
+          "url": "https://www.psg.fr/content/onze-de-depart-a-francis-le-ble-milizac-psg-coupe-de-france-2026-2027/"
         },
         {
-          "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league"
+          "title": "Ousmane Dembelé laissé au repos et chambré par un joueur amateur : \"Il a peur de m'affronter\", lance le défenseur d'un club breton qui défie le PSG en coupe de France",
+          "source": "ladepeche.fr",
+          "url": "https://www.ladepeche.fr/2026/12/19/ousmane-dembele-laisse-au-repos-et-chambre-par-un-joueur-amateur-il-a-peur-de-maffronter-lance-le-defenseur-dun-club-breton-qui-defie-le-psg-en-coupe-13712343.php"
         }
       ],
       "previousRank": null,
