@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-19T13:59:49.154057+00:00",
+  "updatedAt": "2026-12-19T18:15:53.126271+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 20,
+  "historySnapshots": 21,
   "feedErrors": [],
   "trends": [
     {
-      "title": "college gameday today",
+      "title": "south carolina vs maryland",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 19 Dec 2026 05:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 19 Dec 2026 10:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "College GameDay announces celebrity guest picker for Iowa-Tennessee broadcast",
+          "title": "Countdown to tipoff: South Carolina at Maryland",
           "source": "247Sports",
-          "url": "https://247sports.com/college/tennessee/article/college-gameday-announces-celebrity-guest-picker-for-iowa-tennessee-broadcast-leanne-morgan-kirk-herbstreit-nick-saban-rece-davis-desmond-howard-pat-mcafee-294525181/"
+          "url": "https://247sports.com/college/south-carolina/article/preview-south-carolina-gamecocks-basketball-maryland-terrapins-294585394/"
         },
         {
-          "title": "ESPN sets wall-to-wall studio programming for the CFP First Round",
-          "source": "ESPN Press Room",
-          "url": "https://espnpressroom.com/press-release/espn-sets-wall-to-wall-studio-programming-for-the-cfp-first-round/"
+          "title": "South Carolina Faces Maryland in Battle in Baltimore",
+          "source": "University of South Carolina Athletics",
+          "url": "https://gamecocksonline.com/news/2026/12/18/south-carolina-faces-maryland-in-battle-in-baltimore/"
         },
         {
-          "title": "Highlights from ‘College GameDay’ in Provo ahead of BYU-Indiana",
-          "source": "Deseret News",
-          "url": "https://www.deseret.com/sports/2026/12/18/byu-indiana-college-football-playoff-espn-college-gameday-highlights-2026/"
+          "title": "Maryland men’s basketball vs. South Carolina preview",
+          "source": "Testudo Times",
+          "url": "https://www.testudotimes.com/maryland-terps-basketball/97168/maryland-mens-basketball-vs-south-carolina-preview"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "forecasters el nino winter predictions",
+      "title": "montana tech football",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 05:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sat, 19 Dec 2026 09:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "El Niño and a storm will decide your white Christmas. These maps show where and when",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2026/12/17/weather/el-nino-snow-storm-white-christmas-climate"
+          "title": "Know Before You Go: 2026 NAIA Football National Championship Game in Fort Worth",
+          "source": "NAIA",
+          "url": "https://www.naia.org/news/football/know-before-you-go-2026-naia-football-national-championship-game-in-fort-worth/"
         },
         {
-          "title": "Will you have a white Christmas? See the latest forecast",
-          "source": "AccuWeather",
-          "url": "https://www.accuweather.com/en/winter-weather/white-christmas-forecast-2026-where-it-will-snow/1974130"
+          "title": "'Here for one reason': Montana Tech football locked in on eve of national championship",
+          "source": "MontanaSports.com",
+          "url": "https://www.montanasports.com/college/frontier-conference/here-for-one-reason-montana-tech-football-locked-in-on-eve-of-national-championship"
         },
         {
-          "title": "Which parts of the US are in luck for a White Christmas and which aren't?",
-          "source": "FOX Weather",
-          "url": "https://www.foxweather.com/weather-news/which-parts-us-luck-white-christmas-exclusive-forecast"
+          "title": "How to watch the Montana State and Montana Tech football games on Saturday, Dec. 19",
+          "source": "KPAX News",
+          "url": "https://www.kpax.com/college/how-to-watch-the-montana-state-and-montana-tech-football-games-on-saturday-dec-19"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "harvey barnes",
+      "title": "virgil van dijk",
       "region": "Global",
       "geo": "US",
       "rank": 3,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 05:40:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 09:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "📈 Newcastle attacker climbs PL top scorer charts with excellent free-kick",
+          "title": "Virgil van Dijk unlikely to make Liverpool injury return against Tottenham, says Andoni Iraola",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7872892/2026/12/18/van-dijk-injury-liverpool-tottenham-gravenberch/"
+        },
+        {
+          "title": "Iraola on Tottenham Test, Van Dijk & Gravenberch Fitness and January Transfers",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/newcastle-attacker-climbs-pl-top-133200342.html"
+          "url": "https://sports.yahoo.com/soccer/articles/iraola-tottenham-test-van-dijk-143323389.html"
         },
         {
-          "title": "📈 Newcastle attacker climbs PL top scorer charts with excellent free-kick",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/news/newcastle-attacker-climbs-pl-top-scorer-charts-with-excellent-free-kick-43991050"
-        },
-        {
-          "title": "Brentford vs Newcastle United: Premier League preview, team news, stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c6174j4jk12jt"
+          "title": "Iraola on injuries, Nyoni and Spurs",
+          "source": "AOL.com",
+          "url": "https://www.aol.com/articles/iraola-injuries-nyoni-spurs-143308000.html"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "sassuolo vs parma",
+      "title": "christian pulisic",
       "region": "Global",
       "geo": "US",
       "rank": 4,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 05:30:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 09:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Preview: Sassuolo vs Parma - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-parma-prediction-team-news-lineups_611375.html"
+          "title": "Christian Pulisic set to make history with next goal after 151 appearances for Milan and stunning resurgenc...",
+          "source": "World Soccer Talk",
+          "url": "https://worldsoccertalk.com/news/christian-pulisic-set-to-make-history-with-next-goal-after-151-appearances-for-milan-and-stunning-resurgence-under-ruben-amorim/"
         },
         {
-          "title": "Sassuolo vs Parma: TV channel, live stream and kick-off time",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/watch-sassuolo-vs-parma-calcio-1913-live-today-tv-channel-and-live-stream/blt19600ddddf69947b"
+          "title": "Pulisic Gives AC Milan 1-0 Lead Against Como at San Siro",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/pulisic-milan-como-san-siro"
         },
         {
-          "title": "SERIE A ENILIVE | SQUAD LIST FOR SASSUOLO VS. PARMA",
-          "source": "www.parmacalcio1913.com",
-          "url": "https://www.parmacalcio1913.com/en/main-news/serie-a-enilive-squad-list-for-sassuolo-parma"
+          "title": "🇺🇸 Pulisic rises to occasion again against top competition",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/pulisic-rises-occasion-again-against-180200437.html"
         }
       ],
       "previousRank": null,
@@ -138,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "nvidia investment returns by 2027",
+      "title": "flames vs panthers",
       "region": "Global",
       "geo": "US",
       "rank": 5,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Sat, 19 Dec 2026 05:30:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street",
-          "source": "The Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/19/nvidia-stock-worth-this-much-by-year-end-2027-wall-street/"
+          "title": "Flames at Panthers projected lineups",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/calgary-flames-florida-panthers-game-preview-december-19-2026"
         },
         {
-          "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/business/finance/ai-euphoria-anxiety-nvidias-turbulent-2026-five-charts-2026-12-18/"
+          "title": "Calgary Flames vs Florida Panthers Prediction, Picks & Odds | 19 Dec 2026",
+          "source": "Sportsgambler",
+          "url": "https://www.sportsgambler.com/betting-tips/ice-hockey/calgary-flames-vs-florida-panthers-prediction-odds-2026-12-19/"
         },
         {
-          "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
-          "source": "Barron's",
-          "url": "https://www.barrons.com/articles/nvidia-stock-recovery-uphill-battle-0104c8a4"
+          "title": "Friday Clowder Chat: Panthers Open Forum",
+          "source": "Litter Box Cats",
+          "url": "https://www.litterboxcats.com/florida-panthers-friday-clowder-chat-prospects-nhl-2/"
         }
       ],
       "previousRank": null,
@@ -171,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "connections today",
+      "title": "taylor sheridan new streaming show",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 05:30:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "NYT Connections Answers for December 19, 2026",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/18/crosswords/connections-companion-1287.html"
+          "title": "He’s One of the Biggest Names in TV. His Shows Are a Hit With One Demographic in Particular. I Think I Know Why.",
+          "source": "Slate",
+          "url": "https://slate.com/culture/2026/12/tulsa-king-frisco-yellowstone-landman-1923-taylor-sheridan-tv-shows.html"
         },
         {
-          "title": "NYT Connections Answers for December 20, 2026",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/crosswords/connections-companion-1288.html"
+          "title": "‘Frisco King’ Review: Samuel L. Jackson Comes to Texas",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/arts-culture/television/frisco-king-review-samuel-l-jackson-comes-to-texas-b9074445"
         },
         {
-          "title": "NYT Connections hints today: Meanings for each word for Dec. 19, 2026",
-          "source": "Mashable",
-          "url": "https://mashable.com/entertainment/nyt-connections-hints-meanings-december-19-2026"
+          "title": "‘Landman’ Can Wait, Taylor Sheridan Has a New No. 1 Show on Streaming",
+          "source": "Collider",
+          "url": "https://collider.com/taylor-sheridan-frisco-king-paramount-plus-number-1-streaming-debut/"
         }
       ],
       "previousRank": null,
@@ -204,63 +204,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "belinda",
+      "title": "wsl",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 19 Dec 2026 05:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Esposa del hombre captado con Belinda afirma que la actriz la contactó: “Entérate que estamos aquí juntos”",
-          "source": "Univision",
-          "url": "https://www.univision.com/famosos/esposa-hombre-captado-belinda-afirma-actriz-envio-audio-enterate-que-estamos-aqui-juntos"
+          "title": "Olympic Gold Medalist Earns 2026 WSL Rookie of the Year",
+          "source": "SURFER Magazine",
+          "url": "https://www.surfer.com/news/olympic-gold-medalist-kauli-vaast-2026-wsl-rookie-of-the-year"
         },
         {
-          "title": "Esposa del supuesto novio de Belinda desata polémica al asegurar que aún siguen casados",
-          "source": "Infobae",
-          "url": "https://www.infobae.com/mexico/2026/12/18/esposa-del-supuesto-novio-de-belinda-desata-polemica-al-asegurar-que-aun-siguen-casados/"
+          "title": "World Surf League announces 2027 Championship Tour schedule, ending at Pipeline",
+          "source": "KHON2",
+          "url": "https://www.khon2.com/sports/world-surf-league-announces-2027-championship-tour-schedule-ending-at-pipeline/"
         },
         {
-          "title": "Belinda y la capa de invisibilidad de Harry Potter",
-          "source": "Excélsior",
-          "url": "https://www.excelsior.com.mx/opinion/gustavo-a-infante/belinda-y-capa-invisibilidad-harry-potter"
+          "title": "World Surf League Announces 2027 Championship Tour Schedule",
+          "source": "Surf News Network",
+          "url": "https://www.surfnewsnetwork.com/world-surf-league-announces-2027-championship-tour-schedule/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 10,
+      "rankChange": 3,
+      "trendStatus": "Rising",
+      "previousTraffic": "500+",
+      "previousTrafficValue": 500
     },
     {
-      "title": "solstice 2026",
+      "title": "ferris state football game today",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 19 Dec 2026 05:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Short Story",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/briefing/short-story.html"
+          "title": "Detroit Cass Tech alum front and center as Ferris State goes for fifth title",
+          "source": "The Detroit News",
+          "url": "https://www.detroitnews.com/story/sports/college/2026/12/18/ferris-state-detroit-jarvis-windom-division-2-national-championship-game-harding/93291019007/"
         },
         {
-          "title": "The winter solstice, the shortest day of the year, arrives Monday",
-          "source": "The Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/19/metro/when-is-winter-solstice-2026-december/"
+          "title": "How Ferris State, Harding set up a rematch for the DII football championship",
+          "source": "NCAA.com",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-12/how-ferris-state-harding-set-rematch-dii-football-championship"
         },
         {
-          "title": "Peak darkness arrives with the winter solstice on Monday, but it gets brighter from there",
-          "source": "PBS",
-          "url": "https://www.pbs.org/newshour/science/peak-darkness-arrives-with-the-winter-solstice-on-monday-but-it-gets-brighter-from-there"
+          "title": "Planes, buses and Bulldog pride: Ferris State superfans head to Texas for title game",
+          "source": "MLive.com",
+          "url": "https://www.mlive.com/sports/2026/12/planes-buses-and-bulldog-pride-ferris-state-superfans-head-to-texas-for-title-game.html"
         }
       ],
       "previousRank": null,
@@ -270,30 +270,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "westminster academy choir",
+      "title": "l.j. phillips jr.",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 05:20:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sat, 19 Dec 2026 09:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Fort Lauderdale high school choir turns flight delay into JetBlue performance seen by 12 million people",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/miami/news/fort-lauderdale-high-school-choir-turns-flight-delay-into-jetblue-performance-seen-by-12-million-people/"
+          "title": "Licensable picture: Iowa running backs L.J. Phillips Jr. (21) and Iowa and Braeden Jackson (22) celebrate Phillips Jr.’s touchdown against Tennessee",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/iowa-running-backs-lj-phillips-jr-21-and-iowa-and-braeden-jackson-22-celebrate-phillips-jrs-touchdown-against-tennessee/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MjY1MjQ"
         },
         {
-          "title": "South Florida high school choir that sang at the White House goes viral for a totally different performance",
-          "source": "NBC 6 South Florida",
-          "url": "https://www.nbcmiami.com/news/local/singing-high-school-choir-flight-viral-video/3902449/"
+          "title": "Licensable picture: NCAA Basketball: Hall of Fame Series-Boston-Syracuse at Providence",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/ncaa-basketball-hall-of-fame-series-boston-syracuse-at-providence/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MjY0Njk"
         },
         {
-          "title": "NBC 6. . South Florida students turn flight delay into viral Christmas concert with over 8 million views. \n\nA flight delay turned into an unforgettable holiday moment! After performing at the White House, choir students from Westminster Academy in Fort Lauderdale surprised fellow passengers with an impromptu Christmas performance. Their heartwarming video has gone viral on Instagram, reaching more than 8 million views and spreading holiday cheer around the world.\n\n#Christmas #Viral #Students #Choir #WestminsterAcademy",
-          "source": "Facebook",
-          "url": "https://www.facebook.com/NBC6SouthFlorida/videos/south-florida-students-turn-flight-delay-into-viral-christmas-concert-with-over/2634162723658427/"
+          "title": "Licensable picture: Tennessee players warm up before a College Football Playoff first-round game between Tennessee and Iowa in Neyland Stadium in",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/tennessee-players-warm-up-before-a-college-football-playoff-first-round-game-between-tennessee-and-iowa-in-neyland-stadium-in/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2MjY0NTc"
         }
       ],
       "previousRank": null,
@@ -303,30 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "dewalt saw blade recall",
+      "title": "lj phillips",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 19 Dec 2026 05:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 19 Dec 2026 09:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Black & Decker Recalls Over One Million of Certain DEWALT 10” Circular Saw Blades Due to Risk of Serious Injury from Puncture and Laceration Hazards | CPSC.gov",
-          "source": "CPSC.gov",
-          "url": "https://www.cpsc.gov/Recalls/2027/Black-Decker-Recalls-Over-One-Million-of-Certain-DEWALT-10-Circular-Saw-Blades-Due-to-Risk-of-Serious-Injury-from-Puncture-and-Laceration-Hazards"
+          "title": "Why L.J. Phillips Jr. embodies Iowa football's 2026 comeback story",
+          "source": "Hawk Central",
+          "url": "https://www.hawkcentral.com/story/sports/college/iowa/football/2026/12/18/iowa-football-lj-phillips-college-football-playoff-hawkeyes-tennessee/93222575007/"
         },
         {
-          "title": "Over 1 million DeWalt saw blades recalled after severe injuries",
-          "source": "FOX 8 News",
-          "url": "https://fox8.com/news/over-1-million-dewalt-saw-blades-recalled-after-severe-injuries/"
+          "title": "Nebraska Iowa Football",
+          "source": "TelegraphHerald.com",
+          "url": "https://www.telegraphherald.com/upload_photos/image_7a389939-473d-5fa1-94b8-bb586a51c615.html"
         },
         {
-          "title": "More than 1 million saw blades recalled in Canada, U.S. after consumer loses vision",
-          "source": "CTV News",
-          "url": "https://www.ctvnews.ca/business/article/more-than-1-million-saw-blades-recalled-in-canada-us-after-consumer-loses-vision/"
+          "title": "Phillips knows ground game will be key against Vols",
+          "source": "On3",
+          "url": "https://www.on3.com/teams/iowa-hawkeyes/news/phillips-iowa-football-tennessee-vols-key/"
         }
       ],
       "previousRank": null,
@@ -336,30 +336,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "leverkusen vs eintracht frankfurt",
+      "title": "সোনার দাম",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 05:50:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sat, 19 Dec 2026 10:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Preview: Bayer Leverkusen vs Eintracht Frankfurt - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html"
+          "title": "দেশে আজ যে দামে বিক্রি হচ্ছে সোনার ভরি",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/business/2026/12/19/1782214"
         },
         {
-          "title": "European Football Predictions This Weekend: December 19-20",
-          "source": "VSiN",
-          "url": "https://vsin.com/soccer/european-football-predictions-this-weekend-december-19-20/"
+          "title": "ভরিতে ৩ হাজার ১৫০ টাকা কমল স্বর্ণের দাম",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/976412"
         },
         {
-          "title": "Leverkusen-Frankfurt, Saturday: Leverkusen are missing three players",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/leverkusen-frankfurt-saturday-leverkusen-are-missing-three-779673"
+          "title": "দেশে স্বর্ণের দামে বড় পতন, ভরিতে ৩ হাজার ১৫০ টাকা",
+          "source": "The Bangladesh Today",
+          "url": "https://thebangladeshtoday.com/bangla/bangladesh/2026/12/19/176701"
         }
       ],
       "previousRank": null,
@@ -369,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "প্রধান বিচারপতি",
+      "title": "altrincham vs boreham wood",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 05:50:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "রাষ্ট্রের তিন অঙ্গের ‘সহাবস্থান’ তৈরি হচ্ছে, এক যুগ ধরে এ কথা বলাই যায়নি: প্রধানমন্ত্রী",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/zmy6qm4s34"
+          "title": "Altrincham vs Boreham Wood – Match Preview & Live Updates",
+          "source": "Fan Banter",
+          "url": "https://fanbanter.co.uk/altrincham-vs-boreham-wood-match-preview-live-updates/"
         },
         {
-          "title": "প্রধান বিচারপতিকে সম্মান জানাতে আসন ছেড়ে দাঁড়ালেন প্রধানমন্ত্রী তারেক রহমান",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827155/%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%9A%E0%A6%BE%E0%A6%B0%E0%A6%AA%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%A8-%E0%A6%9B%E0%A7%87%E0%A7%9C%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%81%E0%A7%9C%E0%A6%BE%E0%A6%B2%E0%A7%87%E0%A6%A8"
+          "title": "Boreham Wood Visit Altrincham as National League Leaders",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/boreham-wood-visit-altrincham"
         },
         {
-          "title": "বাংলাদেশ জুডিসিয়াল সার্ভিস অ্যাসোসিয়েশনের বার্ষিক সম্মেলনে প্রধানমন্ত্রীর যোগদান",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/prime-minister-attends-the-annual-conference-of-the-bangladesh-judicial-service-association-393956"
+          "title": "Boreham Wood Carry Strong Form Into Altrincham Clash",
+          "source": "BeritaJejaring.co.id",
+          "url": "https://beritajejaring.co.id/en/boreham-wood-altrincham-clash"
         }
       ],
       "previousRank": null,
@@ -402,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "sassuolo vs parma",
+      "title": "gemini helium ai",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 05:30:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sat, 19 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Preview: Sassuolo vs Parma - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/sassuolo/preview/sassuolo-vs-parma-prediction-team-news-lineups_611375.html"
+          "title": "Google introduces Gemini Helium, a faster and cheaper model for heavy workloads - GSMArena.com news",
+          "source": "GSMArena.com",
+          "url": "https://www.gsmarena.com/google_introduces_gemini_helium_a_faster_and_cheaper_model_for_heavy_workloads-news-75990.php"
         },
         {
-          "title": "Sassuolo vs Parma Prediction: The \"Black-Greens\" will squeeze the \"Crusaders\" in the Emilian derby",
-          "source": "Telecom Asia Sport",
-          "url": "https://www.telecomasia.net/sports-betting/tips/football/italy-serie-a/sassuolo-vs-parma-match-prediction-19-december-2026/"
+          "title": "Google announces ‘Gemini Helium’ to replace one-month-old Hydrogen",
+          "source": "9to5Google",
+          "url": "https://9to5google.com/2026/12/18/gemini-helium/"
         },
         {
-          "title": "Gilardino: We want a gift for ourselves tomorrow,… | Yalla Shoot",
-          "source": "YSscores",
-          "url": "https://www.ysscores.com/en/news/14126804/gilardino-we-want-a-gift-for-ourselves-tomorrow-and-the-situation-doesnt-change-despite-player-substitutions"
+          "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+          "source": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
         }
       ],
       "previousRank": null,
@@ -435,30 +435,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বিনিয়োগ",
+      "title": "nico paz",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 19 Dec 2026 05:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 19 Dec 2026 09:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সিডিবিএলের ৬৬ কোটি টাকার নিজের বিনিয়োগ ঝুঁকিতে",
-          "source": "Deshprotikhon",
-          "url": "https://deshprotikhon.com/2026/12/19/222745/"
+          "title": "Nico Paz: el cierre de un año fantástico a nivel personal y la chance de terminar en zona de Champions con el Como",
+          "source": "Olé",
+          "url": "https://www.ole.com.ar/futbol-internacional/italia/nico-paz-milan-seleccion-argentina-ano-serie-partido_0_NXoTZo7ZIq.html"
         },
         {
-          "title": "ঝুঁকিতে সেন্ট্রাল ডিপোজিটরি বাংলাদেশ পিএলসির বিনিয়োগ",
-          "source": "24updatenews",
-          "url": "https://www.24updatenews.com/article/169190"
+          "title": "Vota en la encuesta, ¿venderías a Endrick para fichar a Nico Paz con ese dinero?",
+          "source": "Defensa Central",
+          "url": "https://defensacentral.com/actualidad/vota-en-encuesta-venderias-endrick-fichar-nico-paz-con-ese-dinero_348164_102.html"
         },
         {
-          "title": "মিউচুয়াল ফান্ডের বিকাশের পথে ২৫ কোটি টাকার দেয়াল কেন",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/market/vnqc9hix3n"
+          "title": "Nico Paz reveló por qué rechazó a Real Madrid",
+          "source": "El Crack Deportivo",
+          "url": "https://elcrackdeportivo.com.ar/futbolinternacional/nico-paz-revelo-por-que-rechazo-a-real-madrid-20261219-0023.html"
         }
       ],
       "previousRank": null,
@@ -468,30 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "brighton vs chelsea",
+      "title": "ac milan",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 19 Dec 2026 09:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Brighton Women vs Chelsea Women! WSL score updates, news, lineups and how to watch or stream",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/13625354/brighton-women-vs-chelsea-women-wsl-score-updates-news-lineups-and-how-to-watch-or-stream"
+          "title": "Milan vs Como Prediction, Betting Tips, Odds & Lineups (19 Dec 2026)",
+          "source": "FootballPredictions.com",
+          "url": "https://footballpredictions.com/footballpredictions/serieapredictions/milan-vs-como-prediction-19-12-2026/"
         },
         {
-          "title": "WSL: Brighton level against Chelsea, Earps saves penalty for London City v Villa",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cq39gjm9nv01t"
+          "title": "Preview: AC Milan vs Como - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/ac-milan/preview/ac-milan-vs-como-prediction-team-news-lineups_611313.html"
         },
         {
-          "title": "Barclays Women’s Super League Set for Final Matches Before New Year",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/news/barclays-womens-super-league-set-for-final-matches-before-new-year-43986717"
+          "title": "'People said Leicester would fall away' - Cesc Fabregas talks up Lazio's Scudetto hopes and praises Ruben Amorim's AC Milan before Serie A showdown",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en-us/news/cesc-fabregas-lazio-title-race-ac-milan-serie-a-como/bltcd5915e9fadfb76a"
         }
       ],
       "previousRank": null,
@@ -501,30 +501,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "শেখ হাসিনা",
+      "title": "afc bournemouth vs coventry city fc standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sat, 19 Dec 2026 09:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "‘নির্বাসিত স্বৈরশাসক’ আখ্যা দিয়ে হাসিনার দেশে ফেরা নিয়ে যা বলছে ‘দ্য ইকোনমিস্ট’",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/politics/1201238"
+          "title": "Bournemouth vs. Coventry (19 Dec, 2026) Live Score",
+          "source": "ESPN India",
+          "url": "https://www.espn.in/football/match/_/gameId/401878740"
         },
         {
-          "title": "পলিমার্কেটে হাসিনার দেশে ফেরা নিয়ে কোটি টাকার জুয়া: ডিসেম্বরের মধ্যে ফেরার সম্ভাবনা ৯%",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangla/bangladesh/news-details-580261"
+          "title": "Bournemouth 1-1 Coventry: Tatsuhiro Sakamoto's late header earns Sky Blues first away point of season",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13623819/bournemouth-1-1-coventry-tatsuhiro-sakamotos-late-header-earns-sky-blues-first-away-point-of-season"
         },
         {
-          "title": "শেখ হাসিনা ফেরার কথা বলে মানুষকে মৃত্যুর দিকে ঠেলে দিলেন",
-          "source": "Jamuna Television",
-          "url": "https://www.jamuna.tv/national/669959"
+          "title": "Bournemouth vs Coventry Prediction, Betting Tips, Odds & Lineups (19 Dec 2026)",
+          "source": "FootballPredictions.com",
+          "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/bournemouth-vs-coventry-prediction-19-12-2026/"
         }
       ],
       "previousRank": null,
@@ -534,30 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ব্র্যাক ব্যাংক",
+      "title": "osasuna vs villarreal",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 04:50:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sat, 19 Dec 2026 09:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "২৫ দিনে শেষ হলো ব্র্যাক ব্যাংকের ১,০০০ কোটি টাকার গ্রিন বন্ড সাবস্ক্রিপশন",
-          "source": "SAMAKAL",
-          "url": "https://samakal.com/economics/article/389135/%E0%A7%A8%E0%A7%AB-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87-%E0%A6%B6%E0%A7%87%E0%A6%B7-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%95-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A7%A7-%E0%A7%A6%E0%A7%A6%E0%A7%A6-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%A8-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A1-%E0%A6%B8%E0%A6%BE%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AA%E0%A6%B6%E0%A6%A8"
+          "title": "Preview: Osasuna vs Villarreal - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/osasuna/preview/osasuna-vs-villarreal-prediction-team-news-lineups_611384.html"
         },
         {
-          "title": "তিন সপ্তাহেই ১ হাজার কোটি টাকার গ্রিন বন্ড সাবস্ক্রিপশন ব্র্যাক ব্যাংকের",
-          "source": "অর্থসূচক",
-          "url": "https://www.arthosuchak.com/archives/988495/%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B9%E0%A7%87%E0%A6%87-%E0%A7%A7-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF/"
+          "title": "Osasuna-Villarreal, Saturday: Villarreal arrive with four absences",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/osasuna-villarreal-saturday-villarreal-arrive-with-four-43d292"
         },
         {
-          "title": "এইচএসসি পাসেই নিয়োগ দেবে ব্র্যাক এনজিও, শুক্র-শনিবার ছুটি",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/jobs/421539"
+          "title": "Osasuna Hosts Villarreal After Copa del Rey Exits in Spain",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/osasuna-hosts-villarreal-copa-exits"
         }
       ],
       "previousRank": null,
@@ -567,30 +567,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সামরিক অভিযান",
+      "title": "rb leipzig vs dortmund",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 04:40:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sat, 19 Dec 2026 08:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ভেনেজুয়েলার মতো কিউবায় কি এত সহজে অভিযান চালাতে পারবে যুক্তরাষ্ট্র",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/oce372jid6"
+          "title": "Bundesliga-Liveticker: RB Leipzig trifft auf Borussia Dortmund - Alle Highlights!",
+          "source": "ZDFheute",
+          "url": "https://www.zdfheute.de/sport/fussball-bundesliga/rb-leipzig-borussia-dortmund-liveticker-bundesliga-highlights-saison-2026-27-102.html"
         },
         {
-          "title": "ট্রাম্পের কিউবা অভিযানের ছক ভেনেজুয়েলার মতো সহজ হবে না যেসব কারণে",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/international/1201195"
+          "title": "Zwei kranke Spieler, zwei Überraschungen gegen den BVB",
+          "source": "RBLive",
+          "url": "https://rblive.de/news/rb-aufstellung-gegen-den-bvb-zwei-kranke-spieler-zwei-uberraschungen-gegen-den-bvb-4377037"
         },
         {
-          "title": "অভিবাসনে দালালচক্রের বিরুদ্ধে কঠোর ব্যবস্থা নেওয়ার আহ্বান রাষ্ট্রপতির",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/probash/news/bd/1700609.details"
+          "title": "Borussia Dortmund trifft auf Leipzig: Demichelis wartet seit 13 Jahren auf seine Rache am BVB",
+          "source": "DerWesten",
+          "url": "https://www.derwesten.de/sport/fussball/bvb/borussia-dortmund-bvb-martin-demichelis-rb-leipzig-malaga-id302217448.html"
         }
       ],
       "previousRank": null,
@@ -600,30 +600,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "nitish kumar reddy",
+      "title": "laura wolvaardt",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Sat, 19 Dec 2026 04:40:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 08:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Hardik's guidance was important: Nitish Kumar Reddy",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-videos/223268/hardiks-guidance-was-important-nitish-kumar-reddy?playlistId=194"
+          "title": "South Africa fined for slow over-rate in first Women's ODI against India",
+          "source": "CricTracker",
+          "url": "https://www.crictracker.com/cricket-news/south-africa-fined-for-slow-over-rate-in-first-womens-odi-against-india-4045/"
         },
         {
-          "title": "Adapting to the finisher role: Nitish Kumar Reddy on India all-rounder duties",
-          "source": "Rediff.com",
-          "url": "https://www.rediff.com/cricket/report/adapting-to-the-finisher-role-nitish-kumar-reddy-on-india-all-rounder-duties/20261217.htm"
+          "title": "South Africa women fined 10 percent of match fee for slow over-rate against India",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/news/south-africa-women-fined-10-percent-of-match-fee-for-slow-over-rate-against-india/articleshow/136848912.cms"
         },
         {
-          "title": "Keeping things tight with ball, reading situation as batter: Nitish Kumar Reddy speaks on role as all-rounder after win over SL",
-          "source": "ANI News",
-          "url": "https://www.aninews.in/news/sports/cricket/keeping-things-tight-with-ball-reading-situation-as-batter-nitish-kumar-reddy-speaks-on-role-as-all-rounder-after-win-over-sl20261217180909/"
+          "title": "SOUTH AFRICA FINED FOR SLOW OVER-RATE IN FIRST WOMEN’S ODI AGAINST INDIA",
+          "source": "ICC",
+          "url": "https://www.icc-cricket.com/media-releases/south-africa-fined-for-slow-over-rate-in-first-women-s-odi-against-india"
         }
       ],
       "previousRank": null,
@@ -633,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "roblox replay 2026",
+      "title": "liverpool vs spurs",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 04:30:00 -0800",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sat, 19 Dec 2026 08:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "The 2026 Roblox Replay: What Players Searched, Wore, and Watched, and What Comes Next",
-          "source": "Roblox",
-          "url": "https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next"
+          "title": "Liverpool v Tottenham LIVE: Match stats, score updates & live text commentary from the Premier League",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t"
         },
         {
-          "title": "Roblox’s 2026 Replay: Brookhaven RP leads playtime, ‘shawarma’ searches hit 56 million",
-          "source": "astig.ph",
-          "url": "https://astig.ph/roblox-2026-replay-brookhaven-rp-shawarma-56-million/"
+          "title": "Team news: Confirmed Liverpool line-up v Tottenham Hotspur",
+          "source": "Liverpool FC",
+          "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-tottenham-hotspur"
         },
         {
-          "title": "‘Steal An Egg’ tops most-played Roblox games in PH in 2026",
-          "source": "Newsbytes.PH",
-          "url": "https://newsbytes.ph/2026/12/17/steal-an-egg-tops-most-played-roblox-games-in-ph-in-2026/"
+          "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league"
         }
       ],
       "previousRank": null,

@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T13:59:49.154057+00:00",
+  "updatedAt": "2026-12-19T18:15:53.126271+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 20,
+  "snapshotCount": 21,
   "snapshots": [
     {
       "timestamp": "2026-12-13T01:36:11.190311+00:00",
@@ -2901,6 +2901,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-19T18:15:53.126271+00:00",
+      "trends": [
+        {
+          "title": "south carolina vs maryland",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "montana tech football",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "virgil van dijk",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "christian pulisic",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "flames vs panthers",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "taylor sheridan new streaming show",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "wsl",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ferris state football game today",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "l.j. phillips jr.",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "lj phillips",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "সোনার দাম",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "altrincham vs boreham wood",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "gemini helium ai",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "nico paz",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ac milan",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "afc bournemouth vs coventry city fc standings",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "osasuna vs villarreal",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "rb leipzig vs dortmund",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "laura wolvaardt",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "liverpool vs spurs",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "10000+",
+          "trafficValue": 10000
         }
       ]
     }
