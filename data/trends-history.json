@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T02:12:09.451890+00:00",
+  "updatedAt": "2026-12-19T07:57:58.837231+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 19,
+  "snapshotCount": 20,
   "snapshots": [
     {
       "timestamp": "2026-12-12T09:40:09.467754+00:00",
@@ -2756,6 +2756,151 @@
           "rank": 10,
           "traffic": "5000+",
           "trafficValue": 5000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-19T07:57:58.837231+00:00",
+      "trends": [
+        {
+          "title": "jjk season 4 release date",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "mardi gras 2027",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "jenna ortega",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "blake lively",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "la",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "jessica alba",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "indiana fever fire stephanie white",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "rdj",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "bryce harper",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "chris hemsworth wife",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "sydney thunder vs sydney sixers",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "neel nanda",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "সুহানা খান",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "ভাড়াটিয়া",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "boruto two blue vortex chapter 40",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "michael rae",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "oneplus turbo 7",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "গোয়েন্দা",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "michael neser",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "কুকি-চিন ন্যাশনাল ফ্রন্ট",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
