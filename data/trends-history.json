@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-19T07:57:58.837231+00:00",
+  "updatedAt": "2026-12-19T13:59:49.154057+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 20,
   "snapshots": [
-    {
-      "timestamp": "2026-12-12T09:40:09.467754+00:00",
-      "trends": [
-        {
-          "title": "stock market today",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "cardi b",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "costco stock",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "天气",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "jubilación",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "napoli",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "iren stock",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "dortmund",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "sabonis",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "coinbase",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "it takes two sequel",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "sa-w vs indw",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "sa vs ban 1st t20i",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "ফাইয়াজ আহমেদ ববি",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "steve smith",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "ছুটির দিন",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "মিউজিক",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "angelina jolie",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "mark zuckerberg priscilla chan",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "তাসনিয়া ফারিণ",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "500+",
-          "trafficValue": 500
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-13T01:36:11.190311+00:00",
       "trends": [
@@ -2897,6 +2752,151 @@
         },
         {
           "title": "কুকি-চিন ন্যাশনাল ফ্রন্ট",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-19T13:59:49.154057+00:00",
+      "trends": [
+        {
+          "title": "college gameday today",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "forecasters el nino winter predictions",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "harvey barnes",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "sassuolo vs parma",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "nvidia investment returns by 2027",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "connections today",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "belinda",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "solstice 2026",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "westminster academy choir",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "dewalt saw blade recall",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "leverkusen vs eintracht frankfurt",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "প্রধান বিচারপতি",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "sassuolo vs parma",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "বিনিয়োগ",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "brighton vs chelsea",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "শেখ হাসিনা",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "ব্র্যাক ব্যাংক",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "সামরিক অভিযান",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "nitish kumar reddy",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "roblox replay 2026",
           "geo": "BD",
           "rank": 10,
           "traffic": "200+",
