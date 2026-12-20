@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T15:57:46.962701+00:00",
+  "updatedAt": "2026-12-20T19:54:42.889530+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 24,
+  "snapshotCount": 25,
   "snapshots": [
     {
       "timestamp": "2026-12-14T05:41:20.788398+00:00",
@@ -3481,6 +3481,151 @@
           "rank": 10,
           "traffic": "100+",
           "trafficValue": 100
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-20T19:54:42.889530+00:00",
+      "trends": [
+        {
+          "title": "rockets vs raptors",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "tommy tremble",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "panthers schedule",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "kyle pitts",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "jaxson dart",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "jaylen wright",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "jacory croskey-merritt",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "nico collins",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "john metchie iii",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ben sauls",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "charli xcx",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "pierre-emerick aubameyang",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "psv vs pec zwolle",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "deportivo vs real madrid",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "atalanta vs napoli",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "union berlin vs hoffenheim standings",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "শফিকুল আলম",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "finn allen",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "rc celta de vigo vs atlético madrid",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "union vs club brugge",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
         }
       ]
     }
