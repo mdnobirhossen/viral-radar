@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-19T21:35:56.951060+00:00",
+  "updatedAt": "2026-12-20T00:02:59.197114+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 22,
+  "snapshotCount": 23,
   "snapshots": [
     {
       "timestamp": "2026-12-13T01:36:11.190311+00:00",
@@ -3191,6 +3191,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-20T00:02:59.197114+00:00",
+      "trends": [
+        {
+          "title": "ridley scott",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "xavier vs marquette",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "coby white",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "texas tech vs miami fl",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "arkansas vs arizona",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "cooper kupp",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "supreme court of the united states",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "nascar",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "st. louis cardinals",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "texas tech football",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "ফজরের নামাজের সময়",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "dominik livaković",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "fc barcelona vs real sociedad standings",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "oneplus turbo 7",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "pakistanis",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "gerard martín",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "barca match",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "mikel oyarzabal",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "roma",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "rb leipzig vs borussia dortmund standings",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
         }
       ]
     }
