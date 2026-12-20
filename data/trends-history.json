@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T19:54:42.889530+00:00",
+  "updatedAt": "2026-12-20T23:08:23.336805+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 25,
+  "snapshotCount": 26,
   "snapshots": [
     {
       "timestamp": "2026-12-14T05:41:20.788398+00:00",
@@ -3626,6 +3626,151 @@
           "rank": 10,
           "traffic": "500+",
           "trafficValue": 500
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-20T23:08:23.336805+00:00",
+      "trends": [
+        {
+          "title": "brock bowers",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "braden frager",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "seatac airport",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ashton jeanty",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "tormenta",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "jacob elordi",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "buck aikman espn contract drama",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "kings - heat",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "atalanta bc vs ssc napoli",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "adam trautman",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "atalanta bc vs ssc napoli standings",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "deportivo de la coruna vs real madrid standings",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "real madrid match",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "vip bet",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "deportivo alavés vs elche cf standings",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "charli xcx",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "pierre-emerick aubameyang",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "psv vs pec zwolle",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "deportivo vs real madrid",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "20000+",
+          "trafficValue": 20000
         }
       ]
     }

@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-20T19:54:42.889530+00:00",
+  "updatedAt": "2026-12-20T23:08:23.336805+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 25,
+  "historySnapshots": 26,
   "feedErrors": [],
   "trends": [
     {
-      "title": "rockets vs raptors",
+      "title": "brock bowers",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Sun, 20 Dec 2026 11:40:00 -0800",
+      "publishedAt": "Sun, 20 Dec 2026 14:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Rockets prepare for international incident vs. Raptors",
+          "title": "Alex Singleton (ankle) questionable to return",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/alex-singleton-ankle-questionable-to-return"
+        },
+        {
+          "title": "Final Injury Report for Broncos-Raiders: Will Brock Bowers Play?",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/rockets-prepare-international-incident-vs-173000407.html"
+          "url": "https://sports.yahoo.com/nfl/articles/final-injury-report-broncos-raiders-173000977.html"
         },
         {
-          "title": "Houston Rockets vs. Toronto Raptors game preview",
-          "source": "The Dream Shake",
-          "url": "https://www.thedreamshake.com/rockets-game-previews/43148/houston-rockets-vs-toronto-raptors-game-preview"
-        },
-        {
-          "title": "Sengun leads surging Rockets vs. Raptors team missing multiple standouts: Preview, Starters, Injuries, How to Watch",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/nba/rockets/onsi/sengun-leads-surging-rockets-vs-raptors-team-missing-multiple-standouts-preview-starters-injuries-how-to-watch-01maaejnx8mx"
+          "title": "Klint Kubiak’s two-word Brock Bowers update is bad news for Broncos",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/18/sports/raiders-coach-big-role-brock-bowers-broncos/"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "tommy tremble",
+      "title": "braden frager",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 20 Dec 2026 11:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 14:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Week 15 Fantasy football sleepers: Jalen Coker could provide the spark for a championship run",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/week-15-fantasy-football-sleepers-jalen-coker-could-provide-a-spark/"
+          "title": "Frager cooks up a career high as nine Huskers get in on a record-setting night from deep",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/nebraska/article/nebraska-basketball-mount-st-marys-braden-frager-school-record-3-pointers-294534797/"
         },
         {
-          "title": "Fantasy Start or Sit: Jalen Coker, Bryce Young, and Tommy Tremble",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/fantasy/articles/fantasy-start-sit-jalen-coker-130004190.html"
+          "title": "Three Things We Learned from Nebraska Basketball's 58-Point Drubbing of Mount St. Mary's",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/college/nebraska/basketball/three-things-we-learned-huskers-drub-mount-st-marys-01ma3a0wgf9n"
         },
         {
-          "title": "Coker leads Panthers in catches and receiving yards",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/coker-leads-panthers-in-catches-and-receiving-yards"
+          "title": "Nebraska overwhelmed Mount St. Mary's with defense, depth and 3s: Wilson Moore's takes",
+          "source": "Omaha World-Herald",
+          "url": "https://omaha.com/sports/huskers/mens-basketball/article_83edf98a-6c03-437f-ac77-67529e569a64.html"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "panthers schedule",
+      "title": "seatac airport",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sun, 20 Dec 2026 11:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 14:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Week 15 Inactives vs. Cincinnati: Darren Waller out again this week",
-          "source": "Carolina Panthers",
-          "url": "https://www.panthers.com/news/week-15-inactives-vs-cincinnati-darren-waller-out-again-this-week"
+          "title": "Snow triggers ground stop at SEA Airport",
+          "source": "KING5.com",
+          "url": "https://www.king5.com/article/weather/severe-weather/snow-triggers-ground-stop-sea-airport/281-387a4eb7-4974-46b3-aae7-58f732de0f8a"
         },
         {
-          "title": "Bucky Irving officially inactive vs. Saints",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/bucky-irving-officially-inactive-vs-saints"
+          "title": "WEST SEATTLE WEATHER: Snow sticking!",
+          "source": "West Seattle Blog...",
+          "url": "https://westseattleblog.com/2026/12/west-seattle-westher-snow-and-sleet/"
         },
         {
-          "title": "Panthers' Damien Lewis: Cleared to face Cincinnati",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/panthers-damien-lewis-cleared-to-face-cincinnati/"
+          "title": "It’s snowing! Check out these pictures and send us yours!",
+          "source": "KIRO 7 News Seattle",
+          "url": "https://www.kiro7.com/news/local/its-snowing-check-out-these-pictures-send-us-yours/RH4CQGEQ45AKJAJY3SYCNKVPM4/"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "kyle pitts",
+      "title": "ashton jeanty",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 20 Dec 2026 11:40:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Tight ends for Week 15",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-tight-ends-for-week-15"
+          "title": "Las Vegas Raiders-Denver Broncos FEED Topic: Can Ashton Jeanty, Mike Washington Jr. have success again?",
+          "source": "Silver And Black Pride",
+          "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149227/raiders-broncos-week-15-preview-ashton-jeanty-mike-washington"
         },
         {
-          "title": "Fantasy football rankings for Week 15: Tight end",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50785709/nfl-fantasy-football-rankings-2026-te-tight-end"
+          "title": "NFL picks: Ashton Jeanty prop among SportsLine expert PropBetGuy's best bets for Week 15 of 2026 season",
+          "source": "SportsLine",
+          "url": "https://www.sportsline.com/insiders/nfl-picks-ashton-jeanty-prop-among-sportsline-expert-propbetguys-best-bets-for-week-15-of-2026-season/"
         },
         {
-          "title": "Week 15 Fantasy Football Full PPR RB Rankings: Justin Boone's top running backs",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/fantasy/article/week-15-fantasy-football-full-ppr-rb-rankings-justin-boone-running-backs-start-sit-145351517.html"
+          "title": "Ashton Jeanty totals 83 yards in loss Sunday",
+          "source": "FantasyPros",
+          "url": "https://www.fantasypros.com/nfl/news/626534/ashton-jeanty-totals-83-yards-loss-sunday.php"
         }
       ],
       "previousRank": null,
@@ -138,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jaxson dart",
+      "title": "tormenta",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 20 Dec 2026 11:40:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Jaxson Dart’s girlfriend Marissa Ayers debunks biggest ‘misconception’ about dating Giants star",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/jaxson-dart-girlfriend-marissa-ayers-200152821.html"
+          "title": "Alerta amarillo por tormentas en la Ciudad: cuándo llegan las lluvias y qué se espera para el domingo",
+          "source": "Perfil",
+          "url": "https://www.perfil.com/clima/alerta-amarillo-por-tormentas-en-la-ciudad-cuando-llegan-las-lluvias-y-que-se-espera-para-el-domingo-a9TwL5B7Xcd7"
         },
         {
-          "title": "Jaxson Dart’s Girlfriend Marissa Ayers Reveals the Unexpected Way They Met After Failed DM Slide (Exclusive)",
-          "source": "People.com",
-          "url": "https://people.com/jaxson-dart-girlfriend-marissa-ayers-reveals-the-unexpected-way-they-met-exclusive-12368413"
+          "title": "Días de calor, noches de tormenta: cómo empezará el verano en el AMBA",
+          "source": "BAE Negocios",
+          "url": "https://www.baenegocios.com/sociedad/dias-de-calor-noches-de-tormenta-como-empezara-el-verano-en-el-amba/"
         },
         {
-          "title": "Giants QB Jaxson Dart's girlfriend Marissa Ayers details his wild years-long effort to win her over | OutKick",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/outkick-sports/giants-qb-jaxson-dart-girlfriend-marissa-ayers-details-wild-years-long-effort-win-her-over"
+          "title": "Fuerte temporal en Zona Norte: reportan caída de árboles y granizo durante la madrugada",
+          "source": "Redacción Norte",
+          "url": "https://www.redaccionnorte.com.ar/fuerte-temporal-en-zona-norte-reportan-caida-de-arboles-y-granizo-durante-la-madrugada/"
         }
       ],
       "previousRank": null,
@@ -171,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jaylen wright",
+      "title": "jacob elordi",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 11:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Jaylen Wright (shoulder) questionable to return",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/jaylen-wright-shoulder-questionable-to-return"
+          "title": "Kendall and Jacob Just Wore Anti-Trend Outfits in Aspen",
+          "source": "Who What Wear",
+          "url": "https://www.whowhatwear.com/fashion/celebrity-style/kendall-jenner-jacob-elordi-aspen-outfits"
         },
         {
-          "title": "Dolphins down to their fourth RB after another injury hits the room",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/dolphins-down-fourth-rb-another-191423870.html"
+          "title": "Jacob Elordi Shows Off Mullet on Day Date With Kendall Jenner",
+          "source": "TMZ",
+          "url": "https://www.tmz.com/2026/12/20/jacob-elordi-mullet-day-date-aspen-kendall-jenner/"
         },
         {
-          "title": "Jaylen Wright Questionable to return Sunday",
-          "source": "Fantasy Footballers Podcast",
-          "url": "https://www.thefantasyfootballers.com/news/654264/jaylen-wright-questionable-to-return-sunday/"
+          "title": "Jacob Elordi Debuts Dramatic Hair Transformation During Romantic Date With Kendall Jenner",
+          "source": "InStyle",
+          "url": "https://www.instyle.com/jacob-elordi-debuts-mullet-hair-transformation-12393514"
         }
       ],
       "previousRank": null,
@@ -204,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jacory croskey-merritt",
+      "title": "buck aikman espn contract drama",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sun, 20 Dec 2026 11:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Jacory Croskey-Merritt exits in Q3 vs. Falcons",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/jacory-croskey-merritt-exits-in-q3-vs-falcons"
+          "title": "Troy Aikman and Joe Buck’s Breakup Was a Year in the Making",
+          "source": "Front Office Sports",
+          "url": "https://frontofficesports.com/article/troy-aikman-joe-buck-break-up-year-in-making/"
         },
         {
-          "title": "Commanders vs. Falcons | How to watch, listen, stream",
-          "source": "Washington Commanders",
-          "url": "https://www.commanders.com/news/commanders-vs-falcons-how-to-watch-listen-stream-2026"
+          "title": "Joe Buck reportedly deceived Troy Aikman about his ESPN contract extension",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/sports-business/articles/joe-buck-reportedly-deceived-troy-041042055.html"
         },
         {
-          "title": "Commanders lead Falcons 7-0 at halftime",
+          "title": "Troy Aikman’s Sports Broadcasting Hall of Fame speech snubs Joe Buck",
           "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-lead-falcons-7-0-at-halftime"
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikmans-sports-broadcasting-hall-of-fame-speech-snubs-joe-buck"
         }
       ],
       "previousRank": null,
@@ -237,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "nico collins",
+      "title": "kings - heat",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 20 Dec 2026 11:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "What to Expect From Nico Collins Against the Jaguars in Week 15",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/expect-nico-collins-against-jaguars-114500343.html"
+          "title": "LIVE",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/game/was-vs-bkn-0022600400/play-by-play"
         },
         {
-          "title": "Marvin Harrison Jr. Fantasy Football Week 15: Stats and Projections vs. Jaguars",
-          "source": "FanDuel",
-          "url": "https://www.fanduel.com/research/marvin-harrison-nfl-fantasy-week-15-vs-jaguars-2026"
+          "title": "Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Play-by-Play",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/game/lal-vs-den-0022600399/play-by-play"
         },
         {
-          "title": "Nico Collins could be WR2 if healthy for a full role — the Cowboys matchup is too good to ignore 🏈 #FantasyFootball #NicoCollins #StartSit #Cowboys",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/nrg-hustle-362985498/5062338820715-nico-collins-could-be-wr2-if-healthy-for-a-full-role-the-cowboys-matchup-is-too-good-to-ignore-fantasyfootball-nicocollins-startsit-cowboys"
+          "title": "Chicago Bulls vs Dallas Mavericks Dec 19, 2026 Play-by-Play",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/game/chi-vs-dal-0022600398/play-by-play"
         }
       ],
       "previousRank": null,
@@ -270,30 +270,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "john metchie iii",
+      "title": "atalanta bc vs ssc napoli",
       "region": "Global",
       "geo": "US",
       "rank": 9,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 11:30:00 -0800",
+      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Fantasy football rankings for Week 15: Kicker",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50786086/nfl-fantasy-football-rankings-2026-k-kicker"
+          "title": "Lecce - Inter (1-5) Serie A 2026",
+          "source": "la Repubblica",
+          "url": "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-lecce-inter-g2638276/"
         },
         {
-          "title": "NFL Fantasy 2026 Start 'Em, Sit 'Em: Kickers for Week 15",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/news/nfl-fantasy-2026-start-em-sit-em-kickers-for-week-15"
+          "title": "La doppietta di Barella, i gol di Pio e Thuram, il settore giovanile: i cinque momenti di Lecce",
+          "source": "Inter.it",
+          "url": "https://www.inter.it/it/notizie/cinque-momenti-lecce-inter-serie-a-2026-27"
         },
         {
-          "title": "Justin Boone's Week 15 Fantasy Football Kicker Rankings",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/fantasy/article/justin-boone-week-15-fantasy-football-kicker-rankings-start-sit-145502982.html"
+          "title": "Atalanta-Napoli in Serie A: diretta TV e streaming, orario e probabili formazioni",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/it/notizie/atalanta-napoli-in-serie-a-diretta-tv-e-streaming-orario-e-probabili-formazioni/bltfc9e979509d0c2c4"
         }
       ],
       "previousRank": null,
@@ -303,30 +303,228 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ben sauls",
+      "title": "adam trautman",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sun, 20 Dec 2026 11:20:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 20 Dec 2026 14:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Giants' Dominic Zvada: Not available for Week 15",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/giants-dominic-zvada-not-available-for-week-15/"
+          "title": "NFL Week 15 Live Updates, Scores: Adam Trautman Makes Insane Catch",
+          "source": "FOX Sports",
+          "url": "https://www.foxsports.com/live-blog/nfl/nfl-week-15-live-updates-scores"
         },
         {
-          "title": "Week 15 Tracker: Latest news, notes & roster moves",
-          "source": "Giants.com",
-          "url": "https://www.giants.com/news/week-15-tracker-latest-news-notes-roster-moves-nfc-east-standings-cleveland-browns"
+          "title": "WATCH: Broncos’ Adam Trautman’s incredible one-handed catch vs. Raiders",
+          "source": "The Denver Post",
+          "url": "https://www.denverpost.com/2026/12/20/broncos-adam-trautman-one-handed-catch-raiders/"
         },
         {
-          "title": "Giants switch to kicker Ben Sauls amid rookie Dominic Zvada's struggles",
+          "title": "Twitter reacts to Adam Trautman's one-handed OBJ grab: 'Catch of the year'",
+          "source": "Broncos Wire",
+          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/20/nfl-twitter-reacts-adam-trautman-one-handed-obj-catch/93324493007/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "atalanta bc vs ssc napoli standings",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 14:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Atalanta vs Napoli: Italian Serie A stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cmzx9lg141qyt"
+        },
+        {
+          "title": "Napoli director Giovanni Manna hints at Kevin De Bruyne and Amir Rrahmani exits amid Massimiliano Allegri crisis",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en-us/news/napoli-director-giovanni-manna-kevin-de-bruyne-amir-rrahmani-exits-amid-massimiliano-allegri-crisis/blt7d4ff06229d29226"
+        },
+        {
+          "title": "Preview: Atalanta BC vs Napoli - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-napoli-prediction-team-news-lineups_611483.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "deportivo de la coruna vs real madrid standings",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sun, 20 Dec 2026 14:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Deportivo vs Real Madrid: Jose Mourinho's side aim to close gap to La Liga leaders Barcelona",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t"
+        },
+        {
+          "title": "Immediate Reaction: Deportivo de A Coruña 0-3 Real Madrid",
+          "source": "Managing Madrid",
+          "url": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116922/immediate-reaction-deportivo-de-a-coruna-0-3-real-madrid"
+        },
+        {
+          "title": "Deportivo vs Real Madrid Prediction, Betting Tips, Odds & Lineups (20 Dec 2026)",
+          "source": "FootballPredictions.com",
+          "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/deportivo-vs-real-madrid-prediction-20-12-2026/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 14:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Plimmer century aces chase as New Zealand take 1-0 lead",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/bangladesh-women-tour-of-new-zealand-2026-27-1539518/new-zealand-women-vs-bangladesh-women-1st-odi-1539524/match-report"
+        },
+        {
+          "title": "Maddy Green hits final-ball six to bring up 50 as White Ferns clinch Bangladesh series",
+          "source": "Stuff",
+          "url": "https://www.stuff.co.nz/sport/361068196/maddy-green-hits-final-ball-six-bring-50-white-ferns-clinch-bangladesh-series"
+        },
+        {
+          "title": "White Ferns take on Bangladesh at Bay Oval",
+          "source": "SunLive",
+          "url": "https://www.sunlive.co.nz/news/388270-white-ferns-take-on-bangladesh-at-bay-oval.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "real madrid match",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 20 Dec 2026 13:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Les regrets de Villares : \"Le 0-2 nous a beaucoup pénalisé\"",
+          "source": "BeSoccer Livescore",
+          "url": "https://fr.besoccer.com/info/les-regrets-de-villares-le-0-2-nous-a-beaucoup-penalise-1448898"
+        },
+        {
+          "title": "Doublé de Mbappé : le Real Madrid s’impose chez le Deportivo",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/fr/news/double-de-mbappe-le-real-madrid-simpose-chez-le-deportivo-43999319"
+        },
+        {
+          "title": "Kylian Mbappé s'offre un doublé pour son anniversaire",
+          "source": "SO FOOT.com",
+          "url": "https://www.sofoot.com/breves/la-liga-le-deportivo-la-corogne-sincline-face-au-real-madrid-kylian-mbappe-auteur-dun-double"
+        }
+      ],
+      "previousRank": 5,
+      "rankChange": 1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
+    },
+    {
+      "title": "vip bet",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 20 Dec 2026 13:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
+          "source": "ProPublica",
+          "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting"
+        },
+        {
+          "title": "Massachusetts Sportsbooks Present VIP Reforms in Private",
+          "source": "RG.org",
+          "url": "https://rg.org/news/gambling-industry/massachusetts-sportsbooks-pitch-vip-reforms-mgc-closed-door"
+        },
+        {
+          "title": "Massachusetts Regulators To Discuss 'Next Steps' Concerning Sports Betting VIP Programs",
+          "source": "Bookies.com",
+          "url": "https://bookies.com/news/massachusetts-regulators-to-hear-initial-findings-on-vip-programs"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "deportivo alavés vs elche cf standings",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 12:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Alavés vs Elche: Spanish La Liga stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/ck987zngq6q4t"
+        },
+        {
+          "title": "Alavés vs. Elche - Game Highlights",
           "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50802454/giants-switch-kicker-sauls-amid-rookie-zvada-struggles"
+          "url": "https://www.espn.com/video/clip/_/id/50839362/alaves-vs-elche-game-highlights"
+        },
+        {
+          "title": "Preview: Alaves vs Elche - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/elche/preview/alaves-vs-elche-prediction-team-news-lineups_611474.html"
         }
       ],
       "previousRank": null,
@@ -339,9 +537,9 @@
       "title": "charli xcx",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
       "publishedAt": "Sun, 20 Dec 2026 11:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
@@ -357,28 +555,33 @@
           "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/"
         },
         {
-          "title": "Who Is SNL’s Host This Week on December 19? It's His Fourth Time in Studio 8H",
-          "source": "NBC TV",
-          "url": "https://www.nbc.com/nbc-insider/who-is-hosting-snl-this-week-december-19-christmas-episode"
+          "title": "Charli xcx Gives Saturday Night Live a Gothic Christmas",
+          "source": "Consequence of Sound",
+          "url": "https://consequence.net/2026/12/charli-xcx-performs-on-saturday-night-live-watch/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 1,
+      "rankChange": -6,
+      "trendStatus": "Falling",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
       "title": "pierre-emerick aubameyang",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
+      "rank": 8,
+      "traffic": "500+",
+      "trafficValue": 500,
       "publishedAt": "Sun, 20 Dec 2026 11:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
+        {
+          "title": "Aubameyang Credits Diet and Rest for Form at 37",
+          "source": "BeritaJejaring.co.id",
+          "url": "https://beritajejaring.co.id/en/aubameyang-diet-rest-deportivo-form"
+        },
         {
           "title": "Deportivo La Coruña: Aubameyang reveals the secret to his longevity",
           "source": "Foot-Africa.com",
@@ -388,30 +591,30 @@
           "title": "Aubameyang reveals the secret to his brilliance at… | Yalla Shoot",
           "source": "YSscores",
           "url": "https://www.ysscores.com/en/news/14128750/aubameyang-reveals-the-secret-to-his-brilliance-at-37-good-food-rest-and-naps"
-        },
-        {
-          "title": "Pierre-Emerick Aubameyang : son étonnante recette à 37 ans",
-          "source": "BeFoot",
-          "url": "https://www.befoot.net/pierre-emerick-aubameyang-recette-longevite-deportivo/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 2,
+      "rankChange": -6,
+      "trendStatus": "Falling",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
       "title": "psv vs pec zwolle",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
       "publishedAt": "Sun, 20 Dec 2026 11:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
+        {
+          "title": "PSV vs PEC Zwolle: Dutch Eredivisie stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cqr7gyl838l0t"
+        },
         {
           "title": "Preview: PSV Eindhoven vs PEC Zwolle - prediction, team news, lineups",
           "source": "Sports Mole",
@@ -421,249 +624,46 @@
           "title": "Peter Bosz names PSV's final line-up of 2026",
           "source": "Goal.com",
           "url": "https://www.goal.com/en/news/peter-bosz-names-psv-s-final-line-up-of-2026/blt98dc925ea31fd0d5"
-        },
-        {
-          "title": "PSV-PEC Zwolle, Sunday: PSV come in with five absences",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/psv-pec-zwolle-sunday-psv-come-in-with-five-absences-2549af"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 3,
+      "rankChange": -6,
+      "trendStatus": "Falling",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
       "title": "deportivo vs real madrid",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 4,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Sun, 20 Dec 2026 11:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Pronóstico Deportivo La Coruña vs Real Madrid: Un choque entre dos equipos en buena forma.",
-          "source": "Vietnam.vn",
-          "url": "https://www.vietnam.vn/es/nhan-dinh-deportivo-la-coruna-vs-real-madrid-man-so-tai-cua-hai-doi-vao-phom"
-        },
-        {
-          "title": "José Mourinho recupera el plan A del Real Madrid para visitar Riazor en Liga",
-          "source": "MUNDIARIO",
-          "url": "https://www.mundiario.com/deportes/depor-recibe-mbappe-riazor-hidalgo-titulares-mourinho/20261220174405459601.html"
-        },
-        {
-          "title": "Real Madrid confirmó equipo en La Coruña con Vinicius de suplente",
-          "source": "Vermouth Deportivo",
-          "url": "https://www.vermouth-deportivo.com.ar/real-madrid-confirmo-equipo-en-la-coruna-con-vinicius-de-suplente/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "atalanta vs napoli",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 20 Dec 2026 11:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Atalanta-Napoli: Formazioni ufficiali e Cronaca in diretta",
-          "source": "Virgilio",
-          "url": "https://www.virgilio.it/sport/dirette/live/serie-a/20-12-2026/atalanta-napoli/2638272/"
-        },
-        {
-          "title": "Atalanta, Bellanova tiene alta la guardia: \"Ancora tanto da migliorare\"",
-          "source": "TUTTOmercatoWEB",
-          "url": "https://www.tuttomercatoweb.com/serie-a/atalanta-bellanova-tiene-alta-guardia-ancora-migliorare-2305806"
-        },
-        {
-          "title": "Serie A, oggi Atalanta-Napoli: Sarri sfida Allegri – Diretta",
-          "source": "Spazio50",
-          "url": "https://www.spazio50.org/serie-a-oggi-atalanta-napoli-sarri-sfida-allegri-diretta/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "union berlin vs hoffenheim standings",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 11:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "De Zerbi defiende a Solanke: \"Ha tenido mala suerte\"",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/video/de-zerbi-defiende-a-solanke-ha-tenido-mala-suerte-43996938"
-        },
-        {
-          "title": "Maresca approves of City's campaign: 'I'd have taken this start to the season'",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/general/videos/maresca-approves-citys-campaign-id-221500908.html"
-        },
-        {
-          "title": "A troca de técnicos mais BIZARRA da história!",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/video/a-troca-de-tecnicos-mais-bizarra-da-historia-43977476"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "শফিকুল আলম",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 10:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "সাইবার হামলার শঙ্কায় কয়েক ব্যাংকের অনলাইন ব্যাংকিং ব্ন্ধ",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/business/c41cqu8pfv"
-        },
-        {
-          "title": "ব্যাংক খাতে হঠাৎ সাইবার হামলা কেন?",
-          "source": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/business/money-and-investment/988717/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95-%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%A0%E0%A6%BE%E0%A7%8E-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%95%E0%A7%87%E0%A6%A8"
-        },
-        {
-          "title": "দাম কমার পর আজ সোনার ভরি কত",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/business/2026/12/20/1782632"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "finn allen",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 20 Dec 2026 09:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Finn Allen hammers his 41st fifty in T20s: Key stats",
-          "source": "NewsBytes",
-          "url": "https://www.newsbytesapp.com/news/sports/finn-allen-slams-his-5th-fifty-in-debut-ilt20-campaign/story"
-        },
-        {
-          "title": "ADKR vs GG, Final, International League T20 2026 - Commentary",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/live-cricket-scores/175480/adkr-vs-gg-final-international-league-t20-2026"
-        },
-        {
-          "title": "Narine, Russell set up Abu Dhabi Knight Riders' maiden ILT20 title",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141380/narine-russell-set-up-abu-dhabi-knight-riders-maiden-ilt20-title"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "rc celta de vigo vs atlético madrid",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Sun, 20 Dec 2026 09:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Preview: Celta Vigo vs Atletico Madrid - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/atletico-madrid/preview/celta-vigo-vs-atletico-prediction-team-news-lineups_611495.html"
-        },
-        {
-          "title": "Marcos Llorente ends his drought and gets Atlético smiling again",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/news/marcos-llorente-ends-his-drought-and-gets-atletico-smiling-again-43998166"
-        },
-        {
-          "title": "Simeone Faces Injury Concerns Ahead of Atlético Madrid's Trip to Celta Vigo",
-          "source": "beIN SPORTS",
-          "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/simeone-faces-injury-concerns-and-uncertainty-ahead-of-atl%C3%A9tico-madrid-s-final-game-of-2026-2026-12-18"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "union vs club brugge",
-      "region": "Bangladesh",
-      "geo": "BD",
       "rank": 10,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 20 Dec 2026 09:40:00 -0800",
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "publishedAt": "Sun, 20 Dec 2026 11:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Union Saint-Gilloise vs Club Brugge: Where to Watch, TV Channel and Live Stream",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-union-st-gilloise-v-club-brugge/blt4d9a65f77e96cccf"
+          "title": "Mbappé responde con dos goles al ritmo frenético del campeón de invierno",
+          "source": "HolaNews",
+          "url": "https://holanews.com/mbappe-responde-con-dos-goles-al-ritmo-frenetico-del-campeon-de-invierno/"
         },
         {
-          "title": "Surprises in Union and Club Brugge's line-ups for the top clash",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/surprises-in-union-and-club-brugge-s-line-ups-for-the-top-f60749"
+          "title": "Mbappé marcó su gol 110 en 127 partidos con Real Madrid",
+          "source": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/mbapp%C3%A9-marc%C3%B3-gol-110-127-202500050.html"
         },
         {
-          "title": "Union Saint-Gilloise Hosts Club Brugge in Top-Two Clash",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/union-saint-gilloise-club-brugge-clash"
+          "title": "Feliz y blanca Navidad",
+          "source": "Diario AS",
+          "url": "https://as.com/opinion/feliz-y-blanca-navidad-f202612-n/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 4,
+      "rankChange": -6,
+      "trendStatus": "Falling",
+      "previousTraffic": "10000+",
+      "previousTrafficValue": 10000
     }
   ]
 }
