@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-20T00:02:59.197114+00:00",
+  "updatedAt": "2026-12-20T05:01:42.131893+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 23,
   "snapshots": [
-    {
-      "timestamp": "2026-12-13T01:36:11.190311+00:00",
-      "trends": [
-        {
-          "title": "uconn basketball",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "10000+",
-          "trafficValue": 10000
-        },
-        {
-          "title": "jim caviezel",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "liga mx femenil",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "sandra bullock",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "blake baker",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "timberwolves vs suns",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "10000+",
-          "trafficValue": 10000
-        },
-        {
-          "title": "capitals vs avalanche",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "chip ganassi racing",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "steve spurrier",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "kansas vs uconn",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "weather dhaka",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "new england vs charlotte",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "weather",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "50000+",
-          "trafficValue": 50000
-        },
-        {
-          "title": "কুকি-চিন ন্যাশনাল ফ্রন্ট",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "বাংলাদেশ জাতীয়তাবাদী যুবদল",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "নামাজের সময়সূচি",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "central vs river",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "বাংলাদেশের শিক্ষামন্ত্রী",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "pakistan vs west indies",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "gil vicente vs sporting",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-13T15:02:46.144127+00:00",
       "trends": [
@@ -3332,6 +3187,151 @@
         },
         {
           "title": "rb leipzig vs borussia dortmund standings",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-20T05:01:42.131893+00:00",
+      "trends": [
+        {
+          "title": "sports",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "lions schedule",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "ben roberts",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "denver broncos schedule",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "michael b jordan",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "bears schedule 2026",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "nfl standings",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "50000+",
+          "trafficValue": 50000
+        },
+        {
+          "title": "nfc north standings",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "bills schedule",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "walker kessler",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "australia women's national cricket team vs sri lanka women's national cricket team match scorecard",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "মার্কিন যুক্তরাষ্ট্র",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "messi barcelona",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "বাস",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "পরিবহন",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "জিম্বাবুয়ে জাতীয় ক্রিকেট দল",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "খেজুরের গুড়",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "river vs belgrano",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "barcelona most valuable players history",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "রাজনীতি",
           "geo": "BD",
           "rank": 10,
           "traffic": "500+",

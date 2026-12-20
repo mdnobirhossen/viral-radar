@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-20T00:02:59.197114+00:00",
+  "updatedAt": "2026-12-20T05:01:42.131893+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 23,
   "feedErrors": [],
   "trends": [
     {
-      "title": "ridley scott",
+      "title": "sports",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 15:40:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sat, 19 Dec 2026 20:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "All 40 Episodes Of Ridley Scott's 10/10 Sci-Fi Series Are Perfect From Start To Finish",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/man-in-the-high-castle-ridley-scott-perfect-sci-fi-series/"
+          "title": "Dear College Football Playoff: Please give us more on-campus games, because they are the peak of this sport",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/article/dear-college-football-playoff-please-give-us-more-on-campus-games-because-they-are-the-peak-of-this-sport-011247252.html"
         },
         {
-          "title": "Tom Hardy's 8-Episode Thriller From the Creator of Peaky Blinders Is a Gothic Masterpiece",
-          "source": "Comic Book Resources",
-          "url": "https://www.cbr.com/tom-hardy-taboo-gothic-masterpiece/"
+          "title": "The Largest College Football Stadiums In America",
+          "source": "WorldAtlas",
+          "url": "https://www.worldatlas.com/sports/the-largest-college-football-stadiums-in-america.html"
         },
         {
-          "title": "Tom Hardy & Ridley Scott's Addictive 8-Episode Thriller Refuses to Back Down on Streaming",
-          "source": "MovieWeb",
-          "url": "https://movieweb.com/taboo-scott-hardy-stream-apple-december-2026/"
+          "title": "Ranking the 15 toughest college football home playoff atmospheres imaginable in a 24-team College Football Playoff",
+          "source": "A to Z Sports",
+          "url": "https://atozsports.com/college-football/ranking-the-15-toughest-college-football-home-playoff-atmospheres-imaginable-in-a-24-team-college-football-playoff/"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "xavier vs marquette",
+      "title": "lions schedule",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 15:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sat, 19 Dec 2026 20:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Marquette Men’s Basketball Big East Preview Primer: vs Xavier",
-          "source": "Anonymous Eagle",
-          "url": "https://www.anonymouseagle.com/marquette-mens-basketball/41672/golden-eagles-big-east-game-preview-xavier-musketeers-nwoko-borovicanin"
+          "title": "Bobby Wagner's Pickup Games with Jamal Crawford, Isaiah Thomas Revealed After NFL Return with Lions",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25546678-bobby-wagners-pickup-games-jamal-crawford-isaiah-thomas-revealed-after-nfl-return-lions"
         },
         {
-          "title": "The Matchups: Xavier vs Marquette",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/xavier/article/xavier-musketeers-vs-marquette-golden-eagles-how-to-watch-college-basketball-preview-pregame-scouting-report-prediction-spread-294586687/"
+          "title": "Inside Lions LB Bobby Wagner's pickup games with ex-NBAers Isaiah Thomas and Jamal Crawford",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50811998/bobby-wagner-jamal-crawford-isaiah-thomas-pickup-basketball"
         },
         {
-          "title": "Xavier vs Marquette Predictions, Time, Odds: College Basketball Picks for Saturday",
-          "source": "Action Network",
-          "url": "https://www.actionnetwork.com/ncaab/xavier-musketeers-vs-marquette-golden-eagles-prediction-pick-odds-college-basketball-saturday-december-19"
+          "title": "How Bobby Wagner has been 'tremendous' in short time with Lions",
+          "source": "The Detroit News",
+          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/18/bobby-wagner-detroit-lions-minnesota-vikings-kelvin-sheppard-devin-white-derrick-barnes/93279375007/"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,25 @@
       "previousTrafficValue": null
     },
     {
-      "title": "coby white",
+      "title": "ben roberts",
       "region": "Global",
       "geo": "US",
       "rank": 3,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 15:40:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 20:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "This NBA Guard Turned a Local Arena Into a Holiday Shopping Spree for Families",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/nba-guard-turned-local-arena-174500549.html"
+          "title": "Ben Roberts-Smith living in Rinehart-owned luxury home",
+          "source": "SMH.com.au",
+          "url": "https://www.smh.com.au/national/ben-roberts-smith-living-in-rinehart-owned-luxury-home-20261219-p61n8b.html"
         },
         {
-          "title": "Panthers Star Taylor Moton Hosted 30 Charlotte Families for Lights and Games Through His 72 Fund, Then Announced Each Family Was Getting $1,250, a Combined $37,500 in Cash",
-          "source": "FODMAP Everyday",
-          "url": "https://www.fodmapeveryday.com/panthers-star-taylor-moton-hosted-30-charlotte-families-for-lights-and-games-through-his-72-fund-then-announced-each-family-was-getting-1250-a-combined-37500-in-cash/"
-        },
-        {
-          "title": "Morning 3: Panthers, Hornets players give away thousands of toys for Christmas -- and other news",
-          "source": "WBTV",
-          "url": "https://www.wbtv.com/2026/12/18/morning-3-panthers-hornets-players-give-away-thousands-toys-christmas-other-news/"
+          "title": "Accused War Criminal Ben Roberts-Smith's New Brisbane Address Is a Rinehart-Owned Mansion — Trial Due in March",
+          "source": "www.mcgoo.com.au",
+          "url": "https://www.mcgoo.com.au/accused-war-criminal-ben-roberts-smiths-new-brisbane-address-is-a-rinehart-owned-mansion-trial-due-in-march/"
         }
       ],
       "previousRank": null,
@@ -105,30 +100,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "texas tech vs miami fl",
+      "title": "denver broncos schedule",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "20000+",
-      "trafficValue": 20000,
-      "publishedAt": "Sat, 19 Dec 2026 15:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 20:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "CFP First Round Preview: No. 10 Texas Tech at No. 7 Miami",
-          "source": "College Football Playoff",
-          "url": "https://collegefootballplayoff.com/sports/2026/12/12/R1-ttu-at-mia"
+          "title": "Broncos elevate WR Lil’Jordan Humphrey ahead of Week 15 game vs. Raiders",
+          "source": "Denver Broncos",
+          "url": "https://www.denverbroncos.com/news/broncos-elevate-wr-lil-jordan-humphrey-ahead-of-week-15-game-vs-raiders"
         },
         {
-          "title": "College Football Playoff live updates: No. 7 Miami Hurricanes vs. No. 10 Texas Tech",
-          "source": "Miami Herald",
-          "url": "https://www.miamiherald.com/sports/college/acc/university-of-miami/article318617540.html"
+          "title": "Recapping the 2 roster moves Broncos made ahead of Raiders game",
+          "source": "Broncos Wire",
+          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/19/denver-broncos-news-2-roster-moves-before-raiders-game/93089187007/"
         },
         {
-          "title": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
+          "title": "Broncos' Lil'Jordan Humphrey: Elevated to 53-man roster",
           "source": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/miami-texas-tech-odds-prediction-spread-game-time-2026-college-football-playoff-first-round-picks-best-bets/"
+          "url": "https://www.cbssports.com/fantasy/football/news/broncos-liljordan-humphrey-elevated-to-53-man-roster/"
         }
       ],
       "previousRank": null,
@@ -138,195 +133,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "arkansas vs arizona",
+      "title": "michael b jordan",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sat, 19 Dec 2026 15:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 20:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "How to watch Arkansas vs. No. 11 Arizona, channel, stream, game time",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/arkansas/article/how-to-watch-arkansas-arizona-basketball-channel-stream-game-time-294593863/"
+          "title": "Exclusive | Meet the lucky makeup artist responsible for making Austin Butler sweaty on the set of ‘Miami Vice ‘85’",
+          "source": "Page Six",
+          "url": "https://pagesix.com/2026/12/17/style/miami-vice-85-makeup-artist-talks-making-austin-butler-sweaty-on-set/"
         },
         {
-          "title": "What to watch for when Arizona men’s basketball faces Arkansas in Phoenix",
-          "source": "Arizona Desert Swarm",
-          "url": "https://www.azdesertswarm.com/basketball/87187/arizona-wildcats-mens-basketball-preview-arkansas-razorbacks-tommy-lloyd-rj-godfrey-ivan-kharchenkov-2026"
+          "title": "The Austin Butler Body Oil Department Is No Longer Hiring",
+          "source": "Jezebel",
+          "url": "https://www.jezebel.com/austin-butler-body-oil-miami-vice-85"
         },
         {
-          "title": "Arkansas basketball to face Arizona in rematch of last season's NCAA Tournament Sweet 16",
-          "source": "Whole Hog Sports",
-          "url": "https://www.wholehogsports.com/news/2026/dec/18/arkansas-basketball-to-face-arizona-in-rematch-of-last-seasons-ncaa-tournament-sweet-16/"
+          "title": "Wait, What’s Being Slathered All Over Austin Butler’s Abs?",
+          "source": "Allure",
+          "url": "https://www.allure.com/story/austin-butler-abs-miami-vice-egyptian-magic"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "cooper kupp",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sat, 19 Dec 2026 15:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Sizing up Jaxon Smith-Njigba: Best WR season in NFL history? Receiving record?",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50770766/jaxon-smith-njigba-best-wr-season-ever-receiving-record-week-14"
-        },
-        {
-          "title": "Seahawks superstar WR top five on Bleacher Report's MVP rankings",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/seahawks-superstar-wr-top-five-210614291.html"
-        },
-        {
-          "title": "Jaxon Smith-Njigba on pace to break Calvin Johnson's NFL receiving record",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/sports/nfl/seahawks/2026/12/19/nfl-receiving-record-jaxon-smith-njigba-calvin-johnson/93259459007/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "supreme court of the united states",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sat, 19 Dec 2026 15:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Secret Supreme Court Memo Shows Battle With Justice Dept. Over Dobbs Leak Inquiry",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html"
-        },
-        {
-          "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/politics/supreme-court-lawyers-secret-standoff-trump-doj-dobbs-leak-probe-report"
-        },
-        {
-          "title": "Supreme Court’s Secret Battle With Trump Goons Exposed in Shock Leak",
-          "source": "The Daily Beast",
-          "url": "https://www.thedailybeast.com/supreme-courts-secret-battle-with-trump-goons-exposed-in-shock-leak"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "nascar",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 15:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "One year after Greg Biffle's death, his niece continues his legacy of giving",
-          "source": "WRAL",
-          "url": "https://www.wral.com/news/state/one-year-after-greg-biffle-death-niece-continues-legacy-of-giving-december-2026/"
-        },
-        {
-          "title": "NASCAR legend Greg Biffle’s generous legacy endures 1 year after fatal plane crash",
-          "source": "WLOS",
-          "url": "https://wlos.com/news/local/greg-biffle-nascar-donations-fund-helene-north-carolina-western-legacy-impact-family-community"
-        },
-        {
-          "title": "1 year later: Ex-NASCAR driver Greg Biffle, 6 others killed in fiery North Carolina plane crash",
-          "source": "WBTV",
-          "url": "https://www.wbtv.com/2026/12/18/1-year-later-ex-nascar-driver-greg-biffle-6-others-killed-fiery-north-carolina-plane-crash/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "st. louis cardinals",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 15:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Top 50 St. Louis Cardinals of All Time: #41 Orlando Cepeda",
-          "source": "Viva El Birdos",
-          "url": "https://www.vivaelbirdos.com/st-louis-cardinals-analysis/77534/top-50-st-louis-cardinals-of-all-time-41-orlando-cepeda"
-        },
-        {
-          "title": "Top 50 St. Louis Cardinals of All Time: #41 Orlando Cepeda",
-          "source": "www.wtyefm.com",
-          "url": "https://www.wtyefm.com/2026/12/18/top-50-st-louis-cardinals-of-all-time-41-orlando-cepeda/"
-        },
-        {
-          "title": "MLB lockout news: Updates on where CBA negotiations stand",
-          "source": "ESPN",
-          "url": "https://www.espn.com/mlb/story/_/id/50800395/mlb-lockout-updates-cba-negotiations-stand"
-        }
-      ],
-      "previousRank": 9,
-      "rankChange": 0,
+      "previousRank": 7,
+      "rankChange": 2,
       "trendStatus": "Reappeared",
       "previousTraffic": "200+",
       "previousTrafficValue": 200
     },
     {
-      "title": "texas tech football",
+      "title": "bears schedule 2026",
       "region": "Global",
       "geo": "US",
-      "rank": 10,
-      "traffic": "20000+",
-      "trafficValue": 20000,
-      "publishedAt": "Sat, 19 Dec 2026 15:20:00 -0800",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 19 Dec 2026 20:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Court denies NCAA emergency appeal; QB Thomas Castellanos can play in CFP",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50819983/ncaa-files-emergency-request-keep-castellanos-playing"
+          "title": "BLEAV in Bills: NFL insider Tom Pelissero previews Bills next two games",
+          "source": "Democrat and Chronicle",
+          "url": "https://www.democratandchronicle.com/videos/sports/football/nfl/bills/2026/12/17/bleav-in-bills-nfl-insider-tom-pelissero-previews-bills-next-two-games/93275927007/"
         },
         {
-          "title": "Column | Billionaires! Injunctions! Threats! Welcome to the College Football Playoff.",
-          "source": "The Washington Post",
-          "url": "https://www.washingtonpost.com/sports/2026/12/19/college-football-playoffs-havent-started-are-already-cynical-mess/"
+          "title": "When and who do Bears play next after 2026 NFL Week 15 vs Bills?",
+          "source": "Bolavip US",
+          "url": "https://bolavip.com/en/nfl/when-and-who-do-bears-play-next-after-2026-nfl-week-15-vs-bills"
         },
         {
-          "title": "A long, strange week for Texas Tech QB Thomas Castellanos leads him to Miami for CFP game",
-          "source": "AP News",
-          "url": "https://apnews.com/article/cfp-texas-tech-thomas-castellanos-ee43bd78fc2faa09eb441fd3023cc48a"
+          "title": "Bills Schedule Leaves Buffalo Short 2 Weeks in a Row",
+          "source": "Heavy.com",
+          "url": "https://heavy.com/sports/nfl/buffalo-bills/bills-schedule-leaves-buffalo-short-2-weeks-in-a-row/"
         }
       ],
       "previousRank": null,
@@ -336,63 +199,195 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ফজরের নামাজের সময়",
+      "title": "nfl standings",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "50000+",
+      "trafficValue": 50000,
+      "publishedAt": "Sat, 19 Dec 2026 20:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "NFL Week 15 playoff picture: Clinching scenarios for postseason spots, divisions",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50790629/nfl-playoff-picture-2026-clinching-scenarios-week-15"
+        },
+        {
+          "title": "Were the Patriots eliminated from the AFC East race on Saturday?",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/were-patriots-eliminated-afc-east-043535851.html"
+        },
+        {
+          "title": "Four division titles could be clinched, with three weeks left",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/four-division-titles-could-be-clinched-with-three-weeks-left"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "nfc north standings",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sat, 19 Dec 2026 20:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Chicago Bears up-to-date playoff scenarios",
+          "source": "Chicago Bears",
+          "url": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division"
+        },
+        {
+          "title": "How the Chicago Bears can clinch a playoff spot this weekend: The possible scenarios",
+          "source": "NBC 5 Chicago",
+          "url": "https://www.nbcchicago.com/news/local/how-the-chicago-bears-can-clinch-a-playoff-spot-this-weekend-the-possible-scenarios/4031226/"
+        },
+        {
+          "title": "2026 NFL playoff race: NFC North slugfest headlines high-stakes Week 15 - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7868140/2026/12/18/nfl-playoff-race-bears-vikings-lions-packers/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "bills schedule",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sat, 19 Dec 2026 20:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Buffalo Bills inactives vs. Bears | Week 15",
+          "source": "Buffalo Bills",
+          "url": "https://www.buffalobills.com/news/buffalo-bills-inactives-vs-bears-week-15"
+        },
+        {
+          "title": "Bills OLB Greg Rousseau is officially inactive vs. Bears",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-olb-greg-rousseau-is-officially-inactive-vs-bears"
+        },
+        {
+          "title": "NFL news roundup: Greg Rousseau questionable for Bears-Bills; Joe Burrow limited with ribs injury",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/nfl-news-roundup-latest-league-updates-from-thursday-dec-17"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "walker kessler",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 20:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "How Walker Kessler has transformed the Lakers defense",
+          "source": "Los Angeles Times",
+          "url": "https://www.latimes.com/sports/lakers/newsletter/2026-12-15/walker-kessler-lakers"
+        },
+        {
+          "title": "It's early but Walker Kessler and Matisse Thybulle are making strong All-Defensive cases",
+          "source": "Lake Show Life",
+          "url": "https://lakeshowlife.com/its-early-but-walker-kessler-matisse-thybulle-making-strong-all-defensive-cases"
+        },
+        {
+          "title": "Walker Kessler rises up for the dunk",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/watch/video/walker-kessler-rises-up-for-the-dunk-17"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "australia women's national cricket team vs sri lanka women's national cricket team match scorecard",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 19 Dec 2026 15:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 20:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "শীতকালে ফজরের নামাজ নিয়ে ৬টি প্রচলিত ভুল ধারণা",
-          "source": "কালবেলা",
-          "url": "https://www.kalbela.com/religion/362124"
+          "title": "SLW vs AUSW, 2nd ODI, Australia Women tour of Sri Lanka, 2026 - Commentary",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/live-cricket-scores/178480/slw-vs-ausw-2nd-odi-australia-women-tour-of-sri-lanka-2026"
         },
         {
-          "title": "শীতের দিনে যে ৫ আমল হতে পারে মুমিনের সঙ্গী",
-          "source": "দৈনিক পূর্বকোণ",
-          "url": "https://dainikpurbokone.net/religion/603251/"
+          "title": "Rain spoils Australia's party after Litchfield, Voll cash in",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/australia-women-in-sri-lanka-2026-27-1563429/sri-lanka-women-vs-australia-women-2nd-odi-1563432/match-report"
         },
         {
-          "title": "শীতে জোহর আগে পড়বেন, নাকি দেরিতে?",
-          "source": "Dhaka Mail",
-          "url": "https://dhakamail.com/religion/350138"
+          "title": "Match Predictions: Australia Women Tour of Sri Lanka 2026 - 3rd ODI Match - Sri Lanka Women vs Australia Women - December 20th",
+          "source": "Cricket World",
+          "url": "https://www.cricketworld.com/match-predictions-australia-women-tour-of-sri-lanka-2026-3rd-odi-match-sri-lanka-women-vs-australia-women-december-20th/114894.htm"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 6,
+      "rankChange": 5,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
-      "title": "dominik livaković",
+      "title": "মার্কিন যুক্তরাষ্ট্র",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Sat, 19 Dec 2026 14:40:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 20:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Hansi Flick sends clear message regarding Barcelona hierarchy in goalkeeping position",
-          "source": "Barca Universal",
-          "url": "https://barcauniversal.com/hansi-flick-sends-clear-message-regarding-barcelona-hierarchy-in-goalkeeping-position/"
+          "title": "যুক্তরাষ্ট্রকে কড়া হুঁশিয়ারি ইরানের",
+          "source": "Jugantor",
+          "url": "https://www.jugantor.com/international/1201509"
         },
         {
-          "title": "Flick explains why Livakovic and Szczesny missed out on Copa del Rey opener",
-          "source": "BeSoccer Livescore",
-          "url": "https://www.besoccer.com/new/flick-explains-why-livakovic-and-szczesny-missed-out-on-copa-del-rey-opener-1447915"
+          "title": "মার্কিন নৌ অবরোধ ভাঙার ঘোষণা দিয়েছে ইরান, কি কৌশল নিতে পারে তেহরান",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/middle-east/dwl58jjl9h"
         },
         {
-          "title": "Joan García, untouchable for Flick: starts against Zaragoza",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/joan-garcia-untouchable-for-flick-starts-against-zaragoza-a80105"
+          "title": "যুক্তরাষ্ট্র আগ্রাসন বন্ধ করলে ‘সমঝোতায়’ রাজি ইরান",
+          "source": "Ntvbd",
+          "url": "https://www.ntvbd.com/world/news-1854925"
         }
       ],
       "previousRank": null,
@@ -402,30 +397,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "fc barcelona vs real sociedad standings",
+      "title": "messi barcelona",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Sat, 19 Dec 2026 14:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 19 Dec 2026 20:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et"
+          "title": "La Fiscalía se querella contra el Barça y el hermano de Messi por delito fiscal: dejaron de tributar hasta 2,7 millones en 2 años",
+          "source": "El Mundo",
+          "url": "https://www.elmundo.es/deportes/futbol/2026/12/18/6b256f8be85ececa188b4590.html"
         },
         {
-          "title": "Barcelona 3-0 Real Sociedad - La Liga result as 10-man Barcelona put three past Sociedad and go 11 points clear",
-          "source": "TNT Sports",
-          "url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/fc-barcelona-real-sociedad_mtc21891313/live-commentary.shtml"
+          "title": "El Barça, bajo la lupa de Hacienda por 2,7 millones en comisiones de fichajes y renovaciones",
+          "source": "Tribuna de Palencia.",
+          "url": "https://www.tribunapalencia.com/noticias/471050/el-barca-bajo-la-lupa-de-hacienda-por-2-7-millones-en-comisiones-de-fichajes-y-renovaciones"
         },
         {
-          "title": "Matarazzo, after Barça: Real Sociedad conceding too many goals",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/matarazzo-after-barca-real-sociedad-conceding-too-many-goals-379549"
+          "title": "La Junta actual detectó las irregularidades en las comisiones a representantes",
+          "source": "Diario AS",
+          "url": "https://as.com/futbol/la-junta-actual-detecto-las-irregularidades-en-las-comisiones-a-representantes-f202612-n/"
         }
       ],
       "previousRank": null,
@@ -435,195 +430,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "oneplus turbo 7",
+      "title": "বাস",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 13:30:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sat, 19 Dec 2026 20:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "OnePlus Turbo 7 Pro announced with Snapdragon 8 Gen 5 and a case with a cooling fan - GSMArena.com news",
-          "source": "GSMArena.com",
-          "url": "https://www.gsmarena.com/oneplus_turbo_7_pro_announced_with_snapdragon_8_gen_5_and_a_case_with_a_cooling_fan-news-75956.php"
+          "title": "পদ্মা সেতু হয়ে দক্ষিণ-পশ্চিমাঞ্চলের ২০ পথের বাস চলাচল বন্ধ",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/samagrabangladesh/mzt0zvi5qg"
         },
         {
-          "title": "OnePlus launches smartphone with 200 MP camera, large 9,000 mAh battery and 185 Hz display",
-          "source": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/OnePlus-launches-smartphone-with-200-MP-camera-large-9-000-mAh-battery-and-185-Hz-display.1481754.0.html"
+          "title": "গোপালগঞ্জ হয়ে ১১ জেলার বাস চলাচল বন্ধ, পদ্মা সেতুতে সেনা মোতায়েন",
+          "source": "RTV News",
+          "url": "https://rtvonline.com/country/422447"
         },
         {
-          "title": "OnePlus Turbo 7 Pro vs iQOO Neo12: Detachable Fan or Built-In Cooling?",
-          "source": "TechRepublic",
-          "url": "https://www.techrepublic.com/article/news-oneplus-turbo-7-pro-vs-iqoo-neo12-china-apac/"
+          "title": "বাগেরহাট থেকে গোপালগঞ্জ হয়ে চলছে না দূরপাল্লার বাস",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/uz66c3fze0"
         }
       ],
-      "previousRank": 7,
-      "rankChange": 3,
-      "trendStatus": "Rising",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "pakistanis",
+      "title": "পরিবহন",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Sat, 19 Dec 2026 13:10:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 19:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels?",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news-analysis/2026/12/18/whats-behind-pakistans-claim-of-indian-afghan-support-for-baloch-rebels"
+          "title": "সুনামগঞ্জ থেকে সারাদেশে যানবাহন চলাচল বন্ধ",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/827229/%E0%A6%B8%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AE%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%A8-%E0%A6%9A%E0%A6%B2%E0%A6%BE%E0%A6%9A%E0%A6%B2-%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7"
         },
         {
-          "title": "Pakistan Must Confront The India–Taliban Terror Nexus In Balochistan",
-          "source": "The Friday Times",
-          "url": "https://www.thefridaytimes.com/17-Dec-2026/pakistan-must-confront-india-taliban-terror-nexus-balochistan"
+          "title": "দুই শ্রমিকের গ্রেপ্তারের প্রতিবাদে সুনামগঞ্জে অনির্দিষ্টকালের বাস ধর্মঘটের ঘোষণা",
+          "source": "ঢাকা ডায়েরি",
+          "url": "https://thedhakadiary.com/news/33869/dui-srmiker-greptarer-prtibade-sunamgnje-onirdishtkaler-bas-dhrmghter-ghoshna"
         },
         {
-          "title": "Bugti says evidence of India-Afghanistan terror nexus exists",
-          "source": "Minute Mirror",
-          "url": "https://minutemirror.com.pk/bugti-says-evidence-of-india-afghanistan-terror-nexus-exists-673406/"
-        }
-      ],
-      "previousRank": 1,
-      "rankChange": -4,
-      "trendStatus": "Falling",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
-    },
-    {
-      "title": "gerard martín",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 13:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "¿Se libró el jugador de la Real Sociedad de la expulsión ante el Barcelona?",
-          "source": "Yahoo",
-          "url": "https://es-us.noticias.yahoo.com/deportes/libr%C3%B3-jugador-real-sociedad-expulsi%C3%B3n-214958532.html"
-        },
-        {
-          "title": "📸 ¡Antes Dortmund, ahora Barça! Roja a un crack por patada en la cara",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/es/noticias/antes-dortmund-ahora-barca-roja-a-un-crack-por-patada-en-la-cara-43993681"
-        },
-        {
-          "title": "Es peligroso jugar con fuego",
-          "source": "MARCA",
-          "url": "https://www.marca.com/futbol/barcelona/2026/12/19/peligroso-jugar-fuego.html"
-        }
-      ],
-      "previousRank": 2,
-      "rankChange": -4,
-      "trendStatus": "Falling",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
-    },
-    {
-      "title": "barca match",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 12:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Barcelona vs Real Sociedad: Spanish La Liga live text and stats",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cjx2rzrz326et"
-        },
-        {
-          "title": "Barcelona 3-0 Real Sociedad - La Liga result as 10-man Barcelona put three past Sociedad and go 11 points clear",
-          "source": "TNT Sports",
-          "url": "https://www.tntsports.co.uk/football/la-liga/2026-2027/fc-barcelona-real-sociedad_mtc21891313/live-commentary.shtml"
-        },
-        {
-          "title": "Matarazzo, after Barça: Real Sociedad conceding too many goals",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/matarazzo-after-barca-real-sociedad-conceding-too-many-goals-379549"
-        }
-      ],
-      "previousRank": 4,
-      "rankChange": -3,
-      "trendStatus": "Falling",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
-    },
-    {
-      "title": "mikel oyarzabal",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 19 Dec 2026 12:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Reus se rindió al campeón del Mundo",
-          "source": "MARCA",
-          "url": "https://www.marca.com/futbol/copa-rey/2026/12/17/reus-rindio-campeon-mundo.html"
-        },
-        {
-          "title": "El alcalde de Antequera quiere hacer un homenaje a Mikel Oyarzabal",
-          "source": "Noticias de Gipuzkoa",
-          "url": "https://www.noticiasdegipuzkoa.eus/reala/2026/12/19/alcalde-antequera-quiere-homenaje-mikel-11874140.html"
-        },
-        {
-          "title": "El campeón del mundo de fútbol con España que acabó ovacionado en el Estadi Municipal de Reus",
-          "source": "Diari de Tarragona",
-          "url": "https://www.diaridetarragona.com/deportes/reus-fc-reddis/278486/campeon-mundo-futbol-espana-acabo-ovacionado-estadi-municipal-reus.html"
-        }
-      ],
-      "previousRank": 6,
-      "rankChange": -2,
-      "trendStatus": "Falling",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
-    },
-    {
-      "title": "roma",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 19 Dec 2026 12:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Roma-Juve: \"Kolo e Woltemade sempre insieme\". E su Svilar e Malen... Le reazioni social",
-          "source": "La Gazzetta dello Sport",
-          "url": "https://video.gazzetta.it/video-roma-juve-kolo-e-woltemade-sempre-insieme-e-su-svilar-e-malen-le-reazioni/7e04afde-807c-4fc5-aa45-2d7af1cf7xlk"
-        },
-        {
-          "title": "Le pagelle: tris Conceiçao, Bremer domina, super Cambiaso. Disastro Dybala, Malen scompare",
-          "source": "La Stampa",
-          "url": "https://www.lastampa.it/sport/2026/12/20/news/le_pagelle_tris_conceicao_bremer_domina_super_cambiaso_disastro_dybala_malen_scompare-15832859/"
-        },
-        {
-          "title": "Spalletti: \"Reagiamo quando siamo presi per la gola, poi…\"",
-          "source": "Sky Sport",
-          "url": "https://sport.sky.it/calcio/serie-a/video/2026/12/19/roma-juventus-spalletti-intervista-video-1148640"
+          "title": "আগাম ঘোষণা দিয়েও সমাধান হয়নি, কাল থেকে সুনামগঞ্জে অনির্দিষ্টকালের ধর্মঘট",
+          "source": "NewsNow24",
+          "url": "https://newsnow24.com/sylhet/5Nf9nL61Bk"
         }
       ],
       "previousRank": null,
@@ -633,35 +496,151 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rb leipzig vs borussia dortmund standings",
+      "title": "জিম্বাবুয়ে জাতীয় ক্রিকেট দল",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 19 Dec 2026 19:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "ক্রিকেটকে ক্রিমারের বিদায়",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/cricket/1gkoh0qja1"
+        },
+        {
+          "title": "ক্রিকেটকে বিদায় জানালেন গ্রায়েম ক্রেমার",
+          "source": "দৈনিক এদিন",
+          "url": "https://dailyadin.com/sports/35037"
+        },
+        {
+          "title": "চল্লিশে ২১ বছরের ক্যারিয়ারের ইতি টানলেন জিম্বাবুয়ের ক্রিকেটার",
+          "source": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/sports/cricket/ajpsql09k3vff"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "খেজুরের গুড়",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 18:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "আসল খেজুরের গুড় চেনার উপায় জানালো বিএসটিআই",
+          "source": "bvnews24",
+          "url": "https://www.bvnews24.com/various/news/225989"
+        },
+        {
+          "title": "কাঁচাগোল্লা থেকে রসমালাই, বাংলাদেশের যত বিখ্যাত মিষ্টি",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/lifestyle/2026/12/19/1782288"
+        },
+        {
+          "title": "শীতের পিঠায় ভেজালের ছোবল",
+          "source": "জাতীয় অর্থনীতি",
+          "url": "https://jatiyoarthoniti.com/2026/12/19/seeter-pithay-vejaler-chobl"
+        }
+      ],
+      "previousRank": 8,
+      "rankChange": 1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
+    },
+    {
+      "title": "river vs belgrano",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 8,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 19 Dec 2026 17:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Ángel Correa puso la cereza en el Trofeo de Campeones con su décimo gol para River Plate",
+          "source": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/%C3%A1ngel-correa-puso-cereza-trofeo-001600874.html"
+        },
+        {
+          "title": "River aplastó a Belgrano y le robó la última foto del año a Boca",
+          "source": "Perfil",
+          "url": "https://www.perfil.com/deportes/river-aplasto-a-belgrano-y-le-robo-la-ultima-foto-del-ano-a-boca-a6wmi5n7e0Sg"
+        },
+        {
+          "title": "Luifa Artime: \"Hay que mantener la vara alta, este año fue espectacular\"",
+          "source": "Cadena 3 Argentina",
+          "url": "https://www.cadena3.com/noticia/belgrano/luifa-artime-hay-que-mantener-la-vara-alta-este-ano-fue-espectacular_623420"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "barcelona most valuable players history",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 9,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sat, 19 Dec 2026 17:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Lamine Yamal above Lionel Messi: Barcelona's 100 most valuable players in history",
+          "source": "Transfermarkt",
+          "url": "https://www.transfermarkt.com/lamine-yamal-above-lionel-messi-barcelonas-100-most-valuable-players-in-history/view/news/492481"
+        },
+        {
+          "title": "Barcelona teenage duo see sharp market value upgrade; Gavi, De Jong experience steep decline",
+          "source": "Barca Universal",
+          "url": "https://barcauniversal.com/barcelona-teenage-duo-see-sharp-market-value-upgrade-gavi-de-jong-experience-steep-decline/"
+        },
+        {
+          "title": "Lamine Yamal Tops Global Football Market Value Rankings at Record €250 Million",
+          "source": "Barlaman Today",
+          "url": "https://barlamantoday.com/2026/12/17/lamine-yamal-tops-global-soccer-market-value-rankings-at-record-e250-million/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "রাজনীতি",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Sat, 19 Dec 2026 11:50:00 -0800",
+      "publishedAt": "Sat, 19 Dec 2026 16:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "RB Leipzig 2-0 Borussia Dortmund: Leverkusen top Bundesliga going into 2027",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c3j4rjrj7qqxt"
-        },
-        {
-          "title": "RB Leipzig End Dortmund's Unbeaten Away Run As Nkunku Double Relieves Pressure On Demichelis",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/rb-leipzig-end-dortmunds-unbeaten-222747095.html"
-        },
-        {
-          "title": "Match Preview: Borussia Dortmund travel to RB Leipzig",
-          "source": "Fear The Wall",
-          "url": "https://www.fearthewall.com/bvb-league/25643/match-preview-borussia-dortmund-travel-to-rb-leipzig"
-        }
-      ],
-      "previousRank": 7,
-      "rankChange": -3,
-      "trendStatus": "Falling",
+      "relatedNews": [],
+      "previousRank": 4,
+      "rankChange": -6,
+      "trendStatus": "Reappeared",
       "previousTraffic": "200+",
       "previousTrafficValue": 200
     }
