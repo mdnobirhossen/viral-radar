@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-20T10:51:01.370271+00:00",
+  "updatedAt": "2026-12-20T15:57:46.962701+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 24,
   "snapshots": [
-    {
-      "timestamp": "2026-12-13T15:02:46.144127+00:00",
-      "trends": [
-        {
-          "title": "mainz vs freiburg",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "rahm emanuel",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "deportivo - athletic",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "maggie gyllenhaal",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "mikie sherrill",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "new york jets",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "usmnt",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "putin goals for nato",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "saddam hussein",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "jessica lange",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "weather tomorrow",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "50000+",
-          "trafficValue": 50000
-        },
-        {
-          "title": "আগামীকালের আবহাওয়া",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "mainz vs freiburg",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "deportivo vs athletic",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "rayan",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "lorient vs losc",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "atletico madrid",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "খেজুরের গুড়",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "rds",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "inter vs torino",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "10000+",
-          "trafficValue": 10000
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-14T05:41:20.788398+00:00",
       "trends": [
@@ -3477,6 +3332,151 @@
         },
         {
           "title": "redmi note 18 pro max",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-20T15:57:46.962701+00:00",
+      "trends": [
+        {
+          "title": "brandon aiyuk",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "bernie sanders",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "paris fc vs sochaux",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "iron man return secret wars",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "bigg boss telugu season 10 winner",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "beşiktaş vs rizespor",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "senator john kennedy",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "paris fc",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "arsenal vs man utd",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "al-nassr vs al kholood",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "anthropic rattle programming language",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "arsenal vs man utd",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "diego gómez",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "al-nassr vs al kholood",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "rayo vallecano vs málaga cf standings",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "মৌসুমী",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "suhana khan",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "andy burnham",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "মহাপরিচালক",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "carlos tevez farewell match",
           "geo": "BD",
           "rank": 10,
           "traffic": "100+",

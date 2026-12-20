@@ -1,134 +1,35 @@
 {
-  "updatedAt": "2026-12-20T10:51:01.370271+00:00",
+  "updatedAt": "2026-12-20T15:57:46.962701+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 24,
   "feedErrors": [],
   "trends": [
     {
-      "title": "upcoming marvel movies",
+      "title": "brandon aiyuk",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 02:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Kevin Feige Teases “Streamlined....Some-New, Some-Different” MCU Reboot After ‘Avengers: Secret Wars,’ Says Kang Could Still Return",
-          "source": "The Playlist",
-          "url": "https://theplaylist.net/kevin-feige-avengers-secret-wars-mcu-reboot-kang-20261218/"
-        },
-        {
-          "title": "All About the New Marvel Movies Coming in 2027",
-          "source": "People.com",
-          "url": "https://people.com/marvel-movies-coming-in-2027-what-to-know-12364752"
-        },
-        {
-          "title": "All 7 Marvel Movies Upcoming After Avengers: Doomsday, Ranked By Hype",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/upcoming-marvel-movies-after-avengers-doomsday-ranked-hype/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "heather locklear",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 20 Dec 2026 01:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/entertainment/heather-locklear-says-she-hid-closet-avoid-being-caught-lying-tom-cruise"
-        },
-        {
-          "title": "Heather Locklear Says She Once Hid in a Closet to Avoid Tom Cruise After Lying to Him About Being Sick",
-          "source": "People.com",
-          "url": "https://people.com/heather-locklear-says-she-hid-in-closet-to-avoid-being-caught-lying-by-tom-cruise-12398061"
-        },
-        {
-          "title": "\"You just kind of stand there and don’t know what to do...\": Heather Locklear recalls awkward encounter with Tom Cruise",
-          "source": "ANI News",
-          "url": "https://www.aninews.in/news/entertainment/hollywood/you-just-kind-of-stand-there-and-don8217t-know-what-to-do-heather-locklear-recalls-awkward-encounter-with-tom-cruise20261220125524/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "guardians of the galaxy",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 01:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "'Guardians of the Galaxy' Star Makes Historic Jump To Star Wars",
-          "source": "The Direct",
-          "url": "https://thedirect.com/article/guardians-of-the-galaxy-star-wars-move"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ surprise superhero cameos: [SPOILER] as Spider-Man and more",
-          "source": "Entertainment Weekly",
-          "url": "https://ew.com/avengers-doomsday-surprise-cameos-spoilers-12390249"
-        },
-        {
-          "title": "Every Major Marvel Character Missing From Avengers: Doomsday",
-          "source": "SlashFilm",
-          "url": "https://www.slashfilm.com/2350985/avengers-doomsday-missing-marvel-characters/"
-        }
-      ],
-      "previousRank": 3,
-      "rankChange": 0,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
-    },
-    {
-      "title": "to",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Sun, 20 Dec 2026 01:40:00 -0800",
+      "publishedAt": "Sun, 20 Dec 2026 07:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "MLB, in memo to teams, says Pride Night uniforms no longer allowed",
+          "title": "Brandon Aiyuk, on comeback trail, misses 1st practice since joining Commanders",
           "source": "ESPN",
-          "url": "https://www.espn.com/mlb/story/_/id/50823253/mlb-no-longer-allow-pride-night-uniforms-cites-needless-counterproductive-controversy"
+          "url": "https://www.espn.com/nfl/story/_/id/50811924/brandon-aiyuk-misses-1st-practice-joining-commanders"
         },
         {
-          "title": "MLB tightens ban on uniform changes in response to Giants’ Pride Night controversy - The Athletic",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7873957/2026/12/18/mlb-uniform-changes-ban-sf-giants-pride-night/"
+          "title": "Brandon Aiyuk's Commanders debut remains on hold as Adam Peters addresses WR's status",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/brandon-aiyuks-commanders-debut-gm-adam-peters/"
         },
         {
-          "title": "MLB is ditching Pride-themed uniforms and caps — and there's nothing homophobic about it: Matt Calkins",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/outkick-sports/mlb-ditching-pride-themed-uniforms-caps-nothing-homophobic-matt-calkins"
+          "title": "Brandon Aiyuk is not expected to play against the Falcons",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brandon-aiyuk-is-not-expected-to-play-against-the-falcons"
         }
       ],
       "previousRank": null,
@@ -138,30 +39,129 @@
       "previousTrafficValue": null
     },
     {
-      "title": "antti niemi",
+      "title": "bernie sanders",
+      "region": "Global",
+      "geo": "US",
+      "rank": 2,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Washington Readies for Senator A.O.C.",
+          "source": "The New Yorker",
+          "url": "https://www.newyorker.com/news/the-lede/washington-readies-for-senator-aoc"
+        },
+        {
+          "title": "NY Republicans are eager to challenge AOC for Senate seat",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/news/politics/2026/12/12/new-york-republicans-challenge-aoc-senate-seat/93153370007/"
+        },
+        {
+          "title": "Democrats push Jon Ossoff toward a 2028 presidential run",
+          "source": "The Hill",
+          "url": "https://thehill.com/homenews/campaign/6276161-jon-ossoff-ga-senate-reelection/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "paris fc vs sochaux",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Paris FC vs Sochaux: Coupe de France stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c6ly5kzwg4q3t"
+        },
+        {
+          "title": "Paris FC vs Sochaux LIVE: Kickoff Time and Where to Watch the French Cup on beIN SPORTS",
+          "source": "beIN SPORTS",
+          "url": "https://www.beinsports.com/en-us/soccer/coupe-de-france/articles/how-and-where-to-watch-paris-fc-vs-sochaux-live-on-bein-sports-2026-12-19"
+        },
+        {
+          "title": "Paris FC vs Sochaux: Where to Watch, TV Channel, Live Stream and Kick-off Time",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-paris-fc-v-sochaux/blt41cab6e50cf93afb"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "iron man return secret wars",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 20 Dec 2026 07:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Avengers: Secret Wars Fans Think Movie Will Introduce an RDJ Who’s More Evil Than Doctor Doom",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-secret-wars-fans-think-172223764.html"
+        },
+        {
+          "title": "How SPOILER! Returns in AVENGERS: DOOMSDAY",
+          "source": "Nerdist",
+          "url": "https://nerdist.com/article/tony-stark-return-avengers-doomsday-explained/"
+        },
+        {
+          "title": "Is Doctor Doom A Tony Stark Variant? What We Learn In Avengers: Doomsday",
+          "source": "BGR",
+          "url": "https://www.bgr.com/2349146/doctor-doom-tony-stark-variant-avengers-doomsday-explained/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "bigg boss telugu season 10 winner",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 20 Dec 2026 01:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 07:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Antti Niemi on kuollut",
-          "source": "Iltalehti",
-          "url": "https://www.iltalehti.fi/jaakiekko/a/0e217482-8e89-4254-aec7-f7465afd9cb6"
+          "title": "Bigg Boss Telugu 10 Winner is Thrigun, reveals SCREEN poll",
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/entertainment/telugu/bigg-boss-telugu-10-winner-is-thrigun-reveals-screen-poll-11012835/"
         },
         {
-          "title": "Jokereilta hieno ele Antti Niemelle",
-          "source": "Ilta-Sanomat",
-          "url": "https://www.is.fi/jaakiekko/art-2000012492152.html"
+          "title": "Bigg Boss Telugu 10: Mukesh’s Emotional AV Strikes a Chord",
+          "source": "Telugu360",
+          "url": "https://www.telugu360.com/bigg-boss-telugu-10-mukeshs-emotional-av-strikes-a-chord/"
         },
         {
-          "title": "Jääkiekkoyhteisö suree Antti Niemen poismenoa",
-          "source": "Kiekko-Vantaa",
-          "url": "https://kiekko-vantaa.fi/ajankohtaista/jaakiekkoyhteiso-suree-antti-niemen-poismenoa"
+          "title": "Bigg Boss 10 Telugu voting ends; top 3 and winner finalized",
+          "source": "FlipItMoney",
+          "url": "https://flipit.money/flips/bigg-boss-10-telugu-voting-ends-top-3-and-winner-finalized"
         }
       ],
       "previousRank": null,
@@ -171,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "starship",
+      "title": "beşiktaş vs rizespor",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sun, 20 Dec 2026 01:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 07:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "SpaceX launching Starship megarocket's Flight 16 on Dec. 20: Watch it live",
-          "source": "Space",
-          "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-launching-starship-megarockets-flight-16-on-dec-20-watch-it-live"
+          "title": "İtaliano: Çocuklar ellerinden geleni yapacaktır",
+          "source": "Fotospor",
+          "url": "https://www.fotospor.com.tr/besiktas/italiano-cocuklar-ellerinden-geleni-yapacaktir-719716"
         },
         {
-          "title": "Here’s the roadmap for Starship’s first flight from Florida’s Space Coast",
-          "source": "Ars Technica",
-          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+          "title": "Beşiktaş Milano’yu zorladı, Fenerbahçe Şutları Tutmadı, Anadolu Efes Evinde Güldü - Erçe Aktaş - Köşe Yazıları",
+          "source": "tv100 Haber",
+          "url": "https://www.tv100.com/besiktas-milanoyu-zorladi-fenerbahce-sutlari-tutmadi-anadolu-efes-evinde-guldu-makale-883772"
         },
         {
-          "title": "SpaceX goes for first-ever Starship double rocket catch this weekend",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/article/spacex-goes-for-first-ever-starship-double-rocket-catch-this-weekend-170542585.html"
+          "title": "Beşiktaş Fuzul EuroLeague’de Olimpia Milan İle Karşılaşıyor",
+          "source": "Bölge Gündemi",
+          "url": "https://www.bolgegundemi.com/spor/besiktas/besiktas-fuzul-euroleaguede-olimpia-milan-ile-karsilasiyor-260866.html"
         }
       ],
       "previousRank": null,
@@ -204,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "angel",
+      "title": "senator john kennedy",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 01:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 20 Dec 2026 07:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Atlanta Dream Facing Problem Ahead of Angel Reese Decision",
-          "source": "Athlon Sports",
-          "url": "https://athlonsports.com/wnba/atlanta-dream/angel-reese-atlanta-dream-max-extension-salary-cap-shortfall"
+          "title": "Southern charm, sharp questions: Senator Kennedy seizes Washington spotlight",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/government/southern-charm-sharp-questions-senator-kennedy-seizes-washington-spotlight-2026-12-19/"
         },
         {
-          "title": "Angel Reese poised to land 238 percent WNBA pay rise after brilliant season",
-          "source": "Irish Star",
-          "url": "https://www.irishstar.com/sport/wnba/angel-reese-poised-land-238-37994173"
+          "title": "One of Congress’ Best Nvidia Interrogators Is a Louisiana Republican",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/opinion/articles/2026-12-18/lutnick-s-nvidia-defense-didn-t-survive-six-minutes-with-john-kennedy"
         },
         {
-          "title": "Angel Reese max deal unclear as Dream weighs extension",
-          "source": "Lyndy's Sports Annuals",
-          "url": "https://lindyssports.com/other-sports/angel-reese-dream-max-extension-epic"
+          "title": "‘Kennedy, you’re crazy.’ The Louisiana senator is the rare Trump ally willing to cross him.",
+          "source": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/18/nation/senator-john-kennedy-louisiana/"
         }
       ],
       "previousRank": null,
@@ -237,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "did shang chi die in doomsday",
+      "title": "paris fc",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 01:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 07:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Shang-Chi Sequel Could Finally Answer These 3 Burning Questions Avengers: Doomsday Left Unanswered",
-          "source": "Koimoi",
-          "url": "https://www.koimoi.com/hollywood-news/shang-chi-sequel-could-finally-answer-these-3-burning-questions-avengers-doomsday-left-unanswered/"
+          "title": "Olympique Lyonnais vs. AS Nancy-Lorraine",
+          "source": "Decrypt",
+          "url": "https://decrypt.co/predict/olympique-lyonnais-vs-as-nancy-lorraine--pwjla"
         },
         {
-          "title": "Simu Liu Confirms Secret Wars Return as Shang Chi Faces Uncertain Fate",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/simu-liu-secret-wars-return"
+          "title": "Hoek vs Alkmaar Preview: KNVB Beker Prediction and Tips",
+          "source": "Football.com",
+          "url": "https://www.football.com/gh/news/177326"
         },
         {
-          "title": "Doomsday's Shang Chi Once Beat Up a Marvel God and Could Stop Doctor Doom",
-          "source": "JustWatch",
-          "url": "https://guides.justwatch.com/uk/shang-chi-marvel-god"
+          "title": "Wouter Goes: 'This is not normal'",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/wouter-goes-this-is-not-normal/blt4dc3d826d54319b4"
         }
       ],
       "previousRank": null,
@@ -270,30 +270,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "doomsday ending explained",
+      "title": "arsenal vs man utd",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sun, 20 Dec 2026 00:40:00 -0800",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sun, 20 Dec 2026 07:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "'Avengers: Doomsday' ending explained: Yes, the MCU really just did that",
-          "source": "Mashable",
-          "url": "https://mashable.com/entertainment/avengers-doomsday-ending-explainer-tony-stark"
+          "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt"
         },
         {
-          "title": "Disney's Infinity Vision Is The Only Good Thing To Come Out Of Avengers: Doomsday",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2351268/disney-infinity-vision-is-the-only-good-thing-to-come-out-of-avengers-doomsday/"
+          "title": "Marcus Rashford set to start for Manchester United vs. Arsenal - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7877107/2026/12/20/marcus-rashford-manchester-united-team-news/"
         },
         {
-          "title": "Only one Stateline theater confirmed to show full ‘Avengers: Doomsday’ movie",
-          "source": "MyStateline",
-          "url": "https://www.mystateline.com/entertainment-news/avengers-doomsday-infinity-vision-post-credits/"
+          "title": "Raya: “We expect a very difficult game”",
+          "source": "Arsenal.com",
+          "url": "https://www.arsenal.com/news/raya-we-expect-a-very-difficult-game-aCOdU8k8OwiY"
         }
       ],
       "previousRank": null,
@@ -303,30 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "marvel",
+      "title": "al-nassr vs al kholood",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 00:30:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sun, 20 Dec 2026 07:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Kevin Feige’s ‘Doomsday’ Plan to Cure Marvel Fatigue: Blow It Up and Start Over",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/business/media/kevin-feiges-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-5170548d"
+          "title": "Al Nassr vs Al Kholood: How to watch, Live Stream, TV Channel and Time for a Saudi Super Cup game on Decemb...",
+          "source": "Bolavip US",
+          "url": "https://bolavip.com/en/soccer/al-nassr-vs-al-kholood-how-to-watch-live-stream-tv-channel-and-time-for-a-saudi-super-cup-game-on-december-20-2026"
         },
         {
-          "title": "Kevin Feige Admits The MCU’s Greatest Achievement Has Become Its Biggest Problem",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66161431/?ref_=ttnw_art_perm"
+          "title": "Bento: Super Cup title just two wins away",
+          "source": "YSscores",
+          "url": "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away"
         },
         {
-          "title": "Kevin Feige Admits Marvel Studios Helped Create the MCU’s Homework Problem",
-          "source": "reactormag.com",
-          "url": "https://reactormag.com/kevin-feige-marvel-studios-mcu-homework-problem/"
+          "title": "Ange Postecoglou hopes Cristiano Ronaldo keeps scoring in Saudi Super Cup semifinal after ‘brilliant’ run",
+          "source": "World Soccer Talk",
+          "url": "https://worldsoccertalk.com/news/ange-postecoglou-hopes-cristiano-ronaldo-keeps-scoring-in-saudi-super-cup-semifinal-after-brilliant-run/"
         }
       ],
       "previousRank": null,
@@ -336,30 +336,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সম্মিলিত ইসলামী ব্যাংক",
+      "title": "anthropic rattle programming language",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 02:30:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 20 Dec 2026 07:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির",
-          "source": "অর্থসূচক",
-          "url": "https://www.arthosuchak.com/archives/988632/%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A6%A4-%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%95%E0%A7%87/"
+          "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+          "source": "The New Stack",
+          "url": "https://thenewstack.io/anthropic-rattle-verified-language/"
         },
         {
-          "title": "সংকট কাটাতে সম্মিলিত ইসলামী ব্যাংককে সহায়তার প্রস্তাব আইএফসির",
-          "source": "জাতীয় অর্থনীতি",
-          "url": "https://jatiyoarthoniti.com/2026/12/20/sngkt-katate-smmilit-islamee-bzangkke-shaytar-prstab-aiefsir"
+          "title": "Anthropic's Rattle passes 10,000 stars as a developer finds parser gaps",
+          "source": "MLQ.ai",
+          "url": "https://mlq.ai/news/anthropic-open-sources-rattle-a-rust-like-language-for-verified-code/"
         },
         {
-          "title": "বন্ধ হচ্ছে পদ্মা ব্যাংক, আমানত ফেরতে লাগবে এক বছর",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/economy/bank-insurance/422500"
+          "title": "Did Anthropic's Rattle check the Riemann hypothesis proof? Yes, a second proof assistant accepted it",
+          "source": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/did-anthropic-rattle-check-riemann-hypothesis-proof-antt-second-checker-explained"
         }
       ],
       "previousRank": null,
@@ -369,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "দ্য ডেইলি ক্যাম্পাস",
+      "title": "arsenal vs man utd",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 02:30:00 -0800",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sun, 20 Dec 2026 07:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "স্টাফ রিপোর্টারসহ ৩ পদে নিয়োগ দেবে দ্য ডেইলি ক্যাম্পাস",
-          "source": "Dhaka Mail",
-          "url": "https://dhakamail.com/jobs-career/350859"
+          "title": "Arsenal vs Manchester United: Premier League preview, team news, stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c5j9mkye87kkt"
         },
         {
-          "title": "মেডিক্যাল-ডেন্টাল ভর্তি পরীক্ষার ফল দেখবেন যেভাবে",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/how-to-check-the-results-of-the-medical-and-dental-admission-tests-394099"
+          "title": "Gunners trio wary of United threat despite gap between sides",
+          "source": "Arseblog News",
+          "url": "https://arseblog.news/2026/12/gunners-trio-wary-of-united-threat-despite-gap-between-sides/"
         },
         {
-          "title": "মেডিকেল ভর্তি পরীক্ষার ফল রোববার, দেখবেন যেভাবে",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/q1xpsyhyvc"
+          "title": "Nothing to Lose: Pochettino Must Unleash ‘Enormous’ Man Utd Talent at Arsenal",
+          "source": "GiveMeSport",
+          "url": "https://www.givemesport.com/man-utd-pochettino-must-unleash-shea-lacey-arsenal/"
         }
       ],
       "previousRank": null,
@@ -402,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "মেডিকেল ভর্তি পরীক্ষার রেজাল্ট",
+      "title": "diego gómez",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 01:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 07:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "মেডিক্যাল-ডেন্টাল ভর্তি পরীক্ষার ফল দেখবেন যেভাবে",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/how-to-check-the-results-of-the-medical-and-dental-admission-tests-394099"
+          "title": "Diego Gómez: “Mi corazón está con Paraguay”",
+          "source": "La Nación",
+          "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/19/mi-corazon-esta-con-paraguay/"
         },
         {
-          "title": "মেডিকেল ভর্তি পরীক্ষার ফল রোববার, দেখবেন যেভাবে",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/q1xpsyhyvc"
+          "title": "¡Pechean que Diego Gómez ayude a damnificados y su novia okapúpa!",
+          "source": "Diario Popular",
+          "url": "https://www.popular.com.py/2026/12/18/pechean-que-diego-gomez-ayude-a-damnificados-y-su-novia-okapupa/"
         },
         {
-          "title": "এমবিবিএস ও বিডিএস ভর্তি পরীক্ষার ফল প্রকাশ আজ, বিকেলে ব্রিফিং",
-          "source": "SAMAKAL",
-          "url": "https://samakal.com/education/article/389267/%E0%A6%8F%E0%A6%AE%E0%A6%AC%E0%A6%BF%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%B8-%E0%A6%93-%E0%A6%AC%E0%A6%BF%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%B8-%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0-%E0%A6%AB%E0%A6%B2-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6-%E0%A6%86%E0%A6%9C-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%AB%E0%A6%BF%E0%A6%82"
+          "title": "Diego Gómez se suma a la respuesta de Unicef para niños afectados por las inundaciones en Paraguay",
+          "source": "www.adndigital.com.py",
+          "url": "https://www.adndigital.com.py/diego-gomez-se-suma-a-la-respuesta-de-unicef-para-ninos-afectados-por-las-inundaciones-en-paraguay/"
         }
       ],
       "previousRank": null,
@@ -435,30 +435,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "lhuan-dre pretorius",
+      "title": "al-nassr vs al kholood",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 01:20:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sun, 20 Dec 2026 07:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Pretorius ruled out of series as SA back struggling Markram",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/lhuan-dre-pretorius-out-of-series-with-broken-thumb-but-sa-back-aiden-markram-1567670"
+          "title": "Video: historic welcome as Ronaldo sends Kuwaiti fans wild before the Super Cup",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/video-historic-welcome-as-ronaldo-sends-kuwaiti-fans-wild-before-the-super-cup/blt4def1f0876916767"
         },
         {
-          "title": "SA vs ENG 2026-27: Lhuan-dre Pretorius fractures right thumb but will bat",
-          "source": "CricTracker",
-          "url": "https://www.crictracker.com/cricket-news/sa-vs-eng-2026-27-lhuan-dre-pretorius-fractures-right-thumb-but-will-bat-6567/"
+          "title": "Al Nassr vs Al Kholood Live Streaming, Kick-off Time & TV Channels Details- Saudi Super Cup",
+          "source": "Sportsdunia",
+          "url": "https://www.sportsdunia.com/football-news/where-to-watch-al-nassr-vs-al-kholood-live-stream-info-saudi-super-cup-2026"
         },
         {
-          "title": "Lhuan-dre Pretorius' injury adds to Proteas' growing Wanderers woes",
-          "source": "IOL",
-          "url": "https://iol.co.za/sport/cricket/proteas/2026-12-19-lhuan-dre-pretorius-injury-adds-to-proteas-growing-wanderers-woes/"
+          "title": "Bento: Super Cup title just two wins away",
+          "source": "YSscores",
+          "url": "https://www.ysscores.com/en/news/14127894/bento-super-cup-title-just-two-wins-away"
         }
       ],
       "previousRank": null,
@@ -468,30 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "wiaan mulder",
+      "title": "rayo vallecano vs málaga cf standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 01:20:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 20 Dec 2026 07:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Wiaan Mulder Returns to Essex",
-          "source": "Essex Cricket",
-          "url": "https://essexcricket.org.uk/2026/12/16/wiaan-mulder-returns-to-essex/"
+          "title": "Preview: Rayo Vallecano vs Malaga - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/rayo-vallecano/preview/rayo-vallecano-vs-malaga-prediction-team-news-lineups_611491.html"
         },
         {
-          "title": "Wiaan Mulder: South Africa all-rounder to return to Essex in 2027",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/cricket/articles/cmpdwg01yn68o"
+          "title": "Licensable picture: Rayo Vallecano De Madrid V Malaga CF - LaLiga EA Sports 2026/27",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/rayo-vallecano-de-madrid-v-malaga-cf-laliga-ea-sports-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBRRThDV1I"
         },
         {
-          "title": "South Africa all-rounder Mulder to return to Essex",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/cricket/articles/south-africa-rounder-mulder-return-155028518.html"
+          "title": "Rayo-Málaga, Sunday in LaLiga: Málaga arrive after five straight losses",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/rayo-malaga-sunday-in-laliga-malaga-arrive-after-five-2e51cc"
         }
       ],
       "previousRank": null,
@@ -501,30 +501,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ভরি",
+      "title": "মৌসুমী",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 20 Dec 2026 01:00:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 07:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "স্বর্ণ বিক্রি নিয়ে জরুরি নির্দেশনা বাজুসের",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827271/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%9C%E0%A6%B0%E0%A7%81%E0%A6%B0%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A7%81%E0%A6%B8%E0%A7%87%E0%A6%B0"
+          "title": "বুড়ো বয়সে একসাথে কী করতে চান, জানালেন শাবনূর-মৌসুমী",
+          "source": "Bhorer Kagoj",
+          "url": "https://www.bhorerkagoj.net/dhallywood/805501"
         },
         {
-          "title": "আট দিন পর সোনার দাম কমল ভরিতে ৩১৪৯ টাকা",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/industry/v79icefibu"
+          "title": "বুড়ো বয়সে একসঙ্গে ‘পান খাওয়ার’ পরিকল্পনা করেছেন মৌসুমী ও শাবনূর",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/glitz/tzoem1jv3z"
         },
         {
-          "title": "ভরিতে ৩ হাজার ১৫০ টাকা কমল স্বর্ণের দাম",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/976412"
+          "title": "বুড়ো বয়সে একসঙ্গে পান খেতে চান মৌসুমী-শাবনূর",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/entertainment/2026/12/19/1782293"
         }
       ],
       "previousRank": null,
@@ -534,30 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "প্রশিক্ষণ",
+      "title": "suhana khan",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 00:50:00 -0800",
+      "publishedAt": "Sun, 20 Dec 2026 07:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "১৮ বছর বয়সী সবাইকে সামরিক প্রশিক্ষণ দেওয়া হবে: আইজিপি",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/everyone-aged-18-will-be-given-military-training-igp-394057"
+          "title": "Shah Rukh Khan goes ALL OUT for King; personally meets overseas distributors in Dubai; distributors promise the best possible release for his Christmas biggie amid Avengers: Doomsday competition",
+          "source": "Bollywood Hungama",
+          "url": "https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-goes-all-out-for-king-personally-meets-overseas-distributors-in-dubai-distributors-promise-the-best-possible-release-for-his-christmas-biggie-amid-avengers-doomsday-competition/"
         },
         {
-          "title": "আজকের নামাজের সময়সূচি: ১৯ ডিসেম্বর ২০২৬",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/islam/news/bd/1700750.details"
+          "title": "'You Have No Idea': Jaideep Ahlawat Teases Suhana Khan's Performance Ahead Of King Release",
+          "source": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/entertainment/you-have-no-idea-jaideep-ahlawat-teases-suhana-khan-s-performance-ahead-of-king-release-12490490"
         },
         {
-          "title": "‘আসছে তরুণ-তরুণীদের জন্যে বাধ্যতামূলক সামরিক প্রশিক্ষণ’",
-          "source": "bvnews24",
-          "url": "https://www.bvnews24.com/national/news/226035"
+          "title": "'It's A Love Story': Abhishek Bachchan Jokes King Was Meant To Be Dostana 2 After Shah Rukh Khan Kisses Jaideep Ahlawat",
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/entertainment/its-a-love-story-abhishek-bachchan-jokes-king-was-meant-to-be-dostana-2-after-shah-rukh-khan-kisses-jaideep-ahlawat-12490381"
         }
       ],
       "previousRank": null,
@@ -567,30 +567,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "kylie minogue",
+      "title": "andy burnham",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 00:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 06:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Kylie Minogue on her new track: 'I'm not expecting a Christmas number one'",
+          "title": "Briefings against King over Lords plan must stop, says No 10",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cq702dgxz9wdo"
+          "url": "https://www.bbc.com/news/articles/cwdr1rvyz3n7o"
         },
         {
-          "title": "Kylie Minogue Unveils Official Music Video for ‘Hot in December’",
-          "source": "CelebMix",
-          "url": "https://celebmix.com/kylie-minogue-unveils-official-music-video-for-hot-in-december/"
+          "title": "Burnham says 'unauthorised briefings' against King over plans to scrap Lords must 'stop immediately'",
+          "source": "Sky News",
+          "url": "https://news.sky.com/story/burnham-defends-plans-to-abolish-house-of-lords-as-rift-with-palace-denied-13625580"
         },
         {
-          "title": "Kylie Minogue XMAS choir version: the Capital Children's Choir sings with her for Nordoff and Robbins",
-          "source": "Flicker Magazine",
-          "url": "https://www.flickermagazine.art/post/kylie-minogue-xmas-choir-version-capital-childrens-choir-nordoff-robbins"
+          "title": "How do ‘regional’ second chambers work in other countries – and what can they teach the UK?",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2026/dec/20/how-second-chambers-work-what-teach-uk"
         }
       ],
       "previousRank": null,
@@ -600,30 +600,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সীমান্ত",
+      "title": "মহাপরিচালক",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 20 Dec 2026 00:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 06:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "বাংলাদেশ সীমান্তে কারফিউ জারি করলো ভারতের যে রাজ্য",
-          "source": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/foreign/india/988574/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AB%E0%A6%BF%E0%A6%89-%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%8B-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%AF%E0%A7%87-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF"
+          "title": "দুদকে পদোন্নতিতে পূর্বের কমিশনের সিদ্ধান্ত অনুসরণ করছে না বর্তমান কমিশন",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/389190/%E0%A6%A6%E0%A7%81%E0%A6%A6%E0%A6%95%E0%A7%87-%E0%A6%AA%E0%A6%A6%E0%A7%8B%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%B8%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A6%B0%E0%A6%9B%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8"
         },
         {
-          "title": "জার্মানিতে ট্রেনের সাথে গাড়ির সংঘর্ষ, নিহত ২",
-          "source": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/europe/1079938"
+          "title": "দুদকের তিন মহাপরিচালকের দায়িত্বে রদবদল",
+          "source": "The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/national/dudker-tin-mhapricalker-dayitwe-rdbdl"
         },
         {
-          "title": "জার্মানিতে ট্রেনের ধাক্কায় প্রাইভেট কারের দুই আরোহী নিহত",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/international/news/976812"
+          "title": "দুদকের ৩ মহাপরিচালকের দপ্তর বদল",
+          "source": "NewsNow24",
+          "url": "https://newsnow24.com/national/ste6y8sDgO"
         }
       ],
       "previousRank": null,
@@ -633,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "redmi note 18 pro max",
+      "title": "carlos tevez farewell match",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 00:10:00 -0800",
+      "publishedAt": "Sun, 20 Dec 2026 06:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Redmi Note 18 series to debut next week, will include a Pro Max variant - GSMArena.com news",
-          "source": "GSMArena.com",
-          "url": "https://www.gsmarena.com/redmi_note_18_series_to_debut_next_week_will_include_a_pro_max_variant-news-75925.php"
+          "title": "How to Watch Lionel Messi, World Stars in Carlos Tevez’s Farewell Match",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/soccer/how-to-watch-lionel-messi-world-stars-carlos-tevez-farewell-match-12-20-26"
         },
         {
-          "title": "This budget phone lineup gets a launch date, with an 8,888 mAh battery tipped for the base model",
-          "source": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/This-budget-phone-lineup-gets-a-launch-date-with-an-8-888-mAh-battery-tipped-for-the-base-model.1480308.0.html"
+          "title": "Park Ji-sung Reunites With Tevez and Evra in Argentina",
+          "source": "조선일보",
+          "url": "https://www.chosun.com/english/sports-en/2026/12/20/PK3MRN7T2FASXNT7DS7SUJLM7U/"
         },
         {
-          "title": "Xiaomi unveils REDMI Note 17 Series, built for years with REDMI Titan Quality",
-          "source": "Business Recorder",
-          "url": "https://www.brecorder.com/news/40453737"
+          "title": "Messi & Ronaldo's Dream Team-Up Is Off For Tevez’s Farewell Over Al Nassr Match",
+          "source": "Sportscape Magazine",
+          "url": "https://www.sportscapemagazine.com/blog/messi-ronaldo-tevez-farewell-al-nassr"
         }
       ],
       "previousRank": null,
