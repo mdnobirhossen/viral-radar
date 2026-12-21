@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T23:08:23.336805+00:00",
+  "updatedAt": "2026-12-21T02:06:36.734622+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 26,
+  "snapshotCount": 27,
   "snapshots": [
     {
       "timestamp": "2026-12-14T05:41:20.788398+00:00",
@@ -3771,6 +3771,151 @@
           "rank": 10,
           "traffic": "20000+",
           "trafficValue": 20000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T02:06:36.734622+00:00",
+      "trends": [
+        {
+          "title": "jahmyr gibbs",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "aaron jones",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "mike tirico",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "tulsa king season 5",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ron desantis",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "arnold schwarzenegger christmas movie",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "neuromancer apple tv",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "jordan mason",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "devin white",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "kerby joseph",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "শ্রীলঙ্কা জাতীয় ক্রিকেট দল",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "banw vs nz-w",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "শৈত্য প্রবাহ",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ব্যাংক",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "গ্লেন ফিলিপস",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "বাংলাদেশের ইউনিয়ন",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "atalanta bc vs ssc napoli standings",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "সুহানা খান",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "deportivo de la coruna vs real madrid standings",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "boca juniors",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
         }
       ]
     }

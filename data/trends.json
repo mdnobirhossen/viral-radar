@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-20T23:08:23.336805+00:00",
+  "updatedAt": "2026-12-21T02:06:36.734622+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 26,
+  "historySnapshots": 27,
   "feedErrors": [],
   "trends": [
     {
-      "title": "brock bowers",
+      "title": "jahmyr gibbs",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sun, 20 Dec 2026 14:50:00 -0800",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sun, 20 Dec 2026 17:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Alex Singleton (ankle) questionable to return",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-20/alex-singleton-ankle-questionable-to-return"
+          "title": "Fantasy football matchup ranks: Temper expectations for Gibbs; Upgrade Richardson",
+          "source": "ESPN",
+          "url": "https://www.espn.com/fantasy/football/story/_/id/50792718/fantasy-football-rankings-start-sit-matchup-qb-rb-wr-te"
         },
         {
-          "title": "Final Injury Report for Broncos-Raiders: Will Brock Bowers Play?",
+          "title": "Lions vs. Vikings score, live updates: Jahmyr Gibbs returns from ankle injury for big-time NFC North showdown on 'Sunday Night Football'",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/final-injury-report-broncos-raiders-173000977.html"
+          "url": "https://sports.yahoo.com/nfl/live/lions-vikings-score-live-updates-highlights-stats-week-15-sunday-night-football-000005177.html"
         },
         {
-          "title": "Klint Kubiak’s two-word Brock Bowers update is bad news for Broncos",
-          "source": "New York Post",
-          "url": "https://nypost.com/2026/12/18/sports/raiders-coach-big-role-brock-bowers-broncos/"
+          "title": "Lions' Jahmyr Gibbs good to go vs. Vikings, but top reserves at RB out",
+          "source": "The Detroit News",
+          "url": "https://www.detroitnews.com/story/sports/nfl/lions/2026/12/18/detroit-lions-injury-updates-jahmyr-gibbs-sione-vaki-isiah-pacheco-minnesota-vikings-jabari-small/93296283007/"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "braden frager",
+      "title": "aaron jones",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 14:50:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 20 Dec 2026 17:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Frager cooks up a career high as nine Huskers get in on a record-setting night from deep",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/nebraska/article/nebraska-basketball-mount-st-marys-braden-frager-school-record-3-pointers-294534797/"
+          "title": "What to Expect From Aaron Jones Sr. Against the Lions on Sunday Night Football",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/expect-aaron-jones-sr-against-212200715.html"
         },
         {
-          "title": "Three Things We Learned from Nebraska Basketball's 58-Point Drubbing of Mount St. Mary's",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/college/nebraska/basketball/three-things-we-learned-huskers-drub-mount-st-marys-01ma3a0wgf9n"
+          "title": "Jordan Mason or Nick Singleton: Who Should I Start in Week 15? Fantasy Football",
+          "source": "RotoBaller",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-jordan-mason-nick-singleton"
         },
         {
-          "title": "Nebraska overwhelmed Mount St. Mary's with defense, depth and 3s: Wilson Moore's takes",
-          "source": "Omaha World-Herald",
-          "url": "https://omaha.com/sports/huskers/mens-basketball/article_83edf98a-6c03-437f-ac77-67529e569a64.html"
+          "title": "Fantasy Football: Should you start Aaron Jones in Week 15?",
+          "source": "Charlotte Observer",
+          "url": "https://www.charlotteobserver.com/sports/article318605751.html"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "seatac airport",
+      "title": "mike tirico",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 14:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 20 Dec 2026 17:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Snow triggers ground stop at SEA Airport",
-          "source": "KING5.com",
-          "url": "https://www.king5.com/article/weather/severe-weather/snow-triggers-ground-stop-sea-airport/281-387a4eb7-4974-46b3-aae7-58f732de0f8a"
+          "title": "Mike Tirico: The Friend Who Visits Our Living Room",
+          "source": "USGA",
+          "url": "https://www.usga.org/content/usga/home-page/articles/2026/12/mike-tirico-friend-nbc-golf-journal-feature.html"
         },
         {
-          "title": "WEST SEATTLE WEATHER: Snow sticking!",
-          "source": "West Seattle Blog...",
-          "url": "https://westseattleblog.com/2026/12/west-seattle-westher-snow-and-sleet/"
+          "title": "Mike Tirico compared to Shohei Ohtani in glowing praise from network executive",
+          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://www.newsbreak.com/the-mirror-us-1900780/5081994297687-mike-tirico-compared-to-shohei-ohtani-in-glowing-praise-from-network-executive"
         },
         {
-          "title": "It’s snowing! Check out these pictures and send us yours!",
-          "source": "KIRO 7 News Seattle",
-          "url": "https://www.kiro7.com/news/local/its-snowing-check-out-these-pictures-send-us-yours/RH4CQGEQ45AKJAJY3SYCNKVPM4/"
+          "title": "NBC exec likens Mike Tirico’s versatility to Shohei Ohtani",
+          "source": "Awful Announcing",
+          "url": "https://awfulannouncing.com/nbc/molly-solomon-mike-tirico-shohei-ohtani-comparison.html"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ashton jeanty",
+      "title": "tulsa king season 5",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 20 Dec 2026 17:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Las Vegas Raiders-Denver Broncos FEED Topic: Can Ashton Jeanty, Mike Washington Jr. have success again?",
-          "source": "Silver And Black Pride",
-          "url": "https://www.silverandblackpride.com/las-vegas-raiders-analysis/149227/raiders-broncos-week-15-preview-ashton-jeanty-mike-washington"
+          "title": "Taylor Sheridan's 4-Part Thriller Is Officially a 7-Week Streaming Smash Hit with 439 Million Minutes",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/taylor-sheridans-4-part-thriller-221026472.html"
         },
         {
-          "title": "NFL picks: Ashton Jeanty prop among SportsLine expert PropBetGuy's best bets for Week 15 of 2026 season",
-          "source": "SportsLine",
-          "url": "https://www.sportsline.com/insiders/nfl-picks-ashton-jeanty-prop-among-sportsline-expert-propbetguys-best-bets-for-week-15-of-2026-season/"
+          "title": "Will There Be a Tulsa King Season 5? All About the Next Installment of the Sylvester Stallone Show",
+          "source": "People.com",
+          "url": "https://people.com/tulsa-king-season-5-everything-to-know-12390622"
         },
         {
-          "title": "Ashton Jeanty totals 83 yards in loss Sunday",
-          "source": "FantasyPros",
-          "url": "https://www.fantasypros.com/nfl/news/626534/ashton-jeanty-totals-83-yards-loss-sunday.php"
+          "title": "Tulsa King Season 4 Finale: Sylvester Stallone Interview About Dwight In New York",
+          "source": "TVLine",
+          "url": "https://www.tvline.com/2350033/tulsa-king-season-4-finale-sylvester-stallone-interview/"
         }
       ],
       "previousRank": null,
@@ -138,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "tormenta",
+      "title": "ron desantis",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 17:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Alerta amarillo por tormentas en la Ciudad: cuándo llegan las lluvias y qué se espera para el domingo",
-          "source": "Perfil",
-          "url": "https://www.perfil.com/clima/alerta-amarillo-por-tormentas-en-la-ciudad-cuando-llegan-las-lluvias-y-que-se-espera-para-el-domingo-a9TwL5B7Xcd7"
+          "title": "Ron DeSantis puts 'hostile takeover' of New College, displacement of 'beatniks' into 'center-right' context",
+          "source": "Florida Politics",
+          "url": "https://floridapolitics.com/archives/838703-ron-desantis-puts-hostile-takeover-of-new-college-displacement-of-beatniks-into-center-right-context/"
         },
         {
-          "title": "Días de calor, noches de tormenta: cómo empezará el verano en el AMBA",
-          "source": "BAE Negocios",
-          "url": "https://www.baenegocios.com/sociedad/dias-de-calor-noches-de-tormenta-como-empezara-el-verano-en-el-amba/"
+          "title": "Patrick Bresnan’s Film Shows The Complex Aftermath Of Ron DeSantis’s Campus Takeover",
+          "source": "Defector",
+          "url": "https://defector.com/patrick-bresnans-film-shows-the-complex-aftermath-of-ron-desantiss-campus-takeover"
         },
         {
-          "title": "Fuerte temporal en Zona Norte: reportan caída de árboles y granizo durante la madrugada",
-          "source": "Redacción Norte",
-          "url": "https://www.redaccionnorte.com.ar/fuerte-temporal-en-zona-norte-reportan-caida-de-arboles-y-granizo-durante-la-madrugada/"
+          "title": "DeSantis Defends ‘Hostile Takeover’ Of Florida’s New College, Calls Former Campus A ‘Marxist Commune’",
+          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://www.newsbreak.com/tampa-free-press-tfp-521575/5081625986857-desantis-defends-hostile-takeover-of-florida-s-new-college-calls-former-campus-a-marxist-commune"
         }
       ],
       "previousRank": null,
@@ -171,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jacob elordi",
+      "title": "arnold schwarzenegger christmas movie",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 17:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Kendall and Jacob Just Wore Anti-Trend Outfits in Aspen",
-          "source": "Who What Wear",
-          "url": "https://www.whowhatwear.com/fashion/celebrity-style/kendall-jenner-jacob-elordi-aspen-outfits"
+          "title": "Jingle All the Way Parents Guide: Why the Film Is Rated PG",
+          "source": "Digital Boom",
+          "url": "https://adigitalboom.com/culture/jingle-all-the-way-parents-guide/"
         },
         {
-          "title": "Jacob Elordi Shows Off Mullet on Day Date With Kendall Jenner",
-          "source": "TMZ",
-          "url": "https://www.tmz.com/2026/12/20/jacob-elordi-mullet-day-date-aspen-kendall-jenner/"
+          "title": "On Hulu this Christmas, a 30-year-old holiday comedy starring Arnold Schwarzenegger is ready for family movie night",
+          "source": "3DVF",
+          "url": "https://3dvf.com/en/on-hulu-this-christmas-a-30-year-old-holiday-comedy-starring-arnold-schwarzenegger-is-ready-for-fami/"
         },
         {
-          "title": "Jacob Elordi Debuts Dramatic Hair Transformation During Romantic Date With Kendall Jenner",
-          "source": "InStyle",
-          "url": "https://www.instyle.com/jacob-elordi-debuts-mullet-hair-transformation-12393514"
+          "title": "Where Was Jingle All The Way Filmed?",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/where-jingle-way-filmed-134500530.html"
         }
       ],
       "previousRank": null,
@@ -204,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "buck aikman espn contract drama",
+      "title": "neuromancer apple tv",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 20 Dec 2026 17:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Troy Aikman and Joe Buck’s Breakup Was a Year in the Making",
-          "source": "Front Office Sports",
-          "url": "https://frontofficesports.com/article/troy-aikman-joe-buck-break-up-year-in-making/"
+          "title": "Everything Coming To Apple TV In January 2027: Full List Of Movies & TV Shows",
+          "source": "TVLine",
+          "url": "https://www.tvline.com/2350949/apple-tv-january-2027-movies-tv-shows-list/"
         },
         {
-          "title": "Joe Buck reportedly deceived Troy Aikman about his ESPN contract extension",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/sports-business/articles/joe-buck-reportedly-deceived-troy-041042055.html"
+          "title": "Apple TV January 2027 Schedule Announced",
+          "source": "Vital Thrills",
+          "url": "https://www.vitalthrills.com/apple-tv-january-2027/"
         },
         {
-          "title": "Troy Aikman’s Sports Broadcasting Hall of Fame speech snubs Joe Buck",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/troy-aikmans-sports-broadcasting-hall-of-fame-speech-snubs-joe-buck"
+          "title": "Apple TV January 2027 Schedule Announced",
+          "source": "IMDb",
+          "url": "https://www.imdb.com/news/ni66161751/?ref_=ttnw_art_perm"
         }
       ],
       "previousRank": null,
@@ -237,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "kings - heat",
+      "title": "jordan mason",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 20 Dec 2026 17:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "LIVE",
-          "source": "NBA.com",
-          "url": "https://www.nba.com/game/was-vs-bkn-0022600400/play-by-play"
+          "title": "Fantasy Football Week 15 Start ‘Em, Sit ‘Em: Sean Tucker vs. Jaylen Warren",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/onsi/fantasy/start-em-sit-em/fantasy-football-week-15-start-em-sit-em-sean-tucker-vs-jaylen-warren"
         },
         {
-          "title": "Los Angeles Lakers vs Denver Nuggets Dec 19, 2026 Play-by-Play",
-          "source": "NBA.com",
-          "url": "https://www.nba.com/game/lal-vs-den-0022600399/play-by-play"
+          "title": "Who Should I Start for Week 15? Jordan Mason, Aaron Jones Sr., Jordan Addison, Jahmyr Gibbs, Myles Price, Amon-Ra St. Brown, Justin Jefferson, Isaac TeSlaa, Tai Felton, Jacob Saylors",
+          "source": "RotoBaller",
+          "url": "https://www.rotoballer.com/who-should-i-start-for-week-15-jordan-mason-aaron-jones-sr-jordan-addison-jahmyr-gibbs-myles-price-amon-ra-st-brown-justin-jefferson-isaac-teslaa-tai-felton-jacob-saylors/2026454"
         },
         {
-          "title": "Chicago Bulls vs Dallas Mavericks Dec 19, 2026 Play-by-Play",
-          "source": "NBA.com",
-          "url": "https://www.nba.com/game/chi-vs-dal-0022600398/play-by-play"
+          "title": "Jaylen Warren Week 15 Outlook - Ravens at Steelers",
+          "source": "FantasyPros",
+          "url": "https://www.fantasypros.com/nfl/notes/521297/jaylen-warren-2026-week-15-outlook.php"
         }
       ],
       "previousRank": null,
@@ -270,30 +270,20 @@
       "previousTrafficValue": null
     },
     {
-      "title": "atalanta bc vs ssc napoli",
+      "title": "devin white",
       "region": "Global",
       "geo": "US",
       "rank": 9,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
+      "publishedAt": "Sun, 20 Dec 2026 17:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Lecce - Inter (1-5) Serie A 2026",
-          "source": "la Repubblica",
-          "url": "https://www.repubblica.it/sport/dirette/calcio/serie-a-2026/diretta-lecce-inter-g2638276/"
-        },
-        {
-          "title": "La doppietta di Barella, i gol di Pio e Thuram, il settore giovanile: i cinque momenti di Lecce",
-          "source": "Inter.it",
-          "url": "https://www.inter.it/it/notizie/cinque-momenti-lecce-inter-serie-a-2026-27"
-        },
-        {
-          "title": "Atalanta-Napoli in Serie A: diretta TV e streaming, orario e probabili formazioni",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/it/notizie/atalanta-napoli-in-serie-a-diretta-tv-e-streaming-orario-e-probabili-formazioni/bltfc9e979509d0c2c4"
+          "title": "Lions DC Reveals Dual Role for ‘Unbelievable’ Addition",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/lions-dc-reveals-dual-role-225820526.html"
         }
       ],
       "previousRank": null,
@@ -303,30 +293,228 @@
       "previousTrafficValue": null
     },
     {
-      "title": "adam trautman",
+      "title": "kerby joseph",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 20 Dec 2026 14:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 17:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "NFL Week 15 Live Updates, Scores: Adam Trautman Makes Insane Catch",
-          "source": "FOX Sports",
-          "url": "https://www.foxsports.com/live-blog/nfl/nfl-week-15-live-updates-scores"
+          "title": "Titans offensive tackle JC Latham fined more than $30K for altercation that led to Lions DB Chuck Clark's ejection, suspension",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/titans-offensive-tackle-jc-latham-fined-more-than-30k-for-altercation-that-led-to-lions-db-chuck-clarks-ejection-suspension-215333693.html"
         },
         {
-          "title": "WATCH: Broncos’ Adam Trautman’s incredible one-handed catch vs. Raiders",
-          "source": "The Denver Post",
-          "url": "https://www.denverpost.com/2026/12/20/broncos-adam-trautman-one-handed-catch-raiders/"
+          "title": "NFL fines Kerby Joseph; Titans OL also dinged for altercation with Lions safety",
+          "source": "MLive.com",
+          "url": "https://www.mlive.com/lions/2026/12/nfl-fines-kerby-joseph-titans-ol-penalized-for-altercation-with-lions-safety.html"
         },
         {
-          "title": "Twitter reacts to Adam Trautman's one-handed OBJ grab: 'Catch of the year'",
-          "source": "Broncos Wire",
-          "url": "https://broncoswire.usatoday.com/story/sports/nfl/broncos/2026/12/20/nfl-twitter-reacts-adam-trautman-one-handed-obj-catch/93324493007/"
+          "title": "Lions safety Chuck Clark suspended 1 game after ejection; appeal denied - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7862888/2026/12/16/chuck-clark-suspended-lions-safety/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "শ্রীলঙ্কা জাতীয় ক্রিকেট দল",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 20 Dec 2026 17:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "আবার এশিয়া কাপ ফাইনাল, ফের মঞ্চে নকভি, ফের ট্রফি নিল না জয়ী ভারত, দাদা-দিদিদের পর এ বার বোনেরা",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/sports/cricket/indias-u19-womens-team-refuses-to-take-asia-cup-trophy-from-mohsin-naqvi-dgtl/cid/1734378"
+        },
+        {
+          "title": "নাকভির হাত থেকে ট্রফি নিতে আবারও অস্বীকৃতি ভারতীয় দলের",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/sports/cricket/news-3991816"
+        },
+        {
+          "title": "এশিয়া কাপ চ্যাম্পিয়ন ভারত, ইরা-উমাদের দাপটে টিকতেই পারল না শ্রীলঙ্কা",
+          "source": "Ei Samay",
+          "url": "https://eisamay.com/sports/cricket/india-retains-u19-womens-asia-cup-title-after-beating-sri-lanka-in-final-by-65-runs/200581987.cms"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "banw vs nz-w",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 17:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Match Predictions: Bangladesh Women Tour of New Zealand 2026 - 2nd ODI Match - New Zealand Women vs Bangladesh Women - December 20th",
+          "source": "Cricket World",
+          "url": "https://www.cricketworld.com/match-predictions-bangladesh-women-tour-of-new-zealand-2026-2nd-odi-match-new-zealand-women-vs-bangladesh-women-december-20th/114900.htm"
+        },
+        {
+          "title": "Sharp to the fore again as New Zealand canter to T20I series sweep",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/bangladesh-women-tour-of-new-zealand-2026-27-1539518/new-zealand-women-vs-bangladesh-women-3rd-t20i-1539523/match-report"
+        },
+        {
+          "title": "NZ-W vs BAN-W 2nd ODI Live Streaming: When And Where To Watch New Zealand vs Bangladesh Women",
+          "source": "NDTV Profit",
+          "url": "https://www.ndtvprofit.com/sports/nz-w-vs-ban-w-2nd-odi-live-streaming-when-and-where-to-watch-new-zealand-vs-bangladesh-women-12488662"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "শৈত্য প্রবাহ",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 17:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "‘রাতিত খুবে ঠান্ডা ছিল, পানির মতো শীত পচ্ছে’",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/biia82ogp4"
+        },
+        {
+          "title": "শৈত্যপ্রবাহ ও শীতের তীব্রতা নিয়ে ৫ দিনের পূর্বাভাসে যা জানা গেল",
+          "source": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/national/2026/12/20/1341340"
+        },
+        {
+          "title": "পাঁচ দিন ধরে শৈত্যপ্রবাহে কাঁপছে পঞ্চগড়, বিপর্যস্ত জনজীবন",
+          "source": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/country/rangpur/988523/%E0%A6%AA%E0%A6%BE%E0%A6%81%E0%A6%9A-%E0%A6%A6%E0%A6%BF%E0%A6%A8-%E0%A6%A7%E0%A6%B0%E0%A7%87-%E0%A6%B6%E0%A7%88%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%9B%E0%A7%87-%E0%A6%AA%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A6%97%E0%A6%A1%E0%A6%BC"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ব্যাংক",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "দুই ব্যাংকের গ্রাহকদের অর্থ চুরি, শফিকুল আলমের গেছে ১০ লাখ টাকা",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/bank/tc4k0ro9t0"
+        },
+        {
+          "title": "সাইবার হামলার শঙ্কায় কয়েক ব্যাংকের অনলাইন ব্যাংকিং ব্ন্ধ",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/business/c41cqu8pfv"
+        },
+        {
+          "title": "ব্যাংকিং খাতে সাইবার হামলা, এখনই যা করা দরকার",
+          "source": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/business/988719/%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A6%BF%E0%A6%82-%E0%A6%96%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A6%87-%E0%A6%AF%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%A6%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "গ্লেন ফিলিপস",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 20 Dec 2026 16:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "পাকিস্তানের লিগের মোটা অর্থের প্রস্তাব ফেরালেন নিউ জ়িল্যান্ডের ক্রিকেটার, বললেন, ‘ভুল মানুষদের সঙ্গে থাকতে চাই না’",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/sports/cricket/new-zealands-glenn-phillips-rejects-psl-offer-dgtl/cid/1734389"
+        },
+        {
+          "title": "১০০ কোটি টাকার পিএসএল চুক্তি হাতছাড়া হলো হ্যারি ব্রুকের",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/826503/%E0%A7%A7%E0%A7%A6%E0%A7%A6-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B2-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%B9%E0%A6%BE%E0%A6%A4%E0%A6%9B%E0%A6%BE%E0%A7%9C%E0%A6%BE-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%B9%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A6%BF"
+        },
+        {
+          "title": "কোটি টাকার টোপেও হল না কাজ, পিএসএলের প্রস্তাব ফেরালেন ব্রুক, আইপিএলই খেলতে চান মিলার",
+          "source": "Bartaman Patrika",
+          "url": "https://bartamanpatrika.com/news/even-a-multi-crore-rupee-offer-didnt-workbrook-turned-down-a-psl-proposal-while-miller-prefers-to-play-in-the-ipl"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "বাংলাদেশের ইউনিয়ন",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 20 Dec 2026 16:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "থানচির চার ও বিলাইছড়ির এক ইউনিয়নে নির্বাচন স্থগিত",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/9f79v97gp8"
+        },
+        {
+          "title": "বান্দরবান-রাঙ্গামাটির ৫ ইউনিয়নের নির্বাচন স্থগিত",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/election/news-3991821"
+        },
+        {
+          "title": "কচুয়ার ৩ ইউনিয়নে স্থগিত হচ্ছে ইউপি নির্বাচন",
+          "source": "Banglanews24",
+          "url": "https://www.banglanews24.com/saradesh/news/bd/1700962.details"
         }
       ],
       "previousRank": null,
@@ -339,9 +527,9 @@
       "title": "atalanta bc vs ssc napoli standings",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
+      "rank": 7,
+      "traffic": "1000+",
+      "trafficValue": 1000,
       "publishedAt": "Sun, 20 Dec 2026 14:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
@@ -352,318 +540,120 @@
           "url": "https://www.bbc.com/sport/football/live/cmzx9lg141qyt"
         },
         {
-          "title": "Napoli director Giovanni Manna hints at Kevin De Bruyne and Amir Rrahmani exits amid Massimiliano Allegri crisis",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-us/news/napoli-director-giovanni-manna-kevin-de-bruyne-amir-rrahmani-exits-amid-massimiliano-allegri-crisis/blt7d4ff06229d29226"
-        },
-        {
           "title": "Preview: Atalanta BC vs Napoli - prediction, team news, lineups",
           "source": "Sports Mole",
           "url": "https://www.sportsmole.co.uk/football/atalanta-bc/preview/atalanta-vs-napoli-prediction-team-news-lineups_611483.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "deportivo de la coruna vs real madrid standings",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 2,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Sun, 20 Dec 2026 14:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Deportivo vs Real Madrid: Jose Mourinho's side aim to close gap to La Liga leaders Barcelona",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t"
         },
         {
-          "title": "Immediate Reaction: Deportivo de A Coruña 0-3 Real Madrid",
-          "source": "Managing Madrid",
-          "url": "https://www.managingmadrid.com/real-madrid-cf-la-liga/116922/immediate-reaction-deportivo-de-a-coruna-0-3-real-madrid"
-        },
-        {
-          "title": "Deportivo vs Real Madrid Prediction, Betting Tips, Odds & Lineups (20 Dec 2026)",
-          "source": "FootballPredictions.com",
-          "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/deportivo-vs-real-madrid-prediction-20-12-2026/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 14:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Plimmer century aces chase as New Zealand take 1-0 lead",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/bangladesh-women-tour-of-new-zealand-2026-27-1539518/new-zealand-women-vs-bangladesh-women-1st-odi-1539524/match-report"
-        },
-        {
-          "title": "Maddy Green hits final-ball six to bring up 50 as White Ferns clinch Bangladesh series",
-          "source": "Stuff",
-          "url": "https://www.stuff.co.nz/sport/361068196/maddy-green-hits-final-ball-six-bring-50-white-ferns-clinch-bangladesh-series"
-        },
-        {
-          "title": "White Ferns take on Bangladesh at Bay Oval",
-          "source": "SunLive",
-          "url": "https://www.sunlive.co.nz/news/388270-white-ferns-take-on-bangladesh-at-bay-oval.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "real madrid match",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 13:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Les regrets de Villares : \"Le 0-2 nous a beaucoup pénalisé\"",
-          "source": "BeSoccer Livescore",
-          "url": "https://fr.besoccer.com/info/les-regrets-de-villares-le-0-2-nous-a-beaucoup-penalise-1448898"
-        },
-        {
-          "title": "Doublé de Mbappé : le Real Madrid s’impose chez le Deportivo",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/fr/news/double-de-mbappe-le-real-madrid-simpose-chez-le-deportivo-43999319"
-        },
-        {
-          "title": "Kylian Mbappé s'offre un doublé pour son anniversaire",
-          "source": "SO FOOT.com",
-          "url": "https://www.sofoot.com/breves/la-liga-le-deportivo-la-corogne-sincline-face-au-real-madrid-kylian-mbappe-auteur-dun-double"
-        }
-      ],
-      "previousRank": 5,
-      "rankChange": 1,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
-    },
-    {
-      "title": "vip bet",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 13:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Massachusetts Regulators Consider Reforms to Sports Betting VIP Programs",
-          "source": "ProPublica",
-          "url": "https://www.propublica.org/article/massachusetts-gaming-commission-reform-proposal-sports-betting"
-        },
-        {
-          "title": "Massachusetts Sportsbooks Present VIP Reforms in Private",
-          "source": "RG.org",
-          "url": "https://rg.org/news/gambling-industry/massachusetts-sportsbooks-pitch-vip-reforms-mgc-closed-door"
-        },
-        {
-          "title": "Massachusetts Regulators To Discuss 'Next Steps' Concerning Sports Betting VIP Programs",
-          "source": "Bookies.com",
-          "url": "https://bookies.com/news/massachusetts-regulators-to-hear-initial-findings-on-vip-programs"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "deportivo alavés vs elche cf standings",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 12:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Alavés vs Elche: Spanish La Liga stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/ck987zngq6q4t"
-        },
-        {
-          "title": "Alavés vs. Elche - Game Highlights",
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50839362/alaves-vs-elche-game-highlights"
-        },
-        {
-          "title": "Preview: Alaves vs Elche - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/elche/preview/alaves-vs-elche-prediction-team-news-lineups_611474.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "charli xcx",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 11:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Timothée Chalamet calls for AI guardrails while hosting ‘SNL’",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/news/us-news/timothee-chalamet-calls-ai-guardrails-hosting-snl-rcna615581"
-        },
-        {
-          "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/snl-timothee-chalamet-anti-ai-speech-1236980485/"
-        },
-        {
-          "title": "Charli xcx Gives Saturday Night Live a Gothic Christmas",
-          "source": "Consequence of Sound",
-          "url": "https://consequence.net/2026/12/charli-xcx-performs-on-saturday-night-live-watch/"
+          "title": "Nicola Zalewski leads Serie A assists chart with eight",
+          "source": "KarloBag.eu",
+          "url": "https://karlobag.eu/en/sports/nicola-zalewski-at-the-top-of-the-serie-a-assists-chart-after-his-decisive-pass-bn2r5/"
         }
       ],
       "previousRank": 1,
       "rankChange": -6,
       "trendStatus": "Falling",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
-    },
-    {
-      "title": "pierre-emerick aubameyang",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 20 Dec 2026 11:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Aubameyang Credits Diet and Rest for Form at 37",
-          "source": "BeritaJejaring.co.id",
-          "url": "https://beritajejaring.co.id/en/aubameyang-diet-rest-deportivo-form"
-        },
-        {
-          "title": "Deportivo La Coruña: Aubameyang reveals the secret to his longevity",
-          "source": "Foot-Africa.com",
-          "url": "https://foot-africa.com/en/news/deportivo-la-corua-aubameyang-reveals-the-secret-to-his-longevity-1454840/"
-        },
-        {
-          "title": "Aubameyang reveals the secret to his brilliance at… | Yalla Shoot",
-          "source": "YSscores",
-          "url": "https://www.ysscores.com/en/news/14128750/aubameyang-reveals-the-secret-to-his-brilliance-at-37-good-food-rest-and-naps"
-        }
-      ],
-      "previousRank": 2,
-      "rankChange": -6,
-      "trendStatus": "Falling",
       "previousTraffic": "200+",
       "previousTrafficValue": 200
     },
     {
-      "title": "psv vs pec zwolle",
+      "title": "সুহানা খান",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 9,
+      "rank": 8,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 11:20:00 -0800",
+      "publishedAt": "Sun, 20 Dec 2026 14:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "PSV vs PEC Zwolle: Dutch Eredivisie stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cqr7gyl838l0t"
+          "title": "‘কিং’-এর জন্য শাহরুখ, দীপিকারা কত টাকা পাচ্ছেন? সুহানার পারিশ্রম জানলে চমকে যাবেন",
+          "source": "Ei Samay",
+          "url": "https://eisamay.com/entertainment/shah-rukh-khan-king-movie-cast-salaries-revealed/200581524.cms"
         },
         {
-          "title": "Preview: PSV Eindhoven vs PEC Zwolle - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/psv-eindhoven/preview/psv-vs-pec-zwolle-prediction-team-news-lineups_611502.html"
+          "title": "বাবার সঙ্গে পর্দায় আসতে দুই বছর যেভাবে প্রস্তুতি নিয়েছেন সুহানা",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/bollywood/article/389345/%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A6%BE%E0%A7%9F-%E0%A6%86%E0%A6%B8%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%AF%E0%A7%87%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%A4%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87%E0%A6%A8-%E0%A6%B8%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%BE"
         },
         {
-          "title": "Peter Bosz names PSV's final line-up of 2026",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/peter-bosz-names-psv-s-final-line-up-of-2026/blt98dc925ea31fd0d5"
+          "title": "সুহানাকে দেখে শিস দেওয়া যাবে না, বডিগার্ড হওয়ার ঘোষণা অভিষেকের",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/827336/%E0%A6%B8%E0%A7%81%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A6%96%E0%A7%87-%E0%A6%B6%E0%A6%BF%E0%A6%B8-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE-%E0%A6%AF%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A6%AC%E0%A6%A1%E0%A6%BF%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%B9%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0"
         }
       ],
       "previousRank": 3,
-      "rankChange": -6,
-      "trendStatus": "Falling",
+      "rankChange": -5,
+      "trendStatus": "Reappeared",
       "previousTraffic": "100+",
       "previousTrafficValue": 100
     },
     {
-      "title": "deportivo vs real madrid",
+      "title": "deportivo de la coruna vs real madrid standings",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 10,
+      "rank": 9,
       "traffic": "20000+",
       "trafficValue": 20000,
-      "publishedAt": "Sun, 20 Dec 2026 11:10:00 -0800",
+      "publishedAt": "Sun, 20 Dec 2026 14:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Mbappé responde con dos goles al ritmo frenético del campeón de invierno",
-          "source": "HolaNews",
-          "url": "https://holanews.com/mbappe-responde-con-dos-goles-al-ritmo-frenetico-del-campeon-de-invierno/"
+          "title": "Deportivo 0-3 Real Madrid: Kylian Mbappe scores twice in comfortable win",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/crx2035y84l2t"
         },
         {
-          "title": "Mbappé marcó su gol 110 en 127 partidos con Real Madrid",
-          "source": "Yahoo",
-          "url": "https://es-us.noticias.yahoo.com/deportes/mbapp%C3%A9-marc%C3%B3-gol-110-127-202500050.html"
+          "title": "CONFIRMED lineups: Deportivo vs Real Madrid, 2026 La Liga",
+          "source": "Managing Madrid",
+          "url": "https://www.managingmadrid.com/116916/deportivo-vs-real-madrid-2026-la-liga-live-online-stream"
         },
         {
-          "title": "Feliz y blanca Navidad",
-          "source": "Diario AS",
-          "url": "https://as.com/opinion/feliz-y-blanca-navidad-f202612-n/"
+          "title": "How to watch Deportivo La Coruna v Real Madrid: Live stream, TV channel and kick-off time",
+          "source": "news.bet365.com",
+          "url": "https://news.bet365.com/en-gb/article/how-to-watch-deportivo-la-coruna-v-real-madrid-live-stream-tv-channel-and-kick-off-time/2026121810455530920"
         }
       ],
-      "previousRank": 4,
-      "rankChange": -6,
+      "previousRank": 2,
+      "rankChange": -7,
       "trendStatus": "Falling",
-      "previousTraffic": "10000+",
-      "previousTrafficValue": 10000
+      "previousTraffic": "5000+",
+      "previousTrafficValue": 5000
+    },
+    {
+      "title": "boca juniors",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 10,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 20 Dec 2026 14:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Con póker de Tevez, hat-trick de Messi y un gol de Palermo, el Apache se despidió en La Bombonera",
+          "source": "TyC Sports",
+          "url": "https://www.tycsports.com/boca-juniors/partido-de-despedida-de-carlos-tevez-formaciones-tv-horario-y-mas-id775755.html"
+        },
+        {
+          "title": "La increíble ovación de La Bombonera para Del Potro y Sabatini en la despedida de Tevez",
+          "source": "ESPN Deportes",
+          "url": "https://espndeportes.espn.com/tenis/nota/_/id/17663583/la-increible-ovacion-de-la-bombonera-para-del-potro-y-sabatini-en-la-despedida-de-carlos-tevez-boca-juniors"
+        },
+        {
+          "title": "Adiós Apache, adiós Carlitos Tévez",
+          "source": "TUDN",
+          "url": "https://www.tudn.com/futbol/carlos-tevez-despide-futbol-amistoso-entre-boca-juniors-apaches"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     }
   ]
 }
