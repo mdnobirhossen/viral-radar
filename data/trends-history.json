@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-21T02:06:36.734622+00:00",
+  "updatedAt": "2026-12-21T08:55:40.679516+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 27,
   "snapshots": [
-    {
-      "timestamp": "2026-12-14T05:41:20.788398+00:00",
-      "trends": [
-        {
-          "title": "jakobi meyers",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "willer ditta",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "instagram crash",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "whatsapp business",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "muse outage",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "nfl standings packers",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "20000+",
-          "trafficValue": 20000
-        },
-        {
-          "title": "bills nfl standings",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "200000+",
-          "trafficValue": 200000
-        },
-        {
-          "title": "deportes",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "la granja vip",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "mvp race nfl",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "telegram",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ইয়ার লাপিদ",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "downdetector",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "নাসীরুদ্দীন পাটওয়ারী",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "bank",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "সঞ্চয়",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "angelina jolie",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "নাইজেরিয়া",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "পণ্য",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "বাংলাদেশ–ভারত সম্পর্ক",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "500+",
-          "trafficValue": 500
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-14T23:30:26.916299+00:00",
       "trends": [
@@ -3916,6 +3771,151 @@
           "rank": 10,
           "traffic": "100+",
           "trafficValue": 100
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T08:55:40.679516+00:00",
+      "trends": [
+        {
+          "title": "on",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "trump immigration",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "kelsey mitchell",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "christian bale",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "influenza a",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "nvidia stock unusual market trend",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "invincible",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "galactus",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "ms marvel",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "the marvels",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "d3 t20 trophy",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "সজীব ওয়াজেদ",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "melbourne stars vs brisbane heat",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "jujutsu kaisen season 4 trailer",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "michael rae",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "13",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "চ্যাটজিপিটি",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "বাংলাদেশী টাকা",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ক্লাস",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "jd vance",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
