@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-21T08:55:40.679516+00:00",
+  "updatedAt": "2026-12-21T18:41:36.515872+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 27,
+  "snapshotCount": 28,
   "snapshots": [
     {
       "timestamp": "2026-12-14T23:30:26.916299+00:00",
@@ -3916,6 +3916,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-21T18:41:36.515872+00:00",
+      "trends": [
+        {
+          "title": "jeff probst",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "capitals vs maple leafs",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "taika waititi",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "market",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "adam schefter",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "spacex stock",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "rio ave vs benfica",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "ap top 25",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "jim cramer stock picks",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "the pitt season 3 trailer",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ইয়াশ রোহান",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "rio ave vs benfica",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "udta teer",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "দৈনিক ইনকিলাব",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "জনপ্রশাসন মন্ত্রণালয়",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "al-riyadh vs al hilal sfc standings",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "trabzonspor vs kocaelispor",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "neel nanda",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "uk house of lords",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "al-ittihad vs al-shabab",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
         }
       ]
     }

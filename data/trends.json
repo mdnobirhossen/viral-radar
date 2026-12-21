@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-21T08:55:40.679516+00:00",
+  "updatedAt": "2026-12-21T18:41:36.515872+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 27,
+  "historySnapshots": 28,
   "feedErrors": [],
   "trends": [
     {
-      "title": "on",
+      "title": "jeff probst",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 21 Dec 2026 00:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 21 Dec 2026 10:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "ReEmployCT Cyberattack Recovery",
-          "source": "CT.GOV-Connecticut's Official State Website (.gov)",
-          "url": "https://portal.ct.gov/dol/knowledge-base/articles/reemployct-cyberattack-recovery"
+          "title": "Jeff Probst explains how 2-hour episodes will impact ‘Survivor 52’ (exclusive)",
+          "source": "Entertainment Weekly",
+          "url": "https://ew.com/jeff-probst-explains-2-hour-episodes-survivor-52-exclusive-12378273"
         },
         {
-          "title": "Widespread Cyberattacks With AI Fingerprints Hit State Unemployment Offices",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f"
+          "title": "Survivor 52 cast to feature Jeopardy champion Drew Goins",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/survivor-52-cast-feature-jeopardy-153901724.html"
         },
         {
-          "title": "Maine Dept. of Labor releases unemployment benefit payments following cybersecurity incident",
-          "source": "WMTW",
-          "url": "https://www.wmtw.com/article/maine-dept-of-labor-releases-unemployment-benefit-payments-following-cybersecurity-incident/74750584"
+          "title": "‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/survivor-52-first-look-video-cbs-1237252896/"
         }
       ],
       "previousRank": null,
@@ -39,289 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "trump immigration",
+      "title": "capitals vs maple leafs",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 21 Dec 2026 00:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Texas Democrats inherit Trump's deportation machine. Can they rein it in?",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/legal/government/texas-democrats-inherit-trumps-deportation-machine-can-they-rein-it-2026-12-20/"
-        },
-        {
-          "title": "Incoming Democrats could shake up state support for Trump’s mass deportation push",
-          "source": "AP News",
-          "url": "https://apnews.com/article/border-security-immigration-midterms-texas-ice-e827084728968f5631b990f8f160152c"
-        },
-        {
-          "title": "How New Democratic Leaders From Texas to Iowa Could Limit Cooperation With ICE — and What Stands in Their Way",
-          "source": "Latin Times",
-          "url": "https://www.latintimes.com/texas-democrats-ice-cooperation-trump-deportations-602987"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "kelsey mitchell",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 21 Dec 2026 00:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Caitlin Clark, Sophie Cunningham & Others React After Kelsey Mitchell Makes Emotional Admission Over Her Activity Outside WNBA",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/wnba/articles/caitlin-clark-sophie-cunningham-others-025927257.html"
-        },
-        {
-          "title": "Fever free agent Kelsey Mitchell shares tribute to her late father",
-          "source": "Lyndy's Sports Annuals",
-          "url": "https://lindyssports.com/other-sports/kelsey-mitchell-mark-mitchell-classic-taft-cincinnati"
-        },
-        {
-          "title": "Indiana Fever’s Kelsey Mitchell Shares Official Update Outside WNBA",
-          "source": "Athlon Sports",
-          "url": "https://athlonsports.com/wnba/indiana-fever/kelsey-mitchell-official-update-outside-wnba"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "christian bale",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "6 Elite Thriller Movies That Defined the 2000s",
-          "source": "Collider",
-          "url": "https://collider.com/thriller-movies-defined-2000s/"
-        },
-        {
-          "title": "The 10 Greatest Thrillers of the Early 2000s, Ranked",
-          "source": "Collider",
-          "url": "https://collider.com/best-thrillers-early-2000s-ranked/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "influenza a",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 23:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Malaysia says BTS concerts not direct source of flu, Covid infections",
-          "source": "South China Morning Post",
-          "url": "https://www.scmp.com/news/asia/southeast-asia/article/3378734/malaysia-says-bts-concerts-not-direct-source-flu-covid-19-infections"
-        },
-        {
-          "title": "Health expert urges vigilance amid infectious disease concerns at big gatherings",
-          "source": "Malaysiakini",
-          "url": "https://www.malaysiakini.com/news/916375-health-expert-urges-vigilance-amid-infectious-disease-concerns-at-big-gatherings"
-        },
-        {
-          "title": "Influenza, COVID-19 infections cannot be linked directly to concert – MOH",
-          "source": "The Malaysian Reserve",
-          "url": "https://themalaysianreserve.com/2026/12/19/influenza-covid-19-infections-cannot-be-linked-directly-to-concert-moh/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "nvidia stock unusual market trend",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 23:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Nvidia Stock Is on Track to Do Something It Has Never Done in Its 27-Year History.",
-          "source": "The Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/20/nvidia-stock-is-on-track-to-do-something-it-has-never-done-in-its-27-year-history/"
-        },
-        {
-          "title": "Nvidia Trades for Less Than 8 Times Forward Earnings While Growing Revenue 103%. Is It the Bargain of the Decade?",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-trades-less-8-times-092601384.html"
-        },
-        {
-          "title": "Nvidia Stock’s Recovery Is an Uphill Battle",
-          "source": "Barron's",
-          "url": "https://www.barrons.com/articles/nvidia-stock-recovery-uphill-battle-0104c8a4"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "invincible",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 23:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Image Comics Get 44 Invincible Variant Covers Throughout March 2027",
-          "source": "Bleeding Cool News",
-          "url": "https://bleedingcool.com/comics/image-comics-get-44-invincible-variant-covers-throughout-march-2027/"
-        },
-        {
-          "title": "Skybound Expands Invincible Month 2 With Deluxe Reprints and Collections",
-          "source": "gadget.qoo10.co.id",
-          "url": "https://gadget.qoo10.co.id/en/news/skybound-invincible-month-2-deluxe-reprints-collections/"
-        },
-        {
-          "title": "Invincible Season 5 Gets Huge Image Comics Tie-In With Invincible Deluxe #1 And 44 Variants",
-          "source": "Toonado.com",
-          "url": "https://toonado.com/other/invincible-season-5-gets-huge-image-comics-tie-in-with-invincible-deluxe-1-and-44-variants-a10514"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "galactus",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 23:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Marvel Just Gave Galactus' Boss His Own Silver Surfer",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/living-tribunal-adjudicator-herald-marvel-lore/"
-        },
-        {
-          "title": "What’s the World Heart? Avengers: Doomsday’s Surprise Plot Device Explained",
-          "source": "ComicBook.com",
-          "url": "https://comicbook.com/movies/feature/whats-the-world-heart-avengers-doomsdays-surprise-plot-device-explained/"
-        },
-        {
-          "title": "What Is The World Heart? 'Avengers: Doomsday's Multiverse MacGuffin, Explained",
-          "source": "Inverse",
-          "url": "https://www.inverse.com/entertainment/what-is-the-world-heart-loki-avengers-doomsday"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ms marvel",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 20 Dec 2026 23:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup",
-          "source": "Inverse",
-          "url": "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani"
-        },
-        {
-          "title": "Marvel Officially Confirms Major Doomsday Return That Sets Up The Perfect Avengers TV Show",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/avengers-doomsday-iman-vellani-ms-marvel-return-young-avengers-disney-plus-show/"
-        },
-        {
-          "title": "Iman Vellani is Added to the Cast of Avengers: Doomsday",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66149034/?ref_=nmnw_art_perm"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "the marvels",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Sun, 20 Dec 2026 23:10:00 -0800",
+      "publishedAt": "Mon, 21 Dec 2026 10:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Avengers: Doomsday Audience Reviews: The Avengers Shine In A Movie As Chaotic As The Multiverse",
-          "source": "Rotten Tomatoes",
-          "url": "https://editorial.rottentomatoes.com/article/avengers-doomsday-audience-reviews/"
+          "title": "Capitals to make slight lineup tweak against Maple Leafs in last game before Christmas holiday break",
+          "source": "RMNB",
+          "url": "https://russianmachineneverbreaks.com/2026/12/21/capitals-lineup-tweak-maple-leafs-last-game-christmas-holiday-break-nhl/"
         },
         {
-          "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom"
+          "title": "Capitals at Maple Leafs projected lineups",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/washington-capitals-toronto-maple-leafs-game-preview-december-21-2026"
         },
         {
-          "title": "The Question Marvel Must Ask Itself Now",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-features/the-question-marvel-must-ask-itself-now-1236780385/"
+          "title": "Top Shelf Picks: NHL Best Bets Today (Predictions for Blues-Panthers, Mammoth-Canucks, Stanley Cup Rematch)",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/betting/top-shelf-picks-nhl-best-bets-today-predictions-for-blues-panthers-mammoth-canucks-stanley-cup-rematch-01macw25kfbj"
         }
       ],
       "previousRank": null,
@@ -331,96 +72,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "d3 t20 trophy",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 21 Dec 2026 00:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "D3 Trophy 2026-27: Full Revised Fixtures and Match Timings",
-          "source": "BDCricTime",
-          "url": "https://bdcrictime.com/d3-t20-trophy-2026-27-revised-full-fixtures-and-match-timings"
-        },
-        {
-          "title": "Miraz Excited About D-Three Tournament, Walton Boast a Star-Studded Squad",
-          "source": "Cricket97",
-          "url": "https://cricket97.com/en/news-details/miraz-excited-about-d-three-tournament-walton-boast-a-star-studded-squad"
-        },
-        {
-          "title": "Miraz expresses regret over venue being moved from Barishal",
-          "source": "Daily Observer",
-          "url": "https://observerbd.com/news/614823"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "সজীব ওয়াজেদ",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 2,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Mon, 21 Dec 2026 00:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "শেখ হাসিনা-জয়ের দ্বন্দ্বে বিভক্তির মুখে আওয়ামী লীগ!",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/politics/news/bd/1701131.details"
-        },
-        {
-          "title": "পাগলের কথার মূল্য আছে কিন্তু শেখ হাসিনার কথার ঠিক নাই",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/social-media/2026/12/20/1782723"
-        },
-        {
-          "title": "‘ভারতের প্রস্তাবে ডিসেম্বরে বাংলাদেশে ফিরতে রাজি হয়নি সজীব ওয়াজেদ জয়’",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/politics/288183"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "melbourne stars vs brisbane heat",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "taika waititi",
+      "region": "Global",
+      "geo": "US",
       "rank": 3,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 21 Dec 2026 10:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "‘Dungeon Crawler Carl’ Movie in the Works From Taika Waititi, Joining Peacock’s TV Series as Franchise Expands (EXCLUSIVE)",
+          "source": "Variety",
+          "url": "https://variety.com/2026/tv/news/dungeon-crawler-carl-movie-taika-waititi-tv-series-peacock-1236981378/"
+        },
+        {
+          "title": "Dungeon Crawler Carl Movie Adaptation Confirmed Alongside Seth MacFarlane’s TV Series",
+          "source": "ScreenRant",
+          "url": "https://screenrant.com/dungeon-crawler-carl-movie-taika-waititi-adaptation/"
+        },
+        {
+          "title": "Dungeon Crawler Carl Movie Confirmed With Taiki Waititi, But What About the TV Show?",
+          "source": "ComicBook.com",
+          "url": "https://comicbook.com/movies/news/dungeon-crawler-carl-movie-confirmed-with-taiki-waititi-but-what-about-the-tv-show/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "market",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Sun, 20 Dec 2026 23:40:00 -0800",
+      "publishedAt": "Mon, 21 Dec 2026 10:10:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "BBL Squad: Stars bringing the Heat to Junction",
-          "source": "Melbourne Stars",
-          "url": "https://www.melbournestars.com.au/news/4626447/bbl-squad-stars-bringing-the-heat-to-junction"
+          "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html"
         },
         {
-          "title": "STA vs HEA Dream11 Prediction, Dream11 Playing XI, Today Match 8, Big Bash League 2026-27",
-          "source": "Khel Now",
-          "url": "https://khelnow.com/cricket/sta-vs-hea-dream11-prediction-bbl-202612"
+          "title": "Stock market today: Dow, S&P 500, edge higher in kick off to shortened Christmas trading week",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-edge-higher-in-kick-off-to-shortened-christmas-trading-week-174326565.html"
         },
         {
-          "title": "Spinner joins growing Australian Test injury list",
-          "source": "Blue Mountains Gazette",
-          "url": "https://www.bluemountainsgazette.com.au/story/9412725/spinner-joins-growing-australian-test-injury-list/"
+          "title": "US stocks tick higher as Wall Street heads for a 4th straight gain",
+          "source": "AP News",
+          "url": "https://apnews.com/article/stocks-markets-oil-rates-trump-b38ea75d49b6660d3d5aabbbf79791b2"
         }
       ],
       "previousRank": null,
@@ -430,129 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jujutsu kaisen season 4 trailer",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 23:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "‘Jujutsu Kaisen’ season 4 trailer headlines Toho's Jump Festa, ‘Ultimate Exorcist Kiyoshi’ trails line-up",
-          "source": "bdnews24.com",
-          "url": "https://bdnews24.com/entertainment/ec2qf5hpf5"
-        },
-        {
-          "title": "Jujutsu Kaisen Season 4 The Culling Game Part 2 Trailer Reveals October 2027 Start",
-          "source": "Anime Trending",
-          "url": "https://www.animetrending.com/news/2026/12/19/jujutsu-kaisen-season-4-the-culling-game-part-2-trailer-reveals-october-2027-start"
-        },
-        {
-          "title": "Jujutsu Kaisen Season 4 Casts Hana and the Angel",
-          "source": "Voice Over Herald",
-          "url": "https://www.voiceoverherald.com/jujutsu-kaisen-culling-game-part-2-hana-kurusu-angel-koshimizu-sawashiro/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "michael rae",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "adam schefter",
+      "region": "Global",
+      "geo": "US",
       "rank": 5,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 23:40:00 -0800",
+      "publishedAt": "Mon, 21 Dec 2026 10:10:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Australia New Zealand Cricket",
-          "source": "goSkagit",
-          "url": "https://www.goskagit.com/sports/ap/australia-new-zealand-cricket/image_a2cb88bb-a57b-54ee-97d1-219c9413a0c7.html"
+          "title": "How to fix slumping Steelers: Mike McCarthy needs to take Aaron Rodgers' advice before it's too late",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/how-to-fix-slumping-steelers-mike-mccarthy-take-aaron-rodgers-advice/"
         },
         {
-          "title": "Australia New Zealand Cricket",
-          "source": "GazetteXtra",
-          "url": "https://www.gazettextra.com/news/nation_world/australia-new-zealand-cricket/image_46653c6d-5f43-5358-aa28-f632b62da47d.html"
+          "title": "While Rodgers Remains Unsigned, Criticism Shifts to Mike McCarthy",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/while-rodgers-remains-unsigned-criticism-180858496.html"
         },
         {
-          "title": "Australia New Zealand Cricket",
-          "source": "sharonherald.com",
-          "url": "https://www.sharonherald.com/news/nation/australia-new-zealand-cricket/image_68c9084c-28a3-570f-bf4c-8f7e2d5e6dbc.html"
-        }
-      ],
-      "previousRank": 6,
-      "rankChange": 1,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "2000+",
-      "previousTrafficValue": 2000
-    },
-    {
-      "title": "13",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 23:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Browns' Sanders: 'I didn't bring that juice' in 3-turnover outing vs. Giants",
-          "source": "theScore",
-          "url": "https://www.thescore.com/nfl/news/3689523/browns-sanders-i-didnt-bring-that-juice-in-3-turnover-outing-vs-giants"
-        },
-        {
-          "title": "Deion Sanders reacts to Shedeur Sanders’ 3 turnovers in loss to Giants on a live stream",
-          "source": "Cleveland.com",
-          "url": "https://www.cleveland.com/browns/2026/12/deion-sanders-reacts-to-shedeur-sanders-3-turnovers-in-loss-to-giants-on-a-live-stream-we-had-2-picks-we-cant-have-that.html"
-        },
-        {
-          "title": "Cleveland Browns vs. New York Giants Week 15 Recap | NFL Daily",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/videos/browns-vs-giants-week-15-recap-nfl-daily"
-        }
-      ],
-      "previousRank": 4,
-      "rankChange": -2,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
-    },
-    {
-      "title": "চ্যাটজিপিটি",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 23:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "হরমুজে ক্ষেপণাস্ত্র হামলায় আগুন ধরে গেছে দুই জাহাজে: ইউকেএমটিও",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/world/middle-east/2v08o1ykag"
-        },
-        {
-          "title": "হরমুজ এড়িয়ে ভারতের বন্দরে বাড়ছে জাহাজ চলাচল",
-          "source": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/entertainment/2026/12/21/1341590"
-        },
-        {
-          "title": "হরমুজে মাইন বিস্ফোরণ, তেলবাহী ২ ট্যাংকারে আগুন",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/international/news/bd/1701122.details"
+          "title": "Stephen A: 'Mike McCarthy should be fired the minute the season is over'",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50848749/mike-mccarthy-fired-minute-season-over"
         }
       ],
       "previousRank": null,
@@ -562,30 +171,96 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বাংলাদেশী টাকা",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "spacex stock",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "publishedAt": "Mon, 21 Dec 2026 10:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Fuel leak halts launch countdown for SpaceX’s super-sized Starship",
+          "source": "AP News",
+          "url": "https://apnews.com/article/musk-rocket-spacex-starship-f585cfb6b1850622b7a9dac5c770d985"
+        },
+        {
+          "title": "SpaceX Starship Flight 16 live updates: Starship ready for 2nd launch attempt after abort",
+          "source": "Space",
+          "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-21-2026-starship-launch-double-landing-attempt"
+        },
+        {
+          "title": "Elon Musk Pushed Back Starship’s Double-Catch Flight, Citing Weather and Launchpad Glitches. SpaceX Stock Has Jumped 8% in a Week Anyway",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-pushed-back-starship-145132802.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "rio ave vs benfica",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Mon, 21 Dec 2026 10:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "'Pesos-pesados' de volta: o onze do Benfica contra o Rio Ave",
+          "source": "A Bola",
+          "url": "https://www.abola.pt/noticias/pesos-pesados-de-volta-o-onze-do-benfica-contra-o-rio-ave-2026122116443297373"
+        },
+        {
+          "title": "Ouça o relato do Rio Ave-Benfica na CM Rádio",
+          "source": "Record",
+          "url": "https://www.record.pt/multimedia/videos/amp/ouca-o-relato-do-rio-ave-benfica-na-cm-radio"
+        },
+        {
+          "title": "MARCO ESQUECE SPORTING E EMPURRA SCHJELDERUP PARA RUI COSTA",
+          "source": "24Horas.pt",
+          "url": "https://24horas.pt/noticia/marco-esquece-sporting-e-empurra-schjelderup-para-rui-costa"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ap top 25",
+      "region": "Global",
+      "geo": "US",
       "rank": 8,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Sun, 20 Dec 2026 22:50:00 -0800",
+      "publishedAt": "Mon, 21 Dec 2026 10:00:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "ডলার-পাউন্ড-ইউরোর দর বাড়ল",
-          "source": "Ntvbd",
-          "url": "https://www.ntvbd.com/economy/news-1855613"
+          "title": "Kentucky jumps to No. 5 in AP women's basketball poll for first time in 13 years",
+          "source": "ESPN",
+          "url": "https://www.espn.com/womens-college-basketball/story/_/id/50849312/kentucky-no-5-ap-women-poll-1st-13-years"
         },
         {
-          "title": "ডলার থেকে ইউয়ান, বেড়েছে অধিকাংশ মুদ্রার বিনিময় হার",
-          "source": "অর্থসূচক",
-          "url": "https://www.arthosuchak.com/archives/988564/%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%87%E0%A6%89%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8-%E0%A6%AC%E0%A7%87%E0%A6%A1%E0%A6%BC%E0%A7%87%E0%A6%9B%E0%A7%87/"
+          "title": "Kentucky WBB makes another jump in AP Poll Top 25 Rankings",
+          "source": "On3",
+          "url": "https://www.on3.com/teams/kentucky-wildcats/news/kentucky-wbb-makes-another-jump-ap-poll-top-25-rankings/"
         },
         {
-          "title": "আজ চালু হতে পারে সঞ্চয়পত্রের অনলাইন সার্ভার",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/business/2026/12/14/1780217"
+          "title": "Women's college basketball rankings: South Carolina stays at No. 1, Notre Dame drops after ugly weekend",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/womens-college-basketball/news/womens-college-basketball-rankings-south-carolina-notre-dame/"
         }
       ],
       "previousRank": null,
@@ -595,30 +270,350 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ক্লাস",
+      "title": "jim cramer stock picks",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 21 Dec 2026 10:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "‘Own SpaceX’: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an ‘Amazing Company’ and CEO Elon Musk a ‘Visionary’",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/own-spacex-jim-cramer-says-013006262.html"
+        },
+        {
+          "title": "Jim Cramer sends strong signal to Nvidia, SpaceX stock investors",
+          "source": "TheStreet",
+          "url": "https://www.thestreet.com/investing/stocks/jim-cramer-makes-stunning-call-nvidia-spacex-stock"
+        },
+        {
+          "title": "Jim Cramer Just Called Nvidia and Micron \"Bears Disguised as Bulls.\" Their Dirt-Cheap Valuations Are the Tell.",
+          "source": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/16/jim-cramer-just-called-nvidia-and-micron-bears-disguised-as-bulls-their-dirt-cheap-valuations-are-the-tell/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "the pitt season 3 trailer",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 21 Dec 2026 09:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "1st look at 'The Pitt' Season 3: Robby returns after cross-country motorcycle trip",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/tv/article/1st-look-at-the-pitt-season-3-robby-returns-after-cross-country-motorcycle-trip-173718332.html"
+        },
+        {
+          "title": "‘The Pitt’ Season Three Trailer: Noah Wyle’s Dr. Robby Talks “Learning Some Lessons” in “Strange,” Emotional Return",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-pitt-season-3-trailer-noah-wyle-nice-learning-lessons-1236781354/"
+        },
+        {
+          "title": "'The Pitt' Will Put Its Doctors to the Test in Season 3",
+          "source": "Time Magazine",
+          "url": "https://time.com/article/2026/12/17/the-pitt-season-3-interview/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ইয়াশ রোহান",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Mon, 21 Dec 2026 10:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "আরও দীর্ঘ হলো ইয়াশ-তটিনীর সফর",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/entertainment/article/388960/%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A6%A6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%98-%E0%A6%B9%E0%A6%B2%E0%A7%8B-%E0%A6%87%E0%A7%9F%E0%A6%BE%E0%A6%B6-%E0%A6%A4%E0%A6%9F%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%B8%E0%A6%AB%E0%A6%B0"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "rio ave vs benfica",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Mon, 21 Dec 2026 10:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Rio Ave x Benfica – Análise, Onde Assistir, Hora e Escalações 21-12",
+          "source": "OneFootball",
+          "url": "https://onefootball.com/pt-br/apostas/palpites/rio-ave-x-benfica-21-12-2026"
+        },
+        {
+          "title": "Vasco Seabra pede Rio Ave «na perfeição» e dá receita para travar Prestianni",
+          "source": "A Bola",
+          "url": "https://www.abola.pt/noticias/vasco-seabra-pede-rio-ave-na-perfeicao-e-da-receita-para-travar-prestianni-2026122015282468440"
+        },
+        {
+          "title": "Jhon Durán falha Rio Ave: avançado lesionou-se no lance do penálti frente ao Tondela",
+          "source": "SAPO",
+          "url": "https://sapo.pt/artigo/jhon-duran-falha-rio-ave-avancado-lesionou-se-no-lance-do-penalti-frente-ao-tondela-6b296a0254412a97a3e0eb5a"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "udta teer",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Mon, 21 Dec 2026 09:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Ayushmann Khurrana's 'Udta Teer' to release on Netflix this December",
+          "source": "Telegraph India",
+          "url": "https://www.telegraphindia.com/entertainment/ayushmann-khurranas-udta-teer-to-release-on-netflix-this-december/cid/2194867"
+        },
+        {
+          "title": "Udta Teer OTT Release: Missed Ayushmann Khurrana And Sara Ali Khan's Film? Here's Where To Watch It",
+          "source": "News18",
+          "url": "https://www.news18.com/movies/bollywood/udta-teer-ott-release-missed-ayushmann-khurrana-and-sara-ali-khans-film-heres-where-to-watch-it-ws-kl-10474918.html"
+        },
+        {
+          "title": "Spy comedy 'Udta Teer' lands on Netflix December 18",
+          "source": "NewsBytes",
+          "url": "https://www.newsbytesapp.com/news/entertainment/spy-comedy-udta-teer-lands-on-netflix-december-18/tldr"
+        }
+      ],
+      "previousRank": 9,
+      "rankChange": 6,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
+    },
+    {
+      "title": "দৈনিক ইনকিলাব",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 21 Dec 2026 09:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "‘সেন্স যা বলছে, সেটাই পোস্ট করছি’—গ্রেপ্তারের আগে মাহিয়া মাহি",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/crime/yx1on6esef"
+        },
+        {
+          "title": "‘পাঁচ মাসের অন্তঃসত্ত্বা’ মাহি পাঁচ দিনের রিমান্ডে",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/3fh48jhe3b"
+        },
+        {
+          "title": "মাহিয়া মাহি ৫ দিনের রিমান্ডে",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3992016"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "জনপ্রশাসন মন্ত্রণালয়",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Mon, 21 Dec 2026 09:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "সরকারি কর্মকর্তা-কর্মচারীদের ডিজিটাল হাজিরায় ৪ নির্দেশনা",
+          "source": "www.news24bd.tv",
+          "url": "https://www.news24bd.tv/details/311171"
+        },
+        {
+          "title": "সরকারি কর্মকর্তা-কর্মচারীদের জন্য চার নির্দেশনা",
+          "source": "duaa-news.com",
+          "url": "https://www.duaa-news.com/article/45979"
+        },
+        {
+          "title": "জরুরি ৪ নির্দেশনা সব সরকারি চাকরিজীবীদের জন্য",
+          "source": "MTnews24",
+          "url": "https://bn.mtnews24.com/jatio/585485/%E0%A6%9C%E0%A6%B0%E0%A7%81%E0%A6%B0%E0%A6%BF-%E0%A7%AA-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A6%AC-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%9A%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "al-riyadh vs al hilal sfc standings",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Mon, 21 Dec 2026 09:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Unmoved by criticism: Inzaghi takes aim at his doubters in his own way",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/unmoved-by-criticism-inzaghi-takes-aim-at-his-doubters-in-his-own-way/blt1fdc91c9f8da2b31"
+        },
+        {
+          "title": "Cristiano Ronaldo, Al Nassr to finish 2026 behind Al Hilal but can catch them on New Year’s Day",
+          "source": "Bolavip US",
+          "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-al-nassr-to-finish-2026-behind-al-hilal-but-can-catch-them-on-new-years-day"
+        },
+        {
+          "title": "Fourth injury in two months: has Salem Al-Dawsari become Al-Hilal's new man of glass?",
+          "source": "Yardbarker",
+          "url": "https://www.yardbarker.com/soccer/articles/fourth_injury_in_two_months_has_salem_al_dawsari_become_al_hilals_new_man_of_glass/s1_17790_44735829"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "trabzonspor vs kocaelispor",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 21 Dec 2026 08:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Trabzonspor - Kocaelispor! CANLI",
+          "source": "Haber 7",
+          "url": "https://spor.haber7.com/trabzonspor/haber/3686866-trabzonspor-kocaelispor-canli"
+        },
+        {
+          "title": "Karadeniz'de ilk 45 dakika golsüz tamamlandı!",
+          "source": "Manşet Haber",
+          "url": "https://mansethaber.com/spor/karadeniz-de-ilk-45-dakika-golsuz-tamamlandi"
+        },
+        {
+          "title": "Volkan Kazak: Hedefimiz galibiyet",
+          "source": "Özgür Kocaeli",
+          "url": "https://www.ozgurkocaeli.com.tr/haber/29375441/volkan-kazak-hedefimiz-galibiyet"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "neel nanda",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 8,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Mon, 21 Dec 2026 08:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
+        },
+        {
+          "title": "Google's Gemini Push Takes an Unexpected Turn",
+          "source": "TradingView",
+          "url": "https://www.tradingview.com/news/gurufocus:e536c4915094b:0-google-s-gemini-push-takes-an-unexpected-turn/"
+        },
+        {
+          "title": "He studied AI’s inner mind at Google. He wants the world to know what he’s seeing.",
+          "source": "The Washington Post",
+          "url": "https://www.washingtonpost.com/technology/2026/12/20/google-researcher-neel-nanda-quit-warn-world-about-danger-ai/"
+        }
+      ],
+      "previousRank": 2,
+      "rankChange": -6,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
+    },
+    {
+      "title": "uk house of lords",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 22:40:00 -0800",
+      "publishedAt": "Mon, 21 Dec 2026 08:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "প্রাথমিক বিদ্যালয়ের ২০২৭ খ্রিষ্টাব্দের ক্লাস রুটিন দেখুন",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/view-the-2027-class-routine-for-primary-schools-394164"
+          "title": "UK's Burnham says he reassured palace over briefings on King Charles in House of Lords row",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/uk/uks-burnham-says-he-reassured-palace-over-briefings-king-charles-house-lords-row-2026-12-21/"
         },
         {
-          "title": "School Holidays: স্কুলের ছুটির ক্যালেন্ডারে বদল, গরমের ছুটি থেকে পুজো—কবে কতদিন বন্ধ থাকবে স্কুল?",
-          "source": "Bangla Hunt",
-          "url": "https://banglahunt.com/school-holidays-major-changes-to-the-calendar-st/"
+          "title": "Briefings against King over Lords plan must stop, says No 10",
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cwdr1rvyz3n7o"
         },
         {
-          "title": "মাধ্যমিক স্কুল শুরু হতে পারে সকাল ৭টা থেকে, জানাল পর্ষদ",
-          "source": "Bartaman Patrika",
-          "url": "https://bartamanpatrika.com/news/secondary-schools-may-begin-at-7-am-the-board-announced"
+          "title": "Labour peers push back on Burnham plan to scrap House of Lords",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
         }
       ],
       "previousRank": null,
@@ -628,30 +623,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jd vance",
+      "title": "al-ittihad vs al-shabab",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 20 Dec 2026 22:40:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Mon, 21 Dec 2026 08:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c933g3k08dd7o"
+          "title": "Preview: Al Ittihad vs Al Shabab - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-shabab-prediction-team-news-lineups_611534.html"
         },
         {
-          "title": "Vance faces boos at divided gathering of young conservatives",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2026/12/19/politics/jd-vance-turning-point-americafest"
+          "title": "Fissing opens up on his Al-Ittihad future and reveals the biggest problem",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/fissing-opens-up-on-his-al-ittihad-future-and-reveals-the-biggest-problem/blt80da601a7596ce55"
         },
         {
-          "title": "PODCAST: Israel protests, JD Vance heckled and tequila waste",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/podcasts/israel-protests-jd-vance-heckled-tequila-waste-2026-12-20/"
+          "title": "Al-Ittihad vs Al-Shabab: prediction and preview for December 21, 2026",
+          "source": "Dailysports",
+          "url": "https://dailysports.net/predictions/al-ittihad-vs-al-shabab-prediction-and-preview-for-december-21-2026/"
         }
       ],
       "previousRank": null,
