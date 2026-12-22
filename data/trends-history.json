@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-21T18:41:36.515872+00:00",
+  "updatedAt": "2026-12-22T01:02:04.383947+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 28,
   "snapshots": [
-    {
-      "timestamp": "2026-12-14T23:30:26.916299+00:00",
-      "trends": [
-        {
-          "title": "kick",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "76ers vs magic",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "raptors vs hornets",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "nets vs pistons",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "jacksonville jaguars",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "10000+",
-          "trafficValue": 10000
-        },
-        {
-          "title": "panthers vs flyers",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "chipotle grill coating change",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "janelle brown",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "oscar shortlist forecasts 2027",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "nicolás maduro",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "jaya",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "silver palace codes",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "benfica",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "binance",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "benfica vs braga",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "hull vs spurs",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "espanyol vs celta",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "juventus vs monza",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "00",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "dubai capitals vs abu dhabi knight riders standings",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-15T17:04:05.265249+00:00",
       "trends": [
@@ -4057,6 +3912,151 @@
         },
         {
           "title": "al-ittihad vs al-shabab",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-22T01:02:04.383947+00:00",
+      "trends": [
+        {
+          "title": "servicio de control de inmigración y aduanas",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "robert downey jr",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "rosa delauro",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "kim kardashian",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "gta vi game",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "bronny james",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "magic johnson",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ailee",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "knights of the old republic leak",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "jeopardy",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "king charles",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "rio ave f.c. vs benfica",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "কর্মকর্তা",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "chelsea f.c. vs aston villa standings",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "athletic bilbao vs real betis standings",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "epl",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "rio ave f.c. vs benfica standings",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "famalicão vs porto",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "sri lanka national cricket team",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "al-ittihad club vs al shabab fc standings",
           "geo": "BD",
           "rank": 10,
           "traffic": "2000+",
