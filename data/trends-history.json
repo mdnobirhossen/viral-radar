@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T01:02:04.383947+00:00",
+  "updatedAt": "2026-12-22T07:34:34.026612+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 28,
+  "snapshotCount": 29,
   "snapshots": [
     {
       "timestamp": "2026-12-15T17:04:05.265249+00:00",
@@ -4061,6 +4061,151 @@
           "rank": 10,
           "traffic": "2000+",
           "trafficValue": 2000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-22T07:34:34.026612+00:00",
+      "trends": [
+        {
+          "title": "stan lee",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "hayley atwell",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "judge orders detainee freed seattle",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "salma hayek",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "sasha obama",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "emmy rossum",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "masayoshi yokoyama",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "elijah wood",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "cedric doumbe",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "brisbane bullets",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "claude opus 5.6",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "argentina",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "সহকারী",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "অমিত শাহ",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "শেখ হাসিনা",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "ndr",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "supercoppa italiana",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "aston villa vs chelsea",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "ক্রিকেটার",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "play",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
         }
       ]
     }

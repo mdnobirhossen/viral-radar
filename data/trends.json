@@ -1,68 +1,68 @@
 {
-  "updatedAt": "2026-12-22T01:02:04.383947+00:00",
+  "updatedAt": "2026-12-22T07:34:34.026612+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 28,
+  "historySnapshots": 29,
   "feedErrors": [],
   "trends": [
     {
-      "title": "servicio de control de inmigración y aduanas",
+      "title": "stan lee",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Mon, 21 Dec 2026 16:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 21 Dec 2026 23:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Muere otro mexicano bajo custodia de ICE: Ricardo Rojas-Morales sufrió “una convulsión”. Estaba detenido en Tennessee",
-          "source": "Telemundo",
-          "url": "https://www.telemundo.com/noticias/noticias-telemundo/inmigracion/muere-otro-mexicano-bajo-custodia-de-ice-ricardo-roja-rcna615839"
+          "title": "Stan Lee couldn’t appear in a cameo for Avengers: Doomsday, fans think the film still managed to include h",
+          "source": "The Economic Times",
+          "url": "https://m.economictimes.com/entertainment/hollywood/stan-lee-couldnt-appear-in-a-cameo-for-avengers-doomsday-fans-think-the-film-still-managed-to-include-him-heres-how-marvel-hid-a-tiny-tribute-to-the-comic-legend/articleshow/136920663.cms"
         },
         {
-          "title": "Muere migrante mexicano bajo custodia de ICE en Tennessee tras sufrir una aparente convulsión",
-          "source": "Univision",
-          "url": "https://www.univision.com/noticias/inmigracion/muere-migrante-mexicano-bajo-custodia-de-ice-en-tennessee-tras-sufrir-una-aparente-convulsion"
+          "title": "Avengers: Doomsday Sneaks In A Subtle Stan Lee Easter Egg",
+          "source": "SlashFilm",
+          "url": "https://www.slashfilm.com/2349707/avengers-doomsday-stan-lee-easter-egg-explained/"
         },
         {
-          "title": "México pide investigación exhaustiva tras otra muerte de connacional en custodia del ICE",
-          "source": "Infobae",
-          "url": "https://www.infobae.com/america/agencias/2026/12/21/mexico-pide-investigacion-exhaustiva-tras-otra-muerte-de-connacional-en-custodia-del-ice/"
+          "title": "‘Avengers: Doomsday’ Hides Touching Tribute to Late Stan Lee in Mysterious 12:28 Code",
+          "source": "JubileeCast",
+          "url": "https://www.jubileecast.com/articles/42044/20261219/avengers-doomsday-hides-touching-tribute-to-late-stan-lee-in-mysterious-12-28-code.htm"
         }
       ],
-      "previousRank": 1,
+      "previousRank": null,
       "rankChange": 0,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "2000+",
-      "previousTrafficValue": 2000
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "robert downey jr",
+      "title": "hayley atwell",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Mon, 21 Dec 2026 16:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 21 Dec 2026 23:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Weekend Box Office: Avengers: Doomsday Scores the Biggest Opening Weekend of All Time",
-          "source": "Rotten Tomatoes",
-          "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-1/"
+          "title": "Hayley Atwell on the Fun and Fury of Shakespeare and Being Sillier Than Tom Hiddleston in Much Ado About Nothing",
+          "source": "Broadway at the Hobby Center",
+          "url": "https://houston.broadway.com/buzz/hayley-atwell-on-the-fun-and-fury-of-shakespeare-and-being-sillier-than-tom-hiddleston-in-much-ado-about-nothing/"
         },
         {
-          "title": "Avengers: Doomsday and Dune 3 gave Hollywood a massive box office weekend — and its biggest death toll",
-          "source": "Polygon.com",
-          "url": "https://www.polygon.com/avengers-doomsday-dune-3-dunesday-body-count-billions-dead/"
+          "title": "Tom Hiddleston and Hayley Atwell Share Marvel Easter Egg in Much Ado About Nothing",
+          "source": "AOL.com",
+          "url": "https://www.aol.com/articles/tom-hiddleston-hayley-atwell-share-230146000.html"
         },
         {
-          "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html"
+          "title": "Hayley Atwell on Confetti, Loki Fans and Making Hiddleston Laugh",
+          "source": "BroadwayWorld",
+          "url": "https://www.broadwayworld.com/bwwtv/article/Hayley-Atwell-on-Confetti-Loki-Fans-and-Making-Hiddleston-Laugh-20261218"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rosa delauro",
+      "title": "judge orders detainee freed seattle",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Mon, 21 Dec 2026 16:40:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Mon, 21 Dec 2026 23:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Incoming US House Appropriations Chair Predicts Support for New Ukraine Aid",
-          "source": "Kyiv Post",
-          "url": "https://www.kyivpost.com/post/93435"
+          "title": "Judge orders release of woman arrested by ICE on the jet bridge at Seattle’s airport",
+          "source": "AP News",
+          "url": "https://apnews.com/article/ice-immigration-enforcement-seattle-airport-0c50f043c64040cfd7a9cca58c5d522f"
         },
         {
-          "title": "Senators Shaheen and Tillis Statement on Senate NATO Observer Group Co-Chairs for the 120th Congress",
-          "source": "EIN Presswire",
-          "url": "https://www.einpresswire.com/article/963820568/senators-shaheen-and-tillis-statement-on-senate-nato-observer-group-co-chairs-for-the-120th-congress"
+          "title": "Judge orders release of woman shown in viral ICE arrest at SEA",
+          "source": "KING5.com",
+          "url": "https://www.king5.com/article/news/community/facing-race/washington-immigration/judge-orders-release-of-woman-shown-in-viral-ice-arrest-at-sea/281-24081c07-079d-4503-8ddb-04e4d4f42f77"
         },
         {
-          "title": "US Congresswoman Luna Says Will Call Up Resolution Ending Military Aid to Kiev in 2027",
-          "source": "www.nampa.org",
-          "url": "https://www.nampa.org/text/23093672"
+          "title": "Father, daughter arrested by ICE at Seattle airport will reunite in time for Christmas",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/US/father-daughter-arrested-ice-seattle-airport-reunite-time/story?id=139110258"
         }
       ],
       "previousRank": null,
@@ -105,32 +105,16 @@
       "previousTrafficValue": null
     },
     {
-      "title": "kim kardashian",
+      "title": "salma hayek",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Mon, 21 Dec 2026 16:40:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Mon, 21 Dec 2026 23:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Kanye West & Bianca Censori: Inside Lavish Vow Renewal Ceremony",
-          "source": "TMZ",
-          "url": "https://www.tmz.com/2026/12/21/kanye-west-and-bianca-censori-inside-vow-renewal-ceremony/"
-        },
-        {
-          "title": "Ye and Bianca Censori renew vows in Beverly Hills four years after legally marrying",
-          "source": "Entertainment Weekly",
-          "url": "https://ew.com/ye-bianca-censori-renew-vows-beverly-hills-four-years-after-legally-marrying-12393650"
-        },
-        {
-          "title": "Kanye West and Bianca Censori Renew Their Wedding Vows: Report",
-          "source": "People.com",
-          "url": "https://people.com/kanye-west-and-bianca-censori-renew-their-wedding-vows-report-12383239"
-        }
-      ],
+      "relatedNews": [],
       "previousRank": null,
       "rankChange": 0,
       "trendStatus": "New",
@@ -138,30 +122,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "gta vi game",
+      "title": "sasha obama",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 21 Dec 2026 16:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 21 Dec 2026 22:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Has 'Grand Theft Auto VI' affected NBA performance leaguewide?",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50844983/grand-theft-auto-vi-affected-league-wide-performance"
+          "title": "Sasha Obama Makes Rare Public Appearance at Holiday Party With Megan Thee Stallion",
+          "source": "E! News",
+          "url": "https://www.eonline.com/news/1438921/sasha-obama-attends-barack-michelle-obamas-party-with-megan-thee-stallion"
         },
         {
-          "title": "Where Can the Tech Behind ‘GTA VI’ Take Pro Sports?",
-          "source": "Sportico.com",
-          "url": "https://www.sportico.com/business/tech/2026/where-can-gta-vi-tech-take-pro-sports-1234961001/"
+          "title": "Megan Thee Stallion and Sasha Obama Share a Rare Holiday Selfie",
+          "source": "ELLE",
+          "url": "https://www.elle.com/culture/celebrities/a74743109/megan-thee-stallion-sasha-obama-holiday-party-selfie-history-2026/"
         },
         {
-          "title": "Has GTA not been as captivating as it was hyped to be? | The Sports Junkies",
-          "source": "Audacy",
-          "url": "https://www.audacy.com/thefandc/video/has-gta-not-been-as-captivating-as-it-was-hyped-to-be-the-sports-junkies-xc5yjly"
+          "title": "Sasha Obama Just Wore the Devoré Trend Every Fashion Insider Will Want to Own in 2027",
+          "source": "Who What Wear",
+          "url": "https://www.whowhatwear.com/fashion/celebrity-style/sasha-obama-holiday-party-black-dress"
         }
       ],
       "previousRank": null,
@@ -171,30 +155,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "bronny james",
+      "title": "emmy rossum",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 21 Dec 2026 16:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Mon, 21 Dec 2026 22:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Bronny James is making Lakers regret drafting him after failed point guard experiment",
-          "source": "Lake Show Life",
-          "url": "https://lakeshowlife.com/los-angeles-lakers-bronny-james-making-regret-drafting-after-failed-point-guard-experiment"
+          "title": "Hulu’s Greatest Crime Thriller With 99% on Rotten Tomatoes Beats 'Mindhunter' At Its Own Game",
+          "source": "MovieWeb",
+          "url": "https://movieweb.com/furious-streaming-recommendation/"
         },
         {
-          "title": "‘Jaylen Brown Was Right,’ ‘He Should Be a Pro Golfer’ – NBA Fans Mock Bronny James After Brutal G League Outing",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/jaylen-brown-pro-golfer-nba-041350418.html"
+          "title": "Emmy Rossum Thanks God She’s ‘Not 16, Pretty, and Nice Anymore’",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emmy-rossum-thanks-god-she-151941255.html"
         },
         {
-          "title": "‘Hard to Overstate What an Indictment This Is’ – NBA Pundit Slams Lakers Guard Bronny James’ Brutal G-League Form",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/pro-football-sports-network-299253692/5067613445504-hard-to-overstate-what-an-indictment-this-is-nba-pundit-slams-lakers-guard-bronny-james-brutal-g-league-form"
+          "title": "TIMES Interview/ I want female characters to be as dark and twisted as male characters: Emmy Rossum",
+          "source": "Daily Times Of Bangladesh",
+          "url": "https://tob.news/i-want-female-characters-to-be-as-dark-and-twisted-as-male-characters-emmy-rossum/"
         }
       ],
       "previousRank": null,
@@ -204,30 +188,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "magic johnson",
+      "title": "masayoshi yokoyama",
       "region": "Global",
       "geo": "US",
       "rank": 7,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 21 Dec 2026 16:40:00 -0800",
+      "publishedAt": "Mon, 21 Dec 2026 22:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "NBA retroactive awards: How many more accolades should Magic Johnson have won?",
-          "source": "HoopsHype",
-          "url": "https://www.hoopshype.com/story/sports/nba/2026/12/21/nba-retroactive-awards-how-many-more-accolades-should-magic-johnson-have-won/93328350007/"
+          "title": "The Head Of The Like A Dragon Series Is Totally Cool If All Us Women Left The Fandom, As Long As Men Replaced Us",
+          "source": "Kotaku",
+          "url": "https://kotaku.com/the-head-of-the-like-a-dragon-series-is-totally-cool-if-all-us-women-left-the-fandom-as-long-as-men-replaced-us-2001010367"
         },
         {
-          "title": "Los Angeles Lakers Legend Magic Johnson Posts Life Update",
-          "source": "Heavy.com",
-          "url": "https://heavy.com/sports/nba/los-angeles-lakers/dec-20-johnson-posts-life-update/"
+          "title": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+          "source": "IGN",
+          "url": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans"
         },
         {
-          "title": "Game Recap: Warriors 116, Bucks 101",
-          "source": "NBA.com",
-          "url": "https://www.nba.com/watch/video/game-recap-warriors-116-bucks-101"
+          "title": "Yakuza series producer says they don’t pander to female fans",
+          "source": "Niche Gamer",
+          "url": "https://nichegamer.com/yakuza-series-producer-says-they-dont-pander-to-female-fans/"
         }
       ],
       "previousRank": null,
@@ -237,30 +221,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ailee",
+      "title": "elijah wood",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 21 Dec 2026 16:30:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Mon, 21 Dec 2026 22:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Singer Ailee and Choi Si-hun finalize divorce by mutual agreement",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/en/en-entertainment/2026/12/22/OL4KMPTJ7FGIVMNX2CBFT55TBI/"
+          "title": "Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection",
+          "source": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info"
         },
         {
-          "title": "(★BREAKING) Ailee And \"Single's Inferno\" Star Choi Si Hun Announce Divorce 2 Years After Marriage",
-          "source": "Koreaboo",
-          "url": "https://www.koreaboo.com/news/ailee-singles-inferno-star-choi-si-hun-divorce/"
+          "title": "Elijah Wood Returns to ‘Lord of the Rings’ — for a Fashion Collab With Kith on Milestone Anniversary",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/lifestyle/style/elijah-wood-lord-of-the-rings-fashion-collab-kith-brand-shop-1236780330/"
         },
         {
-          "title": "Ailee's Defense of Husband Against Rumors Resurfaces After Split With Choi Sihoon",
-          "source": "스포츠조선",
-          "url": "https://www.sportschosun.com/en/celebrity/2026-12-22/202612220100126500009517"
+          "title": "How to Buy: Kith’s The Lord of the Rings 25th Anniversary Collection (Dec. 21)",
+          "source": "House of Heat°",
+          "url": "https://houseofheat.co/kith/kith-lord-of-the-rings-25th-anniversary-collection"
         }
       ],
       "previousRank": null,
@@ -270,30 +254,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "knights of the old republic leak",
+      "title": "cedric doumbe",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 21 Dec 2026 16:30:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Mon, 21 Dec 2026 22:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "‘Star Wars: Knights of the Old Republic’ Was Nearly Pulled From the Game Awards After Leak",
-          "source": "Bloomberg.com",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-16/new-star-wars-title-was-nearly-pulled-from-the-game-awards-after-leak"
+          "title": "Floyd Mayweather, amid bankruptcy case, bets $1M on Jake Paul to lose next fight",
+          "source": "ESPN",
+          "url": "https://www.espn.com/boxing/story/_/id/50837451/floyd-mayweather-1m-jake-paul-cedric-doumbe"
         },
         {
-          "title": "‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak",
-          "source": "Variety",
-          "url": "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/"
+          "title": "Jake Paul responds to Floyd Mayweather’s massive bet against him: ‘He clearly doesn’t know what’s he’s doing’",
+          "source": "MMA Fighting",
+          "url": "https://www.mmafighting.com/boxing/527197/jake-paul-responds-to-floyd-mayweathers-massive-bet-against-him-he-clearly-doesnt-know-whats-he-doing"
         },
         {
-          "title": "Knights of the Old Republic Remake no longer based on D&D mechanics, but 'it's still party-based, it's still tactical'",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-no-longer-based-on-d-and-d-mechanics-but-its-still-party-based-its-still-tactical/"
+          "title": "Jake Paul heading toward return fight with healed jaw, brash bravado",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/sports/boxing/2026/12/21/jake-paul-cedric-doumbe-fight-workout-comments-christmas-eve/93335021007/"
         }
       ],
       "previousRank": null,
@@ -303,30 +287,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jeopardy",
+      "title": "brisbane bullets",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 21 Dec 2026 16:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 21 Dec 2026 22:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Today's Final Jeopardy - Monday, December 21, 2026",
-          "source": "Thejeopardyfan.com",
-          "url": "https://www.thejeopardyfan.com/recaps/todays-final-jeopardy-monday-december-21-2026/418175"
+          "title": "Bullets to focus on things they can control",
+          "source": "Brisbane Bullets",
+          "url": "https://www.brisbanebullets.com.au/news/bullets-to-focus-on-things-they-can-control"
         },
         {
-          "title": "‘Jeopardy!’: Smart Wager Decides ‘Brutally Tough’ Game",
-          "source": "TV Insider",
-          "url": "https://www.tvinsider.com/1345087/jeopardy-matthew-downs-game-four-loss-ryan-nakamura-win/"
+          "title": "New Zealand Breakers vs Brisbane Bullets NBL27 Round 13 Tips & Predictions",
+          "source": "Bets.com.au",
+          "url": "https://www.bets.com.au/basketball/nbl/new-zealand-breakers-vs-brisbane-bullets-nbl27-round-13-tips-predictions-20261221-0009/"
         },
         {
-          "title": "Who Won ‘Jeopardy’ Today? (December 21, 2026) Plus, the Final Jeopardy Answer",
-          "source": "Parade Magazine",
-          "url": "https://parade.com/news/who-won-jeopardy-today-december-21-2026-plus-the-final-jeopardy-answer"
+          "title": "Breakers vs Bullets Prediction & Tips: NBL27 Round 13",
+          "source": "Before You Bet",
+          "url": "https://www.beforeyoubet.com.au/breakers-vs-bullets-prediction-tips-nbl27-round-13"
         }
       ],
       "previousRank": null,
@@ -336,30 +320,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "king charles",
+      "title": "claude opus 5.6",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 21 Dec 2026 16:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Mon, 21 Dec 2026 22:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "King Charles ‘felt it was his duty’ to question House of Lords reform",
-          "source": "The Times",
-          "url": "https://www.thetimes.com/uk/politics/article/king-charles-house-of-lords-reform-andy-burnham-labour-kklgk2rpl"
+          "title": "Expanding our safeguards on AI research",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
         },
         {
-          "title": "UK's Burnham says he reassured palace over briefings on King Charles in House of Lords row",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/world/uk/uks-burnham-says-he-reassured-palace-over-briefings-king-charles-house-lords-row-2026-12-21/"
+          "title": "Anthropic revises Claude rules to strengthen AI agent oversight",
+          "source": "en.bd-pratidin.com",
+          "url": "https://en.bd-pratidin.com/tech/2026/12/22/75124"
         },
         {
-          "title": "Labour peers push back on Burnham plan to scrap House of Lords",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/politics/2026/dec/20/labour-peers-push-back-burnham-house-of-lords"
+          "title": "Anthropic launches Claude Opus 5.6: What our evaluations reveal",
+          "source": "Rogo",
+          "url": "https://rogo.com/blog/opus-5.6"
         }
       ],
       "previousRank": null,
@@ -369,30 +353,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rio ave f.c. vs benfica",
+      "title": "argentina",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 21 Dec 2026 15:40:00 -0800",
+      "publishedAt": "Mon, 21 Dec 2026 22:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Benfica : Marco Silva chamboule son onze à Rio Ave",
-          "source": "BeFoot",
-          "url": "https://www.befoot.net/rio-ave-benfica-compos-officielles/"
+          "title": "Quiénes son los posibles rivales de los cinco grandes en el debut en la Copa Argentina",
+          "source": "Olé",
+          "url": "https://www.ole.com.ar/futbol-primera/copaargentina-boca-river-independiente-racing-sanlorenzo-huracan-posibles-rivales-grandes-sorteo-federala-ascenso_0_L2cIsMkDgF.html"
         },
         {
-          "title": "Rio Ave vs Benfica Prediction, Betting Tips, Odds & Lineups (21 Dec 2026)",
-          "source": "FootballPredictions.com",
-          "url": "https://footballpredictions.com/footballpredictions/portugal-primeira-liga-predictions/rio-ave-vs-benfica-prediction-21-12-2026/"
+          "title": "Sortean la Liga Profesional y las demás categorías con un nuevo sistema de competencia",
+          "source": "Nuevo Diario de Salta",
+          "url": "https://nuevodiariodesalta.com.ar/sortean-la-liga-profesional-y-las-demas-categorias-con-un-nuevo-sistema-de-competencia/"
         },
         {
-          "title": "Jhon Durán injured again, misses Benfica’s 5-2 rout before Sporting derby",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/news/jhon-duran-injured-again-misses-benficas-5-2-rout-before-sporting-derby-44005381"
+          "title": "Belgrano, Talleres e Instituto conocerán este martes el calendario para la temporada 2027",
+          "source": "Vía País",
+          "url": "https://viapais.com.ar/cordoba/belgrano-talleres-instituto-conoceran-martes-calendario-temporada-2027_0_G2XIy4TRnQ.html"
         }
       ],
       "previousRank": null,
@@ -402,30 +386,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "কর্মকর্তা",
+      "title": "সহকারী",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 21 Dec 2026 15:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 21 Dec 2026 21:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ইউনিয়ন পরিষদ নির্বাচন : ভোটগ্রহণ কর্মকর্তা ও এজেন্ট নিয়োগে ইসির পরিপত্র",
-          "source": "parbattanews",
-          "url": "https://www.parbattanews.com/%E0%A6%87%E0%A6%89%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B7%E0%A6%A6-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%AD/"
+          "title": "স্বাস্থ্য মন্ত্রণালয়ের অধীন ১৯৯ পদে চাকরির সুযোগ",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/chakri/employment/yd0xmhzawv"
         },
         {
-          "title": "ইউপি নির্বাচন সুষ্ঠু ও নিরপেক্ষ করতে মনিটরিং কমিটি গঠনে ইসির নির্দেশনা",
-          "source": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/national/988782/%E0%A6%87%E0%A6%89%E0%A6%AA%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%B8%E0%A7%81%E0%A6%B7%E0%A7%8D%E0%A6%A0%E0%A7%81-%E0%A6%93-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%AA%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%B7-%E0%A6%95%E0%A6%B0%E0%A6%A4%E0%A7%87-%E0%A6%AE%E0%A6%A8%E0%A6%BF%E0%A6%9F%E0%A6%B0%E0%A6%BF%E0%A6%82-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BF"
+          "title": "এইচএসসি পাসে নেবে স্বাস্থ্য সহকারী",
+          "source": "NewsNow24",
+          "url": "https://newsnow24.com/job/XH0UB2Xkvt"
         },
         {
-          "title": "আচরণবিধি লঙ্ঘনে ছয় মাসের জেল, বাতিল হতে পারে প্রার্থিতা",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/national/422665"
+          "title": "স্বাস্থ্য মন্ত্রণালয়ের অধীনে ১৯৯ পদে নিয়োগ",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/chakri/article/389389/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A7%8D%E0%A6%AF-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A6%BE%E0%A6%B2%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%A7%E0%A7%80%E0%A6%A8%E0%A7%87-%E0%A7%A7%E0%A7%AF%E0%A7%AF-%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97%C2%A0"
         }
       ],
       "previousRank": null,
@@ -435,30 +419,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "chelsea f.c. vs aston villa standings",
+      "title": "অমিত শাহ",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "20000+",
-      "trafficValue": 20000,
-      "publishedAt": "Mon, 21 Dec 2026 14:20:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Mon, 21 Dec 2026 21:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt"
+          "title": "মেডিকেলে চান্স পাওয়া নিশির বাড়িতে ইউএনও, করালেন মিষ্টিমুখ",
+          "source": "Banglanews24",
+          "url": "https://www.banglanews24.com/saradesh/news/bd/1701338.details"
         },
         {
-          "title": "Chelsea 0-2 Aston Villa: Alysson scores twice but escapes red card as Joao Gomes sent off for visitors",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/13623828/chelsea-0-2-aston-villa-alysson-scores-twice-but-escapes-red-card-as-joao-gomes-sent-off-for-visitors"
+          "title": "বাংলাদেশ পরিস্থিতি নিয়ে উচ্চপর্যায়ের গোপন নিরাপত্তা বৈঠক অমিত শাহের",
+          "source": "The Daily Campus",
+          "url": "https://thedailycampus.com/world-news/288353"
         },
         {
-          "title": "Every word Xabi Alonso said on scathing Gary Neville comments and Chelsea loss to Aston Villa",
-          "source": "Football London",
-          "url": "https://www.football.london/chelsea-fc/news/every-word-xabi-alonso-said-35087762"
+          "title": "বাংলাদেশের পরিস্থিতি নিয়ে উচ্চপর্যায়ের নিরাপত্তা বৈঠকে অমিত শাহ",
+          "source": "The New Nation Bangla",
+          "url": "https://bn.dailynewnation.com/news/190512/"
         }
       ],
       "previousRank": null,
@@ -468,30 +452,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "athletic bilbao vs real betis standings",
+      "title": "শেখ হাসিনা",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Mon, 21 Dec 2026 14:20:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Mon, 21 Dec 2026 21:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Athletic Club vs Real Betis: Spanish La Liga stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cm5y1130kvent"
+          "title": "শেখ হাসিনার অনুপ্রবেশের ব্যর্থতায় ক্ষুব্ধ জয় ও পুতুল",
+          "source": "Banglanews24",
+          "url": "https://www.banglanews24.com/politics/news/bd/1701386.details"
         },
         {
-          "title": "Athletic Bilbao vs Betis Prediction, Betting Tips, Odds & Lineups (21 Dec 2026)",
-          "source": "FootballPredictions.com",
-          "url": "https://footballpredictions.com/footballpredictions/primeradivisionpredictions/athletic-bilbao-vs-betis-prediction-21-12-2026/"
+          "title": "দেশে ফেরা নিয়ে এবার নতুন তারিখ ঘোষণা করলেন হাসিনা",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/977565"
         },
         {
-          "title": "+@【@~Live Broadcast+++】Monday Night Football: Real Betis vs Athletic Bilbao Live FREE La Liga Football",
-          "source": "The Greenwood Commonwealth",
-          "url": "https://www.gwcommonwealth.com/node/476574"
+          "title": "‘শেখ হাসিনা সীমান্তে এসে ঢুকতে না পেরে নয়াদিল্লির পথে রওনা দিয়েছেন’",
+          "source": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/politics/bnp/988955/%E2%80%98%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%B8%E0%A7%87-%E0%A6%A2%E0%A7%81%E0%A6%95%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A6%AA%E0%A7%87%E0%A6%B0%E0%A7%87-%E0%A6%A8%E0%A7%9F%E0%A6%BE%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF%E0%A6%B0"
+        }
+      ],
+      "previousRank": 6,
+      "rankChange": 1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "2000+",
+      "previousTrafficValue": 2000
+    },
+    {
+      "title": "ndr",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 21 Dec 2026 20:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Schwerin: Nach Überfall auf Seniorin sucht die Polizei Zeugen",
+          "source": "tagesschau.de",
+          "url": "https://www.tagesschau.de/inland/regional/mecklenburgvorpommern/schwerin-nach-ueberfall-auf-seniorin-sucht-die-polizei-zeugen,mvregioschwerin-7046.html"
+        },
+        {
+          "title": "Schwerin: Unbekannter beraubt 77-Jährige im Mueßer Holz",
+          "source": "NDR.de",
+          "url": "https://www.ndr.de/nachrichten/mecklenburg-vorpommern/westmecklenburg/schwerin-unbekannter-beraubt-77-jaehrige-im-muesser-holz,audio-3670980.html"
+        },
+        {
+          "title": "POL-HRO: Zeugenaufruf nach Raub in Schwerin",
+          "source": "Presseportal",
+          "url": "https://www.presseportal.de/blaulicht/pm/108746/6414748"
         }
       ],
       "previousRank": null,
@@ -501,30 +518,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "epl",
+      "title": "supercoppa italiana",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 21 Dec 2026 14:10:00 -0800",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 21 Dec 2026 19:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Premier League LIVE: Chelsea vs Aston Villa - preview, team news, stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c68x00pwg0wqt"
+          "title": "Klinsmann sicuro: \"Lazio da scudetto, ma la Supercoppa è aperta, la decide Pio Esposito\"",
+          "source": "La Gazzetta dello Sport",
+          "url": "https://www.gazzetta.it/Calcio/Serie-A/Inter/22-12-2026/intervista-a-klinsmann-su-inter-lazio-il-pronostico-pio-esposito-chivu-scudetto.shtml"
         },
+        {
+          "title": "Dalla tecnologia ai dettagli in oro: tutti i segreti del pallone della Supercoppa",
+          "source": "Corriere dello Sport",
+          "url": "https://www.corrieredellosport.it/news/calcio/serie-a/2026/12/22-153471802/dalla_tecnologia_ai_dettagli_in_oro_tutti_i_segreti_del_pallone_della_supercoppa"
+        },
+        {
+          "title": "Gattuso: “Pagherei per tornare indietro e non commettere certi errori. Non dormivo, trattavo male tutti”",
+          "source": "Fanpage",
+          "url": "https://www.fanpage.it/sport/calcio/gattuso-pagherei-per-tornare-indietro-e-non-commettere-certi-errori-non-dormivo-trattavo-male-tutti/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "aston villa vs chelsea",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 8,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Mon, 21 Dec 2026 19:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
         {
           "title": "Chelsea vs Aston Villa Prediction, Betting Tips, Odds & Lineups (21 Dec 2026)",
           "source": "FootballPredictions.com",
           "url": "https://footballpredictions.com/footballpredictions/premierleaguepredictions/chelsea-vs-aston-villa-prediction-21-12-2026/"
         },
         {
-          "title": "Insiders at Stamford Bridge give slightly fishy reason for Cole Palmer’s absence",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/insiders-stamford-bridge-slightly-fishy-195000134.html"
+          "title": "Why Cole Palmer Isn’t Starting for Chelsea vs Aston Villa",
+          "source": "Last Word On Sports",
+          "url": "https://lastwordonsports.com/football/2026/12/21/cole-palmer-starting-vs-aston-villa/"
+        },
+        {
+          "title": "'He was not feeling perfect to start' - Chelsea boss Xabi Alonso explains why Cole Palmer drops to the bench for first time in Premier League this season ahead of Aston Villa clash",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en-us/news/xabi-alonso-explains-cole-palmer-chelsea-bench-decision-aston-villa/blt296eed3546b6e3b3"
         }
       ],
       "previousRank": null,
@@ -534,129 +584,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rio ave f.c. vs benfica standings",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 21 Dec 2026 13:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Rio Ave FC vs Benfica Live Stream: How to Watch Primeira Liga (Dec. 21, 2026)",
-          "source": "Fubo",
-          "url": "https://www.fubo.tv/news/soccer/primeira-liga/rio-ave-fc-vs-benfica-live-stream-how-to-watch-primeira-liga-dec-21-2026/"
-        },
-        {
-          "title": "Jhon Durán injured again, misses Benfica’s 5-2 rout before Sporting derby",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/news/jhon-duran-injured-again-misses-benficas-5-2-rout-before-sporting-derby-44005381"
-        },
-        {
-          "title": "Rio Ave-Benfica, Monday: Benfica won 3 of the last 5 meetings",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/rio-ave-benfica-monday-benfica-won-3-of-the-last-5-meetings-0b7661"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "famalicão vs porto",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 21 Dec 2026 12:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Pablo Rosario marca no 4-3 do Porto sobre o Famalicão",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/pt/noticias/pablo-rosario-marca-no-4-3-do-porto-sobre-o-famalicao-554bf3"
-        },
-        {
-          "title": "Farioli: «Este jogo parecia o Squid Game»",
-          "source": "diadejogo.pt",
-          "url": "https://diadejogo.pt/noticias/farioli-este-jogo-parecia-o-squid-game-2026-12-21"
-        },
-        {
-          "title": "Aranda: \"Estou feliz pelo hat-trick, mas o que fica é a derrota\"",
-          "source": "Maisfutebol",
-          "url": "https://maisfutebol.iol.pt/famalicao/liga/aranda-estou-feliz-pelo-hat-trick-mas-o-que-fica-e-a-derrota"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "sri lanka national cricket team",
+      "title": "ক্রিকেটার",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 21 Dec 2026 11:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 21 Dec 2026 19:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Chandra Schaffter: 'As a poor orphan boy, cricket gave me entry into places'",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/sri-lanka-s-oldest-living-cricket-chandra-schaffter-talks-about-playing-with-sobers-and-watching-bradman-1550868"
+          "title": "পিএসএল নিয়ে পাকিস্তানেই গৃহযুদ্ধ! বিদেশি ক্রিকেটারদের কোটি টাকার বেতন দেখে রাগে ফুঁসছেন বাবর-রউফেরা",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/sports/cricket/pakistan-cricketers-question-pay-disparity-in-psl-dgtl/cid/1734525"
         },
         {
-          "title": "Sangakkara acknowledges past political interference in Sri Lanka cricket selections",
-          "source": "Hiru News",
-          "url": "https://hirunews.lk/goldfmnews/505738/sangakkara-acknowledges-past-political-interference-in-sri-lanka-cricket-selections"
+          "title": "‘১৯৪৭ সাল থেকে কিছুই বদলায়নি’, পিএসএলে বিদেশিদের বেশি দাম দেওয়ায় ক্ষুব্ধ হাফিজ",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/827441/%E2%80%98%E0%A7%A7%E0%A7%AF%E0%A7%AA%E0%A7%AD-%E0%A6%B8%E0%A6%BE%E0%A6%B2-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%BF%E0%A6%9B%E0%A7%81%E0%A6%87-%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A6%BE%E0%A7%9F%E0%A6%A8%E0%A6%BF%E2%80%99-%E0%A6%AA%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%B2%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%A6%E0%A7%87%E0%A6%B0"
         },
         {
-          "title": "SL batter Pavan Rathnayake meets \"childhood inspiration\" Virat Kohli; gets signed jersey",
-          "source": "ANI News",
-          "url": "https://www.aninews.in/news/sports/cricket/sl-batter-pavan-rathnayake-meets-childhood-inspiration-virat-kohli-gets-signed-jersey20261221194810/"
+          "title": "আইপিএল ছেড়ে পিএসএলে গেলে আর ফেরা নয়, কড়া বার্তা শাস্ত্রীর",
+          "source": "Jagonews24",
+          "url": "https://www.jagonews24.com/sports/cricket/1192693"
         }
       ],
-      "previousRank": 5,
-      "rankChange": -4,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "al-ittihad club vs al shabab fc standings",
+      "title": "play",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Mon, 21 Dec 2026 11:40:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Mon, 21 Dec 2026 18:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Preview: Al Ittihad vs Al Shabab - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/al-ittihad/preview/al-ittihad-vs-al-shabab-prediction-team-news-lineups_611534.html"
+          "title": "Gakumi app links children’s play time to completed worksheets",
+          "source": "The Detroit News",
+          "url": "https://www.detroitnews.com/press-release/story/213146/gakumi-app-links-childrens-play-time-to-completed-worksheets/"
         },
         {
-          "title": "Vising: I won't make excuses for absences against… | Yalla Shoot",
-          "source": "YSscores",
-          "url": "https://www.ysscores.com/en/news/14129270/vising-i-wont-make-excuses-for-absences-against-al-shabab"
+          "title": "“My Child Does Well in School Even Though They Play Games for a Long Time?”...A Look at the Surprising Research Findings",
+          "source": "매일경제",
+          "url": "https://www.mk.co.kr/en/society/12240389"
         },
         {
-          "title": "Walid Al-Faraj sparks debate with sarcastic comment after Al-Ittihad and Al-Shabab's eight-goal draw",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-in/news/walid-al-faraj-sparks-debate-with-sarcastic-comment-after-al-ittihad-and-al-shabab-s-eight-goal-draw/blt024b4d08b625de18"
+          "title": "South Florida Women’s Basketball Rallies Past Middle Tennessee to Finish Nonconference Play 11-3",
+          "source": "USF Athletics",
+          "url": "https://gousfbulls.com/news/2026/12/21/womens-basketball-south-florida-womens-basketball-rallies-past-middle-tennessee-to-finish-nonconference-play-11-3"
         }
       ],
       "previousRank": null,
