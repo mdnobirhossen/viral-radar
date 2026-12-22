@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-22T15:19:34.569836+00:00",
+  "updatedAt": "2026-12-22T20:58:41.714172+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 30,
   "feedErrors": [],
   "trends": [
     {
-      "title": "playstation physical games",
+      "title": "sheridan refunded jennifer lawrence lessons",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 06:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 22 Dec 2026 12:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "PlayStation deletes nostalgic Christmas post about games under the tree after massive backlash over 2028 disc-free plans — reply calling out Sony's disc cutoff hits nearly 160,000 likes",
-          "source": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/video-games/console-gaming/you-really-must-be-out-of-your-minds-playstation-tried-to-make-everyone-nostalgic-but-it-backfired-massively"
+          "title": "Taylor Sheridan Refunded a 17-Year-Old Jennifer Lawrence’s Acting Lessons and Predicted She’d Win an Oscar",
+          "source": "People.com",
+          "url": "https://people.com/taylor-sheridan-refunded-17-year-old-jennifer-lawrence-acting-lessons-12406971"
         },
         {
-          "title": "Physical Disc Sales Are Surging All Over… Except For Gaming",
-          "source": "Kotaku",
-          "url": "https://kotaku.com/physical-disc-sales-are-surging-all-over-except-for-gaming-2001011422"
+          "title": "Taylor Sheridan Predicted This Actress Would Win an Oscar. He Was Proven Right.",
+          "source": "Wide Open Country",
+          "url": "https://www.wideopencountry.com/taylor-sheridan-predicted-this-actress-would-win-an-oscar-he-was-proven-right/"
         },
         {
-          "title": "Sony asks about your best PlayStation physical game memories with no concept of the elephant in the room",
-          "source": "GamesRadar+",
-          "url": "https://www.gamesradar.com/games/sony-asks-about-your-best-playstation-physical-game-memories-with-no-concept-of-the-elephant-in-the-room/"
+          "title": "Taylor Sheridan saw Jennifer Lawrence’s talent early, refunded acting lessons",
+          "source": "NewsNation",
+          "url": "https://www.newsnationnow.com/entertainment-news/taylor-sheridan-jennifer-lawrences-acting-oscar/"
         }
       ],
       "previousRank": null,
@@ -39,294 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rare stock market warning signal",
+      "title": "blizzard warning",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 06:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Stocks Just Flashed a Signal Seen Before the Dot-Com Crash and the 2022 Bear Market. Here's What Investors Should Know",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-just-flashed-signal-seen-122413317.html"
-        },
-        {
-          "title": "10 Stocks to Watch as Several Bullish Signals Point to a Market Bottom",
-          "source": "Investing.com",
-          "url": "https://www.investing.com/analysis/10-stocks-to-watch-as-several-bullish-signals-point-to-a-market-bottom-200693980"
-        },
-        {
-          "title": "Marc Cuniberti: The ominous omen of the S and P",
-          "source": "TheUnion.com",
-          "url": "https://www.theunion.com/news/marc-cuniberti-the-ominous-omen-of-the-s-and-p/article_cb7b8102-216c-4867-a3f8-4efab85485ed.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "jake garrison",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 06:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Lala Kent Goes Instagram Official with Boyfriend Jake Garrison",
-          "source": "People.com",
-          "url": "https://people.com/lala-kent-goes-instagram-official-with-boyfriend-jake-garrison-12405424"
-        },
-        {
-          "title": "See Lala Kent Hard Launch Romance With Boyfriend Jake Garrison",
-          "source": "E! News",
-          "url": "https://www.eonline.com/news/1439005/vanderpump-rules-lala-kent-hard-launches-boyfriend-jake-garrison"
-        },
-        {
-          "title": "Lala Kent, Jake Garrison make social media debut as couple",
-          "source": "The News International",
-          "url": "https://www.thenews.com.pk/latest/1428662-lala-kent-jake-garrison-make-social-media-debut-as-couple"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "kxan weather",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 22 Dec 2026 06:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Dallas Weather: Storms and strong cold front to bring holiday chill",
-          "source": "FOX 4 News Dallas-Fort Worth",
-          "url": "https://www.fox4news.com/weather/dallas-weather-storms-strong-cold-front-bring-holiday-chill"
-        },
-        {
-          "title": "Flooding, large hail and damaging winds possible across North Texas Tuesday ahead of Christmas",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/texas/video/flooding-large-hail-and-damaging-winds-possible-across-north-texas-tuesday-ahead-of-christmas/"
-        },
-        {
-          "title": "First Warning Weather: Severe weather possible as a front arrives tonight",
-          "source": "KXAN Austin",
-          "url": "https://www.kxan.com/weather/forecast/severe-weather-possible-as-a-front-arrives-tonight/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "harry potter series fan reactions",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Tue, 22 Dec 2026 06:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/arts-culture/television/harry-potter-jk-rowling-tv-series-hbo-max-1580a377"
-        },
-        {
-          "title": "Everyone’s Talking About the New Harry Potter Series—Here’s What This Controversial Trip to Hogwarts Has in Store for Us",
-          "source": "Reader's Digest",
-          "url": "https://www.rd.com/article/everyones-talking-about-new-harry-potter-series/"
-        },
-        {
-          "title": "‘Harry Potter’ First Reactions Praise HBO’s ‘Excellent’ Series Reboot and Give Instant Raves to Dominic McLaughlin: Fans ‘Are Going to Be Very Happy’",
-          "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/harry-potter-first-reactions-hbo-series-1236975070/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "dementia jab",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Tue, 22 Dec 2026 06:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Why a very early Alzheimer's jab trial is showing promise",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/crjww3pj4pzyo"
-        },
-        {
-          "title": "Dementia jab offers major hope for cure",
-          "source": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/news/2026/12/20/alzheimers-jab-raises-hopes-of-a-cure/"
-        },
-        {
-          "title": "Scientists hail ‘major step forward’ with jab that could halt dementia",
-          "source": "The Independent",
-          "url": "https://www.the-independent.com/news/uk/home-news/alzheimers-dementia-jab-aro-mapt-uk-symptoms-b3106785.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "bo bragason",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Tue, 22 Dec 2026 06:10:00 -0800",
+      "publishedAt": "Tue, 22 Dec 2026 12:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "‘In the Olympic Village’: All About Nick Robinson & Bo Bragason’s Rom-Com",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66161924/?ref_=nwc_art_perm"
+          "title": "Blizzard Warning Meaning: Criteria and What to Do",
+          "source": "Digital Boom",
+          "url": "https://adigitalboom.com/guides/blizzard-warning-meaning/"
         },
         {
-          "title": "‘In the Olympic Village’: All About Nick Robinson & Bo Bragason’s Rom-Com",
-          "source": "TV Insider",
-          "url": "https://www.tvinsider.com/swooon/1326260/in-the-olympic-village-movie-cast-release-date-plot-nick-robinson-updates/"
-        },
-        {
-          "title": "All About Nick Robinson’s ‘In the Olympic Village’ Rom-Com",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/tv-insider-332879323/5081650318665-all-about-nick-robinson-s-in-the-olympic-village-rom-com"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "len blavatnik",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 06:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Comcast CEO Brian Roberts sells his stake in Versant, MS NOW’s parent company",
-          "source": "MS NOW",
-          "url": "https://www.ms.now/news/comcast-ceo-brian-roberts-sells-versant-stake"
-        },
-        {
-          "title": "Comcast’s Brian Roberts Selling Versant Stake To Len Blavatnik",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/brian-roberts-selling-versant-shares-to-len-blavatnik-1237256452/"
-        },
-        {
-          "title": "Billionaire Len Blavatnik Acquires Stake in CNBC Parent Versant",
-          "source": "Bloomberg.com",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-22/billionaire-len-blavatnik-acquires-stake-in-cnbc-parent-versant"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "albuquerque weather",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 06:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Big winter storm moves through today with snow followed by very cold temperatures and gusty winds",
+          "title": "Cold weather advisories issued for Albuquerque",
           "source": "KOAT",
-          "url": "https://www.koat.com/article/big-winter-storm-moves-through-today-with-snow-followed-by-very-cold-temperatures-and-gusty-winds/74769912"
+          "url": "https://www.koat.com/article/new-mexico-winter-storm-warning-december-2026/74759998"
         },
         {
           "title": "Winter storm moves into New Mexico Tuesday bringing snow, cold temperatures",
           "source": "KRQE",
           "url": "https://www.krqe.com/weather/video-forecast/winter-storm-moves-into-new-mexico-tuesday-bringing-snow-cold-temperatures/"
-        },
-        {
-          "title": "Winter storm could cause power outages in New Mexico",
-          "source": "KOB 4",
-          "url": "https://www.kob.com/news/top-news/winter-storm-could-cause-power-outages-in-new-mexico/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "sam neill",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "20000+",
-      "trafficValue": 20000,
-      "publishedAt": "Tue, 22 Dec 2026 06:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "The Legend of Zelda (Movie) Direct 12.22.2026",
-          "source": "Nintendo",
-          "url": "https://www.nintendo.com/us/nintendo-direct/12-22-2026/"
-        },
-        {
-          "title": "Nintendo's epic 1st 'Legend of Zelda' trailer showcases Sam Neill's final movie role",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/movies/article/nintendos-epic-1st-legend-of-zelda-trailer-showcases-sam-neills-final-movie-role-143537620.html"
-        },
-        {
-          "title": "‘The Legend of Zelda’ Movie Trailer: Link, Zelda and That Mermaid Seek the Triforce",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/the-legend-of-zelda-movie-trailer-link-zelda-1236782183/"
         }
       ],
       "previousRank": null,
@@ -337,29 +73,293 @@
     },
     {
       "title": "bank",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Bank Loses $235 Million in Cyberattack",
+          "source": "Futurism",
+          "url": "https://futurism.com/future-society/bank-loses-235-million-cyberattack"
+        },
+        {
+          "title": "French prosecutors say €220 million estimate for Credit Mutuel Arkea cyber heist not final",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/legal/government/nbull-french-prosecutors-put-credit-mutuel-arkea-cyber-heist-220-million-euros-2026-12-20/"
+        },
+        {
+          "title": "Hackers Hit French Bank in Massive Cyberattack, Causing €220 Million in Losses",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/world/articles/hackers-hit-french-bank-massive-192113130.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "chris johnson",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Titans Induct RB Chris Johnson Into Ring of Honor In Private Ceremony at His Home in Orlando",
+          "source": "Tennessee Titans",
+          "url": "https://www.tennesseetitans.com/news/titans-induct-rb-chris-johnson-into-ring-of-honor-in-private-ceremony-at-his-home-in-orlando"
+        },
+        {
+          "title": "Titans induct Chris Johnson into team's Ring of Honor after initial ceremony was postponed for health reasons",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/article/titans-induct-chris-johnson-into-teams-ring-of-honor-after-initial-ceremony-was-postponed-for-health-reasons-204450738.html"
+        },
+        {
+          "title": "Chris Johnson Inducted into Titans Ring of Honor in Private Ceremony at Home",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25548312-chris-johnson-inducted-titans-ring-honor-private-ceremony-home"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "morgan freeman",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Morgan Freeman's R-Rated 99-Minute Sci-Fi Thriller Flop Is Shooting Up the Global Streaming Charts",
+          "source": "MovieWeb",
+          "url": "https://movieweb.com/57-seconds-prime-video-december-2026/"
+        },
+        {
+          "title": "Morgan Freeman's 99-Minute Time-Travel Thriller Is a Global Streaming Hit 3 Years Later",
+          "source": "Comic Book Resources",
+          "url": "https://www.cbr.com/57-seconds-sci-fi-thriller-prime-video-success-december-2026/"
+        },
+        {
+          "title": "Morgan Freeman’s 99-Minute Flop Becomes World’s #1 Time Travel Thriller 3 Years Later",
+          "source": "IMDb",
+          "url": "https://www.imdb.com/news/ni66160974/?ref_=nmnw_art_perm"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "annabel bowlen",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 22 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Annabel Bowlen, wife of late former Broncos owner Pat Bowlen, dies at 74",
+          "source": "The Denver Post",
+          "url": "https://www.denverpost.com/2026/12/22/annabel-bowlen-obituary-denver-broncos/"
+        },
+        {
+          "title": "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50861198/annabel-bowlen-wife-late-broncos-owner-pat-dies-74"
+        },
+        {
+          "title": "Annabel Bowlen dies at 74",
+          "source": "9News",
+          "url": "https://www.9news.com/article/sports/nfl/denver-broncos/mike-klis/denver-broncos-annabel-bowlen-death/73-d54ee86d-b62a-4834-8c42-591fc74142e4"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "cedar park",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Tue, 22 Dec 2026 12:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Police investigating 'potential active threat' at H-E-B in Cedar Park",
+          "source": "KVUE",
+          "url": "https://www.kvue.com/article/news/crime/threat-heb-cedar-park/269-40f4a39b-1adb-43f0-b787-a92cccda45c5"
+        },
+        {
+          "title": "Austin-area H-E-B evacuated after 'potential threat.' What we know",
+          "source": "MySA",
+          "url": "https://www.mysanantonio.com/news/local/article/heb-threat-evacuated-texas-22593934.php"
+        },
+        {
+          "title": "Cedar Park police respond to ‘potential active threat’ at H-E-B",
+          "source": "Austin American-Statesman",
+          "url": "https://www.statesman.com/news/local/article/cedar-park-heb-potential-active-threat-22593840.php"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "sporting vs estoril",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 22 Dec 2026 12:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Aí está o onze do Sporting: Paulo Fonseca muda oito e com uma grande surpresa",
+          "source": "A Bola",
+          "url": "https://www.abola.pt/noticias/ai-esta-o-onze-do-sporting-paulo-fonseca-muda-oito-e-com-uma-grande-surpresa-2026122219411475001"
+        },
+        {
+          "title": "Paulo Fonseca vinca que Luis Suárez \"não entra condicionado\" contra o Estoril por poder ficar de fora com o Benfica em caso de amarelo",
+          "source": "SAPO",
+          "url": "https://sapo.pt/artigo/paulo-fonseca-vinca-que-luis-suarez-nao-entra-condicionado-contra-o-estoril-por-poder-ficar-de-fora-com-o-benfica-em-caso-de-amarelo-6b2955ae54412a97a3de468d"
+        },
+        {
+          "title": "O onze do Sporting para o jogo com o Estoril",
+          "source": "Record",
+          "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/detalhe/20261222-193802-o-onze-do-sporting-para-o-jogo-com-o-estoril"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "supercopa de italia",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 22 Dec 2026 12:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Inter vs. Lazio, por la Supercopa de Italia: dónde ver en vivo, formaciones y horario",
+          "source": "TyC Sports",
+          "url": "https://www.tycsports.com/futbol-internacional/inter-vs-lazio-por-la-supercopa-de-italia-donde-ver-en-vivo-horario-y-formaciones-id775984.html"
+        },
+        {
+          "title": "Gattuso zanja los juegos psicológicos de Chivu sobre el Scudetto antes de la final de la Supercopa de Italia entre Lazio e Inter",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/es-mx/noticias/gattuso-zanja-los-juegos-psicologicos-de-chivu-sobre-el-scudetto-antes-de-la-final-de-la-supercopa-de-italia-entre-lazio-e-inter/blt8bc8b8a9f6ddc355"
+        },
+        {
+          "title": "⚽ ¡Partidazo!\nAsí puedes VER EN VIVO el Inter vs Lazio de la Final de la Supercopa de Italia 🇮🇹",
+          "source": "Facebook",
+          "url": "https://www.facebook.com/MilenioDiario/posts/partidazo-as%C3%AD-puedes-ver-en-vivo-el-inter-vs-lazio-de-la-final-de-la-supercopa-d/1730776529079811/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "robinhood",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Tue, 22 Dec 2026 12:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Musk, SpaceX begin donating $20 billion to Trump Accounts for children",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/article/musk-spacex-begin-donating-20-billion-to-trump-accounts-for-children-143316827.html"
+        },
+        {
+          "title": "SpaceX shares donated by company and Elon Musk land in kids' Trump Accounts",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/spacex-elon-musk-shares-hit-trump-accounts/"
+        },
+        {
+          "title": "Universal Basic Capital: Billionaires Giving To ‘Trump Accounts’ Is Part Of Broader AI Plan",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/alisondurkee/2026/12/22/elon-musks-spacex-shares-hit-trump-accounts-as-universal-basic-income-becomes-a-major-proposal-to-tackle-ai/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "mc stan",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Tue, 22 Dec 2026 07:10:00 -0800",
+      "publishedAt": "Tue, 22 Dec 2026 11:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "How To Get Stolen Money Back From Bank | Cyberattacks on banks: Who should compensate the victims?",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/bangladesh/news/who-should-compensate-the-victims-4366646"
+          "title": "MC Stan places Bigg Boss 16 trophy inside toilet after Salman Khan's Yung DSA remark; What exactly happene",
+          "source": "The Economic Times",
+          "url": "https://m.economictimes.com/entertainment/ott/mc-stan-places-bigg-boss-16-trophy-inside-toilet-after-salman-khans-yung-dsa-remark-what-exactly-happened/articleshow/136960584.cms"
         },
         {
-          "title": "14 banks and financial institutions hit by cyberattacks",
-          "source": "Prothom Alo English",
-          "url": "https://en.prothomalo.com/business/24axb06k21"
+          "title": "Cut, copy, paste: Bigg Boss 20 winner Yung DSA sports an outfit similar to Bigg Boss 16 winner MC Stan's",
+          "source": "IBTimes India",
+          "url": "https://www.ibtimes.co.in/mc-stan-deletes-instagram-posts-salman-khan-fans-notice-bigg-boss-20-winner-yung-dsa-copying-his-909320"
         },
         {
-          "title": "Digital banking limps back amid lingering cyber fears",
-          "source": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/business/banks/428208/digital-banking-limps-back-amid-lingering-cyber"
+          "title": "MC Stan Reportedly Deletes All Bigg Boss 16 Posts From Instagram After Yung DSA’s Win; Here’s What We Know",
+          "source": "MissMalini",
+          "url": "https://www.missmalini.com/2026/12/22/mc-stan-reportedly-deletes-all-bigg-boss-16-posts-from-instagram-after-yung-dsas-win-heres-what-we-know"
         }
       ],
       "previousRank": null,
@@ -369,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "arshdeep singh",
+      "title": "inter vs lazio",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 22 Dec 2026 06:50:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Tue, 22 Dec 2026 11:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Arshdeep Singh Drops Two Catches In Quick Succession, Axar Patel Left Frustrated During IND Vs SL T20 | VIDEO",
-          "source": "Free Press Journal",
-          "url": "https://www.freepressjournal.in/sports/arshdeep-singh-drops-two-catches-in-quick-succession-axar-patel-left-frustrated-during-ind-vs-sl-t20-video"
+          "title": "Inter vs Lazio Prediction: Expect an exciting final",
+          "source": "Telecom Asia Sport",
+          "url": "https://www.telecomasia.net/sports-betting/tips/football/inter-vs-lazio-match-prediction-22-december-2026/"
         },
         {
-          "title": "Cricbuzz Comm Box: Naman removes Mendis after Axar's twin strikes",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-videos/225800/cricbuzz-comm-box-naman-removes-mendis-after-axars-twin-strikes"
+          "title": "Simonelli: ‘Even more exciting Supercoppa with top two in Serie A’",
+          "source": "Football Italia",
+          "url": "https://football-italia.net/simonelli-even-more-exciting-supercoppa-italy/"
         },
         {
-          "title": "IND vs SL 2026, 1st T20I: Tilak Varma Interview",
-          "source": "BCCI",
-          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-1st-t20i-tilak-varma-interview-pysqzk"
+          "title": "Lautaro Martinez reveals how Inter starlet Pio Esposito is helping him develop ahead of Supercoppa Italiana clash with Lazio",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en-us/news/lautaro-martinez-inter-pio-esposito-supercoppa-italiana-lazio/bltb08b561c9394df1a"
         }
       ],
       "previousRank": null,
@@ -402,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "shivam dube",
+      "title": "barnet vs leicester city",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 22 Dec 2026 06:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 22 Dec 2026 11:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "IND vs SL 1st T20: Shreyas Iyer Makes Shivam Dube Wear Helmet For Catching Practice, Gautam Gambhir And Team",
-          "source": "Free Press Journal",
-          "url": "https://www.freepressjournal.in/sports/ind-vs-sl-1st-t20-shreyas-iyer-makes-shivam-dube-wear-helmet-for-catching-practice-gautam-gambhir-and-team-india-stars-burst-into-laughter-in-rajkot-watch"
+          "title": "Barnet v Leicester City confirmed lineups and team news",
+          "source": "news.bet365.com",
+          "url": "https://news.bet365.com/en-gb/article/barnet-v-leicester-city-confirmed-lineups-and-team-news/2026122216414628745"
         },
         {
-          "title": "Cricbuzz Comm Box: Naman removes Mendis after Axar's twin strikes",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-videos/225800/cricbuzz-comm-box-naman-removes-mendis-after-axars-twin-strikes"
+          "title": "EFL Trophy Predictions & Betting Tips: December 22",
+          "source": "William Hill News",
+          "url": "https://news.williamhill.com/football/efl-trophy-predictions-tips-22-december/"
         },
         {
-          "title": "IND vs SL 2026, 1st T20I: Tilak Varma Interview",
-          "source": "BCCI",
-          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-1st-t20i-tilak-varma-interview-pysqzk"
+          "title": "MATCH PREVIEW | BARNET V LEICESTER CITY",
+          "source": "Barnet FC",
+          "url": "https://barnetfc.com/match-preview-barnet-v-leicester-city"
         }
       ],
       "previousRank": null,
@@ -435,30 +435,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "oppo a7 ultra",
+      "title": "nadine de klerk",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Tue, 22 Dec 2026 06:40:00 -0800",
+      "publishedAt": "Tue, 22 Dec 2026 09:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Oppo A7 Ultra's launch date is set, and its battery is huge - GSMArena.com news",
-          "source": "GSMArena.com",
-          "url": "https://www.gsmarena.com/oppo_a7_ultras_launch_date_is_set_and_its_battery_is_huge-news-76014.php"
+          "title": "Richa Ghosh says non-striker's end is the best view as Harmanpreet Kaur shines against South Africa",
+          "source": "thenational.co.za",
+          "url": "https://thenational.co.za/sport/2026-12-22-richa-ghosh-says-non-striker-s-end-is-the-best-view-as-harmanpreet-kaur-shines-against-south-africa/"
         },
         {
-          "title": "New Oppo phone with 50x better drop protection sets world record with 10,000 m drop test",
-          "source": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/New-Oppo-phone-with-50x-better-drop-protection-sets-world-record-with-10-000-m-drop-test.1486060.0.html"
+          "title": "‘She hasn’t given us any chances’: Nadine de Klerk explains why Harmanpreet Kaur has troubled South Africa",
+          "source": "The Statesman",
+          "url": "https://www.thestatesman.com/sports/she-hasnt-given-us-any-chances-nadine-de-klerk-explains-why-harmanpreet-kaur-has-troubled-south-africa-1503677226.html"
         },
         {
-          "title": "12,000mAh battery, 10,000-metre drop test: Oppo's new smartphone is unlike any of its predecessors",
-          "source": "Business Today",
-          "url": "https://www.businesstoday.in/technology/photo/12000mah-battery-10000-metre-drop-test-oppos-new-smartphone-is-unlike-any-of-its-predecessors-575028-2026-12-22"
+          "title": "Non-striker's End Is The Best View When Harmanpreet Kaur Bats, Says Richa Ghosh",
+          "source": "Cricketnmore",
+          "url": "https://www.cricketnmore.com/cricket-news/non-strikers-end-is-the-best-view-when-harmanpreet-kaur-bats-says-richa-ghosh-210802"
         }
       ],
       "previousRank": null,
@@ -468,25 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "dasun shanaka",
+      "title": "turkish cup",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 06:30:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 22 Dec 2026 09:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "source": "Cricbuzz",
-          "url": "https://m.cricbuzz.com/player-match-performance/match/151635/player/8422/batting?inningsId=1"
+          "title": "Türkiye Kupası'nda 5. tur hakemleri ve futbolumuzun gerçekleri",
+          "source": "ABC Haber",
+          "url": "https://abcgazetesi.com.tr/yazarlar/cem-arikan/turkiye-kupasi-nda-5-tur-hakemleri-ve-futbolumuzun-gercekleri-324297"
         },
         {
-          "title": "Shanaka's consistency finally matches his talent",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/ind-vs-sl-3rd-odi-dasun-shanaka-s-consistency-finally-matches-his-talent-1567730"
+          "title": "Fenerbahçe Erzincanspor maçında VAR var mı, Alpaslan Şen'in yardımcıları kim, hakem kararı nasıl verilecek?",
+          "source": "Güneydoğu Ekspres",
+          "url": "https://www.guneydoguekspres.com/fenerbahce-erzincanspor-macinda-var-var-mi-alpaslan-senin-yardimcilari-kim-hakem-karari-nasil-verilecek"
+        },
+        {
+          "title": "A SPOR CANLI İZLE! Ziraat Türkiye Kupası maçları A Spor HD canlı yayın ekranı",
+          "source": "Fotomaç",
+          "url": "https://www.fotomac.com.tr/turkiye-kupasi/2026/12/22/a-spor-canli-izle-hd-canli-yayin-ziraat-turkiye-kupasi-yayini"
         }
       ],
       "previousRank": null,
@@ -496,30 +501,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "lauren boebert",
+      "title": "neymar",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 06:20:00 -0800",
+      "publishedAt": "Tue, 22 Dec 2026 08:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Lauren Boebert Gives TMZ DC Apartment Tour, Reveals Post-Congress Plans",
-          "source": "TMZ",
-          "url": "https://www.tmz.com/2026/12/18/lauren-boebert-washington-dc-home-tour/"
+          "title": "Neymar y el Santos jugarán la Copa Libertadores",
+          "source": "beIN SPORTS",
+          "url": "https://www.beinsports.com/es-us/football/conmebol-libertadores/articles/neymar-y-el-santos-jugar%C3%A1n-la-copa-libertadores-2026-12-22"
         },
         {
-          "title": "Lauren Boebert resigns early from House after losing reelection",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2026/12/21/politics/lauren-boebert-resigns-early"
+          "title": "Neymar estira su contrato con el Santos",
+          "source": "Fichajes.com",
+          "url": "https://www.fichajes.com/a598434339423367241-neymar-estira-su-contrato-con-el-santos"
         },
         {
-          "title": "U.S. Rep. Lauren Boebert announces resignation on House floor in Washington, D.C.",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/colorado/news/lauren-boebert-announces-resignation-house-floor-washington-d-c/"
+          "title": "Neymar es eterno",
+          "source": "Diario AS",
+          "url": "https://as.com/futbol/internacional/neymar-es-eterno-f202612-n/"
         }
       ],
       "previousRank": null,
@@ -529,63 +534,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "যুবলীগ",
+      "title": "sheikh hasina bangladesh",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 06:10:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Tue, 22 Dec 2026 08:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "জ্বর নিয়ে হাসপাতালে ভর্তি, কারাবন্দী যুবলীগ নেতার মৃত্যু",
-          "source": "The Financial Express",
-          "url": "https://bangla.thefinancialexpress.com.bd/national/jwr-niye-haspatale-vrti-karabndee-zubleeg-netar-mrritzu"
+          "title": "India has no authority to issue travel document to Hasina, only Bangladesh can: Jaiswal",
+          "source": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/79qfgbdmc4"
         },
         {
-          "title": "বগুড়া থেকে ৬১ জেলায় ভূমিসেবা কেন্দ্রের উদ্বোধন",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/country-news/2026/12/22/1783704"
+          "title": "India calls for calm, says Hasina’s travel papers up to Dhaka",
+          "source": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/428283/india-calls-for-calm-says-hasina-travel-papers-up"
         },
         {
-          "title": "বগুড়ায় কারাবন্দি যুবলীগ নেতার মৃত্যু",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/samagrabangladesh/6jkiybpven"
+          "title": "Violence in Gopalganj, Madaripur: Road blockades leave passengers in a bind",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/violence-gopalganj-madaripur-road-blockades-leave-passengers-bind-4366586"
         }
       ],
-      "previousRank": 4,
-      "rankChange": -3,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "500+",
-      "previousTrafficValue": 500
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "naman dhir",
+      "title": "আবহাওয়া বার্তা",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 22 Dec 2026 06:00:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 22 Dec 2026 08:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Naman Dhir castles Kamindu Mendis after being hit for three boundaries in a row; gives subtle send-off in IND vs SL 2026 1st T20I [Watch]",
-          "source": "Sportskeeda",
-          "url": "https://www.sportskeeda.com/cricket/news-naman-dhir-castles-kamindu-mendis-hit-three-boundaries-row-gives-subtle-send-off-ind-vs-sl-2026-1st-t20i-watch"
+          "title": "শীত ও ঘন কুয়াশা নিয়ে ৫ দিনের পূর্বাভাসে যা জানা গেল",
+          "source": "Ntvbd",
+          "url": "https://www.ntvbd.com/bangladesh/news-1856473"
         },
         {
-          "title": "Cricbuzz Comm Box: Naman removes Mendis after Axar's twin strikes",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-videos/225800/cricbuzz-comm-box-naman-removes-mendis-after-axars-twin-strikes"
+          "title": "আকাশ মেঘলা থাকলেও শুষ্ক থাকবে আবহাওয়া",
+          "source": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/national/2026/12/22/1342275"
         },
         {
-          "title": "IND vs SL 2026, 1st T20I: Tilak Varma Interview",
-          "source": "BCCI",
-          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-1st-t20i-tilak-varma-interview-pysqzk"
+          "title": "তাপমাত্রা দিনে কমে রাতে বাড়ার পূর্বাভাস",
+          "source": "Jugantor",
+          "url": "https://www.jugantor.com/tp-lastpage/1202358"
         }
       ],
       "previousRank": null,
@@ -595,30 +600,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "actor raja bherwani",
+      "title": "চাকরিতে প্রবেশের বয়সসীমা ৩৫",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 06:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 22 Dec 2026 08:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Raja Bherwani, Tujhe Meri Kasam’s Akash, dies at 55",
-          "source": "Gulf News",
-          "url": "https://gulfnews.com/entertainment/raja-bherwani-tujhe-meri-kasams-akash-dies-at-55-1.500792200"
+          "title": "সরকারি চাকরিতে বয়সসীমা ৩৫ করার দাবি, প্রতিমন্ত্রীর সঙ্গে বৈঠকে ‘কোনো সিদ্ধান্ত নেওয়া হয়নি’",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/827729/%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BF-%E0%A6%9A%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A7%9F%E0%A6%B8%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE-%E0%A7%A9%E0%A7%AB-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0"
         },
         {
-          "title": "Raja Bherwani's last public appearance: Naagin actor attended Sohail Khan's birthday party the day before",
-          "source": "The Economic Times",
-          "url": "https://m.economictimes.com/entertainment/bollywood/raja-bherwani-last-public-appearance-naagin-actor-attended-sohail-khan-birthday-party-day-before-his-death-equation-with-salman-khan/articleshow/136926966.cms"
+          "title": "চাকরিতে বয়সসীমা ৩৫ করার দাবি, আন্দোলনকারীদের সঙ্গে প্রতিমন্ত্রীর বৈঠক",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/389724/%E0%A6%9A%E0%A6%BE%E0%A6%95%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AC%E0%A7%9F%E0%A6%B8%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE-%E0%A7%A9%E0%A7%AB-%E0%A6%95%E0%A6%B0%E0%A6%BE%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AC%E0%A6%BF-%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A6%BF%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A7%88%E0%A6%A0%E0%A6%95"
         },
         {
-          "title": "Raja Bherwani dies at 55: A look at his work in films, television and cricket",
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/movies/celebrities/story/raja-bherwani-dies-at-55-films-tv-celebrity-cricket-career-3066467-2026-12-22"
+          "title": "চাকরির বয়সসীমা ৩৫ করার দাবি, প্রতিমন্ত্রীর সঙ্গে বৈঠকে ‘স্বস্তি’ পেলেন আন্দোলনকারীরা",
+          "source": "ঢাকা ডায়েরি",
+          "url": "https://thedhakadiary.com/news/34072/cakrir-bysseema-35-krar-dabi-prtimntreer-snge-boithke-swsti-pelen-andolnkareera"
         }
       ],
       "previousRank": null,
@@ -628,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সরকার",
+      "title": "tilak varma",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Tue, 22 Dec 2026 05:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 22 Dec 2026 08:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "কার্যক্রম নিষিদ্ধ হলেও দল হিসেবে নিষিদ্ধ নয় আওয়ামী লীগ: জাহেদ উর রহমান",
-          "source": "SAMAKAL",
-          "url": "https://samakal.com/bangladesh/article/389644/%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%A6%E0%A6%B2-%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%A8%E0%A7%9F-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97:-%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A7%87%E0%A6%A6-%E0%A6%89%E0%A6%B0-%E0%A6%B0%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8"
+          "title": "People always remember Virat bhai's knocks against Pakistan... they will remember mine too: Tilak Varma |",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/people-always-remember-virat-bhais-knocks-against-pakistan-they-will-remember-mine-too-tilak-varma-exclusive/articleshow/136936200.cms"
         },
         {
-          "title": "‘কার্যক্রম নিষিদ্ধ হলেও রাজনৈতিক দল হিসেবে এখনো নিষিদ্ধ হয়নি আওয়ামী লীগ’",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827723/%E2%80%98%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%A8%E0%A6%BF%E0%A6%B7%E0%A6%BF%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%B9%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%A8%E0%A7%88%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%A6%E0%A6%B2-%E0%A6%B9%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AC%E0%A7%87-%E0%A6%8F%E0%A6%96%E0%A6%A8%E0%A7%8B"
+          "title": "Tilak Varma outlines Test cricket ambitions after multi-format success with India",
+          "source": "CricTracker",
+          "url": "https://www.crictracker.com/cricket-news/tilak-varma-outlines-test-cricket-ambitions-after-multi-format-success-with-india-3239/"
         },
         {
-          "title": "হাসিনার প্রত্যাবর্তনের জল্পনার মাঝে আওয়ামী লীগ নিয়ে সুর নরম তারেক সরকারের! নেপথ্যে ভারতের চাপ? | Hindustan Times Bangla",
-          "source": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/bangla/news/amidst-the-backdrop-of-hasinas-potential-return-tareque-sarkar-adopts-a-softer-tone-toward-the-awami-league-271797927470855.html"
+          "title": "'Just like Virat Kohli, my knocks against Pakistan will be remembered': Tilak Varma",
+          "source": "Moneycontrol.com",
+          "url": "https://www.moneycontrol.com/sports/cricket/just-like-virat-kohli-my-knocks-against-pakistan-will-be-remembered-tilak-varma-article-14109490.html"
         }
       ],
       "previousRank": null,

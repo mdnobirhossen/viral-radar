@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-22T15:19:34.569836+00:00",
+  "updatedAt": "2026-12-22T20:58:41.714172+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 30,
   "snapshots": [
-    {
-      "timestamp": "2026-12-15T17:04:05.265249+00:00",
-      "trends": [
-        {
-          "title": "al-ahli vs al-ettifaq",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "product recall",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "naperville shooting",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ufc rankings",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "otto warmbier",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "ncis cbs mark harmon news",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "curt cignetti comments on sec",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "sherrod brown",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "heidi klum avengers doomsday premiere",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "south carolina gamecocks football",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "al-ahli vs al-ettifaq",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "16 december bangladesh",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "gambia vs mali",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "বিজয় দিবসের শুভেচ্ছা",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "new nissan skyline gtr",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "skydive chatgpt",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "শাবনূর",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "bijoy dibosh",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "manchester united f.c.",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "class 1 lottery results",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-16T08:04:13.216372+00:00",
       "trends": [
@@ -4351,6 +4206,151 @@
           "rank": 10,
           "traffic": "1000+",
           "trafficValue": 1000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-22T20:58:41.714172+00:00",
+      "trends": [
+        {
+          "title": "sheridan refunded jennifer lawrence lessons",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "blizzard warning",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "bank",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "chris johnson",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "morgan freeman",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "annabel bowlen",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "cedar park",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "sporting vs estoril",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "supercopa de italia",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "robinhood",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "mc stan",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "inter vs lazio",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "barnet vs leicester city",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "nadine de klerk",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "turkish cup",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "neymar",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "sheikh hasina bangladesh",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "আবহাওয়া বার্তা",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "চাকরিতে প্রবেশের বয়সসীমা ৩৫",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "tilak varma",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
