@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-23T15:04:57.903180+00:00",
+  "updatedAt": "2026-12-23T20:42:17.481075+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 32,
   "feedErrors": [],
   "trends": [
     {
-      "title": "discord downdetector",
+      "title": "olympiacos f.c. vs aek athens f.c. standings",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 06:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 23 Dec 2026 12:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Discord users reporting problems, outage with messaging platform",
-          "source": "Treasure Coast News",
-          "url": "https://www.tcpalm.com/story/news/state/2026/12/23/discord-outage-users-complain-platform-down/93358570007/"
+          "title": "Olympiakos vs AEK Athens: Greek Super League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c9e858gne77gt"
         },
         {
-          "title": "Discord Not Working? Fixes for Loading, Voice and Phone",
-          "source": "Digital Boom",
-          "url": "https://adigitalboom.com/guides/discord-not-working/"
+          "title": "Olympiacos Gets Major Injury Boost Ahead of Crucial AEK Derby",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/olympiacos-gets-major-injury-boost-120030687.html"
         },
         {
-          "title": "Discord Down? Service Sees Brief Service Disruptions as User Reports Spike Today",
-          "source": "International Business Times Australia",
-          "url": "https://www.ibtimes.com.au/discord-users-report-brief-service-problems-1881641"
+          "title": "Olympiakos Piraeus: matches, results and players",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/team/olympiakos-piraeus"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "voyager 1",
+      "title": "georgetown vs uconn",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 06:50:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 23 Dec 2026 12:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Voyager 1 is sending science data again, thanks to a 45-year-old fix",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2026/12/23/science/voyager-1-resumes-science-data"
+          "title": "3 keys to the game: UConn men's basketball team vs. Georgetown",
+          "source": "CT Insider",
+          "url": "https://www.ctinsider.com/sports/uconn-mens-basketball/article/georgetown-vs-uconn-3-keys-to-the-game-big-east-22594338.php"
         },
         {
-          "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
-          "source": "NASA Science (.gov)",
-          "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+          "title": "Georgetown vs UConn Predictions, Start Time, Odds: NCAAB Picks for Wednesday",
+          "source": "Action Network",
+          "url": "https://www.actionnetwork.com/ncaab/georgetown-hoyas-vs-uconn-huskies-prediction-pick-odds-college-basketball-wednesday-december-23"
         },
         {
-          "title": "NASA's Voyager 1 probe continues to challenge NASA's engineers in unique problem solving",
-          "source": "Space Explored",
-          "url": "https://spaceexplored.com/2026/12/19/nasas-voyager-1-probe-continues-to-challenge-nasas-engineers-in-unique-problem-solving/"
+          "title": "GAME THREAD: Georgetown at No. 21 Connecticut",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mens-college-basketball/articles/game-thread-georgetown-no-21-165830050.html"
         }
       ],
       "previousRank": null,
@@ -72,20 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "stephanie ruhle",
+      "title": "faizon brandon",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 06:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 23 Dec 2026 12:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Stephanie Ruhle: Congress has a message for 'daddy' Trump",
-          "source": "AlterNet",
-          "url": "https://www.alternet.org/trump-loses-control-gop/"
+          "title": "Tennessee WR Travis Smith Jr. plans to enter transfer portal",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/tennessee/article/travis-smith-jr-tennessee-vols-wr-plans-to-enter-transfer-portal-294789438/"
+        },
+        {
+          "title": "Tennessee linebacker Jordan Burns plans to enter the NCAA transfer portal",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/tennessee-linebacker-jordan-burns-plans-200926555.html"
+        },
+        {
+          "title": "Daevin Hobbs addresses transfer decision: 'Truly gave my all for Tennessee'",
+          "source": "On3",
+          "url": "https://www.on3.com/teams/tennessee-volunteers/news/tennessee-vols-football-transfer-portal-daevin-hobbs-statement/"
         }
       ],
       "previousRank": null,
@@ -95,63 +105,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "supreme court of the united states",
+      "title": "russo brothers avengers doomsday interview",
       "region": "Global",
       "geo": "US",
       "rank": 4,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Wed, 23 Dec 2026 06:40:00 -0800",
+      "publishedAt": "Wed, 23 Dec 2026 12:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Slotkin Introduces Legislation to Reform Supreme Court, Adding Term Limits and Age Limits",
-          "source": "U.S. Senate (.gov)",
-          "url": "https://www.slotkin.senate.gov/2026/12/21/slotkin-introduces-legislation-to-reform-supreme-court-adding-term-limits-and-age-limits/"
+          "title": "Russo Brothers Officially Address a Possible Avengers: Doomsday Director’s Cut",
+          "source": "Comic Book Resources",
+          "url": "https://www.cbr.com/russo-brothers-officially-address-possible-avengers-doomsday-directors-cut/"
         },
         {
-          "title": "What the Democrats poised to lead Congress have said about court reform",
-          "source": "SCOTUSblog",
-          "url": "https://www.scotusblog.com/2026/12/what-the-democrats-poised-to-lead-congress-have-said-about-court-reform/"
+          "title": "Russo Brothers Say ‘Avengers: Doomsday’ Director’s Cut Doesn’t Exist, Explain Tony Stark Variant and Tease Tom Holland in ‘Secret Wars’: ‘It Looks Like His Suit’",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/avengers-doomsday-tony-stark-tom-holland-explained-russo-bros-1236983754/"
         },
         {
-          "title": "A new proposal for Supreme Court term limits puts conservative justices in the spotlight and raises major legal questions",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/news/politics/article/a-new-proposal-for-supreme-court-term-limits-puts-conservative-justices-in-the-spotlight-and-raises-major-legal-questions-193810300.html"
+          "title": "No, ‘Avengers: Doomsday’ Didn’t Cut Any Crucial Scenes",
+          "source": "Gizmodo",
+          "url": "https://gizmodo.com/no-avengers-doomsday-didnt-cut-any-crucial-scenes-2000856292"
         }
       ],
-      "previousRank": 7,
-      "rankChange": 3,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "2000+",
-      "previousTrafficValue": 2000
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "fidelity international data theft",
+      "title": "news leak",
       "region": "Global",
       "geo": "US",
       "rank": 5,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 06:40:00 -0800",
+      "publishedAt": "Wed, 23 Dec 2026 12:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
+          "title": "Evacuations, shelter-in-place near First Hill Hospital after subcontractor strikes gas line",
+          "source": "KIRO 7 News Seattle",
+          "url": "https://www.kiro7.com/news/local/seattle-fire-evacuates-buildings-after-natural-gas-leak-near-first-hill-hospital/5KV7PVP2IZGGJAY5STTIMGRJLY/"
         },
         {
-          "title": "1.2 million Fidelity customers’ details at risk after cyberattack",
+          "title": "Firefighters evacuate buildings for reported gas leak in Seattle's First Hill area",
+          "source": "KOMO",
+          "url": "https://komonews.com/news/local/firefighters-evacuate-buildings-for-reported-gas-leak-in-seattles-first-hill-area"
+        },
+        {
+          "title": "Seattle Fire evacuates buildings after natural gas leak near First Hill hospital",
           "source": "Yahoo",
-          "url": "https://www.yahoo.com/news/world/articles/1-2-million-fidelity-customers-110510274.html"
-        },
-        {
-          "title": "Australia blames 'criminal syndicates' as Fidelity confirms a breach",
-          "source": "The Next Web",
-          "url": "https://thenextweb.com/news/fidelity-data-breach-uk-finance-australia-asic-woolworths"
+          "url": "https://www.yahoo.com/news/weather-news/articles/seattle-fire-evacuates-buildings-natural-181432115.html"
         }
       ],
       "previousRank": null,
@@ -161,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "kiyomi mcmiller",
+      "title": "bowl games",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 23 Dec 2026 06:30:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Wed, 23 Dec 2026 12:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Kiyomi McMiller debuts in China after dismissal from Florida women's basketball",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/sports/ncaaw/2026/12/22/kiyomi-mcmiller-china-debut-florida-womens-basketball-dismissal/93351599007/"
+          "title": "The Independence Bowl was a beautiful disaster that proved we simply can not quit bowl season",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/outkick-sports/independence-bowl-beautiful-disaster-proved-simply-cannot-quit-bowl-season"
         },
         {
-          "title": "Three Weeks After Dismissal Over Physical Altercation With Teammate, Florida Star Kiyomi McMiller Lands Job Outside USA",
+          "title": "ESPN Faces Backlash Following College Football Bowl Game Incident",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/womens-college-basketball/articles/three-weeks-dismissal-over-physical-030709368.html"
+          "url": "https://sports.yahoo.com/college-football/articles/espn-faces-backlash-following-college-131524268.html"
         },
         {
-          "title": "Kiyomi McMiller Joins Hebei Win Power After Florida Exit",
-          "source": "BeritaJejaring.co.id",
-          "url": "https://beritajejaring.co.id/en/kiyomi-mcmiller-hebei-win-power"
+          "title": "Intense Fireworks Smoke Covers Independence Bowl Field on Video After Epic Display",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25548454-intense-fireworks-smoke-covers-independence-bowl-field-video-after-epic-display"
         }
       ],
       "previousRank": null,
@@ -194,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jaron keawe sagapolutele",
+      "title": "cooper rush",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 06:30:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Wed, 23 Dec 2026 11:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Cal quarterback Jaron-Keawe Sagapolutele plans to enter transfer portal",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7828108/2026/12/23/jaron-keawe-sagapolutele-cal-qb-transfer-portal/"
+          "title": "Steelers make multiple roster moves",
+          "source": "Steelers.com",
+          "url": "https://www.steelers.com/news/steelers-make-multiple-roster-moves-x6112"
         },
         {
-          "title": "Cal QB Jaron-Keawe Sagapolutele plans to enter the transfer portal",
-          "source": "On3",
-          "url": "https://www.on3.com/news/cal-qb-jaron-keawe-sagapolutele-plans-to-enter-the-transfer-portal/"
+          "title": "Bucky (ankle/personal) not practicing on Wednesday",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-23/bucky-ankle-personal-not-practicing-on-wednesday"
         },
         {
-          "title": "Jaron-Keawe Sagapolutele’s transfer announcement casts dark shadow on Ron Rivera era at Cal",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/jaron-keawe-sagapolutele-transfer-announcement-141756338.html"
+          "title": "Steelers sign QB Cooper Rush",
+          "source": "Behind the Steel Curtain",
+          "url": "https://www.behindthesteelcurtain.com/pittsburgh-steelers-roster/180006/steelers-sign-qb-cooper-rush-mason-rudolph-practice-squad-news-rj-maryland"
         }
       ],
       "previousRank": null,
@@ -227,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "forex factory",
+      "title": "bears injury report",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 06:20:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 23 Dec 2026 11:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "US economy grew at a 4.3% pace in third quarter",
-          "source": "Fox Business",
-          "url": "https://www.foxbusiness.com/economy/us-economy-q3-2026-final"
+          "title": "Bears' Colston Loveland practices for first time since Thanksgiving knee injury",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50862617/bears-te-colston-loveland-returns-practice"
         },
         {
-          "title": "Third-Quarter U.S. GDP Grew at 4.3% in Third Estimate",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/economy/central-banking/third-quarter-u-s-gdp-grew-at-4-3-in-third-estimate-91ffdc1a"
+          "title": "Chicago Bears safety Dillon Thieneman practices and could play on Christmas against Green Bay Packers",
+          "source": "Chicago Tribune",
+          "url": "https://www.chicagotribune.com/2026/12/23/chicago-bears-dillon-thieneman-concussion/"
         },
         {
-          "title": "Inflation Remains Elevated, Economic Growth Strong | National News | U.S. News",
-          "source": "U.S. News & World Report",
-          "url": "https://www.usnews.com/news/national-news/articles/2026-12-23/inflation-remains-elevated-economic-growth-strong"
+          "title": "Chicago Bears' injury report loaded with good news for Austin Booker, Coby Bryant",
+          "source": "NBC 5 Chicago",
+          "url": "https://www.nbcchicago.com/news/local/chicago-bears-injury-report-loaded-with-good-news-for-austin-booker-coby-bryant/4032532/"
         }
       ],
       "previousRank": null,
@@ -260,30 +270,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "steelers mike mccarthy frustration",
+      "title": "joel huiqui",
       "region": "Global",
       "geo": "US",
       "rank": 9,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Wed, 23 Dec 2026 06:10:00 -0800",
+      "publishedAt": "Wed, 23 Dec 2026 11:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Asked and Answered: Dec. 22",
-          "source": "Steelers.com",
-          "url": "https://www.steelers.com/news/asked-and-answered-dec-22-x8948"
+          "title": "Calendario de Cruz Azul Femenil: los partidos más importantes de La Máquina rumbo al Clausura 2027",
+          "source": "Infobae",
+          "url": "https://www.infobae.com/mexico/deportes/2026/12/23/calendario-de-cruz-azul-femenil-los-partidos-mas-importantes-de-la-maquina-rumbo-al-clausura-2027/"
         },
         {
-          "title": "Pittsburgh Steelers’ Mike McCarthy Reportedly Has Players Bewildered",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/pittsburgh-steelers-mike-mccarthy-reportedly-141944467.html"
+          "title": "Cruz Azul va por el tricampeonato y cinco títulos más en 2027: ¿cuáles son sus objetivos?",
+          "source": "Soy Futbol",
+          "url": "https://www.soyfutbol.com/noticias/cruz-azul-va-por-el-tricampeonato-y-cinco-titulos-mas-en-2027-cuales-son-sus-objetivos-20261223-0001.html"
         },
         {
-          "title": "Former Steelers players rip Mike McCarthy, Mason Rudolph after tie with Ravens",
-          "source": "TribLIVE.com",
-          "url": "https://triblive.com/sports/former-steelers-players-rip-mike-mccarthy-mason-rudolph-after-sundays-tie/"
+          "title": "¡Con eco en la eternidad! Los títulos que buscará Cruz Azul en el 2027 para ampliar su palmarés",
+          "source": "Récord",
+          "url": "https://www.record.com.mx/historia/con-eco-en-la-eternidad-los-titulos-que-buscara-cruz-azul-en-el-2027-para-ampliar-su-palmares-2026122218121821337"
         }
       ],
       "previousRank": null,
@@ -293,30 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "colossal biosciences dire wolf project",
+      "title": "tom dundon",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 23 Dec 2026 06:00:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 23 Dec 2026 11:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "There’s Disturbing News About the Dire Wolf Experiment. But Not As Disturbing As What Comes Next.",
-          "source": "Slate",
-          "url": "https://slate.com/technology/2026/12/dire-wolves-dogs-colossal-genetic-science.html"
+          "title": "Rogue of the Year: Tom Dundon",
+          "source": "Willamette Week",
+          "url": "https://www.wweek.com/news/2026/12/23/rogue-of-the-year-tom-dundon/"
         },
         {
-          "title": "A Genetics Firm Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html"
+          "title": "A team to love, an owner to question",
+          "source": "Axios",
+          "url": "https://www.axios.com/local/portland/2026/12/22/trail-blazers-tom-dundon-fans"
         },
         {
-          "title": "They Brought Back the Dire Wolf. Or Did They?",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/news/general-news/colossal-biosciences-dire-wolf-new-york-times-1236780337/"
+          "title": "Tom Dundon Faces Portland Backlash Over Blazers Arena Deal",
+          "source": "Peradaban.id",
+          "url": "https://peradaban.id/en/dundon-portland-blazers-arena-dispute"
         }
       ],
       "previousRank": null,
@@ -326,30 +336,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rickshaw",
+      "title": "ডি থ্রি ট্রফি",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 23 Dec 2026 06:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 23 Dec 2026 11:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Govt sets Tk 20 as minimum fare for e-rickshaw in Dhaka",
-          "source": "Prothom Alo English",
-          "url": "https://en.prothomalo.com/bangladesh/city/7syuwbttfw"
+          "title": "বিপিএলের মতো হলেও কেন ‘বিপিএল’ নয় ডি–থ্রি",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/cricket/yulrnooxr0"
         },
         {
-          "title": "E-rickshaw fares fixed for eight Dhaka zones",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/en/news/e-rickshaw-fares-fixed-for-eight-dhaka-zones-394455"
-        },
-        {
-          "title": "Govt sets fares for battery-powered rickshaws in Dhaka",
+          "title": "ডি থ্রিতে বদলে গেল খেলা শুরুর সময়",
           "source": "bdnews24.com",
-          "url": "https://bdnews24.com/bangladesh/e839mefoh6"
+          "url": "https://bangla.bdnews24.com/cricket/sk3c8n94ng"
+        },
+        {
+          "title": "উদ্বোধনী ম্যাচে আগে ব্যাটিং করবে একমি",
+          "source": "Ntvbd",
+          "url": "https://www.ntvbd.com/sports/news-1856965"
         }
       ],
       "previousRank": null,
@@ -359,195 +369,195 @@
       "previousTrafficValue": null
     },
     {
-      "title": "দ্য ডেইলি ক্যাম্পাস",
+      "title": "openai gpt 6.2 cyber",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 23 Dec 2026 05:40:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Wed, 23 Dec 2026 10:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "বাদ গেলেন শীর্ষে থাকা প্রার্থী ও পিএইচডিধারী, স্নাতকে ২২তম হওয়া ছাত্রদল নেতাকে সুপারিশ",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827894/%E0%A6%AE%E0%A7%87%E0%A6%A7%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80-%E0%A6%93-%E0%A6%AA%E0%A6%BF%E0%A6%8F%E0%A6%87%E0%A6%9A%E0%A6%A1%E0%A6%BF%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A7%80"
+          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
         },
         {
-          "title": "শিক্ষক নিয়োগে রাজনৈতিক পরিচয় ও পক্ষপাতিত্বের অভিযোগ, ঢাবিতে শিক্ষার্থীদের অবস্থান",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/allegations-of-political-affiliation-and-bias-in-teacher-recruitment-394503"
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
         },
         {
-          "title": "শিক্ষক নিয়োগে দলীয়করনের অভিযোগ, ঢাবিতে বিক্ষোভের ডাক",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/universities/288621"
+          "title": "Sam Altman Says AI Can Secure the Internet as OpenAI Launches GPT-6.2 Cyber",
+          "source": "The Crypto Times",
+          "url": "https://www.cryptotimes.io/2026/12/22/sam-altman-says-ai-can-secure-the-internet-as-openai-launches-gpt-6-2-cyber/"
         }
       ],
-      "previousRank": 2,
+      "previousRank": null,
       "rankChange": 0,
-      "trendStatus": "Reappeared",
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "দ্বিকক্ষ আইনসভা",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 23 Dec 2026 10:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "সংসদের আসনের অনুপাতে উচ্চকক্ষ, নাম হবে সিনেট",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/politics/oeda3oqbm9"
+        },
+        {
+          "title": "দ্বিকক্ষ যুগে পা রাখছে সংসদ, আসছে ‘সিনেট’",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/827930/%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%95%E0%A7%8D%E0%A6%B7-%E0%A6%AF%E0%A7%81%E0%A6%97%E0%A7%87-%E0%A6%AA%E0%A6%BE-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A6%A6-%E0%A6%86%E0%A6%B8%E0%A6%9B%E0%A7%87-%E2%80%98%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%9F%E2%80%99"
+        },
+        {
+          "title": "‘মহান আল্লাহর ওপর পূর্ণ আস্থা ও বিশ্বাস’ ফিরছে সংবিধানে",
+          "source": "স্টার নিউজ",
+          "url": "https://starnews.com.bd/others/32178/complete-trust-and-faith-in-almighty-allah-is-returning-to-the-constitution.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "olympiacos vs aek",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 23 Dec 2026 10:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Olympiacos vs AEK Athens: Total Goals",
+          "source": "Coinbase",
+          "url": "https://www.coinbase.com/predictions/event/KXSLGREECETOTAL-26DEC23OLYAEK"
+        },
+        {
+          "title": "BRI Super League Final Score - Persepam Madura Utd 1-1 Persita, 23 December 2026",
+          "source": "Aktualita.co",
+          "url": "https://aktualita.co/en/football/match/1622896"
+        },
+        {
+          "title": "Madura United FC - Persita Tangerang prediction & tips 23.12.2026",
+          "source": "Transfermarkt",
+          "url": "https://www.transfermarkt.com/betting/tips/madura-united-fc-vs-persita-tangerang-prediction-23-12-2026/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "bangladeshi",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 23 Dec 2026 10:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "India-Bangladesh ties turn icy as ​​Sheikh Hasina plans return",
+          "source": "DW.com",
+          "url": "https://www.dw.com/en/india-bangladesh-ties-turn-icy-as-sheikh-hasina-plans-return/live-80283622"
+        },
+        {
+          "title": "Discussion on Sheikh Hasina’s return to country a ‘political bluff’ : Info Minister",
+          "source": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/uxtz1kjr2p"
+        },
+        {
+          "title": "Blockade disrupts roads, people suffer",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/crime-justice/news/blockade-disrupts-roads-people-suffer-4368121"
+        }
+      ],
+      "previousRank": 6,
+      "rankChange": 1,
+      "trendStatus": "Stable",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
+    },
+    {
+      "title": "turkish cup",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 23 Dec 2026 10:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "24 Aralık hangi maçlar var? Maç programı ve kanalları",
+          "source": "Haberci TV",
+          "url": "https://www.habercitv.com.tr/24-aralik-hangi-maclar-var-mac-programi-ve-kanallari"
+        },
+        {
+          "title": "BUGÜNKÜ MAÇ PROGRAMI VE SAATLERİ 23 ARALIK ÇARŞAMBA || Bu akşam maç var mı? Bugün hangi maçlar var, kimin maçı var, saat kaçta?",
+          "source": "Hürriyet",
+          "url": "https://www.hurriyet.com.tr/sporarena/galeri-mac-programi-23-aralik-2026-bugun-hangi-maclar-var-kimin-maci-var-saat-kacta-43424306"
+        },
+        {
+          "title": "Türkiye Kupası’nda Bugün 6 Karşılaşma Var",
+          "source": "BESNİ GÜNCEL",
+          "url": "https://www.besniguncel.com/turkiye-kupasinda-bugun-6-karsilasma-var"
+        }
+      ],
+      "previousRank": 5,
+      "rankChange": -1,
+      "trendStatus": "Stable",
       "previousTraffic": "100+",
       "previousTrafficValue": 100
     },
     {
-      "title": "শিক্ষা মন্ত্রণালয়",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 05:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "এমপিও শিক্ষকদের নতুন পে-স্কেলে বেতন জানুয়ারি থেকে, যা আছে চিঠিতে",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/mpo-listed-teachers-are-receiving-salaries-under-the-new-pay-scale-starting-from-january-394386"
-        },
-        {
-          "title": "নতুন বেতনকাঠামোর পথে এমপিওভুক্ত শিক্ষক-কর্মচারীরা",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/campus-online/2026/12/23/1783919"
-        },
-        {
-          "title": "এমপিওভুক্ত শিক্ষকদের নবম পে-স্কেলের বেতন অনুমোদন",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827747/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%93%E0%A6%AD%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%AC%E0%A6%AE-%E0%A6%AA%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A7%87%E0%A6%A4%E0%A6%A8-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AE%E0%A7%8B%E0%A6%A6%E0%A6%A8"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "australia",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 05:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Australia's Test ambitions in tatters after year of batting malfunctions",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/australia-s-year-of-batting-collapses-leaves-their-test-ambitions-in-tatters-1567922"
-        },
-        {
-          "title": "Knives out as Australia stumble to the brink of crisis",
-          "source": "bdnews24.com",
-          "url": "https://bdnews24.com/cricket/33nb8kh2eg"
-        },
-        {
-          "title": "Winning big moments key to Australia’s WTC revival",
-          "source": "ICC",
-          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/winning-big-moments-key-to-australia-s-wtc-revival"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "দুর্নীতি দমন কমিশন",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Wed, 23 Dec 2026 05:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "দুর্নীতি দমন কমিশনে চাকরির সুযোগ",
-          "source": "NewsNow24",
-          "url": "https://newsnow24.com/job/3rVG28Ddal"
-        },
-        {
-          "title": "দুর্নীতি দমন কমিশনে ১৫৯ পদে নিয়োগ, আবেদন অনলাইনে",
-          "source": "New York Voice Bangla",
-          "url": "https://newyorkvoicebangla.com/news/durniti-damana-kamisane-159-pade-niyoga-abedana-analaine"
-        },
-        {
-          "title": "৫০ লাখ টাকা ঘুষ দাবি, সাড়ে ৫ লাখ টাকা নেওয়ার সময় রাজস্ব কর্মকর্তা আটক",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/crime/au31ex3ni3"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "শীত",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Wed, 23 Dec 2026 05:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "কুয়াশা বাড়লেও শীত বাড়বে, নাকি কমবে?",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/video/bangladesh/ks8hg3ktob"
-        },
-        {
-          "title": "কনকনে ঠান্ডায় কাঁপছে পঞ্চগড়, দুর্ভোগে সাধারণ মানুষ",
-          "source": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/country/rangpur/988970/%E0%A6%95%E0%A6%A8%E0%A6%95%E0%A6%A8%E0%A7%87-%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%95%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%9B%E0%A7%87-%E0%A6%AA%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A6%97%E0%A6%A1%E0%A6%BC-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A7%8B%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3"
-        },
-        {
-          "title": "কুয়াশার দাপট ও তাপমাত্রা নিয়ে ৫ দিনের আবহাওয়ার পূর্বাভাস",
-          "source": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/national/2026/12/23/1342610"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "দোকানপাট",
+      "title": "kingsley coman",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 23 Dec 2026 04:40:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 23 Dec 2026 10:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "প্রতিদিন রাত ১০টা পর্যন্ত দোকানপাট খোলা থাকবে",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/economics/2yutaovtf4"
+          "title": "Kingsley Coman: List of all trophies and individual honours",
+          "source": "Khel Now",
+          "url": "https://khelnow.com/football/kingsley-coman-list-of-all-trophies-individual-honours"
         },
         {
-          "title": "শপিংমল-দোকানপাট খোলা রাখার সময় বাড়ল",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827885/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%AA%E0%A6%BE%E0%A6%9F-%E0%A6%96%E0%A7%8B%E0%A6%B2%E0%A6%BE-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2"
+          "title": "Cristiano Ronaldo awaits Postecoglou decision on Coman and Martinez ahead of Super Cup semifinal",
+          "source": "World Soccer Talk",
+          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-awaits-postecoglou-decision-on-coman-and-martinez-ahead-of-super-cup-semifinal/"
         },
         {
-          "title": "ঈদ উপলক্ষে রাত ১০টা পর্যন্ত খোলা থাকবে মার্কেট-দোকানপাট",
-          "source": "The New Nation Bangla",
-          "url": "https://bn.dailynewnation.com/news/190812/"
+          "title": "Video: Angelo leaves in tears as the latest addition to Al-Nassr's treatment room before the Al-Hilal derby",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/video-angelo-leaves-in-tears-as-the-latest-addition-to-al-nassr-s-treatment-room-before-the-al-hilal-derby/blt6ed4bce2d64f70d7"
         }
       ],
       "previousRank": null,
@@ -557,63 +567,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "নাহিদ রানা",
+      "title": "redmi note 17 5g aura edition",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 23 Dec 2026 04:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 23 Dec 2026 09:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ফিটনেস টেস্টে পাস নাহিদ রানা, এখন ফেরার পথ কী",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/sports/cricket/pwai2sl4r7"
+          "title": "Redmi Watch 6 Lite's India launch date announced - GSMArena.com news",
+          "source": "GSMArena.com",
+          "url": "https://www.gsmarena.com/xiaomi_redmi_watch_6_lite_india_launch_date-news-76031.php"
         },
         {
-          "title": "২১ হাজার কোটি টাকায় বিক্রি হলো রাজস্থান রয়্যালস",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/sports/cricket/423072"
+          "title": "REDMI Note 17 5G Aura Edition and REDMI Watch 6 Lite to launch in India on January 5",
+          "source": "FoneArena.com",
+          "url": "https://www.fonearena.com/blog/499228/redmi-note-17-5g-aura-edition-redmi-watch-6-lite-india-launch-date.html"
         },
         {
-          "title": "‘এনওসি পাইনি, ইটস ফাইন’, আইপিএল প্রসঙ্গে বললেন তাসকিন",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/cricket/9ph438ezvm"
-        }
-      ],
-      "previousRank": 7,
-      "rankChange": -1,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "500+",
-      "previousTrafficValue": 500
-    },
-    {
-      "title": "sydney thunder vs adelaide strikers standings",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Thunder's Scott problems: Strikers cruise to BBL|16 victory",
-          "source": "cricket.com.au",
-          "url": "https://www.cricket.com.au/news/4627582/match-report-adelaide-strikers-sydney-thunder-big-bash-league-bbl-16-adelaide-oval-nathan-mcandrew-daniel-sams"
-        },
-        {
-          "title": "All-round Liam Scott stars as Strikers complete double over Thunder",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141414/all-round-liam-scott-stars-as-strikers-complete-double-over-thunder"
-        },
-        {
-          "title": "Thunder squad confirmed for Strikers rematch",
-          "source": "Sydney Thunder",
-          "url": "https://www.sydneythunder.com.au/news/4627225/thunder-squad-confirmed-for-strikers-rematch"
+          "title": "Xiaomi’s Next Redmi Phone Could Outshine the Pro but at a Cost",
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/23/xiaomis-next-redmi-phone-could-outshine-the-pro-but-at-a-cost/"
         }
       ],
       "previousRank": null,
@@ -623,30 +600,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "gta 6",
+      "title": "দর্শনা",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 03:40:00 -0800",
+      "rank": 9,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Wed, 23 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Travis Scott teases GTA 6 music video with Lucia actress",
+          "title": "দর্শনা দিয়ে পণ্যবাহী ট্রেন বন্ধ রাখতে ভারতকে চিঠি",
           "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cwdrrj4pyg4yo"
+          "url": "https://www.bbc.com/bengali/live/cmq55e6j9zw6t"
         },
         {
-          "title": "GTA 6: Travis Scott poses as Jason in music video, gets mocked by fans",
-          "source": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/GTA-6-Travis-Scott-poses-as-Jason-in-music-video-gets-mocked-by-fans.1486916.0.html"
+          "title": "পণ্যবাহী ট্রেন চলাচলও বন্ধ করতে ভারতকে চিঠি বাংলাদেশের",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/izdm3wy1vx"
         },
         {
-          "title": "Travis Scott’s GTA 6 Music Video with Manni L. Perez Gets First Teaser",
-          "source": "Beebom",
-          "url": "https://beebom.com/travis-scott-gta-6-music-video-manni-l-perez-teaser-released/"
+          "title": "দর্শনা দিয়ে সব ধরনের পণ্যবাহী ট্রেন প্রবেশ বন্ধ রাখতে ভারতকে চিঠি",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangla/bangladesh/news-details-582266"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "édouard mendy",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 10,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 23 Dec 2026 09:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Video: Kinteh makes Saudi Super Cup history with first goal",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/video-kinteh-makes-saudi-super-cup-history-with-first-goal/bltbced7f80e5edf265"
+        },
+        {
+          "title": "From Al-Ahli training: video settles Mendy's status for the Super Cup final",
+          "source": "LiveScore",
+          "url": "https://www.livescore.com/en/news/football/more/from-al-ahli-training-video-settles-mendys-status-for-the-super-cup-final-goal/"
+        },
+        {
+          "title": "History repeats itself as Al-Ahli eliminate Al-Qadsiah from Saudi Super Cup in Kuwait",
+          "source": "Arab News",
+          "url": "https://www.arabnews.com/sport/history-repeats-itself-as-al-ahli-eliminate-al-qadsiah-from-saudi-super-cup-in-kuwait-3017132"
         }
       ],
       "previousRank": null,
