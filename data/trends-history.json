@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-23T07:21:32.978751+00:00",
+  "updatedAt": "2026-12-23T15:04:57.903180+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 32,
   "snapshots": [
-    {
-      "timestamp": "2026-12-16T08:04:13.216372+00:00",
-      "trends": [
-        {
-          "title": "nvidia ceo jensen huang",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "anya taylor joy",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "hugh jackman",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "nba trade rumors",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "sa-w vs indw",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "bear bachmeier",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "wandavision",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "plummer",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "covid test",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "xqc",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "india vs south africa",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "ব্লু",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "ঋণ",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "13",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "dune 3",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "বাংলাদেশ বিমান বাহিনী",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "dune",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "বাংলাদেশ সরকারি কর্ম কমিশন",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ipl auction",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "vijay hazare trophy",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-16T18:57:04.521445+00:00",
       "trends": [
@@ -4637,6 +4492,151 @@
         },
         {
           "title": "শেখ হাসিনার",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T15:04:57.903180+00:00",
+      "trends": [
+        {
+          "title": "discord downdetector",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "voyager 1",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "stephanie ruhle",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "supreme court of the united states",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "fidelity international data theft",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "kiyomi mcmiller",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "jaron keawe sagapolutele",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "forex factory",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "steelers mike mccarthy frustration",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "colossal biosciences dire wolf project",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "rickshaw",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "দ্য ডেইলি ক্যাম্পাস",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "শিক্ষা মন্ত্রণালয়",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "australia",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "দুর্নীতি দমন কমিশন",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "শীত",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "দোকানপাট",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "নাহিদ রানা",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "sydney thunder vs adelaide strikers standings",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "gta 6",
           "geo": "BD",
           "rank": 10,
           "traffic": "200+",

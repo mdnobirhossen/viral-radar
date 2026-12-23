@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-23T07:21:32.978751+00:00",
+  "updatedAt": "2026-12-23T15:04:57.903180+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 32,
   "feedErrors": [],
   "trends": [
     {
-      "title": "paul atreides",
+      "title": "discord downdetector",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 23 Dec 2026 06:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Dune: Part Three: death, shapeshifting and a sandworm heist – discuss with spoilers",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/film/2026/dec/22/dune-part-three-death-discuss-with-spoilers"
+          "title": "Discord users reporting problems, outage with messaging platform",
+          "source": "Treasure Coast News",
+          "url": "https://www.tcpalm.com/story/news/state/2026/12/23/discord-outage-users-complain-platform-down/93358570007/"
         },
         {
-          "title": "'Dune: Part Three' confirms it: Denis Villeneuve's trilogy really is the 'Star Wars' of our times",
-          "source": "Space",
-          "url": "https://www.space.com/entertainment/space-movies-shows/dune-part-three-seals-it-denis-villeneuves-trilogy-really-is-the-star-wars-of-our-times"
+          "title": "Discord Not Working? Fixes for Loading, Voice and Phone",
+          "source": "Digital Boom",
+          "url": "https://adigitalboom.com/guides/discord-not-working/"
         },
         {
-          "title": "Movie Review - Dune: Part Three",
-          "source": "WBOC TV",
-          "url": "https://www.wboc.com/features/the_m_report/movie-review---dune-part-three/article_c9f51157-2d6c-47c8-b8e1-3a594845595b.html"
+          "title": "Discord Down? Service Sees Brief Service Disruptions as User Reports Spike Today",
+          "source": "International Business Times Australia",
+          "url": "https://www.ibtimes.com.au/discord-users-report-brief-service-problems-1881641"
         }
       ],
       "previousRank": null,
@@ -39,129 +39,119 @@
       "previousTrafficValue": null
     },
     {
-      "title": "pregnancy",
+      "title": "voyager 1",
       "region": "Global",
       "geo": "US",
       "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 23 Dec 2026 06:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Voyager 1 is sending science data again, thanks to a 45-year-old fix",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/23/science/voyager-1-resumes-science-data"
+        },
+        {
+          "title": "NASA’s Voyager 1 Returns Science Data to Earth Again",
+          "source": "NASA Science (.gov)",
+          "url": "https://science.nasa.gov/blogs/voyager/2026/12/22/nasas-voyager-1-returns-science-data-to-earth-again/"
+        },
+        {
+          "title": "NASA's Voyager 1 probe continues to challenge NASA's engineers in unique problem solving",
+          "source": "Space Explored",
+          "url": "https://spaceexplored.com/2026/12/19/nasas-voyager-1-probe-continues-to-challenge-nasas-engineers-in-unique-problem-solving/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "stephanie ruhle",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 23 Dec 2026 06:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Stephanie Ruhle: Congress has a message for 'daddy' Trump",
+          "source": "AlterNet",
+          "url": "https://www.alternet.org/trump-loses-control-gop/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "supreme court of the united states",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Tue, 22 Dec 2026 22:40:00 -0800",
+      "publishedAt": "Wed, 23 Dec 2026 06:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Taylor Swift’s choreographer awkwardly addresses pregnancy rumors: ‘I can’t really speak to it’",
-          "source": "Entertainment Weekly",
-          "url": "https://ew.com/taylor-swift-choreographer-addresses-pregnancy-rumors-12407658"
+          "title": "Slotkin Introduces Legislation to Reform Supreme Court, Adding Term Limits and Age Limits",
+          "source": "U.S. Senate (.gov)",
+          "url": "https://www.slotkin.senate.gov/2026/12/21/slotkin-introduces-legislation-to-reform-supreme-court-adding-term-limits-and-age-limits/"
         },
         {
-          "title": "Choreographer Mandy Moore on Taylor Swift pregnancy rumors: 'Everybody’s talking about it'",
-          "source": "National News Desk",
-          "url": "https://thenationaldesk.com/news/entertainment/choreographer-mandy-moore-on-taylor-swift-pregnancy-rumors-everybodys-talking-about-it"
+          "title": "What the Democrats poised to lead Congress have said about court reform",
+          "source": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/12/what-the-democrats-poised-to-lead-congress-have-said-about-court-reform/"
         },
         {
-          "title": "Taylor Swift and Travis Kelce Spotted Together for First Time Since Pregnancy Rumors",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/onsi/athlete-lifestyle/taylor-swift-travis-kelce-spotted-together-first-time-since-pregnancy-rumors"
+          "title": "A new proposal for Supreme Court term limits puts conservative justices in the spotlight and raises major legal questions",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/politics/article/a-new-proposal-for-supreme-court-term-limits-puts-conservative-justices-in-the-spotlight-and-raises-major-legal-questions-193810300.html"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 7,
+      "rankChange": 3,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "2000+",
+      "previousTrafficValue": 2000
     },
     {
-      "title": "natal",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 22 Dec 2026 22:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Brinquedos com IA podem expor crianças a conteúdo sobre sexo e violência, diz ONU",
-          "source": "Diário do Centro do Mundo",
-          "url": "https://www.diariodocentrodomundo.com.br/onu-alerta-riscos-brinquedos-ia-criancas/"
-        },
-        {
-          "title": "Busca por dispositivos com inteligência artificial para presentes de Natal acende alerta",
-          "source": "O GLOBO",
-          "url": "https://oglobo.globo.com/cultura/noticia/2026/12/23/busca-por-dispositivos-com-inteligencia-artificial-para-presentes-de-natal-acende-alerta.ghtml"
-        },
-        {
-          "title": "IA causa polêmica ao elogiar adolescente que escondia relação com professor",
-          "source": "Portal SGC",
-          "url": "https://sgc.com.br/noticia/4/457694/ia-causa-polemica-ao-elogiar-adolescente-que-escondia-relacao-com-professor"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "namor",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 22 Dec 2026 22:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "'Avengers: Doomsday' Star Tenoch Huerta Addresses Namor's Connection to the X-Men",
-          "source": "MovieWeb",
-          "url": "https://movieweb.com/mcu-namor-x-men/"
-        },
-        {
-          "title": "MCU Namor Reveals What Separates His Character From Doctor Doom, And It’s a Major Difference [EXCLUSIVE]",
-          "source": "ComicBook.com",
-          "url": "https://comicbook.com/movies/news/mcu-namor-reveals-what-separates-his-character-from-doctor-doom-and-its-a-major-difference-exclusive/"
-        },
-        {
-          "title": "One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars",
-          "source": "SlashFilm",
-          "url": "https://www.slashfilm.com/2354864/avengers-doomsday-actor-tenoch-huerta-secret-wars-return-namor/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "weather springfield mo",
+      "title": "fidelity international data theft",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 22 Dec 2026 22:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 23 Dec 2026 06:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Weather advisories sweep across KVOE listening area",
-          "source": "KVOE",
-          "url": "https://kvoe.com/2026/12/22/weather-advisories-sweep-across-kvoe-listening-area/"
+          "title": "Pension provider Fidelity says customer data stolen in cyber-attack",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
         },
         {
-          "title": "Areas of drizzle and showers Tuesday; tracking a winter storm system for late tonight into Wednesday",
-          "source": "WQOW",
-          "url": "https://www.wqow.com/weather/areas-of-drizzle-and-showers-tuesday-tracking-a-winter-storm-system-for-late-tonight-into/article_c112c5a2-1708-493e-8d44-89fad85a170e.html"
+          "title": "1.2 million Fidelity customers’ details at risk after cyberattack",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/world/articles/1-2-million-fidelity-customers-110510274.html"
         },
         {
-          "title": "Temperatures plummet tonight as storms give way to snow and blowing snow by morning",
-          "source": "KSNT 27 News",
-          "url": "https://www.ksnt.com/weather/temperatures-plummet-tonight-as-storms-give-way-to-snow-and-blowing-snow-by-morning/"
+          "title": "Australia blames 'criminal syndicates' as Fidelity confirms a breach",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/fidelity-data-breach-uk-finance-australia-asic-woolworths"
         }
       ],
       "previousRank": null,
@@ -171,30 +161,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "apple security flaw",
+      "title": "kiyomi mcmiller",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Tue, 22 Dec 2026 22:20:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 23 Dec 2026 06:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Apple says security flaw exploited in 'extremely sophisticated attack'",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/technology/apple-says-security-flaw-exploited-extremely-sophisticated-attack-2026-12-22/"
+          "title": "Kiyomi McMiller debuts in China after dismissal from Florida women's basketball",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/sports/ncaaw/2026/12/22/kiyomi-mcmiller-china-debut-florida-womens-basketball-dismissal/93351599007/"
         },
         {
-          "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-          "source": "The Hacker News",
-          "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
+          "title": "Three Weeks After Dismissal Over Physical Altercation With Teammate, Florida Star Kiyomi McMiller Lands Job Outside USA",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/womens-college-basketball/articles/three-weeks-dismissal-over-physical-030709368.html"
         },
         {
-          "title": "Apple issues security update to stop \"extremely sophistacted attack\": update now!",
-          "source": "Tom's Guide",
-          "url": "https://www.tomsguide.com/computing/online-security/apple-issues-security-update-to-stop-extremely-sophistacted-attack-update-now"
+          "title": "Kiyomi McMiller Joins Hebei Win Power After Florida Exit",
+          "source": "BeritaJejaring.co.id",
+          "url": "https://beritajejaring.co.id/en/kiyomi-mcmiller-hebei-win-power"
         }
       ],
       "previousRank": null,
@@ -204,30 +194,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jack",
+      "title": "jaron keawe sagapolutele",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 22 Dec 2026 22:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 23 Dec 2026 06:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Hegseth Summoned to Testify Before Senate Panel in January",
+          "title": "Cal quarterback Jaron-Keawe Sagapolutele plans to enter transfer portal",
           "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/22/us/politics/hegseth-senate-hearing-iran.html"
+          "url": "https://www.nytimes.com/athletic/7828108/2026/12/23/jaron-keawe-sagapolutele-cal-qb-transfer-portal/"
         },
         {
-          "title": "Hegseth summoned to testify before Congress on Iran war",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2026/12/22/politics/hegseth-summoned-testify-congress-iran-war"
+          "title": "Cal QB Jaron-Keawe Sagapolutele plans to enter the transfer portal",
+          "source": "On3",
+          "url": "https://www.on3.com/news/cal-qb-jaron-keawe-sagapolutele-plans-to-enter-the-transfer-portal/"
         },
         {
-          "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate"
+          "title": "Jaron-Keawe Sagapolutele’s transfer announcement casts dark shadow on Ron Rivera era at Cal",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/jaron-keawe-sagapolutele-transfer-announcement-141756338.html"
         }
       ],
       "previousRank": null,
@@ -237,30 +227,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "silksong steelslayer",
+      "title": "forex factory",
       "region": "Global",
       "geo": "US",
       "rank": 8,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
+      "publishedAt": "Wed, 23 Dec 2026 06:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027",
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027"
+          "title": "US economy grew at a 4.3% pace in third quarter",
+          "source": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/us-economy-q3-2026-final"
         },
         {
-          "title": "Hollow Knight: Silksong free expansion ‘Steelslayer’ announced",
-          "source": "Gematsu",
-          "url": "https://www.gematsu.com/2026/12/hollow-knight-silksong-free-expansion-steelslayer-announced"
+          "title": "Third-Quarter U.S. GDP Grew at 4.3% in Third Estimate",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/economy/central-banking/third-quarter-u-s-gdp-grew-at-4-3-in-third-estimate-91ffdc1a"
         },
         {
-          "title": "How to Unlock the Seaswimmer in Silksong: Sea of Sorrow DLC",
-          "source": "KeenGamer",
-          "url": "https://www.keengamer.com/articles/guides/how-to-unlock-the-seaswimmer-in-silksong-sea-of-sorrow-dlc/"
+          "title": "Inflation Remains Elevated, Economic Growth Strong | National News | U.S. News",
+          "source": "U.S. News & World Report",
+          "url": "https://www.usnews.com/news/national-news/articles/2026-12-23/inflation-remains-elevated-economic-growth-strong"
         }
       ],
       "previousRank": null,
@@ -270,30 +260,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "morez johnson jr.",
+      "title": "steelers mike mccarthy frustration",
       "region": "Global",
       "geo": "US",
       "rank": 9,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
+      "publishedAt": "Wed, 23 Dec 2026 06:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Mavericks Fans May Be Worried About Morez Johnson Jr., But Dusty May Isn't",
+          "title": "Asked and Answered: Dec. 22",
+          "source": "Steelers.com",
+          "url": "https://www.steelers.com/news/asked-and-answered-dec-22-x8948"
+        },
+        {
+          "title": "Pittsburgh Steelers’ Mike McCarthy Reportedly Has Players Bewildered",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/mavericks-fans-may-worried-morez-184006061.html"
+          "url": "https://sports.yahoo.com/nfl/articles/pittsburgh-steelers-mike-mccarthy-reportedly-141944467.html"
         },
         {
-          "title": "NBA Rookies: Morez Johnson Jr. off to Slow Start with Mavericks",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/nba/draft/nba-rookies/nba-rookies-morez-johnson-jr-off-to-slow-start-with-mavericks"
-        },
-        {
-          "title": "Morez Johnson Jr. gets up for alley-oop vs. Chicago Bulls",
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50834042/morez-johnson-jr-gets-alley-oop-vs-chicago-bulls"
+          "title": "Former Steelers players rip Mike McCarthy, Mason Rudolph after tie with Ravens",
+          "source": "TribLIVE.com",
+          "url": "https://triblive.com/sports/former-steelers-players-rip-mike-mccarthy-mason-rudolph-after-sundays-tie/"
         }
       ],
       "previousRank": null,
@@ -303,30 +293,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ralph fiennes",
+      "title": "colossal biosciences dire wolf project",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 21:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 23 Dec 2026 06:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "In photos: Ralph Fiennes turns 64: 25 images of the award-winning actor - All Photos",
-          "source": "UPI.com",
-          "url": "https://www.upi.com/Entertainment_News/Photos/Ralph-Fiennes-turns-64-25-images-of-the-award-winning-actor/13562/"
+          "title": "There’s Disturbing News About the Dire Wolf Experiment. But Not As Disturbing As What Comes Next.",
+          "source": "Slate",
+          "url": "https://slate.com/technology/2026/12/dire-wolves-dogs-colossal-genetic-science.html"
         },
         {
-          "title": "10 Things You Must Know About Ralph Fiennes",
-          "source": "재경일보",
-          "url": "https://news.jkn.co.kr/editions/english/post/1186081"
+          "title": "A Genetics Firm Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html"
         },
         {
-          "title": "Ralph Fiennes turns 64: 25 images of the award-winning actor",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/upi-news-510013/5085058803206-ralph-fiennes-turns-64-25-images-of-the-award-winning-actor"
+          "title": "They Brought Back the Dire Wolf. Or Did They?",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/news/general-news/colossal-biosciences-dire-wolf-new-york-times-1236780337/"
         }
       ],
       "previousRank": null,
@@ -336,30 +326,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "আসাদুজ্জামান খাঁন কামাল",
+      "title": "rickshaw",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 22 Dec 2026 23:00:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 23 Dec 2026 06:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "পলাতক আ.লীগ নেতাদের টিকিট বুকিংয়ের বিষয়ে যা বলল ইন্ডিগো এয়ারলাইন্স",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/international/1203128"
+          "title": "Govt sets Tk 20 as minimum fare for e-rickshaw in Dhaka",
+          "source": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/city/7syuwbttfw"
         },
         {
-          "title": "ঢাকার ফ্লাইটের টিকেট কেটেছেন কামাল, নানক, নাছিমসহ আওয়ামী লীগ নেতারা: ভারতীয় সংবাদমাধ্যম",
+          "title": "E-rickshaw fares fixed for eight Dhaka zones",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/en/news/e-rickshaw-fares-fixed-for-eight-dhaka-zones-394455"
+        },
+        {
+          "title": "Govt sets fares for battery-powered rickshaws in Dhaka",
           "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/politics/zn8xhabu95"
-        },
-        {
-          "title": "টিকিট কাটলেও বিমানে উঠতে পারবেন না কামাল: বিমান সংস্থা",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827796/%E0%A6%9F%E0%A6%BF%E0%A6%95%E0%A6%BF%E0%A6%9F-%E0%A6%95%E0%A6%BE%E0%A6%9F%E0%A6%B2%E0%A7%87%E0%A6%93-%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%89%E0%A6%A0%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%A8-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8"
+          "url": "https://bdnews24.com/bangladesh/e839mefoh6"
         }
       ],
       "previousRank": null,
@@ -369,63 +359,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ঘোড়া",
+      "title": "দ্য ডেইলি ক্যাম্পাস",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Tue, 22 Dec 2026 22:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 23 Dec 2026 05:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "কোটি টাকা দামের ১২ ঘোড়া এলো ভারত থেকে",
+          "title": "বাদ গেলেন শীর্ষে থাকা প্রার্থী ও পিএইচডিধারী, স্নাতকে ২২তম হওয়া ছাত্রদল নেতাকে সুপারিশ",
           "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827782/%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87%E0%A6%B0-%E0%A7%A7%E0%A7%A8-%E0%A6%98%E0%A7%8B%E0%A7%9C%E0%A6%BE-%E0%A6%8F%E0%A6%B2%E0%A7%8B-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87"
+          "url": "https://www.ittefaq.com.bd/827894/%E0%A6%AE%E0%A7%87%E0%A6%A7%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80-%E0%A6%93-%E0%A6%AA%E0%A6%BF%E0%A6%8F%E0%A6%87%E0%A6%9A%E0%A6%A1%E0%A6%BF%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A7%80"
         },
         {
-          "title": "বাংলাদেশ পুলিশের জন্য ভারত থেকে এলো ১২ প্রশিক্ষিত ঘোড়া",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/country/422999"
+          "title": "শিক্ষক নিয়োগে রাজনৈতিক পরিচয় ও পক্ষপাতিত্বের অভিযোগ, ঢাবিতে শিক্ষার্থীদের অবস্থান",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/allegations-of-political-affiliation-and-bias-in-teacher-recruitment-394503"
         },
         {
-          "title": "বেনাপোলে রাতে ভারত থেকে এলো ১২ ঘোড়া",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/country-news/1203029"
+          "title": "শিক্ষক নিয়োগে দলীয়করনের অভিযোগ, ঢাবিতে বিক্ষোভের ডাক",
+          "source": "The Daily Campus",
+          "url": "https://thedailycampus.com/universities/288621"
         }
       ],
-      "previousRank": null,
+      "previousRank": 2,
       "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
-      "title": "স্বাধীনতার ঘোষণা",
+      "title": "শিক্ষা মন্ত্রণালয়",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
+      "publishedAt": "Wed, 23 Dec 2026 05:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "নতুন বইয়ে নতুন আঙ্গিকে মুক্তিযুদ্ধের ইতিহাসের বর্ণনা, কী আছে তাতে, আগে কী ছিল",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/education/74ob8pi6dm"
+          "title": "এমপিও শিক্ষকদের নতুন পে-স্কেলে বেতন জানুয়ারি থেকে, যা আছে চিঠিতে",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/mpo-listed-teachers-are-receiving-salaries-under-the-new-pay-scale-starting-from-january-394386"
         },
         {
-          "title": "মুক্তিযুদ্ধের প্রথম বৈঠক হয় তেলিয়াপাড়ায়, ওসমানী-রব-জিয়ার নেতৃত্বে, বাদ শেখ মুজিবের ১১ পৃষ্ঠার অধ্যায়",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/education-administration/288551"
+          "title": "নতুন বেতনকাঠামোর পথে এমপিওভুক্ত শিক্ষক-কর্মচারীরা",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/campus-online/2026/12/23/1783919"
         },
         {
-          "title": "ইতিহাসের অস্থির পাঠ ও আমাদের বিপন্ন উত্তরাধিকার",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangla/opinion/news-details-581576"
+          "title": "এমপিওভুক্ত শিক্ষকদের নবম পে-স্কেলের বেতন অনুমোদন",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/827747/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%93%E0%A6%AD%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%AC%E0%A6%AE-%E0%A6%AA%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A7%87%E0%A6%A4%E0%A6%A8-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AE%E0%A7%8B%E0%A6%A6%E0%A6%A8"
         }
       ],
       "previousRank": null,
@@ -435,30 +425,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "gpt 6.2 cyber",
+      "title": "australia",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
+      "publishedAt": "Wed, 23 Dec 2026 05:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-          "source": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+          "title": "Australia's Test ambitions in tatters after year of batting malfunctions",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/australia-s-year-of-batting-collapses-leaves-their-test-ambitions-in-tatters-1567922"
         },
         {
-          "title": "Sam Altman Says AI Can Secure the Internet as OpenAI Launches GPT-6.2 Cyber",
-          "source": "The Crypto Times",
-          "url": "https://www.cryptotimes.io/2026/12/22/sam-altman-says-ai-can-secure-the-internet-as-openai-launches-gpt-6-2-cyber/"
+          "title": "Knives out as Australia stumble to the brink of crisis",
+          "source": "bdnews24.com",
+          "url": "https://bdnews24.com/cricket/33nb8kh2eg"
         },
         {
-          "title": "OpenAI's 'dynamic weird machine programming' shows how GPT-6 Cyber can rework and adjust memory corruption exploit code on the fly — shaves time-to-RCE down even further",
-          "source": "Tom's Hardware",
-          "url": "https://www.tomshardware.com/tech-industry/cyber-security/openais-dynamic-weird-machine-programming-shows-how-gpt-6-cyber-can-rework-and-adjust-memory-corruption-exploit-code-on-the-fly-shaves-time-to-rce-down-even-further"
+          "title": "Winning big moments key to Australia’s WTC revival",
+          "source": "ICC",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/winning-big-moments-key-to-australia-s-wtc-revival"
         }
       ],
       "previousRank": null,
@@ -468,30 +458,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "শ্রমিক",
+      "title": "দুর্নীতি দমন কমিশন",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 23 Dec 2026 05:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ওড়িশায় বিভীষিকা! জেনারেটরের বিষাক্ত ধোঁয়ায় ঘুমের মধ্যে দমবন্ধ হয়ে মৃত্যু ৯ পরিযায়ী শ্রমিকের",
-          "source": "News18 Bengali",
-          "url": "https://bengali.news18.com/news/national/odisha-kandhamal-9-migrant-workers-die-generator-fumes-sal-3006266.html"
+          "title": "দুর্নীতি দমন কমিশনে চাকরির সুযোগ",
+          "source": "NewsNow24",
+          "url": "https://newsnow24.com/job/3rVG28Ddal"
         },
         {
-          "title": "ঘরের ভেতরেই পড়ে ৯ শ্রমিকের নিথর দেহ! দরজা খুলতেই যা দেখল পুলিশ, শিউরে উঠবেন",
-          "source": "Aajkaal",
-          "url": "https://www.aajkaal.in/india/bodies-of-at-least-9-laborers-have-been-recovered-from-a-rented-house-in-a-village-in-odishas-kandhamal-district-525150"
+          "title": "দুর্নীতি দমন কমিশনে ১৫৯ পদে নিয়োগ, আবেদন অনলাইনে",
+          "source": "New York Voice Bangla",
+          "url": "https://newyorkvoicebangla.com/news/durniti-damana-kamisane-159-pade-niyoga-abedana-analaine"
         },
         {
-          "title": "জেনারেটরের বিষাক্ত ধোঁয়ায় দমবন্ধ! ওড়িশায় ভাড়াবাড়ি থেকে উদ্ধার ৯ শ্রমিকের মৃতদেহ",
-          "source": "TheWall",
-          "url": "https://www.thewall.in/India/migrant-workers-found-dead-in-odisha-home/tid/212564"
+          "title": "৫০ লাখ টাকা ঘুষ দাবি, সাড়ে ৫ লাখ টাকা নেওয়ার সময় রাজস্ব কর্মকর্তা আটক",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/crime/au31ex3ni3"
         }
       ],
       "previousRank": null,
@@ -501,30 +491,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "প্রার্থী",
+      "title": "শীত",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 23 Dec 2026 05:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "৭৭ ইউনিয়নে বিএনপির সমর্থন পেলেন যারা",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/national/1202112"
+          "title": "কুয়াশা বাড়লেও শীত বাড়বে, নাকি কমবে?",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/video/bangladesh/ks8hg3ktob"
         },
         {
-          "title": "মনোনয়ন নিয়ে আর্থিক লেনদেনের অভিযোগ",
-          "source": "SAMAKAL",
-          "url": "https://samakal.com/whole-country/article/389768/%E0%A6%AE%E0%A6%A8%E0%A7%8B%E0%A6%A8%E0%A7%9F%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%B2%E0%A7%87%E0%A6%A8%E0%A6%A6%E0%A7%87%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97"
+          "title": "কনকনে ঠান্ডায় কাঁপছে পঞ্চগড়, দুর্ভোগে সাধারণ মানুষ",
+          "source": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/country/rangpur/988970/%E0%A6%95%E0%A6%A8%E0%A6%95%E0%A6%A8%E0%A7%87-%E0%A6%A0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%95%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%9B%E0%A7%87-%E0%A6%AA%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A6%97%E0%A6%A1%E0%A6%BC-%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%AD%E0%A7%8B%E0%A6%97%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3"
         },
         {
-          "title": "কুমিল্লার ব্রাহ্মণপাড়ায় ইউপি নির্বাচনে বিএনপির সমর্থন পেলেন যারা, একটি উন্মুক্ত",
-          "source": "Rising Cumilla",
-          "url": "https://risingcumilla.com/%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B9%E0%A7%8D%E0%A6%AE%E0%A6%A3%E0%A6%AA%E0%A6%BE%E0%A6%A1%E0%A6%BC-145/"
+          "title": "কুয়াশার দাপট ও তাপমাত্রা নিয়ে ৫ দিনের আবহাওয়ার পূর্বাভাস",
+          "source": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/national/2026/12/23/1342610"
         }
       ],
       "previousRank": null,
@@ -534,30 +524,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সাইবার অপরাধ",
+      "title": "দোকানপাট",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 22 Dec 2026 22:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 23 Dec 2026 04:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "‘অক্টোপাসের সঙ্গে লড়াই’: একটি এআই টুল কীভাবে সাইবার হামলা বাড়াচ্ছে?",
-          "source": "SAMAKAL",
-          "url": "https://samakal.com/index.php/technology/article/389656/%E0%A6%8F%E0%A6%95%E0%A6%9F%E0%A6%BF-%E0%A6%8F%E0%A6%86%E0%A6%87-%E0%A6%9F%E0%A7%81%E0%A6%B2-%E0%A6%95%E0%A7%80%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A7%87-"
+          "title": "প্রতিদিন রাত ১০টা পর্যন্ত দোকানপাট খোলা থাকবে",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/business/economics/2yutaovtf4"
         },
         {
-          "title": "বিশ্বজুড়ে বাড়ছে সাইবার হামলা: নতুন আতঙ্ক এআই হ্যাকিং টুল ‘আরটেক্স’",
+          "title": "শপিংমল-দোকানপাট খোলা রাখার সময় বাড়ল",
           "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827613/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A6%9C%E0%A7%81%E0%A7%9C%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%9B%E0%A7%87-%E0%A6%B8%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%86%E0%A6%A4%E0%A6%99%E0%A7%8D%E0%A6%95-%E0%A6%8F%E0%A6%86%E0%A6%87"
+          "url": "https://www.ittefaq.com.bd/827885/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A6%AA%E0%A6%BE%E0%A6%9F-%E0%A6%96%E0%A7%8B%E0%A6%B2%E0%A6%BE-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2"
         },
         {
-          "title": "সাইবার নিরাপত্তায় এআই ব্যবহার সাশ্রয়ী করার আহ্বান নাদেলার",
-          "source": "Channel i Online",
-          "url": "https://www.channelionline.com/microsoft-nadella-affordable-ai-cyber-defense/"
+          "title": "ঈদ উপলক্ষে রাত ১০টা পর্যন্ত খোলা থাকবে মার্কেট-দোকানপাট",
+          "source": "The New Nation Bangla",
+          "url": "https://bn.dailynewnation.com/news/190812/"
         }
       ],
       "previousRank": null,
@@ -567,63 +557,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "গ্রিন কার্ড",
+      "title": "নাহিদ রানা",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 22 Dec 2026 21:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 23 Dec 2026 04:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "নাগরিকত্বের আবেদনে নতুন নিয়ম, দিতে হবে সামাজিক যোগাযোগমাধ্যমের তথ্যও",
+          "title": "ফিটনেস টেস্টে পাস নাহিদ রানা, এখন ফেরার পথ কী",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/cricket/pwai2sl4r7"
+        },
+        {
+          "title": "২১ হাজার কোটি টাকায় বিক্রি হলো রাজস্থান রয়্যালস",
           "source": "RTV News",
-          "url": "https://rtvonline.com/international/usa/423024"
+          "url": "https://rtvonline.com/sports/cricket/423072"
         },
         {
-          "title": "গ্রিন কার্ডধারীদের জন্য যুক্তরাষ্ট্রের নতুন নিয়ম: নাগরিকত্ব আবেদনে দিতে হবে ৫ বছরের সামাজিক যোগাযোগমাধ্যমের তথ্য, ১০ বছরের ই-মেইল অ্যাড্রেস",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangla/international/news-details-580676"
-        },
-        {
-          "title": "১০ বছরের ই-মেইল, ৫ বছরের সোশ্যাল মিডিয়া তথ্য দিতে হবে, নতুন নিয়মে আরও যা থাকছে",
-          "source": "কালবেলা",
-          "url": "https://www.kalbela.com/world/united-states/363769"
+          "title": "‘এনওসি পাইনি, ইটস ফাইন’, আইপিএল প্রসঙ্গে বললেন তাসকিন",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/cricket/9ph438ezvm"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 7,
+      "rankChange": -1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "500+",
+      "previousTrafficValue": 500
     },
     {
-      "title": "ইসরাইল",
+      "title": "sydney thunder vs adelaide strikers standings",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 20:30:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 23 Dec 2026 03:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ক্ষমতা ছাড়ার আগে ইরানে হামলার নির্দেশ দিয়েছিলেন নেতানিয়াহু!",
-          "source": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/middle-east/1081038"
+          "title": "Thunder's Scott problems: Strikers cruise to BBL|16 victory",
+          "source": "cricket.com.au",
+          "url": "https://www.cricket.com.au/news/4627582/match-report-adelaide-strikers-sydney-thunder-big-bash-league-bbl-16-adelaide-oval-nathan-mcandrew-daniel-sams"
         },
         {
-          "title": "ইসরায়েলিরা ‘প্রতারিত’ হয়েছে: ট্রাম্প-আইজেনকট বৈঠকের আগে দাবি নেতানিয়াহুর",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/international/news/977814"
+          "title": "All-round Liam Scott stars as Strikers complete double over Thunder",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-news/141414/all-round-liam-scott-stars-as-strikers-complete-double-over-thunder"
         },
         {
-          "title": "প্রধানমন্ত্রিত্বের শেষ দিনে ইরানে হামলার ছক কষেছিলেন নেতানিয়াহু",
-          "source": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/international-news/2026/12/22/1342159"
+          "title": "Thunder squad confirmed for Strikers rematch",
+          "source": "Sydney Thunder",
+          "url": "https://www.sydneythunder.com.au/news/4627225/thunder-squad-confirmed-for-strikers-rematch"
         }
       ],
       "previousRank": null,
@@ -633,30 +623,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "শেখ হাসিনার",
+      "title": "gta 6",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 22 Dec 2026 20:00:00 -0800",
+      "publishedAt": "Wed, 23 Dec 2026 03:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?",
+          "title": "Travis Scott teases GTA 6 music video with Lucia actress",
           "source": "BBC",
-          "url": "https://www.bbc.com/bengali/articles/cmwyyex0zr24o"
+          "url": "https://www.bbc.com/news/articles/cwdrrj4pyg4yo"
         },
         {
-          "title": "পেট্রাপোল দিয়ে হাসিনার দেশে ফেরার চেষ্টা! রুখল বিজিবি, সমাজমাধ্যমে দাবি বাংলাদেশের প্রধানমন্ত্রী তারেকের সহযোগীর",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/world/bangladesh-pms-aide-claims-hasina-tried-to-enter-bangladesh-but-attempt-turned-out-unsuccessful-dgtl/cid/1734888"
+          "title": "GTA 6: Travis Scott poses as Jason in music video, gets mocked by fans",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/GTA-6-Travis-Scott-poses-as-Jason-in-music-video-gets-mocked-by-fans.1486916.0.html"
         },
         {
-          "title": "নিউজিল্যান্ডে টি-টোয়েন্টির পর ওয়ানডেতেও ধবলধোলাই বাংলাদেশ",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/sports/news/bd/1701620.details"
+          "title": "Travis Scott’s GTA 6 Music Video with Manni L. Perez Gets First Teaser",
+          "source": "Beebom",
+          "url": "https://beebom.com/travis-scott-gta-6-music-video-manni-l-perez-teaser-released/"
         }
       ],
       "previousRank": null,
