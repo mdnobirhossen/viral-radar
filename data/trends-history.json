@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-22T20:58:41.714172+00:00",
+  "updatedAt": "2026-12-23T01:14:17.771621+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 30,
+  "snapshotCount": 31,
   "snapshots": [
     {
       "timestamp": "2026-12-16T08:04:13.216372+00:00",
@@ -4351,6 +4351,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T01:14:17.771621+00:00",
+      "trends": [
+        {
+          "title": "liga mx femenil",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "top 5 news",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "tim allen",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "cade cunningham",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "caleb williams excited bears signing",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "deportación",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "sheng thao",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "the night before",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "united arab emirates",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "rj godfrey",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "বিশ্ববিদ্যালয়",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "samsung exynos 2700",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "সীমান্ত",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "নামাজের সময়সূচি",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "নাজমুল করিম খান",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "bangladeshi",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "sporting vs estoril",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "santos fc",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "mc stan",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
         }
       ]
     }
