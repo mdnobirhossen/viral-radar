@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T01:14:17.771621+00:00",
+  "updatedAt": "2026-12-23T07:21:32.978751+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 31,
+  "snapshotCount": 32,
   "snapshots": [
     {
       "timestamp": "2026-12-16T08:04:13.216372+00:00",
@@ -4496,6 +4496,151 @@
           "rank": 10,
           "traffic": "100+",
           "trafficValue": 100
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T07:21:32.978751+00:00",
+      "trends": [
+        {
+          "title": "paul atreides",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "pregnancy",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "natal",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "namor",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "weather springfield mo",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "apple security flaw",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "jack",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "silksong steelslayer",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "morez johnson jr.",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ralph fiennes",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "আসাদুজ্জামান খাঁন কামাল",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ঘোড়া",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "স্বাধীনতার ঘোষণা",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "gpt 6.2 cyber",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "শ্রমিক",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "প্রার্থী",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "সাইবার অপরাধ",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "গ্রিন কার্ড",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "ইসরাইল",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "শেখ হাসিনার",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
