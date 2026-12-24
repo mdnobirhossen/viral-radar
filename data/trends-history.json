@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-23T20:42:17.481075+00:00",
+  "updatedAt": "2026-12-24T00:54:47.027537+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 32,
   "snapshots": [
-    {
-      "timestamp": "2026-12-17T00:50:31.450172+00:00",
-      "trends": [
-        {
-          "title": "ryan seacrest",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "fbi",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "cowboy state daily",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "amen thompson",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "duke vs ucla",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "anthony black",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "novena de aguinaldos colombia",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "knicks vs pelicans",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "10000+",
-          "trafficValue": 10000
-        },
-        {
-          "title": "kings vs thunder",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "heat vs grizzlies",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "new zealand vs australia",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "india us trade deal",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ssc napoli vs acf fiorentina",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "রাজনীতি",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "16 december bangladesh victory day",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "mirandés vs deportivo",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "víctor muñoz",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "বিসিএস পরীক্ষা",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "sporting vs atletico cp",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "skydive chatgpt",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-17T06:54:54.127431+00:00",
       "trends": [
@@ -4637,6 +4492,151 @@
         },
         {
           "title": "édouard mendy",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T00:54:47.027537+00:00",
+      "trends": [
+        {
+          "title": "jonathan kolb",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "incredible hulk coaster",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "harry potter coffee creamer",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "sixers schedule",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "dayton basketball",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "belichick dallas cowboys job rumor",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "jason momoa",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "kai trump",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "zooey deschanel",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "the night before",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "সোনা",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "sheikh hasina",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "নামাজের সময়সূচি",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ডি থ্রি ট্রফি",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "openai gpt 6.2 cyber",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "দ্বিকক্ষ আইনসভা",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "bangladeshi",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "olympiacos vs aek",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "turkish cup",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "kingsley coman",
           "geo": "BD",
           "rank": 10,
           "traffic": "100+",
