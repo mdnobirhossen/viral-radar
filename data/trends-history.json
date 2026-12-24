@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-24T00:54:47.027537+00:00",
+  "updatedAt": "2026-12-24T07:06:40.283864+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 32,
   "snapshots": [
-    {
-      "timestamp": "2026-12-17T06:54:54.127431+00:00",
-      "trends": [
-        {
-          "title": "spacex",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "uhaul",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "spacex launch",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "xqc",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "covid test",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "sara duterte impeachment update",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "insurance",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "jonah hill",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "portos",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "mitch marner",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "avengers doomsday movie",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "central provident fund",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "অবকাশ",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "mitchell starc",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "fc",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "honor tablet x10 note",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "শেখ মুজিবুর রহমান",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "dse",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "dhaka stock exchange",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "arosa sc vs atlético madrid stats",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-17T14:00:10.418525+00:00",
       "trends": [
@@ -4641,6 +4496,151 @@
           "rank": 10,
           "traffic": "100+",
           "trafficValue": 100
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T07:06:40.283864+00:00",
+      "trends": [
+        {
+          "title": "white",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "elsa pataky",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "costco price reductions tariff refunds",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "texans vs eagles",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "kiyan anthony",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "toyotarou",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "is there end credit scene for doomsday",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "matt damon",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "anthropic claude opus 5.6",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "darius acuff",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "গোপালগঞ্জ জেলা",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "আজকের সোনার দাম",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ajker news",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "earthquake today",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "earthquakes today",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "earthquake",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "ভূমিকম্প",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "fmc",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "সম্মিলিত ইসলামী ব্যাংক",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "ঢাকা বিশ্ববিদ্যালয়",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
