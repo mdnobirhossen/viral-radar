@@ -1,481 +1,35 @@
 {
-  "updatedAt": "2026-12-24T07:06:40.283864+00:00",
+  "updatedAt": "2026-12-24T14:51:43.994674+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 32,
   "feedErrors": [],
   "trends": [
     {
-      "title": "white",
+      "title": "sylvester stallone",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Wed, 23 Dec 2026 22:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "What we know about the sale of Red Cross headquarters to the Trump library foundation",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c50mm0gknjn0o"
-        },
-        {
-          "title": "House Democrat: Trump ‘got caught’ on Red Cross headquarters deal",
-          "source": "The Hill",
-          "url": "https://thehill.com/homenews/house/6298864-house-democrat-jared-moskowitz-donald-trump-red-cross-headquarters-sale/"
-        },
-        {
-          "title": "Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "url": "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "elsa pataky",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 23 Dec 2026 22:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Elsa Pataky shares the rule her family follows when celebrating Christmas in Australia",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/elsa-pataky-shares-rule-her-202406247.html"
-        },
-        {
-          "title": "Chris Hemsworth’s Son Tristan, 12, Dresses Up for Family Avengers Outing with His Dad and Grandparents",
-          "source": "People.com",
-          "url": "https://people.com/chris-hemsworth-son-tristan-12-dresses-up-for-avengers-family-outing-with-dad-and-grandparents-12385094"
-        },
-        {
-          "title": "Chris Hemsworth and Wife Elsa Pataky Walk Their First Red Carpet in Over a Year",
-          "source": "InStyle",
-          "url": "https://www.instyle.com/chris-hemsworth-elsa-pataky-walk-first-red-carpet-over-year-avengers-doomsday-12382062"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "costco price reductions tariff refunds",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 22:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Costco uses tariff refunds to discount customer favorites",
-          "source": "The Seattle Times",
-          "url": "https://www.seattletimes.com/business/retail/costco-uses-tariff-refunds-to-discount-customer-favorites/"
-        },
-        {
-          "title": "Costco will lower prices on some items after receiving millions in tariff refunds",
-          "source": "KSL",
-          "url": "https://www.ksl.com/article/51653945/costco-will-lower-prices-on-some-items-after-receiving-millions-in-tariff-refunds"
-        },
-        {
-          "title": "Costco’s $489 million tariff refund could make your next shopping trip cheaper",
-          "source": "Fast Company",
-          "url": "https://www.fastcompany.com/91662452/costcos-489-million-tariff-refund-could-make-your-next-shopping-trip-cheaper"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "texans vs eagles",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 23 Dec 2026 22:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Texans vs. Eagles Injury Report",
-          "source": "Philadelphia Eagles",
-          "url": "https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve"
-        },
-        {
-          "title": "Tanner McKee’s ‘sneaky speed,’ and a Texan gets a holiday homecoming in Week 16 vs. the Eagles",
-          "source": "Inquirer.com",
-          "url": "https://www.inquirer.com/eagles/eagles-texans-christmas-eve-game-nfl-week-16-tanner-mckee-20261223.html"
-        },
-        {
-          "title": "Texans at Eagles Christmas Eve betting odds, picks and predictions: Best bets, player props",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/betting/article/texans-at-eagles-christmas-eve-betting-odds-picks-and-predictions-best-bets-player-props-015440523.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "kiyan anthony",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 23 Dec 2026 22:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Syracuse Coach Reveals What Has Changed With Kiyan Anthony",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/mens-college-basketball/articles/syracuse-coach-reveals-changed-kiyan-004515810.html"
-        },
-        {
-          "title": "Syracuse Coach Makes Telling Kiyan Anthony Admission After Career Night",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/news/5086300341703-syracuse-coach-makes-telling-kiyan-anthony-admission-after-career-night"
-        },
-        {
-          "title": "Syracuse Coach Makes Telling Kiyan Anthony Admission After Career Night",
-          "source": "Heavy.com",
-          "url": "https://heavy.com/sports/mens-college-basketball/syracuse-kiyan-anthony-gerry-mcnamara-career-high/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "toyotarou",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 22:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Dragon Ball Super's Toyotarou Officially Brings Back the Anime's First-Ever Movie Villain",
-          "source": "Comic Book Resources",
-          "url": "https://www.cbr.com/dragon-ball-super-toyotarou-king-gurumes-art/"
-        },
-        {
-          "title": "[#106] Toyotarou Tried To Draw: That Character from the First Movie!",
-          "source": "DRAGON BALL OFFICIAL SITE",
-          "url": "https://en.dragon-ball-official.com/news/01_4649.html"
-        },
-        {
-          "title": "Toyotarou Revives King Gurumes for Dragon Ball's 40th Anniversary",
-          "source": "Peradaban.id",
-          "url": "https://peradaban.id/en/toyotarou-king-gurumes-dragon-ball"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "is there end credit scene for doomsday",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 23 Dec 2026 22:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "‘Doomsday’ Post-Credits Scene Now Included On Standard Non-Infinity Vision Screens",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/avengers-doomsday-post-credits-infinity-vision-screen-scandal-1237256088/"
-        },
-        {
-          "title": "'Avengers: Doomsday' mid-credits and post-credits scenes explained",
-          "source": "Space",
-          "url": "https://www.space.com/entertainment/space-movies-shows/avengers-doomsday-mid-credits-and-post-credits-scenes-explained"
-        },
-        {
-          "title": "Theater Employee Who Re-Created the ‘Doomsday’ Post-Credits Scene Reveals Backstory of Viral Video (Exclusive)",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/movies/movie-news/backstory-funny-doomsday-post-credits-scene-interview-1236782649/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "matt damon",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 21:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "How ‘The Odyssey’ Gave Matt Damon a David Lean Experience",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66163438/?ref_=nmnw_art_perm"
-        },
-        {
-          "title": "Matt Damon Reflects on ‘The Odyssey’ and Being Lost in All His Movies",
-          "source": "Geeks of Color",
-          "url": "https://geeksofcolor.co/film/matt-damon-reflects-on-the-odyssey"
-        },
-        {
-          "title": "Matt Damon Connects The Odyssey to David Lean's Film Legacy",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/matt-damon-odyssey-david-lean"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "anthropic claude opus 5.6",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 23 Dec 2026 21:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-          "source": "Anthropic",
-          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
-        },
-        {
-          "title": "Scoop: Anthropic's AI pause isn't actually slowing it down",
-          "source": "Axios",
-          "url": "https://www.axios.com/2026/12/22/anthropic-ai-pause-safety-research"
-        },
-        {
-          "title": "Claude is refusing to do a ton of math now",
-          "source": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "darius acuff",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 21:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Zach LaVine hits three triples, scores 25 points",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-24/zach-lavine-hits-three-triples-scores-25-points"
-        },
-        {
-          "title": "Zach LaVine reflects on Kings' shortcomings in 117-111 home loss to Dallas Mavericks",
-          "source": "Sactown Sports 1140 AM",
-          "url": "https://sactownsports.com/watch/zach-lavine-reflects-on-kings-shortcomings-in-117-111-home-loss-to-dallas-mavericks/01a2a6b4-c6f8-8008-d0e0-bf2e3f1e05a5"
-        },
-        {
-          "title": "What we learned as Kings squander Darius Acuff Jr.'s 28 points in loss to Mavs",
-          "source": "NBC Sports Bay Area & California",
-          "url": "https://www.nbcsportsbayarea.com/nba/sacramento-kings/darius-acuff-zach-lavine-loss-analysis-mavericks/1990677/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "গোপালগঞ্জ জেলা",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 23 Dec 2026 23:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "টেকেরহাটে সংঘর্ষে গুলিবিদ্ধ কিশোর মারা গেছে",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/samagrabangladesh/qu9so77hsu"
-        },
-        {
-          "title": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নাশকতা, ২০ কিলোমিটারে কমপক্ষে ১২৭টি গাছ কেটে লুট",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/i7ljj1w2j6"
-        },
-        {
-          "title": "গাছ কেটে মাটি ফেলে সড়ক অবরোধ, গোপালগঞ্জ-শরীয়তপুর-মাদারীপুরের মঙ্গলবারের পরিস্থিতি",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3992496"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "আজকের সোনার দাম",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 23:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "চলতি সপ্তাহে দুই দফা কমার পর বাড়ল সোনার দাম, ভরি ২ লাখ ২ হাজার টাকা",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/industry/mhkereh46j"
-        },
-        {
-          "title": "দেশের বাজারে আজ যে দামে বিক্রি হচ্ছে সোনা",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/economy/423153"
-        },
-        {
-          "title": "চলতি সপ্তাহে দুই দফা কমার পর বাড়ল স্বর্ণের দাম",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/827989/%E0%A6%9A%E0%A6%B2%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%B9%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%A6%E0%A6%AB%E0%A6%BE-%E0%A6%95%E0%A6%AE%E0%A6%BE%E0%A6%B0-%E0%A6%AA%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%B2-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ajker news",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 23 Dec 2026 22:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "earthquake today",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Wed, 23 Dec 2026 21:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Earthquake jolts Dhaka, some parts of Bangladesh",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/news/earthquake-jolts-dhaka-some-parts-bangladesh-4368431"
-        },
-        {
-          "title": "Two buses gutted in Sylhet bus terminal fire",
-          "source": "Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/district/459987"
-        },
-        {
-          "title": "Fire guts 3 parked buses at Sylhet terminal, battery fault suspected",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/fire-guts-3-parked-buses-sylhet-terminal-battery-fault-suspected-1641651"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "earthquakes today",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Wed, 23 Dec 2026 21:30:00 -0800",
+      "publishedAt": "Thu, 24 Dec 2026 06:20:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Did you feel it? Small earthquake reported in New York's Rockland County",
-          "source": "NBC New York",
-          "url": "https://www.nbcnewyork.com/westchester/new-york-earthquake-reported-rockland-westchester/6587925/"
+          "title": "Here’s how actual footage from ‘Rocky’ was used in ‘I Play Rocky’",
+          "source": "befores & afters",
+          "url": "https://beforesandafters.com/2026/12/21/heres-how-actual-footage-from-rocky-was-used-in-i-play-rocky/"
         },
         {
-          "title": "Earthquake's Impact Felt In CT: Did You Feel It?",
-          "source": "Patch",
-          "url": "https://patch.com/connecticut/across-ct/earthquakes-impact-felt-ct-did-you-feel-it"
+          "title": "'I Play Rocky': A safe tribute to Sylvester Stallone, the underdog of American cinema",
+          "source": "Le Monde.fr",
+          "url": "https://www.lemonde.fr/en/culture/article/2026/12/22/i-play-rocky-a-safe-tribute-to-sylvester-stallone-the-underdog-of-american-cinema_6810784_30.html"
         },
         {
-          "title": "Nyack earthquake reveals previously unknown fault line",
-          "source": "ABC7 New York",
-          "url": "https://abc7ny.com/post/magnitude-24-earthquake-strikes-nyack-rockland-county-ny/20190323/"
+          "title": "Park City Film gets into the ring with ‘I Play Rocky’",
+          "source": "Park Record | Park City, Utah",
+          "url": "https://www.parkrecord.com/2026/12/22/park-city-film-gets-into-the-ring-with-i-play-rocky/"
         }
       ],
       "previousRank": null,
@@ -485,30 +39,162 @@
       "previousTrafficValue": null
     },
     {
-      "title": "earthquake",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "horacio beamonte",
+      "region": "Global",
+      "geo": "US",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 24 Dec 2026 06:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Muere el actor Horacio Beamonte, recordado por ‘La Rosa de Guadalupe’",
+          "source": "azcentral.com and The Arizona Republic",
+          "url": "https://www.azcentral.com/story/entretenimiento/2026/12/24/muere-actor-horacio-beamonte-de-la-rosa-de-guadalupe/93370894007/"
+        },
+        {
+          "title": "Muere Horacio Beamonte, actor de Imperio de Mentiras: había solicitado la ortotanasia",
+          "source": "Univision",
+          "url": "https://www.univision.com/famosos/muere-horacio-beamonte-actor-habia-solicitado-ortotanasia"
+        },
+        {
+          "title": "Horacio Beamonte: Conoce a la familia del fallecido actor de ‘Narcos’Fama",
+          "source": "Revista Fama",
+          "url": "https://www.revistafama.com/celebridades/horacio-beamonte-familia-fallecido-actor-narcos-mexico"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ageing",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 24 Dec 2026 06:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Where in the world are people ageing the healthiest?",
+          "source": "Euronews.com",
+          "url": "https://www.euronews.com/2026/12/23/where-in-the-world-are-people-ageing-the-healthiest"
+        },
+        {
+          "title": "Global health gaps in aging populations continue to widen",
+          "source": "News-Medical",
+          "url": "https://www.news-medical.net/news/20261223/Global-health-gaps-in-aging-populations-continue-to-widen.aspx"
+        },
+        {
+          "title": "Study: Life expectancy is rising, but with chronic illness",
+          "source": "www.mojkraj.hr",
+          "url": "https://www.mojkraj.hr/en/life/study-life-expectancy-is-rising-but-with-chronic-illness"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "mortgage rates",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 24 Dec 2026 06:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "A wave of homeowners are about to see their mortgage payments jump. Here’s why",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/24/business/mortgage-rates-adjustable-risk"
+        },
+        {
+          "title": "Don't wait for rates to fall before seeking remortgage advice, broker says",
+          "source": "mpamag.com",
+          "url": "https://www.mpamag.com/uk/mortgage-types/residential/dont-wait-for-rates-to-fall-before-seeking-remortgage-advice-broker-says/601848"
+        },
+        {
+          "title": "186000 Adjustable Mortgages Face Higher Payments in 2027",
+          "source": "Limapagi",
+          "url": "https://www.limapagi.id/en/adjustable-mortgages-payment-increases-2027"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "surf adaptado",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 24 Dec 2026 06:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Murió Georgina Melatini, atleta paraolímpica de surf adaptado: tenía 27 años",
+          "source": "La Nación",
+          "url": "https://www.lanacion.com.ar/deportes/murio-georgina-melatini-atleta-paraolimpica-de-surf-adaptado-tenia-27-anos-nid24122026/"
+        },
+        {
+          "title": "Dolor en el deporte: murió una reconocida surfista de Mar Chiquita",
+          "source": "AHORA Mar del Plata",
+          "url": "https://ahoramardelplata.com.ar/1/dolor-en-el-deporte-murio-una-reconocida-surfista-de-mar-chiquita"
+        },
+        {
+          "title": "Luto en el deporte argentino: falleció a los 27 años Georgina Melatini, referente del surf adaptado",
+          "source": "C5N",
+          "url": "https://www.c5n.com/deportes/luto-el-deporte-argentino-fallecio-los-27-anos-georgina-melatini-referente-del-surf-adaptado-n257993"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "gen x",
+      "region": "Global",
+      "geo": "US",
       "rank": 6,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Wed, 23 Dec 2026 21:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 24 Dec 2026 06:10:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Earthquake jolts Dhaka, parts of Bangladesh",
-          "source": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/428434/earthquake-jolts-dhaka-parts-of-bangladesh"
+          "title": "Gen X moms 'quiet-quitting' Christmas",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/video/6410091573112"
         },
         {
-          "title": "Magnitude 5.1 earthquake jolts Dhaka, several other parts of Bangladesh",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/earthquake-jolts-dhaka-and-several-parts-bangladesh-1641756"
+          "title": "Gen X Is Holding Christmas Together. No One Seems To Have Noticed",
+          "source": "Newsweek",
+          "url": "https://www.newsweek.com/gen-x-is-holding-christmas-together-no-one-seems-to-have-noticed-12815441"
         },
         {
-          "title": "Quake damages two community clinics in Netrokona",
-          "source": "bdnews24.com",
-          "url": "https://bdnews24.com/bangladesh/su5r8y5658"
+          "title": "Watch Texas mom of three Tess Smith shares why she is 'quiet quitting' Christmas - Fox & Friends First",
+          "source": "FOX One",
+          "url": "https://www.fox.com/watch/clip/fmc-6pgan1d81x2g4ck9/texas-mom-of-three-tess-smith-shares-why-she-is-quiet-quitting-christmas"
         }
       ],
       "previousRank": null,
@@ -518,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ভূমিকম্প",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "india vs sri lanka",
+      "region": "Global",
+      "geo": "US",
       "rank": 7,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Wed, 23 Dec 2026 21:20:00 -0800",
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "publishedAt": "Thu, 24 Dec 2026 06:00:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "‘চার তালা ভবনটি হঠাৎ কেঁপে ওঠে’",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/zy07jf67tx"
+          "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-india-look-for-more-of-the-same-in-cuttack-while-sri-lanka-need-to-do-much-more-1568108"
         },
         {
-          "title": "ভূমিকম্প: নেত্রকোণায় ২ কমিউনিটি ক্লিনিক ক্ষতিগ্রস্ত",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/samagrabangladesh/gpaq1jkb6q"
+          "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international"
         },
         {
-          "title": "ভূমিকম্পের মাত্রা ছিল ৪.৮, জানা গেল উৎপত্তিস্থল",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/national/423205"
+          "title": "Chance for India to seal series with Axar Patel threat on sluggish Cuttack surface",
+          "source": "Telegraph India",
+          "url": "https://www.telegraphindia.com/sports/india-look-to-clinch-t20i-series-against-sri-lanka-after-five-wicket-win-in-rajkot-prnt/cid/2195869"
         }
       ],
       "previousRank": null,
@@ -551,96 +237,426 @@
       "previousTrafficValue": null
     },
     {
-      "title": "fmc",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "powerball numbers",
+      "region": "Global",
+      "geo": "US",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 23 Dec 2026 21:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "FMC Corp. stock underperforms Wednesday when compared to competitors",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/data-news/fmc-corp-stock-underperforms-wednesday-when-compared-to-competitors-5dd2d5e7-f9c0b467cc10?mod=goog_fin_scmw"
-        },
-        {
-          "title": "Jefferies maintains FMC at Hold, lowers price target to $4 from $6",
-          "source": "TradingView",
-          "url": "https://www.tradingview.com/news/tradingview:7ce892455c08f:0-jefferies-maintains-fmc-at-hold-lowers-price-target-to-4-from-6/"
-        },
-        {
-          "title": "FMC price target lowered to $4 from $6 at Jefferies",
-          "source": "TipRanks",
-          "url": "https://www.tipranks.com/news/the-fly/fmc-price-target-lowered-to-4-from-6-at-jefferies-thefly-news"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "সম্মিলিত ইসলামী ব্যাংক",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Wed, 23 Dec 2026 20:20:00 -0800",
+      "publishedAt": "Thu, 24 Dec 2026 06:00:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "সম্মিলিত ইসলামী ব্যাংক বিক্রির চেষ্টা, আগ্রহী সৌদি আরব ও আইএফসি",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/business/bank/29afcl75qf"
+          "title": "Powerball hits $89M before Christmas: Dec. 23 numbers",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/money/lottery/2026/12/23/powerball-winning-numbers-december-23/93363053007/"
         },
         {
-          "title": "সম্মিলিত ইসলামী ব্যাংক",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/print-edition/industry-business/2026/12/22/1783363"
+          "title": "Powerball winning numbers for Dec. 23, 2026: Did anyone win the jackpot?",
+          "source": "Democrat and Chronicle",
+          "url": "https://www.democratandchronicle.com/story/news/2026/12/24/powerball-winning-numbers-dec-23-2026/93370247007/"
         },
         {
-          "title": "সম্মিলিত ইসলামী ব্যাংক ক্রয়ে আগ্রহী সৌদি আরব ও আইএফসি",
-          "source": "24 Live Newspaper",
-          "url": "https://www.bangla.24livenewspaper.com/post-166551"
+          "title": "Powerball numbers for Dec. 23 drawing. Did anyone win last night?",
+          "source": "Cincinnati Enquirer",
+          "url": "https://www.cincinnati.com/story/news/lottery/2026/12/24/did-anyone-win-powerball-last-night-dec-23-drawing-numbers-results/93370284007/"
         }
       ],
-      "previousRank": 1,
-      "rankChange": -8,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "ঢাকা বিশ্ববিদ্যালয়",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "oklahoma sooners football",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 24 Dec 2026 06:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Source -- UTSA hiring ex-Oklahoma offensive coordinator Ben Arbuckle",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50867361/utsa-hiring-ex-oklahoma-oc-ben-arbuckle"
+        },
+        {
+          "title": "Former Oklahoma OC Ben Arbuckle Lands Job With Group of Six Program",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/college/oklahoma/football/former-oklahoma-oc-ben-arbuckle-lands-job-with-group-of-six-program-01mahwjpkn9g"
+        },
+        {
+          "title": "Former Oklahoma offensive coordinator Ben Arbuckle to land at UTSA, per report",
+          "source": "FootballScoop.com",
+          "url": "https://www.footballscoop.com/2026/12/23/former-oklahoma-offensive-coordinator-ben-arbuckle-land-at-utsa"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "t-mobile 2026 recap news",
+      "region": "Global",
+      "geo": "US",
       "rank": 10,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Wed, 23 Dec 2026 20:00:00 -0800",
+      "publishedAt": "Thu, 24 Dec 2026 06:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "T-Mobile would like to thank T-Mobile for being so great throughout 2026",
+          "source": "PhoneArena",
+          "url": "https://www.phonearena.com/news/t-mobile-would-like-to-thank-t-mobile-for-being-so-great-in-2026_id185770"
+        },
+        {
+          "title": "T-Mobile’s 2026 Recap: 10 Moments, 32M T-Life Users",
+          "source": "shattered.io",
+          "url": "https://shattered.io/t-mobile-2026-recap-10-ways-woke-up-america-32-million-t-life-users-dec-24/"
+        },
+        {
+          "title": "T-Mobile Reports 32 Million T-Life Users in 2026",
+          "source": "Limapagi",
+          "url": "https://www.limapagi.id/en/t-mobile-2026-network-expansion"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "সংবাদ",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Thu, 24 Dec 2026 06:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ঢাবির প্রশাসনিক ভবনের সামনে কর্মকর্তাদের বাসে আগুন, তদন্ত কমিটি গঠন",
-          "source": "SAMAKAL",
-          "url": "https://samakal.com/capital/article/389982/%E0%A6%A2%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%A8%E0%A6%BF%E0%A6%95-%E0%A6%AD%E0%A6%AC%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%A8%E0%A7%87-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%81%E0%A6%A8-%E0%A6%A4%E0%A6%A6%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BF-%E0%A6%97%E0%A6%A0%E0%A6%A8"
+          "title": "তফসিল ঘোষণা, দ্বিতীয় ধাপের ১০৭৬ ইউপির মনোনয়নপত্র জমা ৬ জানুয়ারির মধ্যে",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/politics/1p0bu6n663"
         },
         {
-          "title": "ঢাবির রেজিস্ট্রার ভবনের সামনে দাঁড়িয়ে থাকা বাসে আগুন",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/universities/288732"
+          "title": "গোপালগঞ্জ-মাদারীপুর-শরীয়তপুরে ভোটে বাধা নেই",
+          "source": "Jugantor",
+          "url": "https://www.jugantor.com/national-others/1203668"
         },
         {
-          "title": "ভোররাতে ঢাবির প্রশাসনিক ভবনের সামনে দাঁড়িয়ে থাকা বাসে আ’গুন",
-          "source": "The New Nation Bangla",
-          "url": "https://bn.dailynewnation.com/news/190931/"
+          "title": "এনআইডি সংশোধন ও ভোটার স্থানান্তরে ইসির নতুন সিদ্ধান্ত",
+          "source": "Banglanews24",
+          "url": "https://banglanews24.com/election-comission/news/bd/1701941.details"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "dushmantha chameera",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 24 Dec 2026 06:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "IND vs SL 2026, 2nd T20I: Vaibhav Sooryavanshi Wicket",
+          "source": "BCCI",
+          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-2nd-t20i-vaibhav-sooryavanshi-wicket-unxzl"
+        },
+        {
+          "title": "IND vs SL: Vaibhav Sooryavanshi's struggles against spin comes to fore once again during India's 2000th int'l in Cuttack",
+          "source": "Livemint",
+          "url": "https://www.livemint.com/sports/cricket-news/ind-vs-sl-vaibhav-sooryavanshis-struggles-against-spin-comes-to-fore-once-again-during-indias-2000th-intl-in-cuttack-11798120024375.html"
+        },
+        {
+          "title": "Vaibhav Suryavanshi smashes Dushmantha Chameera for 2 huge sixes in an over in entertaining cameo in IND vs SL 2026 2nd T20I [Watch]",
+          "source": "Sportskeeda",
+          "url": "https://www.sportskeeda.com/cricket/news-vaibhav-suryavanshi-smashes-dushmantha-chameera-2-huge-sixes-entertaining-cameo-ind-vs-sl-2026-2nd-t20i-watch"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "shreyas iyer",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 24 Dec 2026 06:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Shreyas Iyer to lead India in Zimbabwe ODIs as Test regulars prepare for BGT",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/shreyas-iyer-to-lead-india-in-zimbabwe-odis-selectors-resist-temptation-to-include-vaibhav-sooryavanshi-1568097"
+        },
+        {
+          "title": "India announce strong squad for home Zimbabwe ODI series",
+          "source": "ICC",
+          "url": "https://www.icc-cricket.com/news/india-announce-strong-squad-for-home-zimbabwe-odi-series"
+        },
+        {
+          "title": "Why will Mohammed Siraj & Kuldeep Yadav not be available for IND vs ZIM 3rd ODI?",
+          "source": "Khel Now",
+          "url": "https://khelnow.com/cricket/why-mohammed-siraj-kuldeep-yadav-not-available-ind-vs-zim-3rd-odi-202612"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ভারত বনাম শ্রীলঙ্কা",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 24 Dec 2026 06:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "India Team: এবার টিম ইন্ডিয়ার ঝুলিতে মহা বিশ্বরেকর্ড, অনন্য ইতিহাসের সাক্ষী বৈভব-শ্রেয়স-অভিষেকরা",
+          "source": "News18 Bengali",
+          "url": "https://bengali.news18.com/photogallery/sports/india-team-create-history-in-ind-vs-sl-2nd-t20-became-third-team-in-the-world-to-play-2000-international-cricket-match-sup-3007516.html"
+        },
+        {
+          "title": "অক্ষরের ঘূর্ণির পর অভিষেক-ইশানের ব্যাটে জিতল ভারত",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/sports/cricket/news-3992466"
+        },
+        {
+          "title": "শ্রীলঙ্কাকে উড়িয়ে পাকিস্তানের বিশ্ব রেকর্ড কেড়ে নিল ভারত",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/827819/%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B2%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%95%E0%A7%87-%E0%A6%89%E0%A7%9C%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC-%E0%A6%B0%E0%A7%87%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%95%E0%A7%87%E0%A7%9C%E0%A7%87"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "abhishek sharma",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 24 Dec 2026 05:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "source": "Cricbuzz",
+          "url": "https://m.cricbuzz.com/player-match-performance/match/151646/player/12086/batting?inningsId=2"
+        },
+        {
+          "title": "Chopra: 'Sooryavanshi is a crowd magnet'",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/cricket-videos/ind-vs-sl-1st-t20i-aakash-chopra-on-vaibhav-sooryavanshi-abhishek-sharma-ishan-kishan-1568083"
+        },
+        {
+          "title": "Abhishek Sharma at his fiery best with 48(19)",
+          "source": "BCCI",
+          "url": "https://www.bcci.tv/videos/s-abhishek-sharma-at-his-fiery-best-with-4819-vxqteg"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "vaibhav sooryavanshi",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 24 Dec 2026 05:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Vaibhav Sooryavanshi picks Hardik Pandya for death-overs chase, targets Virat Kohli's ODI record",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/vaibhav-sooryavanshi-picks-hardik-pandya-for-death-overs-chase-targets-virat-kohlis-odi-record/articleshow/137013932.cms"
+        },
+        {
+          "title": "Vaibhav Sooryavanshi sets eyes on massive Sachin Tendulkar, Virat Kohli ODI records at the age of 15 after just 11 T20Is",
+          "source": "Livemint",
+          "url": "https://www.livemint.com/sports/cricket-news/vaibhav-sooryavanshi-sets-eyes-on-massive-sachin-tendulkar-virat-kohli-odi-records-at-the-age-of-15-after-just-11-t20is-11798110280952.html"
+        },
+        {
+          "title": "Not Jasprit Bumrah Or Jofra Archer! Vaibhav Sooryavanshi Picks Veteran India Pacer As 'Toughest' Bowler He",
+          "source": "News18",
+          "url": "https://www.news18.com/cricket/not-jasprit-bumrah-or-jofra-archer-vaibhav-sooryavanshi-picks-veteran-india-pacer-as-toughest-bowler-he-has-faced-ws-clrt-10481806.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "india vs sri lanka",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "50000+",
+      "trafficValue": 50000,
+      "publishedAt": "Thu, 24 Dec 2026 05:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Ind vs SL 2nd T20I - Kishan fifty leads India's recovery",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/live-match-blog"
+        },
+        {
+          "title": "Cricbuzz Live: India vs Sri Lanka, 2nd T20I | Pre-match show",
+          "source": "Cricbuzz",
+          "url": "https://m.cricbuzz.com/cricket-videos/226008/cricbuzz-live-india-vs-sri-lanka-2nd-t20i-pre-match-show"
+        },
+        {
+          "title": "India vs Sri Lanka LIVE: Second T20 cricket international",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/sports/liveblog/2026/12/24/india-vs-sri-lanka-live-second-t20-international"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "মালয়েশিয়া",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 8,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 24 Dec 2026 05:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "পদত্যাগ করা মন্ত্রীদের দায়িত্বে থাকার নির্দেশ মালয়েশিয়ার রাজার",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828037/%E0%A6%AA%E0%A6%A6%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%97-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A7%9F%E0%A6%BF%E0%A6%A4%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A7%87%E0%A6%B6"
+        },
+        {
+          "title": "টিকে গেলেন মালয়েশিয়ার আনোয়ার, তবে সামনে কঠিন পরীক্ষা",
+          "source": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/international-news/2026/12/24/1342887"
+        },
+        {
+          "title": "ক্ষমতায় টিকে গেলেও সামনে কঠিন পরীক্ষা আনোয়ার ইব্রাহিমের",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/international/news/978516"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "openai ai agents wedding",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Thu, 24 Dec 2026 04:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "A Sonnet for Another Machine",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+        },
+        {
+          "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/openai-resumes-internal-experiment-after-agent-incident-2026-12-24/"
+        },
+        {
+          "title": "AI Chip Design Giants Close In on EDA Startups",
+          "source": "EE Times",
+          "url": "https://www.eetimes.com/four-giants-and-a-wedding/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "রেল পরিবহন",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 10,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Thu, 24 Dec 2026 04:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "দর্শনা দিয়ে পণ্যবাহী ট্রেন বন্ধ রাখতে ভারতকে চিঠি",
+          "source": "BBC",
+          "url": "https://www.bbc.com/bengali/live/cmq55e6j9zw6t"
+        },
+        {
+          "title": "দর্শনা দিয়ে সব ধরনের পণ্যবাহী ট্রেন প্রবেশ বন্ধ রাখতে ভারতকে চিঠি",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangla/bangladesh/news-details-582266"
+        },
+        {
+          "title": "ভারত থেকে পণ্যবাহী ট্রেন সাময়িক বন্ধ রাখতে বাংলাদেশের চিঠি",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/national/2026/12/23/1784153"
         }
       ],
       "previousRank": null,

@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-24T07:06:40.283864+00:00",
+  "updatedAt": "2026-12-24T14:51:43.994674+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 32,
   "snapshots": [
-    {
-      "timestamp": "2026-12-17T14:00:10.418525+00:00",
-      "trends": [
-        {
-          "title": "anthony mackie",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "disney+",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "world chess",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "monica barbaro",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "jenny lim",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "disney plus",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "10000+",
-          "trafficValue": 10000
-        },
-        {
-          "title": "acn stock",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "christmas music",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "fortnite winterfest 2026",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "house speaker mike johnson",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "redmi note 18",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "harry brook",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "সঞ্চয়",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "যুবলীগ",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "সাঁতার",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "weather forecast",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "বেসরকারি শিক্ষক নিবন্ধন ও প্রত্যয়ন কর্তৃপক্ষ",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "জাতীয় বিশ্ববিদ্যালয়",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "mumbai city vs mohun bagan",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "simon harmer",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-17T19:01:19.592867+00:00",
       "trends": [
@@ -4641,6 +4496,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-24T14:51:43.994674+00:00",
+      "trends": [
+        {
+          "title": "sylvester stallone",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "horacio beamonte",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ageing",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "mortgage rates",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "surf adaptado",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "gen x",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "india vs sri lanka",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "powerball numbers",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "oklahoma sooners football",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "t-mobile 2026 recap news",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "সংবাদ",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "dushmantha chameera",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "shreyas iyer",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ভারত বনাম শ্রীলঙ্কা",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "abhishek sharma",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "vaibhav sooryavanshi",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "india vs sri lanka",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "50000+",
+          "trafficValue": 50000
+        },
+        {
+          "title": "মালয়েশিয়া",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "openai ai agents wedding",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "রেল পরিবহন",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
         }
       ]
     }
