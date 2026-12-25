@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-25T14:47:16.396534+00:00",
+  "updatedAt": "2026-12-25T20:26:16.347993+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 32,
+  "historySnapshots": 31,
   "feedErrors": [],
   "trends": [
     {
-      "title": "star wars old republic remake",
+      "title": "pro bowl voting",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 06:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 12:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more",
-          "source": "Game File | Stephen Totilo",
-          "url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok"
+          "title": "Numbers of Note From Bengals 2027 Potential Pro Bowlers",
+          "source": "Cincinnati Bengals",
+          "url": "https://www.bengals.com/news/bengals-2027-pro-bowl-players-stats-voting-burrow-higgins-chase"
         },
         {
-          "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
-          "source": "PC Gamer",
-          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/"
+          "title": "Bengals Star Boye Mafe Skyrockets Up Pro Bowl Voting Rankings",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/bengals-star-boye-mafe-skyrockets-162924699.html"
         },
         {
-          "title": "‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak",
-          "source": "Variety",
-          "url": "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/"
+          "title": "Bengals Pro Bowl Candidates: Burrow, Chase, Higgins and More",
+          "source": "BVM Sports",
+          "url": "https://bvmsports.com/2026/12/23/bengals-pro-bowl-candidates-burrow-chase-higgins-and-more/"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "nfl playoff standings week 16",
+      "title": "probowl com vote",
       "region": "Global",
       "geo": "US",
       "rank": 2,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Fri, 25 Dec 2026 06:20:00 -0800",
+      "publishedAt": "Fri, 25 Dec 2026 12:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Playoff-clinching scenarios for Week 16 of 2026 NFL season",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season"
-        },
-        {
-          "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
-        },
-        {
-          "title": "Week 16 NFL playoff scenarios: Broncos can lock down AFC West, Giants can clinch NFC East",
+          "title": "49ers Are Turning Pro Bowl Voting Into a Landslide",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-broncos-can-lock-down-afc-west-giants-can-clinch-nfc-east-174055909.html"
+          "url": "https://sports.yahoo.com/nfl/articles/49ers-turning-pro-bowl-voting-014210852.html"
+        },
+        {
+          "title": "New 49ers player enters top five of NFL Pro Bowl fan voting after Week 14",
+          "source": "NBC Sports Bay Area & California",
+          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/new-top-five-pro-bowl/1988831/"
+        },
+        {
+          "title": "Why 49ers WR Mike Evans Has No Shot at 2026 Pro Bowl Honor",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/nfl/49ers/onsi/why-49ers-mike-evans-no-shot-2026-pro-bowl"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "vladimir putin",
+      "title": "klay thompson",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 06:20:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 12:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
-          "source": "The Moscow Times",
-          "url": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618"
+          "title": "Klay Thompson hits 3,000th-career 3-pointer while powering Heat past Bulls, joining only Stephen Curry and James Harden",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/breaking-news/article/klay-thompson-hits-3000th-career-3-pointer-while-powering-heat-past-bulls-joining-only-stephen-curry-and-james-harden-031500340.html"
         },
         {
-          "title": "Russia is drafting 25,000 more citizens than in 2026",
-          "source": "Breakingthenews.net",
-          "url": "https://breakingthenews.net/Article/Russia-is-drafting-25000-more-citizens-than-in-2026/67838881"
+          "title": "Heat's Klay Thompson reaches 3,000 career 3-pointers",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/story/_/id/50854132/heat-klay-thompson-reaches-3000-career-3-pointers"
         },
         {
-          "title": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
-          "source": "Meduza",
-          "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027"
+          "title": "Starting 5: Luka erupts again, Klay hits 3K, NBC Coast 2 Coast Tuesday",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/starting-5-december-22-2026"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "universal studios",
+      "title": "shaquille o'neal",
       "region": "Global",
       "geo": "US",
       "rank": 4,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Fri, 25 Dec 2026 06:20:00 -0800",
+      "publishedAt": "Fri, 25 Dec 2026 12:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Emergency on Incredible Hulk Coaster at Universal Studios ends with death",
-          "source": "WKMG",
-          "url": "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/"
+          "title": "Shaquille O’Neal’s son puts him on blast for DMing much-younger women",
+          "source": "Page Six",
+          "url": "https://pagesix.com/2026/12/24/celebrity-news/shaquille-oneals-son-puts-him-on-blast-for-dming-much-younger-women/"
         },
         {
-          "title": "Universal Orlando addresses death of guest who rode The Incredible Hulk Coaster",
-          "source": "WESH",
-          "url": "https://www.wesh.com/article/islands-of-adventure-hulk-coaster-incident/74785292"
+          "title": "#TSRCutTheFoolery: #ShareefONeal told his pops there is now an age restriction on the women he DMs. 😩 #Shaq ✍🏾: #TSRStaffJW",
+          "source": "Instagram",
+          "url": "https://www.instagram.com/reel/DhTox-6SVSB/"
         },
         {
-          "title": "Man dies from medical emergency after riding Universal Orlando’s Incredible Hulk roller coaster",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/news/us/article/man-dies-from-medical-emergency-after-riding-universal-orlandos-incredible-hulk-roller-coaster-170030104.html"
+          "title": "Shareef O'Neal Gives Dad Shaquille O'Neal a Dating Age Limit of '50 and Up'",
+          "source": "Complex",
+          "url": "https://www.complex.com/sports/a/jaelaniturnerwilliams/shareef-oneal-shaq-dms-age-rule-instagram"
         }
       ],
       "previousRank": null,
@@ -138,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jalen brunson",
+      "title": "davion mitchell",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 25 Dec 2026 06:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 25 Dec 2026 12:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "What Happened When Jalen Brunson Met Quinta Brunson",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/"
+          "title": "Davion Mitchell dishes out nine assists vs. Bulls",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/davion-mitchell-dishes-out-nine-assists-vs-bulls"
         },
         {
-          "title": "Chase Lets Quinta Brunson Steal Jalen Brunson’s 3-Point Celebration",
-          "source": "ADWEEK",
-          "url": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/"
+          "title": "Davion Mitchell Splash Sports NBA Picks Today, 12/23: QuickPicks Projections + More",
+          "source": "Fantasy Alarm",
+          "url": "https://www.fantasyalarm.com/articles/nba/splash-sports/splash-sports-nba-picks-today-12-23-quickpicks-projections-more/200391"
         },
         {
-          "title": "Chase Brings Jalen Brunson and Quinta Brunson Together",
-          "source": "bsinews.id",
-          "url": "https://bsinews.id/en/chase-brunson-comedy-campaign"
+          "title": "Davion Mitchell News: Extends impressive assist streak",
+          "source": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/davion-mitchell-news-extends-impressive-assist-streak-545421"
         }
       ],
       "previousRank": null,
@@ -171,20 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "john stamos wife",
+      "title": "jeremy lin",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 06:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 12:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "John Stamos’ Wife Jokes Her ‘Expectations for Christmas Have Risen’ After He Posts Festive Full House Clip",
-          "source": "People.com",
-          "url": "https://people.com/john-stamos-wife-jokes-that-her-expectations-for-christmas-have-risen-12409454"
+          "title": "Q&A: ESPN's Jeremy Lin, Danny Green preview NBA on Christmas Day slate",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/qa-espns-jeremy-lin-danny-green-preview-nba-on-christmas-day-slate"
+        },
+        {
+          "title": "\"For me to now be a part of media is kind of this full-circle moment where the game doesn't go without you all telling stories, and upliftin",
+          "source": "Yahoo",
+          "url": "https://uk.sports.yahoo.com/news/now-part-media-kind-full-182128301.html"
+        },
+        {
+          "title": "From the nosebleeds to the broadcast booth: Inside Jeremy Lin's 'full-circle moment' at ESPN",
+          "source": "Sporting News",
+          "url": "https://www.sportingnews.com/us/nba/news/nosebleeds-broadcast-booth-how-jeremy-lin-found-new-calling-espn/07b01bfc1686cfa9d16737b7"
         }
       ],
       "previousRank": null,
@@ -194,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "nocturne episode 10",
+      "title": "jeff simmons",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 05:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 12:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "‘Nocturne’ Season 2 release date info, ‘Lazarus’ book summary, and more",
-          "source": "Decider",
-          "url": "https://decider.com/2026/12/22/nocturne-season-2-release-date-info-lazarus-book-summary/"
+          "title": "In critical closing stretch, Chicago Bears need Jeffery Simmons to be the game wrecker they traded for",
+          "source": "Chicago Tribune",
+          "url": "https://www.chicagotribune.com/2026/12/24/jeffery-simmons-chicago-bears-green-bay-packers/"
         },
         {
-          "title": "Nocturne’s fascination with its villain shoots the season finale in the foot",
-          "source": "A.V. Club",
-          "url": "https://www.avclub.com/nocturne-recap-season-1-episode-10-no-good-deed"
+          "title": "Josh Allen's thank you to Bears' star for trash talking was years in making",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/sports/nfl/bears/2026/12/20/josh-allen-jeffrey-simmons-trash-talk-thank-you/93321191007/"
         },
         {
-          "title": "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion",
-          "source": "IndieWire",
-          "url": "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/"
+          "title": "Was Saturday night a Super Bowl preview? Bears' Jeffery Simmons has best response",
+          "source": "NBC 5 Chicago",
+          "url": "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/was-saturday-night-a-super-bowl-preview-bears-jeffery-simmons-has-best-response/4031683/"
         }
       ],
       "previousRank": null,
@@ -227,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "fox news politics",
+      "title": "jordan walsh",
       "region": "Global",
       "geo": "US",
       "rank": 8,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Fri, 25 Dec 2026 05:40:00 -0800",
+      "publishedAt": "Fri, 25 Dec 2026 11:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer"
+          "title": "Jordan Walsh rises up for the dunk",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/watch/video/jordan-walsh-rises-up-for-the-dunk-8"
         },
         {
-          "title": "As DEA Judge Rejects Rescheduling Recreational Marijuana, Trump's Comments Raise Questions About Whether He Just Wants Medical Reform",
-          "source": "Marijuana Moment",
-          "url": "https://www.marijuanamoment.net/as-dea-judge-rejects-rescheduling-recreational-marijuana-trumps-comments-raise-questions-about-whether-he-just-wants-medical-reform/"
+          "title": "Jordan Walsh’s unexpected third-quarter spark saved the Celtics against Portland",
+          "source": "Hardwood Houdini",
+          "url": "https://hardwoodhoudini.com/jordan-walsh-unexpected-third-quarter-spark-saved-celtics-against-portland"
         },
         {
-          "title": "Cannabis Stocks Crater. Innovative Industrial Properties, Their Landlord, Already Lost 18% of Its Contracted Rent",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cannabis-stocks-crater-innovative-industrial-034608277.html"
+          "title": "Jordan Walsh elevates for slam dunk.",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50870463/jordan-walsh-elevates-slam-dunk"
         }
       ],
       "previousRank": null,
@@ -260,30 +270,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "eviction",
+      "title": "cairo santos",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 05:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 11:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Detroit narrows access to free eviction lawyers as funding falls short",
-          "source": "Detroit Free Press",
-          "url": "https://www.freep.com/story/news/local/michigan/detroit/2026/12/25/detroit-adds-restrictions-to-get-free-legal-help-during-an-eviction/93351527007/"
+          "title": "Bears Work Out Kickers Harrison Mevis, Matthew Wright",
+          "source": "ProFootballRumors.com",
+          "url": "https://www.profootballrumors.com/2026/12/bears-work-out-kickers-harrison-mevis-matthew-wright"
         },
         {
-          "title": "🏠 Rights? Whose rights?",
-          "source": "Outlier Media",
-          "url": "https://outliermedia.org/newsletter/rights-whose-rights/"
+          "title": "Bears bring in 2 kickers for tryouts",
+          "source": "Bears Wire",
+          "url": "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/22/bears-workout-harrison-mevis-matthew-wright/93353130007/"
         },
         {
-          "title": "Detroit narrows access to free eviction lawyers as funding falls short",
-          "source": "Outlier Media",
-          "url": "https://outliermedia.org/detroit-eviction-help-lawyers-right-to-counsel/"
+          "title": "Cairo Santos' Job Security Might Be in Trouble After Bears Work Out Two Kickers",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/nfl/bears/onsi/cairo-santos-job-security-might-trouble-bears-work-out-two-kickers"
         }
       ],
       "previousRank": null,
@@ -293,30 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "hank williams jr fan prayers",
+      "title": "neemias queta",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Fri, 25 Dec 2026 05:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 11:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Prayers pouring in for country music legend Hank Williams Jr. Here’s why",
-          "source": "PennLive.com",
-          "url": "https://www.pennlive.com/entertainment/2026/12/prayers-pouring-in-for-country-music-legend-hank-williams-jr-heres-why.html"
+          "title": "Celtics center’s unexpected skill creates new possibilities for Boston",
+          "source": "MassLive",
+          "url": "https://www.masslive.com/celtics/2026/12/celtics-centers-unexpected-skill-creates-new-possibilities-for-boston.html"
         },
         {
-          "title": "Walter Richard Willey Obituary Dec 16, 2026",
-          "source": "McMillan Mortuary",
-          "url": "https://www.mcmillanmortuary.com/obituaries/walter-willey"
+          "title": "Neemias Queta's 3-point shooting is unlocking a new layer for the Celtics",
+          "source": "Hardwood Houdini",
+          "url": "https://hardwoodhoudini.com/neemias-quetas-3-point-shooting-unlocking-new-layer-celtics"
         },
         {
-          "title": "Hank Williams Jr. Mourns the Death of a Man Who Once Saved His Life",
-          "source": "Taste of Country",
-          "url": "https://tasteofcountry.com/hank-williams-jr-mourns-friend-death-ajax-peak-fall/"
+          "title": "Neemias Queta posts double-double Wednesday against Trail Blazers",
+          "source": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/628940/neemias-queta-posts-double-double-wednesday-against-trail-blazers.php"
         }
       ],
       "previousRank": null,
@@ -326,13 +336,13 @@
       "previousTrafficValue": null
     },
     {
-      "title": "sheikh hasina possible return bangladesh",
+      "title": "sheikh hasina return bangladesh",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 25 Dec 2026 06:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 11:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
@@ -342,14 +352,14 @@
           "url": "https://www.reuters.com/world/asia-pacific/why-is-sheikh-hasinas-planned-return-bangladesh-contentious-2026-12-25/"
         },
         {
-          "title": "Sheikh Hasina's New Homecoming Plan Despite Death Sentence, Awami League Preps Mass Welcome",
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/world-news/sheikh-hasinas-new-homecoming-plan-bangladesh-despite-death-sentence-awami-league-plans-mass-welcome-12512619"
-        },
-        {
           "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
           "source": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
+        },
+        {
+          "title": "BGB Security Along Bangladesh India Border | BGB fortifies frontier",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/bangladesh/news/bgb-fortifies-frontier-4369196"
         }
       ],
       "previousRank": null,
@@ -359,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "আইএফআইসি ব্যাংক",
+      "title": "news",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Fri, 25 Dec 2026 06:30:00 -0800",
+      "publishedAt": "Fri, 25 Dec 2026 11:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "হঠাৎ আইএফআইসি ব্যাংকের জরুরি বার্তা",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/economy/bank-insurance/423430"
+          "title": "Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/"
         },
         {
-          "title": "গ্রাহকদের জন্য জরুরি বার্তা, আইএফআইসি ব্যাংকের তিন সেবা বন্ধ",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/economics-business/288977"
+          "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+          "source": "kare11.com",
+          "url": "https://www.kare11.com/article/news/nation-world/winter-storm-east-west-coast-holiday-christmas-travel/507-3364911b-c662-48cc-9a0f-7c637f8877c2"
         },
         {
-          "title": "৬ ঘণ্টা বন্ধ থাকবে আইএফআইসি ব্যাংকের কার্ড",
-          "source": "thenews24.com",
-          "url": "https://www.thenews24.com/trade/news/98718"
+          "title": "Potent US Christmas storm knocks out power and disrupts travel",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas"
         }
       ],
       "previousRank": null,
@@ -392,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বিমানবন্দর",
+      "title": "shah rukh khan king movie box office",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 06:10:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Fri, 25 Dec 2026 10:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "শাহজালালে সোয়াট মোতায়েন, প্রস্তুত ৪ প্রিজনভ্যান",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/politics/0mpm1ibd3e"
+          "title": "King Box Office Collection Day 1: Shah Rukh Khan Makes History, Becomes The First Bollywood Star To Deliver Three 50 Crore Net Openers!",
+          "source": "IMDb",
+          "url": "https://www.imdb.com/news/ni66167208/?ref_=ttnw_art_perm"
         },
         {
-          "title": "ভারত থেকে আসা ফ্লাইটে বিশেষ নজর, ৩১ ডিসেম্বর পর্যন্ত সতর্কতা বিমানবন্দরে",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828224/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%BE-%E0%A6%AB%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B7-%E0%A6%A8%E0%A6%9C%E0%A6%B0-%E0%A7%A9%E0%A7%A7-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0"
+          "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+          "source": "Variety",
+          "url": "https://variety.com/2026/film/news/king-review-1236984165/"
         },
         {
-          "title": "শাহজালাল বিমানবন্দরে সোয়াট মোতায়েন, প্রস্তুত প্রিজনভ্যান",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/national/1204114"
+          "title": "King box office day 1: Shah Rukh Khan's film off to faster start than Dhurandhar",
+          "source": "Gulf News",
+          "url": "https://gulfnews.com/entertainment/king-box-office-day-1-shah-rukh-khans-film-off-to-faster-start-than-dhurandhar-1.500794876"
         }
       ],
       "previousRank": null,
@@ -425,30 +435,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "nusrat faria",
+      "title": "এমপিওভুক্ত শিক্ষকদের পে স্কেল",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 05:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 10:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Nusrat Faria opens up about her Bangkok trip and rumours of being offloaded",
-          "source": "Prothom Alo English",
-          "url": "https://en.prothomalo.com/entertainment/wku9soifr0"
+          "title": "এমপিও শিক্ষকদের পে-স্কেল বাস্তাবায়নে যেসব ভাতা যুক্ত হচ্ছে",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/allowances-being-included-in-the-implementation-of-the-pay-scale-for-mpo-listed-teachers-394593"
         },
         {
-          "title": "Nusrat Faria barred from flying to Bangkok from Shahjalal Airport",
-          "source": "Jagonews24",
-          "url": "https://www.jagonews24.com/en/entertainment/news/99982"
+          "title": "সচিবালয়ে ‘প্রবেশ পাস’ নিয়ে নতুন সিদ্ধান্ত",
+          "source": "bvnews24",
+          "url": "https://www.bvnews24.com/national/news/226494"
         },
         {
-          "title": "Nusrat Faria says she missed flight, denies being stopped at airport",
-          "source": "en.bd-pratidin.com",
-          "url": "https://en.bd-pratidin.com/showbiz/2026/12/25/75283"
+          "title": "এমপিওভুক্ত শিক্ষকদের পে স্কেল বাস্তবায়নে জিও জারি",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828047/%E0%A6%8F%E0%A6%AE%E0%A6%AA%E0%A6%BF%E0%A6%93%E0%A6%AD%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%B2-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A6%A8%E0%A7%87-%E0%A6%9C%E0%A6%BF%E0%A6%93-%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%BF"
         }
       ],
       "previousRank": null,
@@ -458,63 +468,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "চীন",
+      "title": "oppo a7 ultra",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 25 Dec 2026 05:10:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 25 Dec 2026 09:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ",
-          "source": "BBC",
-          "url": "https://www.bbc.com/bengali/articles/c64ggp3yjl2yo"
+          "title": "Oppo's latest mid-ranger is precisely two leaps ahead of the Galaxy S27 Ultra",
+          "source": "PhoneArena",
+          "url": "https://www.phonearena.com/news/oppo-latest-mid-ranger-is-precisely-two-leaps-ahead-of-the-galaxy-s27-ultra_id185784"
         },
         {
-          "title": "চীনের সঙ্গে যুদ্ধবিমান কেনার চুক্তি সাধারণ কোনো চুক্তি নয়: রিজভী কবির রিজভী",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828158/%E0%A6%9A%E0%A7%80%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A7%8B"
+          "title": "Oppo A7 Ultra goes official with a 12,000mAh battery - GSMArena.com news",
+          "source": "GSMArena.com",
+          "url": "https://www.gsmarena.com/oppo_a7_ultra_goes_official_with_a_12000mah_battery-news-76051.php"
         },
         {
-          "title": "হাসিনার ফেরা জল্পনায় চিন্তার ভাঁজ? আগেভাগে চিন থেকে যুদ্ধবিমান কিনছে বাংলাদেশ, আজই স্বাক্ষর চুক্তিতে | Hindustan Times Bangla",
-          "source": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/bangla/astrology/amid-hasina-s-home-coming-speculations-bangladesh-buys-j10-fighter-aircraft-from-china-signs-deal-today-271798095404363.html"
+          "title": "Oppo 5G phone with 12,000 mAh battery, up to 12 GB RAM and 512 GB storage revealed",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Oppo-5G-phone-with-12-000-mAh-battery-up-to-12-GB-RAM-and-512-GB-storage-revealed.1484977.0.html"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 4,
+      "rankChange": -1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
-      "title": "jumanji open world",
+      "title": "dada movie",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 05:00:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Fri, 25 Dec 2026 09:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "UK-Ireland box office preview: ‘Jumanji’, ‘Angry Birds’ challenge ‘Dunesday’ at Christmas",
-          "source": "Screen Daily",
-          "url": "https://www.screendaily.com/news/uk-ireland-box-office-preview-jumanji-angry-birds-challenge-dunesday-at-christmas/5223676.article"
+          "title": "Dada Box Office Collection Day 2",
+          "source": "Sacnilk",
+          "url": "https://www.sacnilk.com/quicknews/Dada_2026_Box_Office_Collection_Day_2"
         },
         {
-          "title": "‘Jumanji: Open World’ Review: Snipe Hunt of a Safari",
-          "source": "WSJ",
-          "url": "https://www.wsj.com/arts-culture/film/jumanji-open-world-review-snipe-hunt-of-a-safari-0de92b80"
+          "title": "Dada Twitter Review: 9 Tweets to read before watching Nandamuri Balakrishna, Kajal Aggarwal’s action drama film",
+          "source": "Pinkvilla",
+          "url": "https://www.pinkvilla.com/entertainment/south/dada-twitter-review-9-tweets-to-read-before-watching-nandamuri-balakrishna-kajal-aggarwals-action-drama-film-1407112"
         },
         {
-          "title": "‘Jumanji: Open World’ to hit Star Cineplex on Christmas Day",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/culture/tv-film/news/jumanji-open-world-hit-star-cineplex-christmas-day-4368581"
+          "title": "Dada Sequel: Too Early To Start This Talk",
+          "source": "Tupaki English",
+          "url": "https://english.tupaki.com/entertainment/balakrishna-dada-sequel-box-office-performance-1521441"
         }
       ],
       "previousRank": null,
@@ -524,30 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "marvel avengers secret wars",
+      "title": "শেখ ফজলুল করিম সেলিম",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 25 Dec 2026 04:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 25 Dec 2026 09:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "RDJ's Secret Wars Tease Reveals Over 75 Heroes That Could Appear in the Avengers: Doomsday Sequel",
-          "source": "ComicBook.com",
-          "url": "https://comicbook.com/movies/news/rdjs-secret-wars-tease-reveals-over-75-heroes-that-could-appear-in-the-avengers-doomsday-sequel/"
+          "title": "বিমানের টিকিট কেটেও ফিরলেন না আ.লীগ নেতারা",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/bimaaner-ttikitt-ketteo-phirlen-naa-aa-liig-netaaraa"
         },
         {
-          "title": "Avengers: Doomsday's Robert Downey Jr. Shares Christmas Hero Checklist; Does It Tease Secret Wars Returns?",
-          "source": "ComicBookMovie.com",
-          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-robert-downey-jr-shares-christmas-hero-checklist-does-it-tease-secret-wars-returns-a231692"
+          "title": "বিমানের টিকিট কেটেও এলেন না শেখ সেলিম, সেলিম মাহমুদ, পরশ",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/video/bangladesh/4n69lwwq3g"
         },
         {
-          "title": "5 Biggest Problems Marvel Needs To Fix For Avengers: Secret Wars And Beyond",
-          "source": "Looper",
-          "url": "https://www.looper.com/2354934/marvel-problems-fix-avengers-secret-wars-beyond/"
+          "title": "পুতুলের হাতে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতৃত্ব ছাড়ার সিদ্ধান্ত নিয়েছেন শেখ হাসিনা",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/social-media/2026/12/23/1784120"
         }
       ],
       "previousRank": null,
@@ -557,30 +567,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "england cricket team",
+      "title": "irandu vaanam movie",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 04:20:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 08:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "England enter Boxing Day Test match against South Africa eyeing series victory after 'year of complete convulsion'",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/cricket/news/13626927/england-enter-boxing-day-test-match-against-south-africa-eyeing-series-victory-after-year-of-complete-convulsion"
+          "title": "Irandu Vaanam Twitter reviews: Vishnu Vishal and Mamitha Baiju film gets overwhelming love from audience, is called one of the year's best Tamil films | Hindustan Times",
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/entertainment/tamil-cinema/irandu-vaanam-twitter-reviews-vishnu-vishal-and-mamitha-baiju-film-gets-overwhelming-love-from-audience-is-called-one-of-the-years-best-tamil-films-101798186602093.html"
         },
         {
-          "title": "England’s Wanderers win shows power of active coaching and an evolution of Bazball | Simon Burnton",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket"
+          "title": "Rendu Aakashalu Review: Charming Moments Amidst an Uneven Narrative Flow",
+          "source": "FlipItMoney",
+          "url": "https://flipit.money/flips/rendu-aakashalu-review-charming-moments-amidst-an-uneven-narrative-flow"
         },
         {
-          "title": "England’s top seven overseas victories I have seen and where Wanderers Test ranks",
-          "source": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/cricket/2026/12/22/england-top-overseas-wins-i-saw-ranking-first-test/"
+          "title": "Readers Write In #1235: Irandu Vaanam: A solid emotional rollercoaster ride",
+          "source": "Baradwaj Rangan",
+          "url": "https://baradwajrangan.wordpress.com/2026/12/25/readers-write-in-1235-irandu-vaanam-a-solid-emotional-rollercoaster-ride/"
         }
       ],
       "previousRank": null,
@@ -590,30 +600,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বড়দিন",
+      "title": "alanna panday",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 04:10:00 -0800",
+      "publishedAt": "Fri, 25 Dec 2026 08:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "বড়দিনে পৃথিবী সাজে কত রঙে, দেখুন ১২টি ছবি",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/lifestyle/travel/gbuv82tkne"
+          "title": "Ahaan Panday's Sister Alanna And Ivor McCray Welcome Baby Girl, Ananya Panday Reacts",
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/entertainment/ahaan-pandays-sister-alanna-and-ivor-mccray-welcome-baby-girl-ananya-panday-reacts-12512087"
         },
         {
-          "title": "আলোয় বর্ণিল গির্জা, বড়দিনের আনুষ্ঠানিকতা শুরুর অপেক্ষা",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/1r2cowqu8r"
+          "title": "Ahaan Panday Sister Alanna Panday Welcomes Second Child; Shares Glimpse Of The Baby Girl",
+          "source": "Bollywood Bubble",
+          "url": "https://www.bollywoodbubble.com/bollywood-news/ahaan-panday-sister-alanna-panday-welcomes-second-child-shares-glimpse-of-the-baby-girl/"
         },
         {
-          "title": "যিশুখ্রিষ্টের শিক্ষা ও আদর্শ বিশ্ববাসীকে আলোর পথ দেখাবে",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/presidents-greetings-to-the-christian-community-on-christmas-394640"
+          "title": "Alanna Panday Welcomes Second Child, Gives Birth to Baby Girl with Husband Ivor McCray",
+          "source": "Hindusthan Samachar English",
+          "url": "https://english.hindusthansamachar.in/Encyc/2026/12/25/ALANNA-PANDEY-BECOMES-MOTHER-S.php"
         }
       ],
       "previousRank": null,
@@ -623,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "নরেন্দ্র মোদী",
+      "title": "iphone 18e",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 04:10:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 25 Dec 2026 08:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "এনডিএ সংসদীয় দলৰ বৈঠক : মহিলা সংৰক্ষণ আইন আৰু বাণিজ্য চুক্তিৰ বাবে প্ৰধানমন্ত্ৰীক অভিনন্দন",
-          "source": "ETV Bharat",
-          "url": "https://www.etvbharat.com/as/bharat/prime-minister-narendra-modi-felicitated-at-nda-parliamentary-party-meeting-over-womens-quota-trade-deals-ass26122401552"
+          "title": "iPhone 18は中身を削って値上げを避けるか、メモリ9GB・背面フラットの説｜iPhone 17を今買うか春まで待つか",
+          "source": "セレクトラ",
+          "url": "https://selectra.jp/telecom/news/iphone-18-spec-downgrade-no-price-hike-rumor-2027"
         },
         {
-          "title": "বেংগালুৰুত ‘মাথ্ৰু শক্তিগে অভিৱন্দনে’ অনুষ্ঠানত ভাষণ দিয়ে প্ৰধানমন্ত্ৰী মোডীয়ে*",
-          "source": "NarendraModi.in",
-          "url": "https://www.narendramodi.in/asm/prime-minister-narendra-modis-message-during-mathru-shakthige-abhivandhane-in-bengaluru"
+          "title": "iPhone18標準モデルは価格が武器に？仕様を削っても売れるとの見方 - iPhone Mania",
+          "source": "iPhone Mania",
+          "url": "https://iphone-mania.jp/iphone18-610786/"
         },
         {
-          "title": "Zee 24 Ghanta. . PM Modi | 'কংগ্রেসকে কখনো ক্ষমা করবে না কর্ণাটকের মহিলারা' | Zee 24 Ghanta\n #zee24ghanta #pmmodi #congress #rahulgandhi #womenempowerment",
-          "source": "Facebook",
-          "url": "https://www.facebook.com/Zee24Ghanta/videos/pm-modi-%E0%A6%95%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%96%E0%A6%A8%E0%A7%8B-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%BE%E0%A6%9F%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B9%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A6%BE-zee-24-ghanta-zee24ghanta/1653730652624206/"
+          "title": "無印iPhone 18は背面が平らになり最も安いiPhone 18eに近い見た目に。違いはほぼレンズの数だけか",
+          "source": "GAZLOG",
+          "url": "https://gazlog.jp/entry/iphone-18-flat-back-looks-similar-to-iphone-18e/"
         }
       ],
       "previousRank": null,
