@@ -1,266 +1,35 @@
 {
-  "updatedAt": "2026-12-25T07:01:16.816850+00:00",
+  "updatedAt": "2026-12-25T14:47:16.396534+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 32,
   "feedErrors": [],
   "trends": [
     {
-      "title": "bowl game",
+      "title": "star wars old republic remake",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Thu, 24 Dec 2026 22:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Most bowl games are expected to be canceled thanks to 24-team College Football Playoff, new report says | OutKick",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/outkick-sports/most-bowl-games-expected-canceled-thanks-24-team-college-football-playoff-new-report-says"
-        },
-        {
-          "title": "CFP Expansion Raises Questions About the Future of Conferences",
-          "source": "Front Office Sports",
-          "url": "https://frontofficesports.com/article/cfp-expansion-raises-questions-about-the-future-of-conferences/"
-        },
-        {
-          "title": "The 24-Team Playoff Will Change Who Gets to Dream",
-          "source": "The Ringer",
-          "url": "https://www.theringer.com/2026/12/18/college-football/college-football-playoff-24-teams-who-gets-to-dream"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "nintendo",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Thu, 24 Dec 2026 22:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Nintendo To Acquire New Subsidiary To Strengthen Its Game Development",
-          "source": "Nintendo Life",
-          "url": "https://www.nintendolife.com/news/2026/12/nintendo-to-acquire-new-subsidiary-to-strengthen-its-game-development"
-        },
-        {
-          "title": "Nintendo announces acquisition of software company PUX Corporation",
-          "source": "Instant Gaming News",
-          "url": "https://news.instant-gaming.com/en/articles/23754-nintendo-announces-acquisition-of-software-company-pux-corporation"
-        },
-        {
-          "title": "Nintendo to take majority of PUX with ¥210mn purchase from Morpho",
-          "source": "Tokyo Brief",
-          "url": "https://tokyobrief.com/articles/nintendo-pux-majority-morpho-stake-210mn"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "celine dion",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Thu, 24 Dec 2026 22:20:00 -0800",
+      "publishedAt": "Fri, 25 Dec 2026 06:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "At Celine, Fort Point gets a neighborhood bistro with Canadian flair",
-          "source": "The Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/24/lifestyle/celine-fort-point-neighborhood-bistro-canadian-flair/"
+          "title": "Saber’s CEO talks unfiltered about Star Wars: Knights of the Old Republic remakes, their mysterious Jurassic Park game and more",
+          "source": "Game File | Stephen Totilo",
+          "url": "https://www.gamefile.news/p/sabers-ceo-on-kotor-remake-jurassic-park-survival-turok"
         },
         {
-          "title": "Jack Black Details Rocking Out with Céline Dion at Metallica’s Sphere Residency: ‘She Was Headbanging So Hard’",
-          "source": "People.com",
-          "url": "https://people.com/jack-black-details-rocking-out-with-celine-dion-at-metallica-sphere-residency-12410097"
+          "title": "Knights of the Old Republic Remake took 5 years to resurface because it 'was too big' for its original devs, Saber CEO says",
+          "source": "PC Gamer",
+          "url": "https://www.pcgamer.com/games/rpg/knights-of-the-old-republic-remake-took-5-years-to-resurface-because-it-was-too-big-for-its-original-devs-saber-ceo-says/"
         },
         {
-          "title": "Jack Black Recalls Lovely Meeting With Celine Dion in the Most Unexpected Place",
-          "source": "EntertainmentNow",
-          "url": "https://entertainmentnow.com/music/jack-black-celine-dion-meeting-metallica-concert/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "jorge ortiz de pinedo",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 24 Dec 2026 22:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Jorge Ortiz de Pinedo y su esposa llevan “una semana hospitalizados”: ¿cuál es su estado?",
-          "source": "Univision",
-          "url": "https://www.univision.com/famosos/jorge-ortiz-de-pinedo-esposa-llevan-una-semana-hospitalizados-estado"
-        },
-        {
-          "title": "Hospitalizan a Jorge Ortiz de Pinedo y su esposa",
-          "source": "Reforma",
-          "url": "https://www.reforma.com/hospitalizan-a-jorge-ortiz-de-pinedo-y-su-esposa/ar3338547"
-        },
-        {
-          "title": "Hospitalizan a Jorge Ortiz de Pinedo y a su esposa Gabriela Sánchez",
-          "source": "López-Dóriga Digital",
-          "url": "https://lopezdoriga.com/entretenimiento/hospitalizan-a-jorge-ortiz-de-pinedo-y-a-su-esposa-gabriela-sanchez/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "power outage nyc",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 24 Dec 2026 21:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Low-hanging service line and area power outage, New York NY",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/new-york-city-ny/crime/9951-20701_1798123088_spjpgnsi-low-hanging-service-line-and-area-power-outage"
-        },
-        {
-          "title": "Yellow Alert Weather: Strong winds Wednesday night through Christmas Eve morning",
-          "source": "WHEC.com",
-          "url": "https://www.whec.com/weather-news/first-alert-weather-tracking-mild-weather-thursday-and-timing-some-rain-for-friday-11/"
-        },
-        {
-          "title": "A Windy Night and Thursday, Then a Green Christmas Morning for Most of CNY",
-          "source": "WSTM",
-          "url": "https://cnycentral.com/news/local/a-windy-night-and-thursday-then-a-green-christmas-morning-for-most-of-cny"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "fireworks",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 24 Dec 2026 21:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Where to watch Philly’s New Year’s Eve fireworks, from free viewing spots to ticketed parties",
-          "source": "Inquirer.com",
-          "url": "https://www.inquirer.com/arts/philadelphia-new-years-eve-fireworks-free-viewing-spots-parties-20261224.html"
-        },
-        {
-          "title": "Battleship New Jersey Opens Deck for New Year’s Eve Fireworks, 'Rocky' 50th Anniversary Show",
-          "source": "92.5 XTU",
-          "url": "https://925xtu.com/2026/12/23/battleship-new-jersey-opens-deck-for-new-years-eve-fireworks-rocky-50th-anniversary-show/"
-        },
-        {
-          "title": "From Fireworks and Rooftop Parties to Concerts and Hotel Getaways: Where to Celebrate New Year's Eve 2026",
-          "source": "95.7 BEN FM",
-          "url": "https://957benfm.com/2026/12/21/from-fireworks-and-rooftop-parties-to-concerts-and-hotel-getaways-where-to-celebrate-new-years-eve-2026/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "miami heat dancer collapse",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Thu, 24 Dec 2026 21:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Heat say dancer awake and alert after medical emergency during halftime performance",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50871216/heat-dancer-taken-stretcher-suffering-medical-emergency"
-        },
-        {
-          "title": "Magic’s Noah Penda rips ‘losers’ over comments on Heat dancer’s medical emergency",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/magic-noah-penda-rips-losers-061950129.html"
-        },
-        {
-          "title": "Miami Heat dancer collapses on court during halftime performance in frightening medical emergency | OutKick",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/outkick-sports/miami-heat-dancer-collapses-court-halftime-performance-frightening-medical-emergency"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "gabriel iglesias",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 24 Dec 2026 21:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Gabriel ‘Fluffy’ Iglesias gives back to San Antonio, reflects on turning 50 and recent health scare",
-          "source": "KSAT",
-          "url": "https://www.ksat.com/news/local/2026/12/24/gabriel-fluffy-iglesias-gives-back-to-san-antonio-reflects-on-turning-50-and-recent-health-scare/"
-        },
-        {
-          "title": "Gabriel Iglesias on His 10th Comedy Special, Staying Out of Politics and His Joke About Being in the Epstein Files",
+          "title": "‘Star Wars: Knights of the Old Republic’ Remake Team on Player Character Changes, ‘Very Difficult 24 Hours’ Amid Pre-Game Awards Leak",
           "source": "Variety",
-          "url": "https://variety.com/2026/tv/news/gabriel-iglesias-netflix-special-epstein-files-joke-1236984346/"
-        },
-        {
-          "title": "From getting kicked off TV to selling out stadiums: Five lessons from Fluffy",
-          "source": "Los Angeles Times",
-          "url": "https://www.latimes.com/entertainment-arts/story/2026-12-23/gabriel-iglesias-lone-star-fluffy-five-life-lessons-netflix"
+          "url": "https://variety.com/2026/gaming/news/star-wars-knights-of-the-old-republic-leak-player-details-1236981651/"
         }
       ],
       "previousRank": null,
@@ -270,63 +39,251 @@
       "previousTrafficValue": null
     },
     {
-      "title": "florence pugh",
+      "title": "nfl playoff standings week 16",
+      "region": "Global",
+      "geo": "US",
+      "rank": 2,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 06:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Playoff-clinching scenarios for Week 16 of 2026 NFL season",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season"
+        },
+        {
+          "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16"
+        },
+        {
+          "title": "Week 16 NFL playoff scenarios: Broncos can lock down AFC West, Giants can clinch NFC East",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-broncos-can-lock-down-afc-west-giants-can-clinch-nfc-east-174055909.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "vladimir putin",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 25 Dec 2026 06:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Putin Orders Conscription of 286,000 New Recruits in 2027",
+          "source": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/12/25/putin-orders-conscription-of-286-000-new-recruits-in-2027-a812618"
+        },
+        {
+          "title": "Russia is drafting 25,000 more citizens than in 2026",
+          "source": "Breakingthenews.net",
+          "url": "https://breakingthenews.net/Article/Russia-is-drafting-25000-more-citizens-than-in-2026/67838881"
+        },
+        {
+          "title": "Putin signs decree to draft 286,000 Russians for mandatory military service in 2027",
+          "source": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/25/putin-signs-decree-to-draft-286-000-russians-for-mandatory-military-service-in-2027"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "universal studios",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 06:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Emergency on Incredible Hulk Coaster at Universal Studios ends with death",
+          "source": "WKMG",
+          "url": "https://www.clickorlando.com/news/local/2026/12/23/emergency-on-incredible-hulk-coaster-at-universal-studios-ends-with-death/"
+        },
+        {
+          "title": "Universal Orlando addresses death of guest who rode The Incredible Hulk Coaster",
+          "source": "WESH",
+          "url": "https://www.wesh.com/article/islands-of-adventure-hulk-coaster-incident/74785292"
+        },
+        {
+          "title": "Man dies from medical emergency after riding Universal Orlando’s Incredible Hulk roller coaster",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/us/article/man-dies-from-medical-emergency-after-riding-universal-orlandos-incredible-hulk-roller-coaster-170030104.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "jalen brunson",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 25 Dec 2026 06:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "What Happened When Jalen Brunson Met Quinta Brunson",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/business/business-news/jalen-brunson-quinta-brunson-chase-freedom-ad-debut-1236782416/"
+        },
+        {
+          "title": "Chase Lets Quinta Brunson Steal Jalen Brunson’s 3-Point Celebration",
+          "source": "ADWEEK",
+          "url": "https://www.adweek.com/creativity/chase-lets-quinta-brunson-steal-jalen-brunsons-3-point-celebration/"
+        },
+        {
+          "title": "Chase Brings Jalen Brunson and Quinta Brunson Together",
+          "source": "bsinews.id",
+          "url": "https://bsinews.id/en/chase-brunson-comedy-campaign"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "john stamos wife",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 25 Dec 2026 06:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "John Stamos’ Wife Jokes Her ‘Expectations for Christmas Have Risen’ After He Posts Festive Full House Clip",
+          "source": "People.com",
+          "url": "https://people.com/john-stamos-wife-jokes-that-her-expectations-for-christmas-have-risen-12409454"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "nocturne episode 10",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 25 Dec 2026 05:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "‘Nocturne’ Season 2 release date info, ‘Lazarus’ book summary, and more",
+          "source": "Decider",
+          "url": "https://decider.com/2026/12/22/nocturne-season-2-release-date-info-lazarus-book-summary/"
+        },
+        {
+          "title": "Nocturne’s fascination with its villain shoots the season finale in the foot",
+          "source": "A.V. Club",
+          "url": "https://www.avclub.com/nocturne-recap-season-1-episode-10-no-good-deed"
+        },
+        {
+          "title": "‘Nocturne’ Bosses and Stephen Graham Break Down the Season 1 Finale: From Jurek’s Ultimate Fate to Jonah’s Touching Reunion",
+          "source": "IndieWire",
+          "url": "https://www.indiewire.com/news/general-news/nocturne-finale-stephen-graham-ending-did-jurek-die-1235238577/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "fox news politics",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 25 Dec 2026 05:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Trump’s weed push dealt blow in legal fight led by his former impeachment lawyer",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/politics/trumps-weed-push-dealt-blow-legal-fight-led-his-former-impeachment-lawyer"
+        },
+        {
+          "title": "As DEA Judge Rejects Rescheduling Recreational Marijuana, Trump's Comments Raise Questions About Whether He Just Wants Medical Reform",
+          "source": "Marijuana Moment",
+          "url": "https://www.marijuanamoment.net/as-dea-judge-rejects-rescheduling-recreational-marijuana-trumps-comments-raise-questions-about-whether-he-just-wants-medical-reform/"
+        },
+        {
+          "title": "Cannabis Stocks Crater. Innovative Industrial Properties, Their Landlord, Already Lost 18% of Its Contracted Rent",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/cannabis-stocks-crater-innovative-industrial-034608277.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "eviction",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Thu, 24 Dec 2026 21:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Florence Pugh Has Been Quietly Dating Another British Actor",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/florence-pugh-quietly-dating-another-174233494.html"
-        },
-        {
-          "title": "Who Is Florence Pugh Dating? Finn Cole, the Quiet 2024 Romance, Engagement Rumours and What Is Actually Confirmed in 2026",
-          "source": "The Union Star",
-          "url": "https://www.theunionstar.com/who-is-florence-pugh-dating/"
-        },
-        {
-          "title": "Florence Pugh Keeps Finn Cole Relationship Private in 2026",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/florence-pugh-finn-cole-relationship"
-        }
-      ],
-      "previousRank": 1,
-      "rankChange": -8,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "500+",
-      "previousTrafficValue": 500
-    },
-    {
-      "title": "brooke shields",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Thu, 24 Dec 2026 21:10:00 -0800",
+      "publishedAt": "Fri, 25 Dec 2026 05:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Brooke Shields Posts Christmas Eve Photo with 2 Daughters, Husband Chris Henchy Absent After Hamptons Arrest",
-          "source": "People.com",
-          "url": "https://people.com/brooke-shields-christmas-eve-photo-with-daughters-husband-chris-henchy-absent-after-arrest-12413422"
+          "title": "Detroit narrows access to free eviction lawyers as funding falls short",
+          "source": "Detroit Free Press",
+          "url": "https://www.freep.com/story/news/local/michigan/detroit/2026/12/25/detroit-adds-restrictions-to-get-free-legal-help-during-an-eviction/93351527007/"
         },
         {
-          "title": "Exclusive | Brooke Shields’ producer husband Chris Henchy arrested for DWI in the Hamptons",
-          "source": "Page Six",
-          "url": "https://pagesix.com/2026/12/15/celebrity-news/brooke-shields-producer-husband-chris-henchy-arrested-for-dwi-in-the-hamptons/"
+          "title": "🏠 Rights? Whose rights?",
+          "source": "Outlier Media",
+          "url": "https://outliermedia.org/newsletter/rights-whose-rights/"
         },
         {
-          "title": "Brooke Shields’ Husband Chris Henchy Missing From Family Christmas Eve Photo Amid Hamptons DWI Arrest",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/brooke-shields-husband-chris-henchy-214620525.html"
+          "title": "Detroit narrows access to free eviction lawyers as funding falls short",
+          "source": "Outlier Media",
+          "url": "https://outliermedia.org/detroit-eviction-help-lawyers-right-to-counsel/"
         }
       ],
       "previousRank": null,
@@ -336,30 +293,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "শাহরুখ খান",
+      "title": "hank williams jr fan prayers",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Fri, 25 Dec 2026 05:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Prayers pouring in for country music legend Hank Williams Jr. Here’s why",
+          "source": "PennLive.com",
+          "url": "https://www.pennlive.com/entertainment/2026/12/prayers-pouring-in-for-country-music-legend-hank-williams-jr-heres-why.html"
+        },
+        {
+          "title": "Walter Richard Willey Obituary Dec 16, 2026",
+          "source": "McMillan Mortuary",
+          "url": "https://www.mcmillanmortuary.com/obituaries/walter-willey"
+        },
+        {
+          "title": "Hank Williams Jr. Mourns the Death of a Man Who Once Saved His Life",
+          "source": "Taste of Country",
+          "url": "https://tasteofcountry.com/hank-williams-jr-mourns-friend-death-ajax-peak-fall/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "sheikh hasina possible return bangladesh",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 24 Dec 2026 22:10:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Fri, 25 Dec 2026 06:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "রেমিট্যান্স যোদ্ধাদের দেশে মানব পাচারের কলঙ্ক",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/opinion/news/bd/1701777.details"
+          "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/why-is-sheikh-hasinas-planned-return-bangladesh-contentious-2026-12-25/"
         },
         {
-          "title": "ভোর থেকে শুরু শাহরুখ উন্মাদনা, প্রথম দিনেই বড় আয়ের পথে ‘কিং’",
-          "source": "SAMAKAL",
-          "url": "https://samakal.com/entertainment/article/389999/%E0%A6%AD%E0%A7%8B%E0%A6%B0-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A6%B0%E0%A7%81%E0%A6%96-%E0%A6%89%E0%A6%A8%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%A8%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A5%E0%A6%AE-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%87-%E0%A6%AC%E0%A7%9C-%E0%A6%86%E0%A7%9F%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%A5%E0%A7%87-%E2%80%98%E0%A6%95%E0%A6%BF%E0%A6%82%E2%80%99"
+          "title": "Sheikh Hasina's New Homecoming Plan Despite Death Sentence, Awami League Preps Mass Welcome",
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/world-news/sheikh-hasinas-new-homecoming-plan-bangladesh-despite-death-sentence-awami-league-plans-mass-welcome-12512619"
         },
         {
-          "title": "তিন বছর পর বড়পর্দায় শাহরুখ, ‘কিং’-এর প্রথম শো ঘিরে ভক্তদের উন্মাদনা",
-          "source": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/entertainment/2026/12/24/1342924"
+          "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return"
         }
       ],
       "previousRank": null,
@@ -369,30 +359,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "০৫",
+      "title": "আইএফআইসি ব্যাংক",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Thu, 24 Dec 2026 21:40:00 -0800",
+      "publishedAt": "Fri, 25 Dec 2026 06:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "পিএসসির অধীন নন–ক্যাডারে বড় নিয়োগ, পদ ৯৮৮",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/chakri/employment/b0racg75a5"
+          "title": "হঠাৎ আইএফআইসি ব্যাংকের জরুরি বার্তা",
+          "source": "RTV News",
+          "url": "https://rtvonline.com/economy/bank-insurance/423430"
         },
         {
-          "title": "নন-ক্যাডার পদে বড় নিয়োগ বিজ্ঞপ্তি, আবেদন শুরু ৩০ ডিসেম্বর",
-          "source": "www.news24bd.tv",
-          "url": "https://www.news24bd.tv/details/311389"
-        },
-        {
-          "title": "নন-ক্যাডারে পিএসসির বিশাল নিয়োগ বিজ্ঞপ্তি প্রকাশ",
+          "title": "গ্রাহকদের জন্য জরুরি বার্তা, আইএফআইসি ব্যাংকের তিন সেবা বন্ধ",
           "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/psc/288132"
+          "url": "https://thedailycampus.com/economics-business/288977"
+        },
+        {
+          "title": "৬ ঘণ্টা বন্ধ থাকবে আইএফআইসি ব্যাংকের কার্ড",
+          "source": "thenews24.com",
+          "url": "https://www.thenews24.com/trade/news/98718"
         }
       ],
       "previousRank": null,
@@ -402,30 +392,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "11",
+      "title": "বিমানবন্দর",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 24 Dec 2026 21:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 25 Dec 2026 06:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Bus services to 11 districts resume through Gopalganj",
-          "source": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/nation/428529/bus-services-to-11-districts-resume-through"
-        },
-        {
-          "title": "Gopalganj unrest pushes travellers from highways to crowded Sadarghat launches",
+          "title": "শাহজালালে সোয়াট মোতায়েন, প্রস্তুত ৪ প্রিজনভ্যান",
           "source": "bdnews24.com",
-          "url": "https://bdnews24.com/bangladesh/a7o6u6ngbq"
+          "url": "https://bangla.bdnews24.com/politics/0mpm1ibd3e"
         },
         {
-          "title": "BIWTC Vessels Remain Idle at Docks as Road Blockade Cuts Off Connectivity Between Capital and Southern Bangladesh",
-          "source": "The Daily Inqilab",
-          "url": "https://en.dailyinqilab.com/five-day-highway-blockade-disrupts-dhaka-southern-bangladesh-connectivity-as-biwtc-keeps-operational-passenger-vessels-idle/"
+          "title": "ভারত থেকে আসা ফ্লাইটে বিশেষ নজর, ৩১ ডিসেম্বর পর্যন্ত সতর্কতা বিমানবন্দরে",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828224/%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A6%BE-%E0%A6%AB%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%9F%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B7-%E0%A6%A8%E0%A6%9C%E0%A6%B0-%E0%A7%A9%E0%A7%A7-%E0%A6%A1%E0%A6%BF%E0%A6%B8%E0%A7%87%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%B0"
+        },
+        {
+          "title": "শাহজালাল বিমানবন্দরে সোয়াট মোতায়েন, প্রস্তুত প্রিজনভ্যান",
+          "source": "Jugantor",
+          "url": "https://www.jugantor.com/national/1204114"
         }
       ],
       "previousRank": null,
@@ -435,30 +425,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "four banks nagad cyber breach",
+      "title": "nusrat faria",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 24 Dec 2026 21:00:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 25 Dec 2026 05:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "14 entities named for inspections, not necessarily hit by cyberattacks, BB clarifies",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/economy/banking/bb-shares-names-14-entities-including-banks-and-nagad-hit-cyberattacks-1640201"
+          "title": "Nusrat Faria opens up about her Bangkok trip and rumours of being offloaded",
+          "source": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/entertainment/wku9soifr0"
         },
         {
-          "title": "Krishi Bank recovers only 5% of stolen funds, NRB Bank retrieves 90%",
-          "source": "Daily Times Of Bangladesh",
-          "url": "https://tob.news/krishi-bank-recovers-only-5-of-stolen-funds-nrb-bank-retrieves-90/"
+          "title": "Nusrat Faria barred from flying to Bangkok from Shahjalal Airport",
+          "source": "Jagonews24",
+          "url": "https://www.jagonews24.com/en/entertainment/news/99982"
         },
         {
-          "title": "Cyber Alert Disrupts 34 Bangladesh Banks",
-          "source": "varindia",
-          "url": "https://www.varindia.com/news/cyber-alert-disrupts-34-bangladesh-banks"
+          "title": "Nusrat Faria says she missed flight, denies being stopped at airport",
+          "source": "en.bd-pratidin.com",
+          "url": "https://en.bd-pratidin.com/showbiz/2026/12/25/75283"
         }
       ],
       "previousRank": null,
@@ -468,30 +458,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "হাসপাতাল",
+      "title": "চীন",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 24 Dec 2026 20:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Fri, 25 Dec 2026 05:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "হাসপাতাল ঠাসা রোগীতে, বিদ্যালয় নদীতে",
-          "source": "Shomoyer Alo",
-          "url": "https://www.shomoyeralo.com/news/403526"
+          "title": "চীন থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করলো বাংলাদেশ",
+          "source": "BBC",
+          "url": "https://www.bbc.com/bengali/articles/c64ggp3yjl2yo"
         },
         {
-          "title": "কারাগারে অসুস্থ হাজতির হাসপাতালে মৃত্যু, পরিবারের অভিযোগ ‘জানানো হয়নি’",
-          "source": "newsg24",
-          "url": "https://www.newsg24.com/bangladesh-news/248028/"
+          "title": "চীনের সঙ্গে যুদ্ধবিমান কেনার চুক্তি সাধারণ কোনো চুক্তি নয়: রিজভী কবির রিজভী",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828158/%E0%A6%9A%E0%A7%80%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A6%BE%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3-%E0%A6%95%E0%A7%8B%E0%A6%A8%E0%A7%8B"
         },
         {
-          "title": "বরিশাল কারাগারে হাজতির মৃত্যু, ক্ষুব্ধ পরিবার",
-          "source": "দৈনিক এদিন",
-          "url": "https://dailyadin.com/cuntry/35718"
+          "title": "হাসিনার ফেরা জল্পনায় চিন্তার ভাঁজ? আগেভাগে চিন থেকে যুদ্ধবিমান কিনছে বাংলাদেশ, আজই স্বাক্ষর চুক্তিতে | Hindustan Times Bangla",
+          "source": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/bangla/astrology/amid-hasina-s-home-coming-speculations-bangladesh-buys-j10-fighter-aircraft-from-china-signs-deal-today-271798095404363.html"
         }
       ],
       "previousRank": null,
@@ -501,30 +491,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "স্বর্ণের দাম",
+      "title": "jumanji open world",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Thu, 24 Dec 2026 19:50:00 -0800",
+      "publishedAt": "Fri, 25 Dec 2026 05:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "দুই দফা কমার পর বাড়ল সোনার দাম",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/business/u5g70y44a0"
+          "title": "UK-Ireland box office preview: ‘Jumanji’, ‘Angry Birds’ challenge ‘Dunesday’ at Christmas",
+          "source": "Screen Daily",
+          "url": "https://www.screendaily.com/news/uk-ireland-box-office-preview-jumanji-angry-birds-challenge-dunesday-at-christmas/5223676.article"
         },
         {
-          "title": "স্বর্ণের দামে বড় লাফ, ভরিতে দাম কত?",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828078/%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%AC%E0%A7%9C-%E0%A6%B2%E0%A6%BE%E0%A6%AB-%E0%A6%AD%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%95%E0%A6%A4"
+          "title": "‘Jumanji: Open World’ Review: Snipe Hunt of a Safari",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/arts-culture/film/jumanji-open-world-review-snipe-hunt-of-a-safari-0de92b80"
         },
         {
-          "title": "Gold Price Prediction: বছর শেষের আগে আরও সস্তা হবে সোনা ? জেনে নিন বিশেষজ্ঞদের মতামত",
-          "source": "News18 Bengali",
-          "url": "https://bengali.news18.com/photogallery/business/gold-price-prediction-will-gold-become-more-cheaper-at-the-end-of-2026-know-experts-opinion-dc-3006701.html"
+          "title": "‘Jumanji: Open World’ to hit Star Cineplex on Christmas Day",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/culture/tv-film/news/jumanji-open-world-hit-star-cineplex-christmas-day-4368581"
         }
       ],
       "previousRank": null,
@@ -534,30 +524,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "coloros",
+      "title": "marvel avengers secret wars",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Thu, 24 Dec 2026 19:40:00 -0800",
+      "publishedAt": "Fri, 25 Dec 2026 04:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "OPPO Reno 17 和 Reno 17 F 全球上市",
-          "source": "mobidevices.com",
-          "url": "https://mobidevices.com/zh/oppo-reno-17-global"
+          "title": "RDJ's Secret Wars Tease Reveals Over 75 Heroes That Could Appear in the Avengers: Doomsday Sequel",
+          "source": "ComicBook.com",
+          "url": "https://comicbook.com/movies/news/rdjs-secret-wars-tease-reveals-over-75-heroes-that-could-appear-in-the-avengers-doomsday-sequel/"
         },
         {
-          "title": "四款热门机型动态人像横评：奔跑回头大笑的瞬间，哪台手机留得住",
-          "source": "新浪网",
-          "url": "https://www.sina.cn/gc/article/nkfhprx7337334.html"
+          "title": "Avengers: Doomsday's Robert Downey Jr. Shares Christmas Hero Checklist; Does It Tease Secret Wars Returns?",
+          "source": "ComicBookMovie.com",
+          "url": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-robert-downey-jr-shares-christmas-hero-checklist-does-it-tease-secret-wars-returns-a231692"
         },
         {
-          "title": "OPPO 发布配备7,000mAh 电池、120Hz AMOLED 屏幕和5000 万像素潜望式摄像头的中端手机",
-          "source": "Notebookcheck CN",
-          "url": "https://www.notebookcheck-cn.com/OPPO-7-000mAh-120Hz-AMOLED-5000.1487645.0.html"
+          "title": "5 Biggest Problems Marvel Needs To Fix For Avengers: Secret Wars And Beyond",
+          "source": "Looper",
+          "url": "https://www.looper.com/2354934/marvel-problems-fix-avengers-secret-wars-beyond/"
         }
       ],
       "previousRank": null,
@@ -567,30 +557,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "শিক্ষা",
+      "title": "england cricket team",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 24 Dec 2026 19:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 25 Dec 2026 04:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সব শিক্ষার্থীকে নতুন বইয়ের সঙ্গে হোমওয়ার্ক দিলেন প্রধানমন্ত্রী",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/the-prime-minister-gave-homework-to-all-students-along-with-their-new-books-394565"
+          "title": "England enter Boxing Day Test match against South Africa eyeing series victory after 'year of complete convulsion'",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/cricket/news/13626927/england-enter-boxing-day-test-match-against-south-africa-eyeing-series-victory-after-year-of-complete-convulsion"
         },
         {
-          "title": "পাঠ্যপুস্তক বিতরণ উৎসব-২০২৭-এর উদ্বোধন প্রধানমন্ত্রীর | শিরোনাম | বাংলাদেশ সংবাদ সংস্থা (বাসস)",
-          "source": "Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/news-flash/372951"
+          "title": "England’s Wanderers win shows power of active coaching and an evolution of Bazball | Simon Burnton",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/21/cricket-south-africa-england-first-test-wanderers-coaching-cricket"
         },
         {
-          "title": "নতুন শিক্ষাবর্ষে পুরোনো বই পেল চরাঞ্চলের শিশুরা",
-          "source": "SAMAKAL",
-          "url": "https://samakal.com/whole-country/article/390130/%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%AA%E0%A7%81%E0%A6%B0%E0%A7%8B%E0%A6%A8%E0%A7%8B-%E0%A6%AC%E0%A6%87-%E0%A6%AA%E0%A7%87%E0%A6%B2-%E0%A6%9A%E0%A6%B0%E0%A6%BE%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A6%BF%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A6%BE"
+          "title": "England’s top seven overseas victories I have seen and where Wanderers Test ranks",
+          "source": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/cricket/2026/12/22/england-top-overseas-wins-i-saw-ranking-first-test/"
         }
       ],
       "previousRank": null,
@@ -600,30 +590,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "nothing phone 4c specifications",
+      "title": "বড়দিন",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 25 Dec 2026 04:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Nothing Phone (4c) to launch next week, design teased - GSMArena.com news",
-          "source": "GSMArena.com",
-          "url": "https://www.gsmarena.com/nothing_phone_4c_to_launch_next_week_design_teased-news-76049.php"
+          "title": "বড়দিনে পৃথিবী সাজে কত রঙে, দেখুন ১২টি ছবি",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/lifestyle/travel/gbuv82tkne"
         },
         {
-          "title": "Nothing to launch Phone 4c for under ₹25K buyers in India on Dec 28",
-          "source": "The Hindu",
-          "url": "https://www.thehindu.com/sci-tech/technology/gadgets/nothing-to-launch-phone-4c-for-under-25k-buyers-in-india-on-dec-28/article71852139.ece"
+          "title": "আলোয় বর্ণিল গির্জা, বড়দিনের আনুষ্ঠানিকতা শুরুর অপেক্ষা",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/1r2cowqu8r"
         },
         {
-          "title": "Leak reveals 7 Nothing phones in the works for 2027, including 2 CMF models",
-          "source": "Android Authority",
-          "url": "https://www.androidauthority.com/nothing-cmf-2027-smartphone-lineup-leak-3748588/"
+          "title": "যিশুখ্রিষ্টের শিক্ষা ও আদর্শ বিশ্ববাসীকে আলোর পথ দেখাবে",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/presidents-greetings-to-the-christian-community-on-christmas-394640"
         }
       ],
       "previousRank": null,
@@ -633,30 +623,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "আসিফ নজরুল",
+      "title": "নরেন্দ্র মোদী",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 24 Dec 2026 19:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 25 Dec 2026 04:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সালাহউদ্দিন ভাই আমাকে বিএনপিতে যাওয়ার প্রস্তাব দিয়েছিলেন: আসিফ নজরুল",
-          "source": "CNI | CREATIVE NEWS INTERNATIONAL",
-          "url": "https://cniasia.news/post-details/208681"
+          "title": "এনডিএ সংসদীয় দলৰ বৈঠক : মহিলা সংৰক্ষণ আইন আৰু বাণিজ্য চুক্তিৰ বাবে প্ৰধানমন্ত্ৰীক অভিনন্দন",
+          "source": "ETV Bharat",
+          "url": "https://www.etvbharat.com/as/bharat/prime-minister-narendra-modi-felicitated-at-nda-parliamentary-party-meeting-over-womens-quota-trade-deals-ass26122401552"
         },
         {
-          "title": "‘বিএনপির পক্ষ থেকে দলীয় সরকারে যোগ দেওয়ার প্রস্তাব পেলেও প্রত্যাখ্যান করেছি’: আসিফ নজরুল",
-          "source": "swadhindesh.com",
-          "url": "https://swadhindesh.com/?p=18809"
+          "title": "বেংগালুৰুত ‘মাথ্ৰু শক্তিগে অভিৱন্দনে’ অনুষ্ঠানত ভাষণ দিয়ে প্ৰধানমন্ত্ৰী মোডীয়ে*",
+          "source": "NarendraModi.in",
+          "url": "https://www.narendramodi.in/asm/prime-minister-narendra-modis-message-during-mathru-shakthige-abhivandhane-in-bengaluru"
         },
         {
-          "title": "শেখ হাসিনার ফেরার ঘোষণায় আসিফ নজরুলের মুখে নতুন সুর",
-          "source": "OTN Bangla",
-          "url": "https://otnbangla.com.au/news/85431"
+          "title": "Zee 24 Ghanta. . PM Modi | 'কংগ্রেসকে কখনো ক্ষমা করবে না কর্ণাটকের মহিলারা' | Zee 24 Ghanta\n #zee24ghanta #pmmodi #congress #rahulgandhi #womenempowerment",
+          "source": "Facebook",
+          "url": "https://www.facebook.com/Zee24Ghanta/videos/pm-modi-%E0%A6%95%E0%A6%82%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%95%E0%A7%87-%E0%A6%95%E0%A6%96%E0%A6%A8%E0%A7%8B-%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%AE%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%BE%E0%A6%9F%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%B9%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A6%BE-zee-24-ghanta-zee24ghanta/1653730652624206/"
         }
       ],
       "previousRank": null,
