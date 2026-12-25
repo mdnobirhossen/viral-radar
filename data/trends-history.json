@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-25T00:37:28.620577+00:00",
+  "updatedAt": "2026-12-25T07:01:16.816850+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 32,
   "snapshots": [
-    {
-      "timestamp": "2026-12-18T01:58:20.148249+00:00",
-      "trends": [
-        {
-          "title": "servicio de control de inmigración y aduanas",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "keenan allen",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "khalil mack",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "san francisco",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "john harbaugh",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "hilary duff",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "wisconsin volleyball",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "mccaffrey",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "hillary duff",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "keandre lambert-smith",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "mitchell starc",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "রিয়াল মাদ্রিদ",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "benfica vs c.d. tondela",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "গ্রেনেড",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "andriy lunin",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "maryam nasim",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "দৈনিক যুগান্তর",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "ajax amsterdam vs getafe standings",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "video",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "বাংলাদেশের শিক্ষামন্ত্রী",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-18T07:59:55.825332+00:00",
       "trends": [
@@ -4641,6 +4496,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-25T07:01:16.816850+00:00",
+      "trends": [
+        {
+          "title": "bowl game",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "nintendo",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "celine dion",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "jorge ortiz de pinedo",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "power outage nyc",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "fireworks",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "miami heat dancer collapse",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "gabriel iglesias",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "florence pugh",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "brooke shields",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "শাহরুখ খান",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "০৫",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "11",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "four banks nagad cyber breach",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "হাসপাতাল",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "স্বর্ণের দাম",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "coloros",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "শিক্ষা",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "nothing phone 4c specifications",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "আসিফ নজরুল",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
         }
       ]
     }
