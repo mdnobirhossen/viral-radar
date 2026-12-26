@@ -1,16 +1,226 @@
 {
-  "updatedAt": "2026-12-26T14:49:27.480527+00:00",
+  "updatedAt": "2026-12-26T19:21:29.823357+00:00",
   "source": "Google News RSS",
   "items": [
     {
       "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "5 NHL Prospects to Watch at the 2027 World Junior Championships - Bleacher Report",
-      "summary": "5 NHL Prospects to Watch at the 2027 World Junior Championships Bleacher Report",
-      "source": "Bleacher Report",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQm1oek1adV9FRDNNS1gzOXU1dktzWGFLUGR4MW9Zb3dQUENRNzl2UmFRa0d0SXdQSjI2bXA3UVlKXzZPOG5hMWlOdF9JS3ZPakVEMDNyS2l5ZDJUZkdRMEt5RVh3WXZFdnoxZjlqTFBCam1lWW1DMGcyLVI5ZUFoZmhHaEstcWJlQm81Znh0NTg4X3pzc0RzdWgzRWlYUTg?oc=5",
-      "publishedAt": "2026-12-26T14:26:15+00:00"
+      "title": "Cox Plate Win Named World Pool Moment of the Year - BloodHorse",
+      "summary": "Cox Plate Win Named World Pool Moment of the Year BloodHorse",
+      "source": "BloodHorse",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVWZ2RDc5bWNVaWt2RW5fOUF0LV8wb3NtVlBkb3cxUTN5cDgxWnlJb185OVdveTZHb3p3VFRmYW5ac24tLTktZWZEWWFMemx4S0YxN3ZwdnBpaTN5X3lLZldtdXZMelZQX3BPbVU4OU4wTVpCbEhPcUpzNWpsb3RjdlZ6R045QnlhN21nY2Z3Zk15cjJTS1ZYaDQwTTFnLXAxQUhCN1JMM1Q?oc=5",
+      "publishedAt": "2026-12-26T19:00:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "2026 FIDE World Rapid Championship Day 1: Sarana Leads On Perfect 5/5, 4-Way Tie In Women's - Chess.com",
+      "summary": "2026 FIDE World Rapid Championship Day 1: Sarana Leads On Perfect 5/5, 4-Way Tie In Women's Chess.com",
+      "source": "Chess.com",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUnpOS3JfckZtT05CbnBNRGxkVWUyX2VQWXREazg2QXVqSXJNVlZqVnBJNTZEVmhhSjNhUzJ6WmxCRHZUOUpmMjJwWGFpN0ctTHNsNFdfUU9wOVdUNHZTZUZUNXcwZ3h5WTg5dUlCZjVOMUQ1WHhOMnZBcU41OUhLOGFrVDk?oc=5",
+      "publishedAt": "2026-12-26T18:51:34+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "NFL World Is In Agreement: Packers Should Move On From Matt LaFleur - Yahoo Sports",
+      "summary": "NFL World Is In Agreement: Packers Should Move On From Matt LaFleur Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeVJwdlJISkRPamxDS2NKbHJQdGlOQmNZUUZpeU9LbjI0NVNsZTJTVUVqY3dXWXk5dHJKUmMtTTFCTzRZbWtCcUpKYnlDQ3dXdXVRMk50VFdjREhPWEhQemgyQ0RscEVVbXNXRGUwYUgtV050b09FWmNKRFRZMG5ZYWlwR3FTb2kzcndXUTdB?oc=5",
+      "publishedAt": "2026-12-26T18:50:51+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Real-World Data Profile Early Delgocitinib Users in CHE Registry - The American Journal of Managed Care",
+      "summary": "Real-World Data Profile Early Delgocitinib Users in CHE Registry The American Journal of Managed Care",
+      "source": "The American Journal of Managed Care",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWlFqTy1SdTdDdU5KUkVLZkVOZ0NHZUx0ekdsdi11Um9XWVhYTU5vOG5aZlFhYlJrWEtnNG1VVWpUaThtdnY3MEFIczZBT2ZTNVVlaGx6RnpWQW9KRW1LbmpINmRlXy1PR3lSX2V0cVBuRGZNYU5GLUdoYUZxWTNPV0cyQ1dZSV9nQlRMdDNhUVdBMDdB?oc=5",
+      "publishedAt": "2026-12-26T18:50:36+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Agent issues statement defending Packers LB Zaire Franklin - NBC Sports",
+      "summary": "Agent issues statement defending Packers LB Zaire Franklin NBC Sports Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai CNN Zaire Franklin's Tackle of Kyle Monangai to Be Reviewed by NFL After RB's Injury in Packers-Bears Bleacher Report Bears call out Packers LB Zaire Franklin for ‘dirty’ play that injured RB Kyle Monangai - The Athletic The New York Times Packers' Zaire",
+      "source": "NBC Sports",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE5rcUNXYXUya2Yyc2NRdDltcGx3QWF2OTFVeW9zbURXcVpUWlN0eVRWUEJCSElZRVBhd192STRFUm9NaHNGS0Z4WDVRSDVIV2RHY1pfMjZVVS1DRjl1OEt0NWVTcDM4Q0R6WkZob1hzMWp3S2Z6TWxRdjcwd01JM3ZjSjc2cEFMSUpLX0EtVkQ2RmVLd21FQzJJOHpCRnB6SHVNbE9wWnFZR3VTM2FVcE1TZE9RTFkxa2VZXw?oc=5",
+      "publishedAt": "2026-12-26T18:45:02+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Blueface's Ex Jaidyn Alexis Leaks Texts, Calls Him & His Mom 'Disgusting' - TMZ",
+      "summary": "Blueface's Ex Jaidyn Alexis Leaks Texts, Calls Him & His Mom 'Disgusting' TMZ Blueface’s Christmas Livestream Gets Awkward As Daughter Makes Surprising Claim About Jaidyn Alexis NDTV Sports Blueface’s Christmas fight: Who threw the first punch? Rolling Out Blueface's Daughter Makes Surprising Claim About His Ex Jaidyn Alexis, 'Kissing Somebody Else...' BollywoodShaadis Jaidyn Alexis’ Christmas Fight Prompts Blueface ",
+      "source": "TMZ",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaUlmWUpPYV9IbVMycE1PemNxa09JQUQ1TEYzWVR6VFJLbHF5T25iYlItR19lTGFDQk9PTmFmY1h1M0ptRTZldXJkdlVuOFVuRnBjLTlCdWJTOTVYY0F0aThBM2w2LUlpR2g1YTN5YWRYWU11bmlabjBFS2JpNEJCelptNFJZOXdLeTBGSE5JMTNpT2Faelh5LU40cms?oc=5",
+      "publishedAt": "2026-12-26T18:26:44+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top - The Hollywood Reporter",
+      "summary": "‘Jumanji: Open World’ Roars to $25M Christmas Opening Day Record as ‘Doomsday’ Stays on Top The Hollywood Reporter",
+      "source": "The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNb3g3bExhNjducGNyaW5DWmgxOEVkel9Tc0ZNcGszdjVOT0haOWRXblZUSHNQX3NVam9UWmQ1b2NVV1N6Q3ZBVGNiNGlBNmdJMEtIQXlYRGRhX3djaF9uTjE0N2FWbE5lbERRRkVCblJlcTBhS3l3WlVTNGM1T0JfN3RlMEFqazVyQy02ZVdhQ0k5ZnBDbV8tWTlaZTlGZTZBbHFHQ3lBOVkxR2Q3X0x2WXJwNEtKYWpCeDAxTERkOA?oc=5",
+      "publishedAt": "2026-12-26T18:22:44+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Sixteen schools meet in Istanbul: World Schools Team Championship 2026 Grand Final begins - FIDE",
+      "summary": "Sixteen schools meet in Istanbul: World Schools Team Championship 2026 Grand Final begins FIDE",
+      "source": "FIDE",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTkx0ZFhQdDJxY1NoeFE5YjNpR05UNW5nUklxLXV4MGp4Sm5lNTJZZUdQWnpVV0VaMUZfRnJQOXpmZ1V2dDlyMzhqNFNoT1IyYlNPd1BHYWgxSkFQeS1KbGNNZS0ySE9JZGFRVWlzanBHN1lCcFFyZzUta0taWmdVcWZlY2RlenRFaW1EdWZYQXdnclVRdzJRUjUyeDhCbVgyQ0lsVlVTRTBBeDY0dTdR?oc=5",
+      "publishedAt": "2026-12-26T18:18:19+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Unsafe Food Kills 1.5 Million People a Year. Poor Diet Is Linked to 7 Million More. What Would a Project 2027 for the World Look Like? - Marler Blog",
+      "summary": "Unsafe Food Kills 1.5 Million People a Year. Poor Diet Is Linked to 7 Million More. What Would a Project 2027 for the World Look Like? Marler Blog",
+      "source": "Marler Blog",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSC1wVDB4WGhteUE3aTdMSU05dVZfMkxSaXBFUlBHZF9VTmJxekFRMVppeFRnZmdYbi1UUWFLRkRLWHhzMi1zdWd5aTUtQ0N4cnpzUEFMREJaTlJwZ0lhamcxVUwwVE5xUEZESFZkX0I5UlJUdGFFTUtSVzhoSGtGZkE5ZnhWZkNnWjQwOTJqczRUZ2JtSVE0LVJFWXNhZFZicGlaQmMxTWtQOFF5cTRnSFZmaVludnBLRTBKWXRmV1JHMGxwRnlKSUtJQnFsZ2dTdm5SMmNqeHREcVN2R2s5NlpXUkhLVTduM0VEenhNYVFGX3dZWmNJQTZjRmhGUQ?oc=5",
+      "publishedAt": "2026-12-26T18:16:41+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Brooklyn mom, dad, two brothers die in upstate NY crash before Christmas - Gothamist",
+      "summary": "Brooklyn mom, dad, two brothers die in upstate NY crash before Christmas Gothamist 4 killed heading home to Brooklyn after son's wrongful arrest in Lewis County ABC7 New York New York family killed in car crash while driving wrongly accused son home from jail NBC News Son loses parents, brothers in NY crash before Christmas: NYSP PIX11 Wrongfully accused man killed in NY car crash, hours after being freed NJ.com",
+      "source": "Gothamist",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTGVERlJHcExGOExYbTdTQm02Qm14RkZ1WUprZ3pRZFlBUEU0SUZNc0xOdFFJdFIyOGRSc1NlRVVkNVh1TVlJOFU0RFg5RFg5UHZwY3JEVU5NVmVpOC1qZVk5VzhuQ2tBeFYzVlYxbFIzd2VHMDI0dE43RlRpTFpPbngwaVE0YmRybnIzVFhIZXRKYXJpTFZzcjlwT2RJQQ?oc=5",
+      "publishedAt": "2026-12-26T18:09:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Dallas Stars Prospects to Watch at the World Junior Championships - Yahoo Sports",
+      "summary": "Dallas Stars Prospects to Watch at the World Junior Championships Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcXlmV0FnM1Nqamtsb2w5YzgtQWlpRndCODNWSnpCWkZhUkFVVlhZRExCY211cWZOYW9VOWNTUWNFZm5iZWo5NHBaTDVkQ0RoUUliUktNX0JlYkFXcm1leGVvYlZ5WGphcW5SaEFQU195ZS1IcnhIV3E3RkxzU0lBQm5lLTRmWnFxeUpoMUpuaVBDZS1qMThORF84Q0NDaHM?oc=5",
+      "publishedAt": "2026-12-26T17:52:05+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "20 women killed in second Nigeria stampede during Christmas food distribution - PBS",
+      "summary": "20 women killed in second Nigeria stampede during Christmas food distribution PBS",
+      "source": "PBS",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORkVJMUxzc2d4aTYxNnhMbWNBc3ZybVNMdmg1MmdzV0FvSk5mWnVtNEhoX3RHb0d5V2RSbFo3M1dGQ3RobTNpT20xamdMVTR3YUtGTGlpX1pSMGYzNjJYbGZYWFIzWGNVb2IzUlZyVUtoOHpMTUpiWmRRRlNlVXo1X1ZlSmtmYm5ubXV6YjFsUzFDeFRjTWdOTVdmYjJHZFVGTVpaY0M3OW1CTU16Rmd0TFJ3?oc=5",
+      "publishedAt": "2026-12-26T17:49:14+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World” - The Hollywood Reporter",
+      "summary": "Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World” The Hollywood Reporter",
+      "source": "The Hollywood Reporter",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdDZsNVl0WnlPUlNkQ3NkWkszMHFwTDRVT0lUMHBBWWVINmt1SlNuZnFsUHBXeDY1N3VKWW10TVdvc0l1RkI5TXZ4VTcxN1ZXTkNQZmxxYnlWdnhHbFhiZjlHal9sV2ctMVo1OUU5QnR2ZDI0REFTeG5kci0tNWdPdC02LUQ1OHlKeHpIbGpRWW8yU3JnRXhhYlREbjFYakRXMTBsS3VwMWRzNElBYXIzclQyS3FvNm00Yk5tZVpn?oc=5",
+      "publishedAt": "2026-12-26T17:44:59+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "The world’s best bad art is in Boston - The Spokesman-Review",
+      "summary": "The world’s best bad art is in Boston The Spokesman-Review",
+      "source": "The Spokesman-Review",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc3A3c0I4M2RBMndYWlhXeGJ2X0JFOHdSUHlkaXJiM3lBak9PZnZfeUZyOC1mRnpIWVlEQ3ExYmlQMFpTZERUMGVTX3Zac25fTXItUUc4WmJ6Z3l1RVB0akpzdVd1bVcxamVobFNtZEt2VTZZVldlOEp5a05QWkVmamhDQW1TTGtuM3Nj?oc=5",
+      "publishedAt": "2026-12-26T17:40:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Van Der Poel Survives Double Scare to Win Gavere World Cup - Outside Magazine",
+      "summary": "Van Der Poel Survives Double Scare to Win Gavere World Cup Outside Magazine",
+      "source": "Outside Magazine",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeFhRdTdjenhkVG5oaUUxMHZSZmpuVEZDanoyZEsxb2I0b0VrX2d3ejdIbjZ1LTFoM1hiU2VtQXFxMGZtSUx4dHZRdTRDYldmdGViNjh5LWtqWGkyb1ViMnJ1OU92c3o3UVIyUEI2Nzh6MURWc3E5RHFpMG9qRDJrNFU5cGZyakQwc3ZOdFEtd2poa0tKWmhVUXF4WTB0NmlTaFZ6Zw?oc=5",
+      "publishedAt": "2026-12-26T17:38:41+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts - AP News",
+      "summary": "Weekend pause in violent storms as skies reload for early week impact on East and West coasts AP News Next storm system looks to bring more rain, winds to New England on Monday The Boston Globe DC Weather: Flood and winter storm watches issued ahead of powerful coastal storm WJLA Northeast Faces Heavy Rain and Some Snow on the Heels of Holiday Storm The New York Times Super El Niño-fueled nor'easter targets 60M+ with",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTFp1X3R5cktqd3M2SkNlbjRjd19nWjZEQlRBcndGOFRnb21xZGFDSk9Iek9zWlN6VXBjUkEtM3Y2ejFZMXhDdTZVNVFzUGRKNlNIeXVNT1A5RDQ1UnBhM3FFdUxNQnFSMktVd2tKV2VKbElWbl9UeWdsN0xPUjN4Z1pXMktSRHZr?oc=5",
+      "publishedAt": "2026-12-26T17:37:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "2026 Is the Year Video Games Were the World - Gizmodo",
+      "summary": "2026 Is the Year Video Games Were the World Gizmodo",
+      "source": "Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSZnYxZU1qalcyV1JZcThwUDJmNzgtbEZXdnY2R3VSZHhqWllUOVU2RlRRWU1ZOHBzaE9aX3NFVDFiQ0FPNlJTTWI0UkdlZ29WdFU0UVNCdXhfUzFDS1NOR2pURkdld0FwQ282NU5LUkdTSVpwTkFlUDI1MDczQTg?oc=5",
+      "publishedAt": "2026-12-26T17:30:22+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "বেনাপোলে আইনশৃঙ্খলা বাহিনীকে ‘কিছু নির্দেশনা’ দেবে অপরাধ ট্রাইব্যুনালের রাষ্ট্রপক্ষ - bdnews24.com",
+      "summary": "বেনাপোলে আইনশৃঙ্খলা বাহিনীকে ‘কিছু নির্দেশনা’ দেবে অপরাধ ট্রাইব্যুনালের রাষ্ট্রপক্ষ bdnews24.com যশোরে যাবে ট্রাইব্যুনালের প্রসিকিউশন, বেনাপোলে দেবে নির্দেশনা প্রথম আলো গোপালগঞ্জ ও বেনাপোল-পেট্রাপোলে পরিস্থিতি কী? BBC বেনাপোলে থমথমে পরিবেশ, হোটেলে অতিথি নিতে মানা SAMAKAL শেখ হাসিনা-কাদেরসহ শীর্ষ নেতাদের গ্রেপ্তারে নির্দেশনা দিতে বেনাপোল যাচ্ছে ১২ সদস্যের দল The Daily Ittefaq",
+      "source": "bdnews24.com",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zME5pcFlFcUpYT0poZVVzRE56ZGFFcmc2WV81Qmo4MFlOcG1iRTFUWElSdm9ueVhmQXpPTm9aTWExckFMN2wtRFkzYUk5M2owMXkzQ1huWWdRTWtGemc?oc=5",
+      "publishedAt": "2026-12-26T17:30:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Blog: Preds Prospects at the 2027 World Junior Championship - NHL.com",
+      "summary": "Blog: Preds Prospects at the 2027 World Junior Championship NHL.com",
+      "source": "NHL.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOWpINU5BcFdZbUNFemFVMTJVY0hKUzdEWlZhZUhybUNzR2FnVG1xOVd4bktlTlBLb3oxdGR4WmdZeVRleGxjc0hncklWSXdrbmc3UzIzSHYzME52YkFpWmFnT2hJdVBlV2tESTN1bG41cFBQTHc3ZEZNTWxmTTFVQkJ1d0F6SlNIb2ozX1ZZellmcTlRdTJETDZSeEtOMWNWT2tOQk00UQ?oc=5",
+      "publishedAt": "2026-12-26T17:25:32+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "নদিয়ার পুলকার দুর্ঘটনা In Bangla: Latest নদিয়ার পুলকার দুর্ঘটনা News, Photo-Galleries and Videos in Bengali - TheWall",
+      "summary": "নদিয়ার পুলকার দুর্ঘটনা In Bangla: Latest নদিয়ার পুলকার দুর্ঘটনা News, Photo-Galleries and Videos in Bengali TheWall স্কুলগাড়িকে ধাক্কা দেওয়া সেই লরিচালক পুলিশের গুলিতে নিহত SAMAKAL আঁতকে ওঠার মতো ভিডিয়ো! ২০ পড়ুয়া-সহ গাড়ি কী ভাবে চেপ্টে গেল দুই লরির মাঝখানে, ধরা পড়েছে সিসি ক্যামেরায় Anandabazar Patrika নিয়ম ভাঙাই যেন পুলকারের নিয়ম, জরাজীর্ণ যানেই প্রাণ হাতে পড়ুয়ারা! Sangbad Pratidin 'ও ড্রাইভার ছিল না, একটা খু",
+      "source": "TheWall",
+      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQT1hQclpDaFBNWEIzWTN4ZlBCTXFtYjJ1LUsxVWU1Sm1nbnhuSTJ5OFNqU1ptdG5JVjhSOFd1T2Jpdmx0WlAxT1BXeDVzQ2Roam95VU02ODZqdHp0YVVzbkVtMU9tMkZJdnNZTFNTSjd6bThwNE1STmEyM3d3VzNEMFJVT2lKWTVNVm9Vdi1iREk1SV9mdnVNV1FTSTAzYWliQnJHNUVwWmdzYkRacjJRX2xDX3FDM2l5RWtIQ01KUTdQVDJuZ2phTVdBT2QydC14UGNRbFNpN0FQNVBnNHBWejNTMWl2MUhsUkt5VFpaeXR2X2Y5a2Y4cFhfSGdkU3NLSTEzeFUwYk1tRGtBOVQwdmhuc2E0emZFSXI1bUFkanFKZnBlSXJQTFhhMEQ1ekxRYzlOSQ?oc=5",
+      "publishedAt": "2026-12-26T17:18:03+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "A list of every NHL prospect at the 2027 World Juniors - Daily Faceoff",
+      "summary": "A list of every NHL prospect at the 2027 World Juniors Daily Faceoff",
+      "source": "Daily Faceoff",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeVdEOWRwUDdFUVNWWVc5QVRYU3JlSkd0U1VtTkx0NkY0eDFqUy1VWm9sQTN1N21oeFFESVlYcTF1X29nWlZWaWxUR1pPQVZqLWdrSVZlemlLOXFhWk9rTHVpRmw1RUVRSWlZVGNnV3hWRjNxcVZkZTQ0LW4waThHNFZvaHFTZ3ktTzZCRU9OQ1JlMDVMZ21TMHdzZHEtR1Q5ZEpv?oc=5",
+      "publishedAt": "2026-12-26T16:57:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "Shah Rukh Khan King: কিং-র দৃশ্য নিয়ে আপত্তি, রাজ্যজুড়ে বিক্ষোভ, সোশ্যাল মিডিয়ায় পোস্ট করে - ABP Ananda",
+      "summary": "Shah Rukh Khan King: কিং-র দৃশ্য নিয়ে আপত্তি, রাজ্যজুড়ে বিক্ষোভ, সোশ্যাল মিডিয়ায় পোস্ট করে ABP Ananda ‘কিং’: মণ্ডপে মারপিটের দৃশ্যে দুর্গার ‘অবমাননা’, আইনি নোটিস bdnews24.com ‘শাহরুখ খান মুর্দাবাদ’ স্লোগান দিয়ে হলে ঢুকেন বিক্ষোভকারীরা Channel i Online ‘কিং’ থেকে দুর্গাপূজার দৃশ্যসহ ৮টি অংশ বাদ, শাহরুখের দুঃখপ্রকাশ bd-pratidin.com দ্বিতীয় দিনেও জয়রথ ছুটছেই, কত আয় করল ‘কিং’ Bhorer Kagoj",
+      "source": "ABP Ananda",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOck53X2JOOTJzaEpIaWh2a1l6VEZSWXZ5ci1hX3U2OVpIeTZYbXZUSVM1Q3pJSS1iQWFHQllGSWJLOWNEd24xSlVTNV9lX2xDN1hZdzhPZTRxX2FRLXREQXhJejZxbVU0QmYxcjhXbFFvcnp4SXBHZWZYRGFZcmo4eE9LNjdmNEFMdEVpT2hlTTc0QXRqcXlaRjl2VlJsLUhNenBfcXR4UWw5cnlmOUFWNDdNRXZZX19keFoyay1BUdIBxAFBVV95cUxNbHVVSWs3aGdQaWpSZ2dWZnJpbER1QlphWXNael9ycjh4d2NRc3JXdVdKTVUxZTRPQkw4Q0d1MXhYN2hDZXRrSU5tZHVYcXBsSUZiSlJhOGliVDdZejF2QUJMUW1BcTFoNER0eXFSME1Yd0haNHVWVmlLMHFiWVRtRHAwTWkxcFlIeGhIZ0ZiRGRQNHVmY3hlNFZUY0RzX1RWWVk4WGUzN3Y0SDJNWFBiRGFSM1h0ZDBwaGpkUG5IUU9ubk5N?oc=5",
+      "publishedAt": "2026-12-26T16:55:38+00:00"
     },
     {
       "platform": "Google",
@@ -20,7 +230,387 @@
       "summary": "EA-Trump Report VideoCast: US, Ukraine, and the World in 2027 EA WorldView",
       "source": "EA WorldView",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43WmRpNnAzUURSQS1EdGlHVVVkcDBrRzFEeVBVXy1Sd1U2SDZkM0Y0V1FpdTFEdEZFLWtRekUzaWY5WkJKN0FkOEFWTGlKY2xTNTRvT2huVkFDcUFEZ25iaTQ0VnpLUF9Y?oc=5",
-      "publishedAt": "2026-12-26T14:25:07+00:00"
+      "publishedAt": "2026-12-26T16:51:11+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "আওয়ামী লীগের বিক্ষোভ-সহিংসতায় ঢাকার সঙ্গে দক্ষিণের সড়ক যোগাযোগ বন্ধ - BBC",
+      "summary": "আওয়ামী লীগের বিক্ষোভ-সহিংসতায় ঢাকার সঙ্গে দক্ষিণের সড়ক যোগাযোগ বন্ধ BBC ভাঙ্গায় দিনভর কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সহিংসতা, এক্সপ্রেসওয়ে বন্ধ প্রথম আলো দিনভর উত্তপ্ত অন্তত ৬ জেলা, নিহত ১, বাস চলাচল ব্যাহত ২১ জেলায় bdnews24.com পুলিশ-বিজিবির ওপর হামলা-গুলি-নিহত: ২১ জেলায় যান চলাচল বন্ধ Bangla Tribune ভাঙ্গায় আ. লীগের হামলা-ভাঙচুর: গুলিতে নিহত ১ দ্য ডেইলি স্টার বাংলা",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ITXMxSXdhV0dnWnlQTDhDbUJBNVM3TVYxbWk5Mm92aDdaQ0FnZGlKc2xtVnAxWnBBQjBGakJsMjhxSTU0cnNyc0w1bkZkZGN6d0xZNzlSWXNORmQ3M1NB?oc=5",
+      "publishedAt": "2026-12-26T16:49:42+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger - Reuters",
+      "summary": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger Reuters Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists CNN Boko Haram kills 56 Chad soldiers near Niger border, army says BBC Boko Haram kills 56 Chadian soldiers amid surge in jihadist violence The Guardian Boko Haram attack kills dozens of Chadian soldiers NPR",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+      "publishedAt": "2026-12-26T16:47:30+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "US lawmakers increasingly warn Trump against taking military action in Cuba - Al Jazeera",
+      "summary": "US lawmakers increasingly warn Trump against taking military action in Cuba Al Jazeera U.S. warship spotted near Cuba as Trump weighs military action NBC News Lawmakers warn against military action in Cuba USA Today U.S. Navy warship spotted off Cuba as fears of a strike grow CNBC Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills WSJ",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaFp4bGJlTlN1ZzJDTkkxaTFCa0hjYm5ZUXp6ZFdlUHBXMkFYQzF3VnhfQnlibmY4dEVGSUlzcEp4MEhweFVTZVRvVjhpZWVkZXUyMGZmdG5ScDVmSW9FVlJjYzFlU2VncWZJbE94aVZlQkhFVk8ydHVQeE9lbVpVekM5dnI2ZG85V2xzYUNKNFF4VmdmV2xObFFsWFNBc1l5N2NWdHFKWmdHbGs2WmFKbmcwV1pVZXV20gG-AUFVX3lxTE92aTZEZkRjNWljeGRWY3hxbVpQMDlqYWswREFiMDdhSkhadjIxUEhtOWZETWNtZmxNd0t0dll0NHJydzNIMUJ5Zm9uZE9MMEhLMm0yRlo1Rml6MHQyUUMxeWVIdnQtLUZKS2p3dXlWcnlldW5nWm9udXJnZ19BOHJpT2N6OXN2QjZhd0Z0ZEpuaGpMcHBvaG05VDFXalduZ3hmb1g4cWRfWEVUcDJUV250RTZCbEpuMzNuemtMY1E?oc=5",
+      "publishedAt": "2026-12-26T16:47:05+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Six Eagles Set to Compete in World Juniors - Boston College Athletics",
+      "summary": "Six Eagles Set to Compete in World Juniors Boston College Athletics",
+      "source": "Boston College Athletics",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVTFWWHo0R0QtVVFYNF9uWExzMWJ0YUFqemctRzFDbnZlY3MtcWFxR25hQ3diRlpMdWR2UHl0QS1fUzkyZmVYMmNqMmh6a19kd19kWWg1OWk2LWl2Z25vZ2JRdktkV2hxQjh0NU9nNXZac25FZlFDZHhGMlhtVTdpd2hYZEpnY21nUjRSdWhDSVYtLTNIV2c?oc=5",
+      "publishedAt": "2026-12-26T16:41:15+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Trump administration warns American tourists of reported Christmas ban in Maldives - Fox News",
+      "summary": "Trump administration warns American tourists of reported Christmas ban in Maldives Fox News Maldives reassures tourists over Christmas celebrations after ban drew criticism Reuters ‘Contrary to Islamic faith’: Maldives orders Christmas festivities shut down EWTN News Trump Admin Offers US Tourists Consular Help Over Maldives Christmas Ban Newsweek Maldives bans Christmas celebrations The Telegraph",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQjRSLWk5S21yejZnUUpGbnZuTWg2Y0lwdER6M2tLd0c4WjFjbG1XcDZMbnVicFFuZzRONE1welR6cUs0NE1sQjN1ZlFWeks4TEEyRE9ISWFfOW0tckczZExUbUtibkxwazVmdU95UF9aclBuckxJaWYtS21qa09fZmp3QkNXemFNUnlqcnJxclBnYUd4WkJnNWQySlBsaFV5V3RNbGJDOFB1WFnSAbABQVVfeXFMTkpJZTZPU3pIeGZSVXFXQTVzeWgyYTVpZUl2V3BScEstZ1N6Q0tHOFZINEE4a1p1cGJzUmhnMWd5SU5TSVF0Q0RhV1YydmJsaHRIeEJSOVJSQ0RkOGxuRS1URm5YMHNLbU81NXZ1YlMwQTNpNUVpc2pLNUxRczFKOWwxVVFFUkhQcjBucERVQW1BakJ2OWMzdVZTbklCNFA0REFaSlhITThSR0RqZ254OC0?oc=5",
+      "publishedAt": "2026-12-26T16:36:45+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day - Variety",
+      "summary": "Christmas Box Office: ‘Avengers: Doomsday’ Remains No. 1 as ‘Jumanji 3’ Powers to $25.8 Million Opening Day Variety ‘Doomsday’ At $120M+ Leading Near Record Holiday Frame; ‘Jumanji’ Posts Record $25M+ Christmas Day Bow Deadline ‘Avengers: Doomsday’ Rules Over Xmas Box Office With $122 Million 2nd Weekend TheWrap ‘Doomsday’ Conquers Second-Best Christmas Eve With $24M as ‘Jumanji’ Unboxes $5M in Previews The Hollywood",
+      "source": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWm5yb29OWlh6NmxQZmZwTjFMRXVtcXdXSmRQWkl6TGxIcGVsdzRtM0ZoRkNJYVpHMER6SVpLSHVmX1ZfdTNpOEVCOHNhcDc1T1hlVnk1OGZ2U3VhNXN5czFtZUl2TjVGZ0c4TnlscVI0SnpvNkg5RkNnc0hQbnVCTGVUVi1PTWFBTFhOZGdCMTNoUE5XTXVwcWNHal9vVk1fQUFF?oc=5",
+      "publishedAt": "2026-12-26T16:35:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Why Canada Jerseys Don’t Have Maple Leaf at World Juniors - Yahoo Sports",
+      "summary": "Why Canada Jerseys Don’t Have Maple Leaf at World Juniors Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVi0tQnYxVjA3cnBOZTZKZ2RtTzFLWFB6OXU3ZXQ1MmE0NERKNi1iNWo1MjNrRV9NNjlsRW9yX1FScWFCT0FfaDdYdWhlemFkZnZGVWw2bnNxVVoyWU5JNFdOcEw3ZXVtSkNOZzNMbHZwaU5lQUJ1Yl95MHY3d0RUVVhFNzRsRTBwLW03UnJ0TkpMdw?oc=5",
+      "publishedAt": "2026-12-26T16:34:06+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Catholic bioethicists critical of new organ donation procedure - Catholic World Report",
+      "summary": "Catholic bioethicists critical of new organ donation procedure Catholic World Report",
+      "source": "Catholic World Report",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZl9QdFRuU3Q4UGVfQnNsdjFmVVdEazQzcVhPSG9UU2ZxaVl6aEtzaDlMMTFZZmQtdEJfRHg1YjI3NlhFb0d5UG1KRThtajFVbER6ck1qUHZYeGk3c2pweFEzejlrdFpjZmpvd3NubF9UQkR1cVFNVUFFYnVmYlZzV1M2MjItcHVvN005VTNQX0pqN1I3aWFXT0tDcjkyOEE5WkF0M3VkbWVTdFVUZ2xv?oc=5",
+      "publishedAt": "2026-12-26T16:31:19+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Canadiens Prospects At The World Junior Championship - Yahoo Sports",
+      "summary": "Canadiens Prospects At The World Junior Championship Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPS1ZxUUt1V1V0d2k2QWFIU1ktR3M1LUpPTGtQNl9HaTR4VDIxdDg2aHZlU2Z1RHN3UjBUOGVTbnVSS0NTLVF0NnJOUmdoSG5rRHc2SUtGTzB2OE1UalRDX2pCZ0pZZ1hfZDRMZ2ZmanJNc1ZyWmpTcWRLVmtvTWdXc0g5Tk1pd0NDN2pGbHlWSmpmWVdZMThZSHV4NENkNDQ?oc=5",
+      "publishedAt": "2026-12-26T16:30:25+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion - Good News Network",
+      "summary": "He Bought a Pool Table After Winning the Lottery—Now He’s a World Champion Good News Network",
+      "source": "Good News Network",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNFZVUlN0RXlybEphMUF0aGlSLTc5ajlzSnk1SWZ5R1h0by1QNERIYjJqZ285dUxRdDFpVklyWS05enhHcUczeDVvMnV2R2FUQktpcUFERGtZR0RJUXRIdXVpaHRZUjIwWDYtQWJIZ3ZyZHkxZVJxZXNzUGE5bmdQYUZWZnFiUHowV05tVG5GR2xZZTEyYnRmSXdEV2c3N1ctUFljTEd3eW54dw?oc=5",
+      "publishedAt": "2026-12-26T16:18:55+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "4 dead, including 3 children, in St. Pete domestic violence stabbing - Tampa Bay 28",
+      "summary": "4 dead, including 3 children, in St. Pete domestic violence stabbing Tampa Bay 28 3 young children and a woman killed in Florida apartment stabbing, police say CNN Woman, 3 children found dead at St. Petersburg apartment complex: police WFLA Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say NBC News Four killed, including three children, in stabbing in Florida ",
+      "source": "Tampa Bay 28",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQN2FUbldvMHNFOTgyYVNkYlluWFppLWxvMUc4YzNONGZOM2kxeVlMQmZBQmxaQ0lCWFA3Z2VxUTVzTFlUOXhvUlBLQThDbDY1WXN1MEY1T0p6T1V3SkwzSmpsVnN2cC1STXNiQUF1emotVzBjZXR2bjFaOTVJdzBuZlNhMDNsQ1NyRXhJaFkzR2Nsd2ZEc1cxM1NIYVlGa0ZXaHRwcERHRTFRZlpfblZTQjdfZ0h4bkh6cWRuSjlZM1FuS21mX2M4d202NA?oc=5",
+      "publishedAt": "2026-12-26T16:10:18+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "“Beyond Ridiculous” – Coco Gauff’s Ex-Coach Brutally Slams Baylor Over Signing ATP World No. 194 Amid Raging College Tennis Debate - Yahoo Sports",
+      "summary": "“Beyond Ridiculous” – Coco Gauff’s Ex-Coach Brutally Slams Baylor Over Signing ATP World No. 194 Amid Raging College Tennis Debate Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPd0ZVYjJPNkR4VFdzUy1VYmo3MnFvQmZFRVBtaGo1Mk1IbWpuYXBEWTF1aTVHN2xzMXJnUFJSaDdKSEZUOTc0ajZrekJSQ0E0MEJEUUI2UFRqSnV4NGdOcVVzRGtvXzE4SUp3WWV2eHBKZVJybS1qNWFEdDlwZ3Q1SExscFYyelRJb21iUXZvQ2lvOUtPNGZGR21RNA?oc=5",
+      "publishedAt": "2026-12-26T16:08:50+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "এনামুলের ২৩ বলে ৪৫ রানের ঝড় ছাপিয়ে জিতল হৃদয়ের ফিফটি - Somoy News",
+      "summary": "এনামুলের ২৩ বলে ৪৫ রানের ঝড় ছাপিয়ে জিতল হৃদয়ের ফিফটি Somoy News হৃদয়ের ঝড়ো ইনিংসে ফরচুনের আরেকটি জয় bdnews24.com হৃদয়ের অলরাউন্ড পারফরম্যান্সে জিতল ফরচুন Ntvbd হৃদয়ের অলরাউন্ড নৈপুণ্যে ব্লুস্টারকে হারিয়ে ফরচুনের দুইয়ে দুই Channel i Online হৃদয় ও শান্তর ব্যাটিং তাণ্ড‌বে ব্লু স্টারকে হারালো ফরচুন AmaderShomoy.com",
+      "source": "Somoy News",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IdVNyeDB5aUZhdUlmbWhmZTYzTFcyVkd5NlVqRzUySC1weURZRTNCZmN3YlM0dm9yVFYzcE0tVGJpcDVUSHR0SENBNnpibXV0Q1VzY1VuekFqMTBMTGc?oc=5",
+      "publishedAt": "2026-12-26T16:08:05+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Two crowd crushes at Christmas events in Nigeria leave dozens dead - CNN",
+      "summary": "Two crowd crushes at Christmas events in Nigeria leave dozens dead CNN Christmas food aid turns deadly: 20 women trampled at Bauchi gate, second stampede in two days in Nigeria DW.com At Least 19 Killed During Christmas Day Stampede in Nigeria The New York Times Christmas crowd crush kills at least 20 in northern Nigeria, governor says Reuters 39 dead after back-to-back stampedes for Christmas food Yahoo",
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBOUGhBQjJwVXRpRV95aTlNa3ctcVlTcHFaSFk3MmI4S25SMmg1Qk95TVQzQldfXzl6R1pmVl96eE4yVWNtN2FvTzVRVlJxMEdaUF9OdmtkcjRZTndGUGxQWE5XeVNMOFVpMlA2RXVwWGFMaklVTjRydVMtejk?oc=5",
+      "publishedAt": "2026-12-26T16:05:05+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "AHL’ers past, present and future hit ice at World Juniors - The American Hockey League",
+      "summary": "AHL’ers past, present and future hit ice at World Juniors The American Hockey League",
+      "source": "The American Hockey League",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9BSkl3TFBkemZLWU15X3V2ZFN2cnNvcFo1RDlfWVh4OWFKazN6SWc4WVpfejhKbjlMNmNNRHFPU1RPbV9vbG9kRDcxdThOZ1d6ZjlCNDdqTFFFdXlpb1ZuMzhXT0VmbFJXTl9kVjRB?oc=5",
+      "publishedAt": "2026-12-26T16:00:34+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "How Siba Mtongana brought South African food to the world - CNN",
+      "summary": "How Siba Mtongana brought South African food to the world CNN",
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1UYU9IQlNWOThsUUFqLWZxRHpxVFVJekRaTGdpN0E1OGdDd3dEMC1aTmRTNmp5aGhKcGJ6MDBxOEF0RDFBNVNaMEQ4QjlFRTFlYUo3by1xSTVEZm5jc0NVSTVPNGJSZEl0NFdN?oc=5",
+      "publishedAt": "2026-12-26T16:00:15+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Team USA Projected Lines For World Juniors Opener Vs. Germany - FloHockey",
+      "summary": "Team USA Projected Lines For World Juniors Opener Vs. Germany FloHockey",
+      "source": "FloHockey",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOR0xSb21JSk1ZNk5xbllYVS0tWmdkOHdNUGdOWGJEc0lIUzdnU0VvaFVLbTUyMTFaLW9tMXByTkVLNzBoaHpsY1BuQjc4YmdaNTR0TVRRYkRJQ0FRZGVDNUMxRlcwZ3lhTnJ0Rk1pVHRBS0w0M2Q2N1h2TnoxVERjTDl1U0MxeUZ0dENqYXgwbWh2RjR6WllScjkyTnlXWVBQN2Iw?oc=5",
+      "publishedAt": "2026-12-26T16:00:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Bild exposes how dysfunction, indecision, bad communication killed Germany’s World Cup hopes - Yahoo Sports",
+      "summary": "Bild exposes how dysfunction, indecision, bad communication killed Germany’s World Cup hopes Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmJYTGtJUkhWSWRmTG1oY3JJX2lnZ2hzU0tOb0hITlVhRkF2ZnJ3WVUtbmxtTUx1OXdZNFhMR215ampqS0hNVE8wNFVVaHZHQ1RKSlNxOVRPdlk0b18xbHpReUVSNVpwR3EtVGlvekp1RzZUSHdVelh5QjBfSGQ1RWNNWkpMWElUZFptSVRmb1RaSk5pNVNWbXRxcw?oc=5",
+      "publishedAt": "2026-12-26T16:00:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "'It’s a dire situation right now': Raman's Hollywood challenge - Politico",
+      "summary": "'It’s a dire situation right now': Raman's Hollywood challenge Politico Hollywood, labor unions and trade groups helped bankroll Raman’s inauguration events Los Angeles Times Hollywood titans poured big bucks into LA Mayor Nithya Raman’s inauguration party New York Post Hindu Prayer Marks Nithya Raman’s Inauguration As Los Angeles Mayor – Hindu Press International Hinduism Today Unions and Corporations Fund Raman Los",
+      "source": "Politico",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5BaVFpcWhtRkRwMlFCWnA1cldBTnlvY1JyWVgyZjBkWl8wQ2tQb3NCVXZ6MGFaT3J3SEw2a0RnN3ZtUXAyZldrUmE4aWRiVGQ3My1MbTJIZkpxdjZiUTRHQWNRRVFsX0p2RkZCaWNkY2F6MWdQZzJPU0d4aw?oc=5",
+      "publishedAt": "2026-12-26T16:00:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Federica Brignone Announces Final World Cup Run in Cortina - Ski Racing Media",
+      "summary": "Federica Brignone Announces Final World Cup Run in Cortina Ski Racing Media",
+      "source": "Ski Racing Media",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbzhqeDJvSEctWXFweWJ6aENYemhzclJfVTNQbXBFd0VzemN3a3FxUkl6Wnpwb0dLSTJ5cHZhaGZuQkEzQjQ2R1lMRERKWEZOWVUzbkxLWGFyTDV5Y0FNN04wUHBLQS1GSURYTmREUXA4eGdrZklvMDdwUDRFTGluWjZzSk9HaG1U?oc=5",
+      "publishedAt": "2026-12-26T15:55:03+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "College Hockey Players Take International Stage at World Juniors - College Hockey, Inc.",
+      "summary": "College Hockey Players Take International Stage at World Juniors College Hockey, Inc.",
+      "source": "College Hockey, Inc.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcC10dEQxbi1Za1hmZTJUOE1nUHhtWGlweDBHY1VJbHcyOEhPX09ULVRlaWRiVTNpWHNtRGtPY0xBVFZibEQ3Ry1OaEhuQWZITWxaelhHY1F6RVJhb3BlOWxRTFJtTzVkTDRPcVkwbDJkUnlVRHUzRzZkV2xZSTZPZThaSHRWQnJscGhCRzQtRTQzRnk5MWxYNjJicnRJSVNFbmtBbnNXMXJaQQ?oc=5",
+      "publishedAt": "2026-12-26T15:52:10+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’ - Fox News",
+      "summary": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’ Fox News NYC’s Muslim Mayor Zohran Mamdani Invokes Jesus in Christmas Message Newsweek Pro-MAGA Radio Host Gives Sharp Response to NYC Mayor Zohran Mamdani’s Holiday Message Mediaite Mamdani says workers ‘should have enough’ in Christmas message New India Abroad NYC Mayor Mamdani highlights history of 'working people' in Christmas me",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlRYeG5NNXBKTjZEMmJnY0lYZ2FfaU9PdFlyOWJodGZhSy1HOEhCYmVlV0FhYXFjdjQzVHNkUUxFVXpTakVoQ3J3anBxUGh0QjJ4Ujdhejd1R3BTc2c4cG4yV3N5SERKeWFKSEZXbnhMWkEzSzJOcVVRbFBQVTVhM2huMndNWEJzY3BKVzdrRFBRU3pnU3BIQkE0LXN3X0huam96dVJlem1nNFhfcURR0gG0AUFVX3lxTFBDU2lpdGRCQ0ItYVhEN2VYc2NHbXNNTXF2dEFuWThEcmR4Y0lLRzZQemRPV185TTl0MHdRSVpEOFhadVlGc3d2VE9tNTNrV2doM3pnOGZqb0FfWEZ2VUUzWkJSdGFvMXNSdHJDdDNLeFFPNkdqem80cnhjc3dsMksyazc0ZDA3eExpdlFneURubWJ1SnBSNmNOM0VrQ1VEa1BRa0QtU01lOS1LaWoxUEFmR1pjdA?oc=5",
+      "publishedAt": "2026-12-26T15:50:20+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Clint Eastwood’s actor daughter pays tribute to legendary movie star - The Independent",
+      "summary": "Clint Eastwood’s actor daughter pays tribute to legendary movie star The Independent Clint Eastwood’s Parallel Career as a Real Estate Developer The New York Times Francesca Eastwood and Siblings Pay Tribute to Clint Eastwood After His Death: “The Best Dad in the World” The Hollywood Reporter Goldman Sachs says these stocks are too attractive to ignore in 2027 CNBC Scott Eastwood Thanks Fans For Outpouring Of Love Fo",
+      "source": "The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUGFOSG1DSVZ5LW9yYXFNek9fTU5nbTNuWk1wN1BnMWZLbXk0ZWJta1phaUJtWnY3OXV0dnRxUmJRd3N2V0QwbnFYVlZ3SERmeHo2eVZOLVdnVm42S3lXcmUxZmdOdmpKekJEUnRMbktiM3FBRE96cVZ5ZEtNaWtsbU5ZNUs2cDNGcDVuUk5vQXRfZ0NQeVF5R0J3SHhubmE5TjZIczJ4ZG9VNDh3aEVlLWV6d1ptZTg2WlE?oc=5",
+      "publishedAt": "2026-12-26T15:42:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "World leaders SOUND THE ALARM on AI risks, advanced tech in Christmas messages - MS NOW",
+      "summary": "World leaders SOUND THE ALARM on AI risks, advanced tech in Christmas messages MS NOW",
+      "source": "MS NOW",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQV3pBTFQ1Y0xkbjVOM2NoRUZRZTVoY2RDbmdBbUY3aUpaUDZzemhRMTdBdkN4VzV0YTZ5eHlQSi1Nd2NvSDV4dm9OUVR5U2p1TWNWZkdUaDlDUllKSTFBQ0VuZzI4aWg0LXF5eDFHTkJWUWJwbFYyd1J0ZDBkdTFaZUNrTVd6Sm84WmREYjZZaUJUVnVDamNwNnFyVEZzVVFzQnZhNC1oaVZXQXJMQ2s3cE4zUUx4d3ItVjBmSkFLOHNJYXNfc0FJ?oc=5",
+      "publishedAt": "2026-12-26T15:32:28+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Islanders Prospect Captaining Team Czechia At World Junior Championships - Yahoo Sports",
+      "summary": "Islanders Prospect Captaining Team Czechia At World Junior Championships Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZGkzczJlZzVTV2RnUXg5clp3WU96Nkt0a05YUi1EanpENE8xV0Z6dTBCNTFMNldjRmpMeUY1OXpXaFpoTElJVkxIaEY0dUhiei1Pc3hVazh0T2UzQl94U1pPTFB5NkxZMGR1UmF5XzZuNlJzNmVZMW9XekN1cHp0QlpTTi1CN1NtTTRZQ1lYMEJMUnNJdTJ2OVk3bw?oc=5",
+      "publishedAt": "2026-12-26T15:32:13+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "ফেরার রাতে কেমন খেললেন নাহিদ রানা - প্রথম আলো",
+      "summary": "ফেরার রাতে কেমন খেললেন নাহিদ রানা প্রথম আলো এক ওভারে সর্বোচ্চ রান নেওয়ার রেকর্ড গড়লেন ভারতীয় ব্যাটার কালের কণ্ঠ নাহিদের ফেরার ম্যাচে হৃদের ব্যাটে রানের বন্যা Bangla Tribune মাঠে ফিরেই চোটের শঙ্কায় নাহিদ রানা NewsNow24 পাঁচ মাস পর মাঠে ফিরলেন নাহিদ রানা The Daily Ittefaq",
+      "source": "প্রথম আলো",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE95NVBYaGhFTVJGQlM0NG92WVp4ZHpSSUp0b2d5MjNqZEhSTjJyQm5aTHBCOTJDaWZLUkJEMzRpNVROUnpFcG5jeHRSZTFiTGdxanMxeHVlT0xhNkFLWmQzNk5R0gFvQVVfeXFMTlBkVnRKRjgwLXhsemUtTk5oV2s5S3AyRVV1Rl94cUdNQ0FMSW9POE5mdHZNWVNXbER4ZUJQVjQxTGpvRDBVRTI2b2FDVG9MNkxuVGNDME1ySmVxaXBsUTdoNTE2SWNWcjVpeGpFRG9Z?oc=5",
+      "publishedAt": "2026-12-26T15:31:12+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Best modifiers to choose in Escape from Tarkov's UNTAR Control guide. Analysis of most efficient upside and downside options in second season wipe of EFT - escorenews.com",
+      "summary": "Best modifiers to choose in Escape from Tarkov's UNTAR Control guide. Analysis of most efficient upside and downside options in second season wipe of EFT escorenews.com Get a Head Start on Tarkov’s UNTAR Control Update With Our Promo Code Insider Gaming What's exclusive for Seasonal and Permanent PvP and PvE in EFT Season 2. Will new map End of the Line and UNTAR faction only be available for Seasonal server in Tarko",
+      "source": "escorenews.com",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNZnJDVEo2WS1yYTRtS2lLdW1VRW5GTUVzX09fYU5zUnlodW1zbUhKUjU0X3dONmtFUEJSMkU1UGs1R3NEUVBTdnlfMVNBM2txc3BONlVqU1Z3Z3FnakZIN1ZDRzZEX2NUUlZFMEF6elExNFg0QUVocmhGbktMQU5qX3pEWjQyUWhnSWNMTDRFZFJyYnpHM1I5Wkdrc2NScHNENHBfcEJHNmtZS1hKX3BsMWViQVNzbU8tV2doRmRmY1BnOVZqRGcwaE44bGFjNmotaGJqZ1l2RjZqY2k5YUNjOVplNk5rTXBVVWxDdVMzcWxzUngtbjlWZmJGalM2UDA5azBvYUdoV1RTTVkycWw3M3Y4emZjaTJ2RWxYMw?oc=5",
+      "publishedAt": "2026-12-26T15:20:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "St. Stephen: Visiting the spot where the first martyr died - Catholic World Report",
+      "summary": "St. Stephen: Visiting the spot where the first martyr died Catholic World Report",
+      "source": "Catholic World Report",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWElfcUc2TDBTaGJSd0t4d01IdFBSd3VQNDdSSzRqeUZYVGVac1NfVzlnVXlkcHduR25maDRmejgtbUZnZkU4MElOVVRibUVMN2pRZVhnV0VsQkkzaDFEZzZFTS1iQkhfQ2J6bmZ6Qi1SZkVGelN1djdjUnFWb29TQnQ1UzJ4b1BGa3FUZDAwX1hPSmpQUUVoN0Z5WlpudXZOM0ZoUjNkM2QwQQ?oc=5",
+      "publishedAt": "2026-12-26T15:16:47+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Top 10 World Juniors performance by Oilers players and what to expect this year - The Athletic - The New York Times",
+      "summary": "Top 10 World Juniors performance by Oilers players and what to expect this year - The Athletic The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTUhzWXVDLWNNT1p0cWo5Z1RrZnpZTEtWRy1xQVZBaVpjUmlkYzRiN0Q4cG9Bci02eWhWOVFsR2JvNExrdzNtWjlzWkZDN05EQmtBaVRZRnlUWDZJNW93NDc2Sk5aY3dhSG9iZ1lPUHpVWGZSNTU2UlgxQk43MWUyYXF3UzdIMm9YcHkxY3dOeVZ3MXJrU2FBcUhqSnpPWXhK?oc=5",
+      "publishedAt": "2026-12-26T15:15:58+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Former Atlanta Braves World Series Champion Shockingly Still Free Agent - Yahoo Sports",
+      "summary": "Former Atlanta Braves World Series Champion Shockingly Still Free Agent Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdmwtYmQ0SmRqZ3ZsdUktYTlMRk5QXzJsd2FDODBPSmRJX2RReE01NEZXZ1lFa2V6dUtJVDhxZGNDZkZxZXFzTFBXaS1OaGd4VFg0TzA2dWhGNE12SkF6aXZMdjFiejhIclEwNEdUWDhqQV9zZ2pEREpRVGlGeGo0MHFiVmFNdTJ5ZTFCcmJhUTQ?oc=5",
+      "publishedAt": "2026-12-26T15:15:29+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Capitals Have Two Prospects Playing in 2027 World Junior Championship - NHL.com",
+      "summary": "Capitals Have Two Prospects Playing in 2027 World Junior Championship NHL.com",
+      "source": "NHL.com",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYU5TbXkyRW1ZWGhfaGdtMjBBcjRqNUVielg0V1IxRGlOcXFUak9oVTgwUjdCZDZOUHJRa3B2SnBTT1YxaDg2OWxhSXVUSU45NHYwcG94MDlOempaYlVna2lDZVZGckdWWGphTTMtempCSDlEV0U4UU1aWUdqdTBzWlBtMTI5SkVvakNmUGhxQ2JURFF3Q1RNNHVZcUljc2k0dVBIZl9B?oc=5",
+      "publishedAt": "2026-12-26T15:11:15+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "How to survive a world wide hit record - DW.com",
+      "summary": "How to survive a world wide hit record DW.com",
+      "source": "DW.com",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbzFGcU5ia1U2LXNWUkZBZXg0emFrM1pTVHNwZWdvaUR1T093THV5TFBRYklRNnd1Vzd1aFRuWm5jQWQ1MXFpYlBGcUNra2hhV1BrTEt1X19mMEdBR0VzWEpXNTBXYjBPa1ZhNHhaUVB2NUVpdlZ1Y1lSdXdhMG1yTA?oc=5",
+      "publishedAt": "2026-12-26T15:01:14+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Canucks Rundown: Lineup Notes Vs. Flames, World Juniors Begin - Yahoo Sports",
+      "summary": "Canucks Rundown: Lineup Notes Vs. Flames, World Juniors Begin Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPY21iSFJCQWFHOVE0Q3BKVkRZdjBocU9wNnNhandVbVhSVEZkU053dS0ySV9DLUxudENKWnBoNEMyVHNKWXpGZGtZMHBoZDVLRTRjTlpDSTVLWDJoVDYzcWVoLXVUakx5TWM2cFcwM3R1UWxWWGhBTUMtSkQwMWJWa2tvQ1lrSE1rVjVxMw?oc=5",
+      "publishedAt": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers - WSJ",
+      "summary": "Rich Retirees Are Flooding This Florida Town—and Pricing Out Workers WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaUZ1NFI2cFlob2tYdFRyaEdORUxSVlRDbXBxNm5MWHNrUUY4VzJ3SEFuOFl1ZWVHRkFISGNCTzc5R2RRbEwyZWRlWG9jdDlJTS1FR1VJNzNPUmlKS20xdnFUOWtYcWhnR0ZXRzJMdjh3UXV3NU1XdDNXWktFblZwZGRIbGw0eTdyUVY4VFJvTXg3WXJubkhXYUU5VWlBTzRYd2VLUFpfUklhVERxMmhpVEpn?oc=5",
+      "publishedAt": "2026-12-26T15:00:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "‘সেখ’ বলে এনকাউন্টার, পশ্চিমবঙ্গে পুলিশের গুলিতে লরিচালকের মৃত্যুর প্রতিবাদে একজোট হিন্দু-মুসলিম - প্রথম আলো",
+      "summary": "‘সেখ’ বলে এনকাউন্টার, পশ্চিমবঙ্গে পুলিশের গুলিতে লরিচালকের মৃত্যুর প্রতিবাদে একজোট হিন্দু-মুসলিম প্রথম আলো নদীয়ায় স্কুলভ্যান দুর্ঘটনায় গ্রেফতার ট্রাকচালক রুবেল শেখ 'এনকাউন্টারে' নিহত BBC রুবেলের দেহ হস্তান্তরের আগে মর্গের সামনে চালকদের ক্ষোভ! ‘কেন এনকাউন্টার?’ প্রশ্ন তুলে ‘স্টিয়ারিং ছাড়ো’ কর্মসূচির ডাক Anandabazar Patrika Eight Encounters: ৫ মাসে আট-আটটা এনকাউন্টার, কী কী কারণে এই পদক্ষেপ ? সবেতেই পুলিশের বয়ান এ",
+      "source": "প্রথম আলো",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yc09yRGtpQlZGZFB4X3hBTDFnY0ZRbDZyOTBYYjJkdHVFY2p1VEY2MURYRm55amlnUWtHVEMyWWdhN0dqUlZrTTRKa3dwQ21lSTNHRm9xdXhzdjlZd3fSAWtBVV95cUxNZ1FseDZOWkpZTW1DRElhRHZZb0dJRUNhMTFXVVlYQ0lXUzZxa0FzdU5SVUlWZ1VpblRrQjlDUDFzYWw5YWJjWUEwM1JTa3VKYUJIa0t5TjJjeTFXcTVLNWlnZ05uTTVaY3Azaw?oc=5",
+      "publishedAt": "2026-12-26T14:57:28+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires - NBC News",
+      "summary": "Russian strikes pummel Ukraine as Christmas ceasefire expires NBC News Russian strikes leave large swathes of Kyiv without water and power as Christmas truce ends CNN Russia hits Kyiv with missiles after Christmas truce ends, killing 1 Politico Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends Reuters Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5",
+      "publishedAt": "2026-12-26T14:45:49+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "গোপালগঞ্জ থেকে ফেরার পথে আ.লীগ নেতা আটক, পুলিশে হস্তান্তর - Banglanews24",
+      "summary": "গোপালগঞ্জ থেকে ফেরার পথে আ.লীগ নেতা আটক, পুলিশে হস্তান্তর Banglanews24 ঢাকার সঙ্গে দক্ষিণ-পশ্চিমের ২১ জেলার যোগাযোগ বন্ধ bdnews24.com শেখ হাসিনার ঠিকানা আপাতত দিল্লিতেই Banglanews24 পশ্চিমাঞ্চলের ১৮ ট্রেনের যাত্রা বাতিল Jugantor ২৬-২৮ ডিসেম্বর বন্ধ ঢাকা-বেনাপোল রুটের দুটি ট্রেন, বদলাচ্ছে আরেকটির রুট The Daily Ittefaq",
+      "source": "Banglanews24",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5veTZBcmwzYVVpV1VUWkdZQjN1ZGd1RnZCa3k2b2xocF90UV8tSDYzVmhRbkgyUE1WZlQ5YUpSRmRjS0hnR0ttY0JQd3htLVBER21TNVZjZldqZzhTSnZsamFvLTBlVlIyRFgyS3pB?oc=5",
+      "publishedAt": "2026-12-26T14:44:39+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "5 NHL Prospects to Watch at the 2027 World Junior Championships - Bleacher Report",
+      "summary": "5 NHL Prospects to Watch at the 2027 World Junior Championships Bleacher Report",
+      "source": "Bleacher Report",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQm1oek1adV9FRDNNS1gzOXU1dktzWGFLUGR4MW9Zb3dQUENRNzl2UmFRa0d0SXdQSjI2bXA3UVlKXzZPOG5hMWlOdF9JS3ZPakVEMDNyS2l5ZDJUZkdRMEt5RVh3WXZFdnoxZjlqTFBCam1lWW1DMGcyLVI5ZUFoZmhHaEstcWJlQm81Znh0NTg4X3pzc0RzdWgzRWlYUTg?oc=5",
+      "publishedAt": "2026-12-26T14:36:20+00:00"
     },
     {
       "platform": "Google",
@@ -30,7 +620,7 @@
       "summary": "Everything in Moderation: The broad and versatile world of orange liqueurs Mountain Xpress",
       "source": "Mountain Xpress",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOazB1dXdGM0JzTUJtZ1FyUzdETkk4OEFLa0I1aUp1WDRYQUZNbWxjUzhVZk5ZM0VNd1kxYkVqOFRCQjNUQTBlQUtBN084RDJFcjIzeExzOWZkd3FneldDdXRWWmJmN1NGckxBRXNNZnRHMzdKVVU0cHgxcGFOVEhoUHJzMkNTeW1vMzdpRnpUaHBJZk9EcFE1UXJaQ1VOR3pyVmdyRUhHZ1FiVFV2NEhxYVJDWlo?oc=5",
-      "publishedAt": "2026-12-26T14:24:54+00:00"
+      "publishedAt": "2026-12-26T14:24:00+00:00"
     },
     {
       "platform": "Google",
@@ -44,33 +634,13 @@
     },
     {
       "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "অর্থনীতির শিক্ষক থেকে পর্দার ‘বদি’, আবদুল কাদেরের অন্য জীবন - প্রথম আলো",
-      "summary": "অর্থনীতির শিক্ষক থেকে পর্দার ‘বদি’, আবদুল কাদেরের অন্য জীবন প্রথম আলো",
-      "source": "প্রথম আলো",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SRDJRZmpnczhuU3JfU0FfZmRVZTNMZW9vVjRCcTF1MFhGejY4S2s5WGRpNlJ4OUk3Z1IwbkpYbXVKWGVkdTM1LWZiR21aekZXX3dDeFdTWDhjaGFoVTVrYXJON0TSAXJBVV95cUxNd2dESFVodmZJUnZNVlJSTDNxUFFkcHhTU0ZqY0JPcVRtMFNrZ0dzQ25FejRhTEpBeU1yYU12WjhfQVN0YWhSTUszTWlNdDItcEFpN19ST0hDX2NFdDJLT3c4dEFMMWpucXZhRnZXVWxHUEE?oc=5",
-      "publishedAt": "2026-12-26T14:15:00+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Global",
       "language": "English",
       "title": "Portlander’s round-the-world sailing voyage inspires millions as he reaches the globe’s southernmost ocean - Oregon Public Broadcasting - OPB",
       "summary": "Portlander’s round-the-world sailing voyage inspires millions as he reaches the globe’s southernmost ocean Oregon Public Broadcasting - OPB",
       "source": "Oregon Public Broadcasting - OPB",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZnlXU2oyLThybnBJQ2N0SVRNSHREMHQ4blZ2ai1vcmNkQkdHYnh2cU5QeVJ1VUpwWlhWTVFUZG5ETzBUM3JCaktIS09FNHJaMmttbTVwSFpMRE5DTzl0S2ZtR2hHUnUtQy1aYnZ6eVlfTW90VzdYUHIzRW16VnBza2NnbDdjTFM1OWdORXNUY2licEtlQmdKamVwLTg4TjRSeXUyazRKcldDNzlCaDVzVEd4S1hzM2tJajd4TG9icUJLeUEzdFBrREwxaFFZbGpyTnBn?oc=5",
-      "publishedAt": "2026-12-26T14:02:12+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Panthers' absence at the 2027 World Juniors highlights the price of winning - The Rat Trick",
-      "summary": "Panthers' absence at the 2027 World Juniors highlights the price of winning The Rat Trick",
-      "source": "The Rat Trick",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTnJyWTFObHN3UGZMQ2c4ZDVtVHFEeXI1bWJGMWZlSEN0bmphOEwzaWJmdzh5dkhRanZ5LU9KTnNOcEV2T3RPRnRsR3JTa0xvanF3eXVhZWtaU0R5V2lhQ2J6SWI2dkRmQVk0Uk1qTTFtejBRZWIwOWZXYVJtNjE0NlFHNUljQTB6WUlBZkFhWkJBWHhEcWVmZC03aTF6M1U?oc=5",
-      "publishedAt": "2026-12-26T14:00:04+00:00"
+      "publishedAt": "2026-12-26T14:01:11+00:00"
     },
     {
       "platform": "Google",
@@ -86,6 +656,16 @@
       "platform": "Google",
       "region": "Global",
       "language": "English",
+      "title": "Lukas Tomka Suspended From World Juniors After Hitting Casper Kjolmoen From Behind - FloHockey",
+      "summary": "Lukas Tomka Suspended From World Juniors After Hitting Casper Kjolmoen From Behind FloHockey",
+      "source": "FloHockey",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX0N3R0gwMFpVLWNtSEhZeDRfWDhiQzE1YnczRFhHOVhPNkdfUzZDSDBDa3JvVjRmWGFqaE12SVpvc2xweVNtcWlZVHNNMTI2c1ZvMF9WeDlvWl92RE5nSDF6Wko4YVRuQ2hDdzFfQ0tkS1E5NWZaeVptZlMwRGVpUkRISktXblVFamhFa1FjbG5GbmdzUlNsOEV5dVdPekg4NFMtaUJrZWZ4QQ?oc=5",
+      "publishedAt": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
       "title": "Picking our favorite World Junior moments of all time - Daily Faceoff",
       "summary": "Picking our favorite World Junior moments of all time Daily Faceoff",
       "source": "Daily Faceoff",
@@ -94,33 +674,33 @@
     },
     {
       "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "Dilip Ghosh: পুলিশের যোগ্যতা, কর্মক্ষমতা নিয়ে প্রশ্ন উঠছে এনকাউন্টার কোনও সভ্য সমাজের - ABP Ananda",
-      "summary": "Dilip Ghosh: পুলিশের যোগ্যতা, কর্মক্ষমতা নিয়ে প্রশ্ন উঠছে এনকাউন্টার কোনও সভ্য সমাজের ABP Ananda নদীয়ায় স্কুলভ্যান দুর্ঘটনায় গ্রেফতার ট্রাকচালক রুবেল শেখ 'এনকাউন্টারে' নিহত BBC বিচার চেয়েছিলাম, এনকাউন্টার নয়, কী খাবে সেই লরিচালকের পরিবার? প্রশ্ন পুত্রহারা পিতার, বিক্ষোভ চালক সংগঠনের Anandabazar Patrika পশ্চিমবঙ্গে ট্রাকচালকের ‘এনকাউন্টার’ ঘিরে চালকদের ধর্মঘট, চরম দুর্ভোগে যাত্রীরা SAMAKAL Eight Encounters: ৫ মাসে",
-      "source": "ABP Ananda",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNd3JQZlRKOTQ2VlZNM1Y0Sk0zMGQtcC1XbFByemdGc1B1Y1NBQjhGLWtSVjVHQzNaS3V1bk9fTF9ROS1rblZnQXE0a0NUbktZTm5uQzVyNE5SbzR0QlhxVzlqZVk4dWpmdDZKa3plYk4tWklDSnhNWER2eTd0dHlYSF9RYTMxZVlncXo4bVJZaDJHT2lLVllrNUJpT0dDS1pjOU9TZGVvWm1KMUhOdVpKSmVLck5NdDJoTTJIRFJEU2xUNF8wX2hHcEpKY2c3dmJzSlRjQXR1X1ROSVFOZW1IY3FLdURQUEIzZlVOTXpGX0wzMjZMTUxEUkJLam9kTDloNUHSAYcCQVVfeXFMTURwTVVGYmpldi1OeDhMMHd5N1BBVUZ5QUZmeHJpS0hYV25pb2k0LVJESzVyekhRbXE4LUdUWXUzMzFVT3ZhSFZDY2ZDRl9uN09JQVVxMFU4dnpzMUpzWU11bVhYRWhRaThlU2JFdjcwNVY1QlQ4a1VXWkQxa05uNkxYdl9lM3YxWWhadFlmWUw5aE1LcW1Nb3lXZEY2U3IwbUtIN2pXLTQwOWEwaS02eHl3U2ZST3FRRVRQVnNLaGJrSjVnV21ETzBHbnI3TlFVaVJoNVVZV214UU1mMjZZQjctWk44NWdUVWhpaldNZFVidHJBaEdaOTNidmJXNmVvUEJBZ2ticnc?oc=5",
-      "publishedAt": "2026-12-26T13:58:41+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage - The Guardian",
-      "summary": "Pakistan shuts Al Jazeera’s Islamabad bureau after taking issue with separatist attack coverage The Guardian Pakistan Shuts Down Al Jazeera’s Islamabad Bureau The New York Times Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage Reuters Al Jazeera network banned from operating in Pakistan BBC Al Jazeera slams Pakistan's 'serious escalation' against press freedom after operations ban France 24",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTEF4RzVQLTdTVFR3aWVKQzJEb1FoN0NOVHYyNDlmRkphOWVma1kyd3p0cUZuUzJWN0NJUE5sVFJENlZMRUUyUnczMGkzeWlBREtqSkVrazBGYTdYRE4zREhGTG9aT1lYbmpocmpMeEZHbGd6ejRmX0p4ejlSOEMta2JSMHRIc25DRG9GMHliS1l3eGlQNHhYNTZTSi1TblNkM3RhS3kyb0tPQ2FRQURWMkZVRnVoM0lobi1qLVV4RVJMU2pIZGJzejBjVTBINGV0WldzQXF3dw?oc=5",
-      "publishedAt": "2026-12-26T13:58:29+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "Five NHL Draft-eligible OHL players to watch at the 2027 World Juniors - Canadian Hockey League",
-      "summary": "Five NHL Draft-eligible OHL players to watch at the 2027 World Juniors Canadian Hockey League",
-      "source": "Canadian Hockey League",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR1RhdXo3MmQ1QlpwVVIwSHpOZzZzaEJkVVc4d0RUTS11VWMwcW5GNHRGVlctZkdVaG54ajViNmFmS2U1eUlaLUpqTEQ3d3BmWmJBY3BoeDhIWEZ0bWs3dXFwYldSbFR3Wjl5OVBUV0ZVcDRJRm9NeXVSSUlEQnBNMV9fY20zYnhLUndZUnNvSXdJZnNZVGV0VWd1dnNUdw?oc=5",
-      "publishedAt": "2026-12-26T13:47:57+00:00"
+      "title": "ICYMI: You Asked: Is the new Meridian Costco the largest in the world? - Boise Dev",
+      "summary": "ICYMI: You Asked: Is the new Meridian Costco the largest in the world? Boise Dev",
+      "source": "Boise Dev",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObkxkc3BSSy02MHhSQlNaV25VQjVKc0xMZWlyLXBnbmFPR1p1ejdsUDlfZk10Y2pQejBEaGpxcXVqZFRjYUphaEpEZ2JoUDMwMF9vMkE2M2E5QVNSSUI4a1ZDR21ZdHV5N3NBc21OSWY5R3Bjd0MwT21MNWFkNUloYkozQ0NUTVQ1aVlKbnptSFA5VjhuSVh6UmNUX1ZxM0Q3MDAzMXZjbk8?oc=5",
+      "publishedAt": "2026-12-26T14:00:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "BJP Meet: ‘এনসিপিআই সাংসদদের অসম্মান না করা হয়, তার দায়িত্ব বিজেপির,’ বৈঠকে উল্লেখ বিজেপি শীর্ষ নেতৃত্বের - News18 Bengali",
+      "summary": "BJP Meet: ‘এনসিপিআই সাংসদদের অসম্মান না করা হয়, তার দায়িত্ব বিজেপির,’ বৈঠকে উল্লেখ বিজেপি শীর্ষ নেতৃত্বের News18 Bengali NCPI in West Bengal: বিজেপির বৈঠকে NCPI-কে নিয়ে বড় কথা শমীকের, শতাব্দী বললেন ‘থ্যাংক ইউ’ TV9 Bangla BJP UPdate: ‘আইন হাতে তুলে নেওয়া মানে শুভেন্দুকে চ্যালেঞ্জ করা’, রাজ্য কর্মসমিতির বৈঠকে কড়া বার্তা শমীকের News18 Bengali রাজ্য বিজেপির বৈঠকের আগেই নদিয়া এনকাউন্টার নিয়ে সরব মন্ত্রী দিলীপ ঘোষ A",
+      "source": "News18 Bengali",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNM0ZpZWRpQ01CM2c0Q0dsdWJJeFpOeFF3eXVPWjhlNWpRV2R6clRYcV9jcV85MGpRclNFZ0p2Q2hOY2lfR28yeHRWVWpZR2FrSFlHQmY5Y3V3c2MyLTJjV2hNZ090cVNHemRkUzNCYVd6b1NVY1p6LV9HRHVXTHlCQklFSTJGal9OVGZmWGhpTFV3Ql9UWEs4Szc0d3F1bUFaZjlQYW5YbENselJCU0FONU9MSFJ3UVdlQnVXemRTSjVCdTJvZFU5N29PbkJueVVZM0E3dkNmb0hkcXdfMUtXN2xpSXdNd3JHN2g0TjNn?oc=5",
+      "publishedAt": "2026-12-26T13:58:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "‘Harry Potter and the Philosopher’s Stone’ Premiere Recap: Back to Hogwarts - The New York Times",
+      "summary": "‘Harry Potter and the Philosopher’s Stone’ Premiere Recap: Back to Hogwarts The New York Times J.K. Rowling Issues Bold Reaction to New ‘Harry Potter’ Series Yahoo I'm a TV critic who watches nearly every show. But I refuse to watch HBO's 'Harry Potter' USA Today Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable The Guardian All the Cast Members You’ll Meet in HBO’s ‘Harry Potter and th",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQWlfTnU3QXJSUF9qMjhqdURNU1hTVmlkejBORnhQTW5UWjBsT3hHY1dteW1ZRTNjb3VEVVR3ck1UNmdXaUI5aFlhMWZuemp0bUQyTHRiakxMbzh2UkpsYmJDTW9JTU52eEVRT3FpMjQtWTN1VExmN050LWVDM21PVk9VRzdZb0lFLU43X3YxMnBYTWJ6SUM1S3dsc0xGajR6dklNTFVRbnNWNDNQaGtZ?oc=5",
+      "publishedAt": "2026-12-26T13:53:19+00:00"
     },
     {
       "platform": "Google",
@@ -134,43 +714,93 @@
     },
     {
       "platform": "Google",
-      "region": "Global",
+      "region": "Bangladesh",
       "language": "English",
-      "title": "Expectations For Finland At The World Juniors - Yahoo Sports",
-      "summary": "Expectations For Finland At The World Juniors Yahoo Sports",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUI2SkFfazU3aUY1SXRwWnpXaE9rMV9TeVl5Tm5wYVRNTnpfazl1Q3FlRU5kNHJmdGFlVVBTbjhWT3l1bEhNOHROel9wTXlXUmhMYTQxZmFvZC1HMTVDSHpmQ3JLRVY0Qkh2bTdkckFycXM2QS01ODQ3NUJINEc3QjMxWERTYlRzS3FUNnRNamhuRXc?oc=5",
-      "publishedAt": "2026-12-26T13:30:22+00:00"
+      "title": "Waffle House shooting leaves one dead, another injured after diners’ Christmas Day argument: cops - New York Post",
+      "summary": "Waffle House shooting leaves one dead, another injured after diners’ Christmas Day argument: cops New York Post 1 dead in Christmas morning Waffle House shootout Daily Memphian Christmas Day shooting at Mississippi Waffle House leaves one dead, another injured Fox News One dead, one injured after Christmas Day shooting at a Mississippi Waffle House Action News 5 Waffle House shooting killed 1, injured 1 WTVA",
+      "source": "New York Post",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUERDUHNoWXdzMXppTFozRkgxYjZGTXBEYjRTWkY3TlZPbThwcDl6SXhtTXVDbjRxRG9iWkhzVHpvQjNpSUlIR2RJUUNNcG45RkJTRFByb3BNNVRBTkVDMDNnQWRQTVVUVGREZmRBcTVTTmJOZk94OUppSDkyMm5QaEZsTnYyNVF6VUNrQjR3NzNqZTVFQnlRcmluaWJVUFVNWklyRVpRak01YVNLaHc?oc=5",
+      "publishedAt": "2026-12-26T13:31:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "২০২৬ সনে যেসব তারকার সংসার ভেঙেছে - lastnewsbd",
+      "summary": "২০২৬ সনে যেসব তারকার সংসার ভেঙেছে lastnewsbd ২০২৬ সালে যেসব তারকার বিচ্ছেদ সবচেয়ে বেশি নাড়া দিয়েছে Jugantor ২০২৬-এ শোবিজের আলোচিত-সামলোচিত ১৫ ঘটনা SAMAKAL ২০২৬ সালে আলোচনায় ছিল যেসব তারকার প্রেম, বিয়ে ও বিচ্ছেদ প্রথম আলো ২০২৬ সালে শোবিজ অঙ্গনের তারকাদের আলোচিত সাত ঘটনা The Daily Ittefaq",
+      "source": "lastnewsbd",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yVm1fbDBHMTh4am1fV2Myb1VIbXZiS0IzbjMzcFRqMG9XcmNJampGMzhuRnI2cS0zS0hZdjhHZG5LdGpRS2lBNE9RbVM1ZloweXFYenlrNmp2XzZq?oc=5",
+      "publishedAt": "2026-12-26T13:23:09+00:00"
     },
     {
       "platform": "Google",
       "region": "Bangladesh",
       "language": "English",
-      "title": "Blueface’s Christmas Livestream Gets Awkward As Daughter Makes Surprising Claim About Jaidyn Alexis - NDTV Sports",
-      "summary": "Blueface’s Christmas Livestream Gets Awkward As Daughter Makes Surprising Claim About Jaidyn Alexis NDTV Sports Blueface's Mom Karlissa Throws Punches At Jaidyn Alexis' Mom Live On Stream, Weeks After His Arrest NDTV Sports",
-      "source": "NDTV Sports",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOcGlxdW5hdGtjSGp0QUg4dmMtMWNZVnc0OURpeWM3Qmk2cDBZOURrTU9fcl9RbkpQSGUzcVI0RnhnUXBiUWVrRGxGSGsyXzRzcHVjZ2RDWVlRbTMxUlI1TFJqc3Bsd1hoTVV6QWFiZ3lWVjNSREdnaE44QUtMY05idTdTT1dMMnVMY0ZlX3hYcGZFdEhrMWVIeXFERG5VTjZXMkE3cWQ0WlNUQUp2LXpkZXpvXzREMmZQWnR2S3l2OEtjNmN1Z3ZsTWR5b0RuemtpUnUyUHNHRkJsM0pqVUw0RlZB?oc=5",
-      "publishedAt": "2026-12-26T13:10:44+00:00"
+      "title": "Israeli attacks on Gaza kill at least four Palestinians, wound girl - Al Jazeera",
+      "summary": "Israeli attacks on Gaza kill at least four Palestinians, wound girl Al Jazeera Israeli strikes in Gaza kill eight people, Palestinian officials say Reuters 4 reportedly killed in Gaza; IDF identifies 2 as terror operatives who crossed Yellow Line The Times of Israel Israeli fire kills at least 4 people in Gaza, and other Mideast news NPR Airstrikes pound three locations in Gaza after Israel tells residents to evacuat",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMjFkVkwzNGRrdW5RaEc2NG9IbEpEcjdBTzhRVE11dkpoRGZ0ZlpsdTdWRnRFZmtiR01TM1FkTHVubTRfWGlfQ1IzNUVxRnFCUWowSlc0MldzaEt2Zmszd2NBSC16WloxMW9GLXpUYWxWTm1uLVpPekRJdFJDb3lCSUNvSVd4eVlzbVhJUS03OEJ1LURHSkR3TWJJNzZYV092aFNGVVluNzlJOEJr0gGyAUFVX3lxTE1ELURpRGJQZjFRLVNwQTF6NVE2LTluNGxrWXNZQVFPXzRFa1Z5Y3VyQndpU0drNlhhdHRaVENhZ25sX1lwY0c2ZUZpVmhNUGstaElneUhiYW03WmM0ZnpmRUFWQWR5ZmpGWXkyOGc5ZjlTSlF5TnJ0UUk3OFBFRkFIXzYwTl9BNTJBWmpNc1hVN3dRR0IzTFBkVHdmUmY3YmhXN1BMZEZpMEZZTTFLd3A3alE?oc=5",
+      "publishedAt": "2026-12-26T13:19:18+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "গোপালগঞ্জে বালু ফেলে আবারও মহাসড়ক অবরোধ, ২১ জেলার যান চলাচল ব্যাহত - Bangla Tribune",
+      "summary": "গোপালগঞ্জে বালু ফেলে আবারও মহাসড়ক অবরোধ, ২১ জেলার যান চলাচল ব্যাহত Bangla Tribune 'বৃষ্টির মতো গুলি আইসা পড়লো'- গোপালগঞ্জ ও মাদারীপুরে প্রাণঘাতী সংঘর্ষের দিন কী ঘটেছিল? BBC একদিন পর আবার থমকে গোপালগঞ্জ, ১১ জেলার বাস বন্ধ bdnews24.com গোপালগঞ্জে আবারও বালুর বাঁধ ও গাছের গুঁড়ি ফেলে সড়ক অবরোধ bvnews24 সড়কের গাছ কেটে নৈরাজ্য সৃষ্টিকারীদের বিরুদ্ধে আইনি ব্যবস্থা নিচ্ছে বন বিভাগ bd-pratidin.com",
+      "source": "Bangla Tribune",
+      "url": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxOb0hWaGoydmI3M0d3Vi1IbTRIRkNheU85OEgwMHRpdjZsaGZKYzM3czhGcEFFS0o4U0E3c2NSN3BqTnZFby1qalJibzRrUE8xTXd4QUlnUndnVUhnQ21KUFl3T3V0VGQtQjZ0MWQ4MmFIWkVWd2ZhMnhFY0pPNk1OVDFwOVh1cE1yajVJMUVOTzJwQTZuaTlMN1pLUzVvN0RQU2FuY0pLcDQxQWhlTXBtWlJYcGNxa2wxZG0wdnlHRkdrYS1nU3Y3d0hHUUxCTzBpVVFmT3UtQ0VrNTRTam10N0VPUGM4VnpkVTMtVW9sU0FzZVRNSC0yUEFsNjFlZmN1UmdacjZ3NHJoaU11SW5jRS1lMllGU1JadVRTaF9PR2gwSVpNOW8zckJhX0ZTVnctVl9IQ25jRmE5N2xLb2tkamk2VnRPVFFfU2wwX0I0NW5xbzdoeXhpNkdwaUVUZ1liT1VncDVEVVlEVzFCN1dfR1JRRDN2bzd3OFBlaXBON29UNmM4b2Mwc2hqal9YTFFJNnZDWUhkcXR2UTFfN2pqd0x3a3l0dXNuUUFYczgyWTlSbjVZVll1QXktMzlhbFE1WWpwOE00NFJMNzlQNS1IVUFHWjZHTDNET3V3U2w0enVfQzFsVVpDMW1rZzllOF83NXlwTHh4RHRnZzBJMXNCbmo4dDNsbkFBN2pEVmMzMmhpUWY3cFlSdVJmQUpEdVlnOWFmQ0NQU05fdGpTWTFnXzhYazd6RWtDOGt6UW8wZ0hERjhnb01DNzhrSU84enlrNEtGRWZn0gHbBEFVX3lxTE96TjJHWGU1N0tOWmtfNUkxUGFxWmxXNFNCQWUwUkh0MHExcUtsb2V3MWpRdHdXMm93REwzcmtLNGgtUW1fZHlyN1hFdENpZWMtQWZtVXdIWDUzZm5pX28zaWt5WnpKLVlLcTRySTJvYnFDcS1Ca2hxWDVteGZ2a2J0Z25tQUtydlNlNjRJQXB2UFlRRkJ3NGpKQnJPMVBjaG8tYTNmLU5FS2VBZVRmdGppWm1uaUZFb01UYmxVLTZRcWNaUDlJbXhxMTNXdEpCS3ZjSmhFRndEUkpsOWFpc0h0TEtvU29xWVFkVHNsTkQzODBGQ2dBWGU5aUQ3SHR2bG5MNjZLWnlvckQ2SmRWaGw4TDVXYVpiWGhMdUhBQ0xOLUczcE03d2E2aElhZ09kT25YeGtUcWVXX0FNLXJTMWo0bzVlWlNsQXRmbER4WWRaTTFmckRqNnN1RFp4eFczeDBhVXhtRTlFMTB6Uzh0TmxKeDBuZ05LbE5NcG52VTB2bHdQSEF6aDlNa1VPNjl2cERCcEp1cFVCSEo1ZkZLaW1zbUV0ZmxrcmRvZ19qV1pnLTFtM2NlaG44VDJZeG1OLTJFOWVDNVFWbElQWFVvdWdPOUJualp0SS1zS0ZrdXdXeDZZWl90ZzhITmhnb2xiN2xSd2Q3ZG9ROVM3RHAwMzQxek9pLTNNY3RLOTFUeXZ2YTBFUWN5MUlvcVlyWWV2N0ZZN2lLaGZ0cmlkUzdhM2dIckxlWGtJdGg3dE0yQ2Z4N1U4RnBHcDFsaGFpdm9TR2p6R01yX0oyRjRrUQ?oc=5",
+      "publishedAt": "2026-12-26T13:16:14+00:00"
     },
     {
       "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "Türkiye hosts World Rapid and Blitz Chess Championships for first time - Anadolu Ajansı",
-      "summary": "Türkiye hosts World Rapid and Blitz Chess Championships for first time Anadolu Ajansı",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY3o3OVhBMkhuR0RuZ2FBZGVXU2d3UllYU3VFSUg0M09LMFNiN1p4Ynl0MzZjWFFEWjNQckxGMWlOSUtadEVUSDRCRTg4b2xiemlWNnE5T05EWjVKVFZaNWQ3OHgwNmY4alFtWW5UVHlLWU8zMmxnZkdZV2VGS0puVU82RWxxLWZDeHhqM0ZsRlBpVDU3S2h1WjBaSDZhakRaOS1odzlFRV91NVU?oc=5",
-      "publishedAt": "2026-12-26T13:06:37+00:00"
+      "title": "World Junior Championship Predictions: Finland vs Sweden – December 26 - Yahoo Sports",
+      "summary": "World Junior Championship Predictions: Finland vs Sweden – December 26 Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb3NobFNGb3FsOTRuaUhmbnE1bkpMQXpudlFrMW45NnA5amwxS0JRaGhJNXVaNE9PZDNKZ0pUQy13alp1VU5NaHBwTllZVXAzZ3Vmdk03djBsVWFDQWFROE1EMkRoNmZqNEo0LVplaFk1WGhub09PdDU0TDV5dGhZcDY3eWFobnlMb25sVEJIZEV0cWxXNk5mcjNvX1AxdG9SazJBRE9kRlVZT0RKM2c?oc=5",
+      "publishedAt": "2026-12-26T13:05:57+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire - BBC",
+      "summary": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire BBC",
+      "source": "BBC",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5",
+      "publishedAt": "2026-12-26T13:05:14+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "Jim Beam column:Churches curbing world hunger - American Press",
+      "summary": "Jim Beam column:Churches curbing world hunger American Press",
+      "source": "American Press",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUGJmaUROOFFzUUhIbTRPSC1yUXVSWVNvUnM0cE5aUmZTbTZkcnZvS0RPWk1fNXpLb25Vb1RWNWlFSGRZdVlQbjB5cUNvWTVQTHFaTjFid01wMVViU0s2cG1RVG5KZnVwVlJrTzJFSHA0N09HWnczcGNSYVNkdkZxSkh4NkV1UnRLR2c?oc=5",
+      "publishedAt": "2026-12-26T13:00:42+00:00"
     },
     {
       "platform": "Google",
       "region": "Bangladesh",
       "language": "English",
       "title": "More Americans die of heart attacks on these 3 holiday dates, research shows - Fox News",
-      "summary": "More Americans die of heart attacks on these 3 holiday dates, research shows Fox News Holiday heart syndrome: When holiday drinking takes a toll on your heart WTOP News Cardiologist warns of 'holiday heart' dangers and shares prevention tips Yahoo What to Know About Holiday Heart Syndrome Before You Raise a Glass People.com Westfield Health Bulletin: What is holiday heart? The real medical condition behind the name M",
+      "summary": "More Americans die of heart attacks on these 3 holiday dates, research shows Fox News Holiday heart attacks are a thing | Doctor explains deadliest 3 days of the year WESH What to Know About Holiday Heart Syndrome Before You Raise a Glass People.com Holiday heart syndrome: When holiday drinking takes a toll on your heart WTOP News Westfield Health Bulletin: What is holiday heart? The real medical condition behind the",
       "source": "Fox News",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOGp0SENSaUYwN0FoZ1BVbHVfWmhjUXJ3dmEtdUVvR0V5Ylo3M1Q5Yk1RazFXbnV3dmpxVW03Mm1MMy03N0N6RGJOUFVHQ0h6dEtKLXdPRk5PbllVRllzYzRuMUNnNU5hUU1LVEJqelgxZHhBY2U3ZU9GemRMQ09pQ1ZBRFlzVjE2TFY2RDN2c1N2SWdHZ2JzcW130gGfAUFVX3lxTE41eUduWEVKbHlucXhyOExyRDNHa0U4OGxZNEtMUXpwazhreDR3d2VFOFlEMjE5b0FiOFA4ZXR0ZjFXdUFwUVBrZnU4Q3VBdWliTkRBRE15OHpZS0h6LTI0WnFCZXlYb0lLWFpHakxpcEVSUjVjZk5LNWpfQlgtN241ck1DMEQxbGJCd3cwR3lHX0pNWnZZa1VLNTJhU2dubw?oc=5",
       "publishedAt": "2026-12-26T13:00:37+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "2026 Wrestler of the Year: Who ruled over the pro-wrestling world? - Yahoo Sports",
+      "summary": "2026 Wrestler of the Year: Who ruled over the pro-wrestling world? Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY0RhemZiQzVoNVFGTkk4cWdMei1NVXJFZGM1VVRUZFRWdnpyS2FZM3ZTYjdKYzNzdGZtbV9WVGVWZmI0SHVXNElzSHlEeGJTc1hjai1wNHVIeGJaVElPSWZFdEM1OGVMWURFN3JuellzenYxb2hzRnFmRmhpc2VhR2wyMEJyZ1BlX3JzbDNfOU1teU5tVUZGY3F0c1B0RlRCeXFXYmVfLXhscUJDWUQtQ05rRGlhNmVDRUQxakJPSQ?oc=5",
+      "publishedAt": "2026-12-26T13:00:00+00:00"
     },
     {
       "platform": "Google",
@@ -184,13 +814,23 @@
     },
     {
       "platform": "Google",
-      "region": "Bangladesh",
+      "region": "Global",
       "language": "English",
-      "title": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died - AP News",
-      "summary": "An attack by Boko Haram killed 56 Chadian soldiers; some 200 militia members also died AP News Boko Haram attack kills 56 Chadian soldiers, army says, one of the deadliest attacks by the jihadists CNN Chad President Deby says Boko Haram militants who killed 56 fled to Niger Reuters Boko Haram kills 56 Chad soldiers near Niger border, army says BBC Chad says 56 soldiers killed in Boko Haram attack Al Jazeera",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeF9GdmtLYUpONlBfUkVMb05raUZsQjRNMmZrTWRCdVhsRHVIcHhPQWc3dFpFZmtNNWdsemlxWG5DN01lVnZYOTk5QWk2VzFyWXZGQ3d2SW9kRFo5LWx2cEt5TEh2Z1E5dnZmc251RTd6d3FRMmhCaDdZVHMzM2k2MVRlRVZoM3ZkVXdidDhnMmJQUHlvQlE?oc=5",
-      "publishedAt": "2026-12-26T12:45:00+00:00"
+      "title": "2027 World Junior Championship Predictions, with Team USA vs Team Germany - Yahoo Sports",
+      "summary": "2027 World Junior Championship Predictions, with Team USA vs Team Germany Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVldBUU1hOU5NNXdPYmd4Q1lMVmJIUEhpT2dvNjNWdGl2VVhMZFRWSWUtNzVWUmNmRGVqaHU4T1RqZ2NBVDUwTHR3M082dDZudmhVSGFCakczTHY1WExhYXhnaFBNcV9WYkVQbVFGVGhtNzh1V3BUaVRhYW1acDRlLVVVWkZwZEJMR3RWNWtZX29vQm90QUpFRDNKamRhZzFEVnpyYWJ0Uk1WUQ?oc=5",
+      "publishedAt": "2026-12-26T12:50:59+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "2027 World Junior Championship Predictions with Team Canada vs Team Switzerland - Yahoo Sports",
+      "summary": "2027 World Junior Championship Predictions with Team Canada vs Team Switzerland Yahoo Sports",
+      "source": "Yahoo Sports",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTFNDb1Z4WlV6TXZTeTZOLXZpUlQ0aFNHZzF4WWVwUlVyMkFIZmdHS1FrNnZDUnFhaGVwWUdObGY5a2p2TjM0U0ZoMndaNERCckZvQVNfZkdFY0NSOVRNODJaMjIyTzFwdnNWRmRyRGszM29XT3pqX293NnUzN0hmc1V1c3JGZElEQzV5UmdLb0JXaFlHR19yWGpmVmwxQnhibEw5aS1rR2Y0QQ?oc=5",
+      "publishedAt": "2026-12-26T12:45:38+00:00"
     },
     {
       "platform": "Google",
@@ -201,16 +841,6 @@
       "source": "CNN",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQUl3QVQxRlotVTVTY0xJZE5Ma3NkY3FXRV90ZGtTaWZvaUs3NVd3cE14WmQxSVBWVFAxVi0tMnBURnFXbTlDZjZ5OU5peDVmd0YwbzNOS1pBakdORXVuSkJOM1lCdjQyRHd3U18xdGxpWUJDcW1uTnhfUm1iZG1LaTRldkJVWjg4a2lyMWxrSk5qUQ?oc=5",
       "publishedAt": "2026-12-26T12:40:27+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Apple Stock: 2027 Will Be a Product-Heavy Year - Barron's",
-      "summary": "Apple Stock: 2027 Will Be a Product-Heavy Year Barron's Why Apple won’t release an iPhone 19 next year Mashable iPhone 20: Apple may plan to merge the iPhone and iPhone Air Notebookcheck Apple manufacturer leaks iPhone 20 Pro PhoneArena Anniversary iPhone 20 Pro's bezel-free design shown in first component leak AppleInsider",
-      "source": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSThXSlBKaENGdHNCek5xMlNESlJzTnZRVVQ1dFVDdU9scHkydHNlYmJBMzBOa1hFUFU5UlV6T0ZBZlF6cjBtNTRKc185OHZ6VkNCUjFmZEJvT1pCeE5Xd3hoM1hjNmZlS0RtMVctTTFRX3VlR0k0c0kzeHp6TllTZW04dw?oc=5",
-      "publishedAt": "2026-12-26T12:38:30+00:00"
     },
     {
       "platform": "Google",
@@ -236,38 +866,38 @@
       "platform": "Google",
       "region": "Bangladesh",
       "language": "বাংলা",
-      "title": "‘তোমার মতো গরিবের সঙ্গে বন্ধুত্ব রাখার সময় নেই আমার’ - Bangla TV",
-      "summary": "‘তোমার মতো গরিবের সঙ্গে বন্ধুত্ব রাখার সময় নেই আমার’ Bangla TV ‘গরিব মানুষের সঙ্গে বন্ধুত্বের সময় নেই’ কাকে বললেন নায়িকা সুবহা Banglanews24 ‘চার ফুট মানুষের সঙ্গে প্রেম তো দূরের কথা, বন্ধুত্ব রাখারও সময় নেই’ Gramer Kagoj News",
-      "source": "Bangla TV",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2bnRBak1uVTY5d3ZaQm1NYUxLS01BQnE2dUEzZTAzYjYzcERyaEdkQV9CTE80MlVxb2RsSk1LaW1yV09QUG9Oc2VBYkVlLTVHQWc?oc=5",
-      "publishedAt": "2026-12-26T12:36:32+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
       "title": "Bangladesh News: হাসিনার প্রত্যাবর্তনের আগেই জ্বলছে বাংলাদেশ, লকডাউন আওয়ামী লীগের ডাকে, - ABP Ananda",
-      "summary": "Bangladesh News: হাসিনার প্রত্যাবর্তনের আগেই জ্বলছে বাংলাদেশ, লকডাউন আওয়ামী লীগের ডাকে, ABP Ananda ২৬ ও ২৭ ডিসেম্বর সারা দেশে ৪৮ ঘণ্টার লকডাউন ঘোষণা আওয়ামী লীগের https://bhorerdarpan.com/ নাশকতার লকডাউন দৈনিক এদিন গোপালগঞ্জের কোটালীপাড়ায় আ.লীগের বিক্ষোভ Bangla Affairs ‘শেখের বেটি আইতাছে’ – শেখ হাসিনার অপেক্ষায় দক্ষিণের রাজপথ OTN Bangla",
+      "summary": "Bangladesh News: হাসিনার প্রত্যাবর্তনের আগেই জ্বলছে বাংলাদেশ, লকডাউন আওয়ামী লীগের ডাকে, ABP Ananda আওয়ামী লীগের কার্যক্রমে নিষেধাজ্ঞায় কি দেশে স্থিতিশীলতা ফিরবে? bdnews24.com চলো বাংলাদেশ, হাসিনার দাঁও বুমেরাং হবে না তো, দেশের ফৌজ কিন্তু এখনও নিরপেক্ষ Sangbad Pratidin Bangladesh: অস্ত্র মিছিল, পুলিশ কিয়স্কে আগুন, বোমাবাজি! শেখ হাসিনার প্রত্যাবর্তনের মাঝেই অশান্ত বাংলাদেশ Hindustan Times নাশকতার লকডাউন দৈনিক এদিন",
       "source": "ABP Ananda",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMzVQMkVJZTFMMkVDQ3pjS2lHRGh0T0RiaTlFeHI5bHdTVk5wU19jMnZ2ZDVyT1loZFVuLW55OHBiV1l5eEZCX2NWRmwzWWVJNlYtNFpLdW50NEpKY0prSmh6c09tbG53T0dnR21QQ2JONERNLVI4ZXF1MTVsMVJLaEdmbjB4Ri1iZVFPYVdadGU3UC1pRWplWkFHejZXb1ZZUkRmV29aTFItWnhjRHNhc1ZhX3g4bkxILVBlLWpNZXFYcHdIQ1NneE5KR2R4dFFUbzBwUFpOdEVxV0hHN1dfTTdpU29KcUdTUXp6bHhod3HSAfYBQVVfeXFMTUQ3RnZsS3VFSGFzZTY5TUdBelpMdzNhaUt5TVBkeG9QZ3Y0SWZsdFpEX1RmODhJRzlFRVA0cTJXSndPckVicDVVWDdjNzlqNjJRU01oUUFsY2p6TDNlUnNCVGU4S2R3bDhUbDJwaHlJajhiWnJyMEtvWXJOY3hOVFA3Tm1abGtfUk1UVThzeklmRHJvVkxqMU9Db1pBcWgxV3drNmowSUJpVG9sOFFxNjhGS2RLakdhN3NOLV9EUHRIb1JPMjJsUlBNOEw4V05oOVEwZEJSMmFkcWtlWGdHQmpvZGdrS1pjNUVLUGp6YzZGa2FNbzFR?oc=5",
       "publishedAt": "2026-12-26T12:34:31+00:00"
     },
     {
       "platform": "Google",
-      "region": "Global",
+      "region": "Bangladesh",
       "language": "English",
-      "title": "WHLers At The 2027 World Juniors - Yahoo",
-      "summary": "WHLers At The 2027 World Juniors Yahoo",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5SOWozMVdmYUlGYTJrRlk1ckhlWnNZQkNmR09CTktBdWQ0LWhfRXRyOWFsZlEtWEhLQnFVMWFmVlo5UV94YUs2VGJpVjlMM09HQzRiMklSY3ByWkRxbXdPd09zUE5SZFNsSllmaWs5djktYVN6eTdXaGNxcFpBdw?oc=5",
-      "publishedAt": "2026-12-26T12:30:04+00:00"
+      "title": "AI medical advice can turn dangerous when patients push back - Science | AAAS",
+      "summary": "AI medical advice can turn dangerous when patients push back Science | AAAS A.I. Models Gave Sound Health Advice, Until They Faced Pushback The New York Times Study finds AI chatbots abandon safe medical advice when users push back TechCrunch Fear among doctors after AI found to abandon medical advice as patients push back The Guardian AI chatbots can give safe medical advice — until they get pushback STAT",
+      "source": "Science | AAAS",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNY2xOUWJHMzU3VmZwLTVXTWUxTnFxOWk2NXBEUFgxVVJSdFBVM2RqaVlBelZwR2RIaDhyMC1rR2NNMW1UdmxiMGpsd0pTRUw3cUJCOUd5Y1ZQZ0lVU2R4SGYwMFQ3c0lDNWs1ZnpYNmhZU1AyQ0Q1aU9jSzZfYlItbGNiM2Z6WE5jRWk5a2ZZTktIYlJjRHFKU1A1MmVKZ2RmNmc?oc=5",
+      "publishedAt": "2026-12-26T12:33:36+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "বিশ্ববাজারে সোনার দাম ছাড়াতে পারে ৫ হাজার ডলার - Banglanews24",
+      "summary": "বিশ্ববাজারে সোনার দাম ছাড়াতে পারে ৫ হাজার ডলার Banglanews24 নতুন বছরে কেমন থাকবে স্বর্ণের দাম, যা বলছেন বিশ্লেষকেরা Ntvbd Gold Rate Prediction : ২০২৭ সালে ২৫ হাজার টাকা বেড়ে যেতে পারে সোনার দাম ? কত হবে ১ ভরির দাম ? News18 Bengali Silver Price Prediction : ২.৪০ লাখ টাকা না ১ লাখে চলে আসবে রুপোর দাম ? ২০২৭ সালে কী হবে দামে ? ABP Ananda টানা ৪ বছরে কেন হাজার টন স্বর্ণ কিনছে কেন্দ্রীয় ব্যাংকগুলো? CNI | CREATIVE NEWS",
+      "source": "Banglanews24",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xS3lKQ0hmZl9IeWFYQ3F3TVFzRXAxYThmOTYzUGQ5NjduT1NLUmNvdS1ady1VUndDTGdPZVh1Zy1aRi1UTW90SldRWl8zMzlfRjJCSDlqLV9GVjg4UjhMX1Y4ckQxcThaXzhIbFlKcXdwWTBt?oc=5",
+      "publishedAt": "2026-12-26T12:27:58+00:00"
     },
     {
       "platform": "Google",
       "region": "Bangladesh",
       "language": "বাংলা",
       "title": "২ কারণে আইপিএল ছেড়ে পিএসএলে মিচেল মার্শ - Tsports",
-      "summary": "২ কারণে আইপিএল ছেড়ে পিএসএলে মিচেল মার্শ Tsports পিএসএলকে সৌদি প্রো লিগের সঙ্গে তুলনা করলেন দিল্লির মালিক প্রথম আলো পিএসএলের বিপুল অর্থ ক্রিকেটারদের জন্য মূলত ‘রিটায়ারমেন্ট প্যাকেজ’ bdnews24.com পিএসএলে বিদেশিদের মতো পাকিস্তানি ক্রিকেটারদেরও মূল্য বৃদ্ধি চান রউফ The Daily Ittefaq ‘আমাদেরও টাকা দিন’, পিএসএলের পারিশ্রমিক বৈষম্যে সরব রউফ দ্য ডেইলি স্টার বাংলা",
+      "summary": "২ কারণে আইপিএল ছেড়ে পিএসএলে মিচেল মার্শ Tsports পিএসএলের বিপুল অর্থ ক্রিকেটারদের জন্য মূলত ‘রিটায়ারমেন্ট প্যাকেজ’ bdnews24.com কোথা থেকে এত টাকা পাচ্ছে PSL? প্রকাশ্যে পাকিস্তানের টাকার সোর্স Ei Samay পিএসএলে বিদেশিরা কেন বেশি টাকা পাচ্ছেন, ব্যাখ্যা দিলেন মুলতানের মালিক প্রথম আলো পিএসএলে বিদেশিদের মতো পাকিস্তানি ক্রিকেটারদেরও মূল্য বৃদ্ধি চান রউফ The Daily Ittefaq",
       "source": "Tsports",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uUlV0M1FFV2VqeU9fUXQ4T1RaT3l0MVJoRzVDb2ZBb1l2c25hTGRuaTRkYjBPNWNNcU1tTGVXdGdzN0VG?oc=5",
       "publishedAt": "2026-12-26T12:27:56+00:00"
@@ -286,26 +916,6 @@
       "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "The Black people preparing for the end of the world - The Guardian",
-      "summary": "The Black people preparing for the end of the world The Guardian",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zbERyN2hxRnczNDNRSjRHeUxsVnE4d3l6SXlyYk8tWEZUVTE0WnYxekpHNVNzQXV5WGhLMVlqWnFwU2FLdFVtWHNhMU5YU2pNV1RNSjYwYlM0TWRqTVYyZlFXNU43Qy14YjkxVHpxYw?oc=5",
-      "publishedAt": "2026-12-26T12:02:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "I ranked the 5 most reliable SUVs of 2026. What's No. 1? - USA Today",
-      "summary": "I ranked the 5 most reliable SUVs of 2026. What's No. 1? USA Today Best SUVs For Stress-Free Road Trips And Everyday Driving Top Speed",
-      "source": "USA Today",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTk1lcGlENUZjTVFxVS1TSlpYUWY5MTNIM2FZdDhvZGhiSEhjM3hNd3k5SEw5elJqcG1RbkpKUG1UVi1iWjJzemFHOWlCM3kzNE9KWUlMU0ExVjIxQUVvdjRaaXJKd0phbFFiaTU3V19iSERDX3d3MnNLQ0NqcGFXZ1F0RFFUb0EzSjZpT0gxMXUwam8zazdiMHlSdGVFQnBBa1BlWHNXbw?oc=5",
-      "publishedAt": "2026-12-26T12:01:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
       "title": "World juniors hockey players to watch include projected No. 1 pick in NHL draft - Yahoo Sports",
       "summary": "World juniors hockey players to watch include projected No. 1 pick in NHL draft Yahoo Sports",
       "source": "Yahoo Sports",
@@ -317,7 +927,7 @@
       "region": "Bangladesh",
       "language": "বাংলা",
       "title": "Kuntal Ghosh: সুদীপ্ত সেনের লেখা পুরনো চিঠি নিয়ে এবার চাঞ্চল্যকর দাবি কুন্তল ঘোষের, - ABP Ananda",
-      "summary": "Kuntal Ghosh: সুদীপ্ত সেনের লেখা পুরনো চিঠি নিয়ে এবার চাঞ্চল্যকর দাবি কুন্তল ঘোষের, ABP Ananda Sudipta Sen on Letter: ‘আমাদের একটা বন্ডিং তৈরি হয়েছিল…’, তাঁর কাছে কেঁদেও ফেলছিলেন... TV9 Bangla আচমকাই দিল্লির বিমানে কুণাল ঘোষ! তৃণমূলে ফের ভাঙনের জল্পনা, মমতা-অভিষেকের বৈঠকে ডাক না পাওয়ার পরেই নতুন চর্চা Hindustan Times নয়া বিন্যাসের গুঞ্জনে কংগ্রেস, মমতার দল Anandabazar Patrika ‘সুদীপ্ত সেনকে চাপ দিয়ে চিঠি লেখানো ",
+      "summary": "Kuntal Ghosh: সুদীপ্ত সেনের লেখা পুরনো চিঠি নিয়ে এবার চাঞ্চল্যকর দাবি কুন্তল ঘোষের, ABP Ananda ‘মমতার স্নেহে বাঁধা’ কুণাল! দিদির ফোনে মাফলার পরে দিল্লির রাস্তায়, পোস্টের পরেই কটাক্ষ দিলীপ ঘোষের, বঙ্গ রাজনীতিতে নতুন Hindustan Times নয়া বিন্যাসের গুঞ্জনে কংগ্রেস, মমতার দল Anandabazar Patrika ‘সুদীপ্ত সেনকে চাপ দিয়ে চিঠি লেখানো হয়েছিল শুভেন্দুর বিরুদ্ধে!’ বিস্ফোরক দাবি কুন্তলের TheWall Kunal Ghosh: দিল্লি সফরের মা",
       "source": "ABP Ananda",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZHo1MGhsOUg2TDdLcndIdV9GZmlMQnpoeWhJRkhjTmJncmppQUttWmhTUkE0ejhqTkdyV2MwaWJDelpKbnJIeTlsT2JXaGtRODZkTlBTZkVSa2VKYXMtSEdnU0VQNG53cElpSldibWNaVGlDbC0yWGg5Q2U4X0ZBUmI2NTBTMm5SbHlRQkk4a1E5UkxIWEpfejBTSVJMZTJ2TzFVdU1xRndGNDJwNE90c1ZubmdlVm9XT1FIRVFYX0RTZ2t6c3NXUGF3Nm40STdB0gHWAUFVX3lxTE5BVUFIVDFzZHF5RzYzLWtFUUllbDdJUTY3a1JBNE9qX3FCOUhzMFQ2NGM3R281UU9xY2puc05EVlg1M0RYTXpCRmRmV2ljRF9fd05IazQzVVpwQjJET3dDWi1mcW1FWW1PN1pXX19uWExVbVNfZWlDQnJXbUx5eGI5eDc4ZGpQQVhncDNGNFl0MnVQUTlZY0lFNzI2aEh5U0RMWHlyZm5pX1liclRxOEU4RUtwQW5NYURJTE1DdS1qYnZTdUJhX1R5S25xRzFJUzZhREFySFE?oc=5",
       "publishedAt": "2026-12-26T12:00:39+00:00"
@@ -336,6 +946,36 @@
       "platform": "Google",
       "region": "Global",
       "language": "English",
+      "title": "Europe finally builds world-class EVs — but will Americans pay the price? - The Verge",
+      "summary": "Europe finally builds world-class EVs — but will Americans pay the price? The Verge",
+      "source": "The Verge",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1gzenVkenFzNW0xYXRTcWFJQTVTNTE0MV9zcGtpeVdtbVVpajhjVDhNS1ZlRy1GN2JjelJXQVQ4b0Fqa013dTYwOXFFOGFvLUtwY3diSVpoZEZWT25PdkdQS3A1S01hTUJSekdab3JvcTlDUDNDeW54Y1FNUHVPczAzTnVGVDhKY2lqb3RlVFRnYXY3?oc=5",
+      "publishedAt": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "GAME DAY | U.S. Faces Germany in World Juniors Opener Tonight - Team USA Hockey",
+      "summary": "GAME DAY | U.S. Faces Germany in World Juniors Opener Tonight Team USA Hockey",
+      "source": "Team USA Hockey",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kaVdDSVNXTkFJa2xiMDFERWRBQUhIUWY2RHBBXzBnVUt6c05vdWRxSlNxaHg5eUFoSGpfbVFnckJJTm9mRXlWMU9qOWJPU0VYU2ppUGpjOXl1NG56TUg1OXdwYzFBQQ?oc=5",
+      "publishedAt": "2026-12-26T12:00:00+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "তুষারধস-বৃষ্টিতে বিপর্যস্ত কাশ্মীর-লাদাখ, ২৪ ঘণ্টায় নিহত ৯ - Bangla Tribune",
+      "summary": "তুষারধস-বৃষ্টিতে বিপর্যস্ত কাশ্মীর-লাদাখ, ২৪ ঘণ্টায় নিহত ৯ Bangla Tribune প্রতিকূল আবহাওয়ায় ভারতের শ্রীনগর বিমানবন্দরে সব ফ্লাইট বাতিল The Daily Ittefaq 'নিকালো-নিকালো'- শেষ দুটি শব্দ ভেসে আসছিল বারবার, গাড়ির মধ্যে বসে বসেই জমে গেল মেরঠের পর্যটকরা, আতঙ্কের ভিডিও সামনে News18 Bengali জম্মু-কাশ্মীরে তুষারধসে ৩ জনের মৃত্যু thenews24.com বোল্ডার পড়ে ও তুষারধসে কাশ্মীরে মৃ্ত্যু 7 জনের, শ্রীনগরে বাতিল 40টি বিমান ETV Bhar",
+      "source": "Bangla Tribune",
+      "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxQN2IwMmI0WkRRb2hoYWdhN0wyYzZrVHBVaC1hcnVFNmY4cWFBcjhJSVR4MEFuMHZvOFA5dEp4YmI5dllxVUd1Ulk4TXlGRVRQRnAwbTRxS3Z0NEE0VmhpZnZab0hiYkZydkhlM3lEVTVCUjVza0NQVnRhTGFWS2ZDSXQyM05zbFRuUXZoQ0JscloyV3RaV2pLLS13aktrWDQxYU1VSU5qcERFYkR2LW9GNEJlVXhVTndQNDVqQTMtVWxpWXUyd25NLTRWNVByQVFqQTJGNGFOOVlZLVN0M0JhbGliOFRHdmE5d3d0VWRXaVVCWnluTWItamRoV3ppdlFCcUpoYlZEcFQ3dVlTZEoxWGNZdFFLSlFCcjBXd2VxbFZnSkNmb0xxMjc3MGkzY0ZIa0I5U0drNC1FUjVNa1kxaXRwVnBlUF9tcFhmUXlFMUpMZ044NWY1MWhZYVJseWRuX0t2TjRZQXZ6Q1JPZWhMeUFTN1ZLaXZ4cHZjT1BfcVJaWXFWMkZyaFAwMjRLcTVJTjVfZldBbGg1RXdCVHNSVUFFTVd4S01PRE92U3o4d2c2ZVI4SERrMy1lcU93Uk43QXo5Szc3WkpkbVdfcUgwcUNFTmptU21GdmRZVmVIS0owRmJyRHNMajVFTXVoUHc3b3N4Wmwzd0NUdzZEQUFGV0VuM0xIQUhNaGgzSTBab1dBLVlCOE5IWkVIVGRMS2JMQlFXdEsxaWhjaHhMRFkw0gG0BEFVX3lxTFAyV3RMREtDN09CZ2N3NnVpck5SRlRXZEJSMmpKWXAtYm9ubG16TEtrY29uaUZpa294dDdQZzQtVWsxQWt6eHhJcHFNSWdwUGdvVG40NmZYWngtcEJxVVMyT0g0UHFuVmRmekwtbFVjaHVfNlo1MU5xM2VmMDZTN29TeEcwZlFFN2NZa3pRRXNjZjBTU1lTczZpME91QTN5b1E3OUpVT0xTbF9scWNXODM2cllhSlJfZWFXTGRvQWFhVFhKVUtHRm5kUlRFcHQyU1Y2bFFOejJHQzVMYnJXdktEbnpRcmVfQ3prcklseXR5TjAwVXZoaXNSSFlGa1pvOVhxcTFiRWFqcUdJZjFMdkpZN3BKVGtZZEU3djhiUjIxbFlYcXFMLUZRa25hb0dTeDRRSWppQ2xxQWNTc1NLMnpoREdQaFJvY3l5cHRpZ0xzemJIbVp5WVZoM0I4ejlnZzdOVzl2V1dnY2p1aEtlSHZzZ203aE05UDZWSjZIOWdpUEs5RTNSdGRhZFRQVmUzenFtdV9tNGFfUGZzQkI4VHcxQVF1djBmeFo3eU5qOHV5NTcxaTY1aTBXbDk0LWVzNG1kQmlCZjdZYm1WNzRXaklWLXJkYUZNNzhWOGlYdzJlWE0yRm5KTnFpV0lGbUxwWUlzZ21OWVlvaVR0QkVvQzJPd1lmU19WdXJHaVg4NmcxeGhNck4zSzVtemRLN1lQZ3g1TFBSNnNQYTNjTTdLazl3eW1ueg?oc=5",
+      "publishedAt": "2026-12-26T11:54:36+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Global",
+      "language": "English",
       "title": "How USMNT's Jack McGlynn bounced back after 'worst day of my life' World Cup snub - ESPN",
       "summary": "How USMNT's Jack McGlynn bounced back after 'worst day of my life' World Cup snub ESPN",
       "source": "ESPN",
@@ -347,30 +987,10 @@
       "region": "Bangladesh",
       "language": "English",
       "title": "Flights canceled and thousands without power as storms stretch into Christmas Day - NBC News",
-      "summary": "Flights canceled and thousands without power as storms stretch into Christmas Day NBC News Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers CBS News Storms continue to disrupt travel as the holidays provide no break from winter's grasp NPR Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide CNN Storms are still disrupti",
+      "summary": "Flights canceled and thousands without power as storms stretch into Christmas Day NBC News More storms threaten post-Christmas travel, with 50 million under flood alerts in the East NBC News Winter storm leaves damage, flooding and a \"bumpy ride\" for holiday travelers CBS News Thousands of flights disrupted, power cut due to US storms: The latest Al Jazeera How much rain has fallen in New York, New Jersey and Connect",
       "source": "NBC News",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQaGRJYUc0dVJFMFJYaWtQV1lGRVU1ckV6a2k4ZThoWVIzQ0hTT3YxMFFrY19CbG44aXpzQjFGbEpYWDRib2tGMzFsYi1FX1NPa25MN1FPVWl3MWR4elJqOUJiUk9pRG55aEkwZDUtQVBOdGE1OEdpaldBUU5ISVpZZUp6R096bkJMNVZ2djhTX2hiLVo4czJ6dEJEUTM0U1UtdGFR?oc=5",
       "publishedAt": "2026-12-26T11:52:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel - The New York Times",
-      "summary": "Thousands Set to Heed Netanyahu’s Call for New Antigovernment Rally in Israel The New York Times Police said set to double presence at Tel Aviv anti-government rally, expecting more violence The Times of Israel Police to send 2,000 officers, some 250 undercover, to right-wing protest in Tel Aviv - report The Jerusalem Post Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent ",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaTgxWHhjbXBMWHlYM1ZUd21fT3RBZWVoeFdrWXB0Vm82cHVreXluT0puODJkMUdZTFVBMUIwbTVsc1dPTGNCSHNOZTJFWlZPQV9FRVhRVTNsTHlwUE5oY1ZRV2hDLWpOQ0tlZXZZU2Qwc1FhVDBTWUhUaUc0bmpMd3JvUHBkcE5NQkpKNWZkZzM1R3ZIa1E?oc=5",
-      "publishedAt": "2026-12-26T11:49:48+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "বিবাহিত তারকাদের সঙ্গে প্রেম, সম্পর্কে নিয়ে বারবার বিতর্কে জড়িয়েছেন স্মিতা - প্রথম আলো",
-      "summary": "বিবাহিত তারকাদের সঙ্গে প্রেম, সম্পর্কে নিয়ে বারবার বিতর্কে জড়িয়েছেন স্মিতা প্রথম আলো",
-      "source": "প্রথম আলো",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13S2tjdExSVnBpMnNMQk1PczFMcVU5U3JLTUJpY3pkc2ZHMWw3dEVXRTYtSHRUTXhOX0M0XzFCSXI1U2lCbUlGMHBoT3hRUGY5VEY3R1VJWWRSZVFmTGJNYTViZnpBMHpBQktDRnlR0gF7QVVfeXFMT29TcjVwQWRfdjVwR1lYT2pZajV3Nk5NRFAzeWkwVFpTTkplU0R4dXliY0k1N19jZ2JJWGFDQTFNVjA3ekpHSjMyTkVvWlhYYUp6bXREVzY2WVQ1NjdRbTJtR2VzcXVYR2ZXemhqQVVtTTFTTlJJcTdrMm5B?oc=5",
-      "publishedAt": "2026-12-26T11:48:28+00:00"
     },
     {
       "platform": "Google",
@@ -384,10 +1004,20 @@
     },
     {
       "platform": "Google",
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "‘কোথাও কেউ নেই’-এর বদি’র মৃত্যুবার্ষিকী আজ - বাংলাদেশ টাইমস",
+      "summary": "‘কোথাও কেউ নেই’-এর বদি’র মৃত্যুবার্ষিকী আজ বাংলাদেশ টাইমস",
+      "source": "বাংলাদেশ টাইমস",
+      "url": "https://news.google.com/rss/articles/CBMijgRBVV95cUxOY2ZlLXUtRkNXWFpsM1NicGxmekhoakJfVDU5WHBMc2IzU2Z1R2xZTG9HSHRXbERObHJzSzNPbHdfcEJPbGR6amlRMTVhS0RYNmMxTTFqbXlWLTRBZUdCS1RpN0xEU21IWUF5VVd4c3R2cE9kdHBnbEkwajEzWkFTV0p3MVh6MGNkOThacmZaLW9DQ1JNcDV2WUhwOTdIRkRGUm9Td2lwdUhkSTFIdGlaTnBkdEtsOVJTaF9mcG4zZGVZQW9ocE95YjR6V3dDMjluNU1MMWwyWmRMXzQ2dmhtX0RFMW1LQTVPUnd1N1ZqbUpTcnkxZDVZS0F1ZWJSejJQMEZvT1FKV0p4UF91UDIxczB3OVVWcUY5Y29Va1lfcTdwcVh6YVJUUnFoN2luclkxdkpkX2xXdmR4cVhIbll6M1JlUmVqTkFvOVNHM3hvVkZiT1Y0c3R3UjJoSmthWFdyandFajk2a3ZkOXpLZE1wZThNM0VOOW1jNmRONDJYMFBadHRwUzZ6VW1KVXBCOUJHRVBVY0pZYXJjSGlxRzdwZFRPSlJoSjkzdnVMbHpTTzdITjA0dE45VDRmanNmeVNhdHA5UHRPbV9aSVJPN2pyZFlIYW1OV3lwMVR2U2R5Z25rTmYwV1MzUjYwYWdlWHlMZkpreEppczFTTEZMRFgyMlhoUWRiWUlmdDFkeHlB?oc=5",
+      "publishedAt": "2026-12-26T11:31:00+00:00"
+    },
+    {
+      "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "World Juniors 2027 viewing guide: Team previews, predictions, schedule and more - The New York Times",
-      "summary": "World Juniors 2027 viewing guide: Team previews, predictions, schedule and more The New York Times",
+      "title": "World Juniors 2027 viewing guide: Team previews, predictions, schedule and more - The Athletic - The New York Times",
+      "summary": "World Juniors 2027 viewing guide: Team previews, predictions, schedule and more - The Athletic The New York Times",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZzhsZ2hJV1g1RkRHQldybXJpalNyZXVqQTVkNUx2WjdnNkpLSy1FeTB1Qjh6WFJuMmh3elBkZXl3WUM5SmgtMmV5bDJLNUY5VmFtQXFrY2tndVRqTjBuSW5mT3dnYURGMERDVVBKR3BuRFdvQVVRTFJwaVFFNG03UDZzMVN0alNQV0d3ZnRuYVlIU2wwTXcwWGp4NWVkQUJsODhv?oc=5",
       "publishedAt": "2026-12-26T11:30:45+00:00"
@@ -404,33 +1034,13 @@
     },
     {
       "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "বিগ ব্যাশে মোস্তাফিজের দল কিনতে চান কাব্য মারান, বাগড়া দিচ্ছেন পিএসএলের সেই সরওয়ার - প্রথম আলো",
-      "summary": "বিগ ব্যাশে মোস্তাফিজের দল কিনতে চান কাব্য মারান, বাগড়া দিচ্ছেন পিএসএলের সেই সরওয়ার প্রথম আলো মুস্তাফিজের রেনেগেডস কিনতে এবার আইপিএল ও পিএসএল ফ্র্যাঞ্চাইজির লড়াই কালের কণ্ঠ হায়দরাবাদ বনাম হায়দরাবাদ! বিগ ব্যাশের দল কিনতে এবার সম্মুখ সমরে আইপিএল ও পিএসএল মালিকরা Sangbad Pratidin কাব্যের নজর এ বার অস্ট্রেলিয়ার দিকে, বিগ ব্যাশ লিগের মেলবোর্ন দল কিনতে চায় সানরাইজার্স গোষ্ঠী Anandabazar Patrika মুস্তাফিজদের মেলবোর্ন কিনতে",
-      "source": "প্রথম আলো",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hbnNwYkZHZVhINUpQMHZVa2JTNzhQeVNPdUZtb1NqLU1veElweENYanZOQjh2LUw4Mkg5c0NNaVlaZ053ZVdOcm5RRVlZQU5FZ1F3eEZ2QUhiRUFWeTBDNndn0gFvQVVfeXFMTkFnZHFTOEJUbl9vNDZVTWJYRUV6R1BVNmgyVUc1S0l6LXRzRXVBNk9fc2l1dEh6VjBBb1ZmU3Z4eTlFME9HV2V0RkxaUGRzdVB0M0NfTEZjMHJWZkV3T2ZpZjBMS3llWVNuenBqVm5F?oc=5",
-      "publishedAt": "2026-12-26T11:21:59+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
+      "region": "Global",
       "language": "English",
-      "title": "Russian strikes pummel Ukraine as Christmas ceasefire expires - NBC News",
-      "summary": "Russian strikes pummel Ukraine as Christmas ceasefire expires NBC News Russia Hammers Kyiv After Christmas Cease-Fire Ends The New York Times Russian strikes kill at least 2, injure 20 in Ukraine after Christmas ceasefire expires ABC News - Breaking News, Latest News and Videos Russia attacks Kyiv after Christmas ceasefire, one person killed Reuters Russia hits Kyiv with missiles after Christmas truce ends NPR",
-      "source": "NBC News",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlRrbjFjTHZkX0pCNzdxeU12VXZ6ZlZFdnJVUHItZ0xaZXluRG94UVo1cU0zMFBZQVN2bU1GbktKb0dfNlNLcGVQN3Bkc3RoUnNyQzdSVG9VcXhxa3RUMmI1bDJGX0I5S256VDNTbEJ4MTdtZjA0ZnIxTmxxNC1qZlVlQnRRVHozdmplcG1hWVhId2xMQ1E?oc=5",
-      "publishedAt": "2026-12-26T11:17:02+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Kwanzaa turns 60 amid renewed battles over Black history and identity - Axios",
-      "summary": "Kwanzaa turns 60 amid renewed battles over Black history and identity Axios Kwanzaa marks 60 years as Detroit and other cities plan public celebrations KCCI What is Kwanzaa? 7 enlightening facts about the holiday. The Atlanta Journal-Constitution Holyoke to host Kwanzaa opening day at city hall featuring keynote speaker Theresa Cooper-Gordon WWLP Free Kwanzaa celebrations bring culture, creativity and community to th",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9UMkdzaGdKWi1hVnR4MkNYaktPUVoyd1Fld01pdnZaMVdWSjZKREJPSDZfMk92Qjh1QUtxX3I1NDFTSVpaZHF2TUFMTVgxZEh2RmdKOW9PTG1EeURnYVJ1ekVtdUd4Z0laSWtoSzZzcw?oc=5",
-      "publishedAt": "2026-12-26T11:16:52+00:00"
+      "title": "From Decision Models to World Models: Top 20 AI Technologies of 2026 - MarkTechPost",
+      "summary": "From Decision Models to World Models: Top 20 AI Technologies of 2026 MarkTechPost",
+      "source": "MarkTechPost",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Yd05lTllWU2hXRTI3b2NNUldCY29NOGM5eTJDenZGbVZoQlVHZXA1N1J6WEhxcUUyYnY1b0NXc24wTllIR0lyRU9EcXhaTlcxVHpFU2w0ZTNKWUlETTZKNGFucWhWRjk2dDMtZ1lJS0NZVzFxa1J1TGl1MNIBe0FVX3lxTE5Yd05lTllWU2hXRTI3b2NNUldCY29NOGM5eTJDenZGbVZoQlVHZXA1N1J6WEhxcUUyYnY1b0NXc24wTllIR0lyRU9EcXhaTlcxVHpFU2w0ZTNKWUlETTZKNGFucWhWRjk2dDMtZ1lJS0NZVzFxa1J1TGl1MA?oc=5",
+      "publishedAt": "2026-12-26T11:16:24+00:00"
     },
     {
       "platform": "Google",
@@ -444,20 +1054,10 @@
     },
     {
       "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Israeli Fire Kills at Least 4 People in Gaza, and Other Mideast News - U.S. News & World Report",
-      "summary": "Israeli Fire Kills at Least 4 People in Gaza, and Other Mideast News U.S. News & World Report",
-      "source": "U.S. News & World Report",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYUZvbEJxVUxDU05GcjFVS01IZFRULWdHZ2lORmlTaWM5TGV3YnNjX2VjVTdydVZkNTVqRXlzVmVJVU5RRDA1SjNSSkR5TngydHFrV1psMzVqcW9WcEt4TkY5V3Z1Q1dnNHVEVlFSSURTN0xFTVZOZU5zNmpxSmpPYTkwRlZSX2pVOTctQmxma19mM1N2bXlJVDJNZ1VhZGpsaTdKSzFndFk0aEs5ZHpudU9UVlFkQlFXWjJPRm5UZ3dpdw?oc=5",
-      "publishedAt": "2026-12-26T11:03:00+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Bangladesh",
       "language": "বাংলা",
       "title": "West Bengal Weather Update: ফের পারদ পতনের ইঙ্গিত হাওয়া অফিসের, বছর শেষে শীতের আমেজ ভরপুর উপভোগ - ABP Ananda",
-      "summary": "West Bengal Weather Update: ফের পারদ পতনের ইঙ্গিত হাওয়া অফিসের, বছর শেষে শীতের আমেজ ভরপুর উপভোগ ABP Ananda New Year Weather Alert: আরও বাড়বে গরম তবে নিউইয়ারের আগেই খুশখবরি! ঝপঝপ করে পড়বে তাপমাত্রা, নিউইয়ারে ফের হাড় কাঁপানো ঠান্ডা বাংলায় News18 Bengali Weather Update: বাধা পশ্চিমি ঝঞ্ঝা, বড়দিনে কলকাতায় সর্বনিম্ন তাপমাত্রা স্বাভাবিকের ABP Ananda বড়দিন পেরোতেই শীতের ইনিংসে আচমকা ব্রেক! নতুন বছরেই পারদ পতনে আশার ক",
+      "summary": "West Bengal Weather Update: ফের পারদ পতনের ইঙ্গিত হাওয়া অফিসের, বছর শেষে শীতের আমেজ ভরপুর উপভোগ ABP Ananda New Year Weather Alert: আরও বাড়বে গরম তবে নিউ ইয়ারের আগেই খুশখবরি! ঝপঝপ করে পড়বে তাপমাত্রা, ফের হাড় কাঁপানো ঠান্ডা বাংলায় News18 Bengali Weather Update: বাধা পশ্চিমি ঝঞ্ঝা, বড়দিনে কলকাতায় সর্বনিম্ন তাপমাত্রা স্বাভাবিকের ABP Ananda বড়দিন পেরোতেই শীতের ইনিংসে আচমকা ব্রেক! নতুন বছরেই পারদ পতনে আশার কথা শোনাল ",
       "source": "ABP Ananda",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNTWtlWmcwdm5UeFpkdENYQmdpTl9LSEh3NFVWY3loRV9SamRuTWNqUEF2MXdJSWtna01aY1E5cUo0dnhMVFlGdVNsNHZmUjVTd19WaS1tR3BUenQ0cFp4ejZMYkxqOUZrSWpBdUpzMUZVZFNpZ1EzWEMzYjJhOVNMUEJ1ck1ubEg2SnI1U0tvZ0RfdVJfSlhnRVNxU1NDRVV4Ry1FQkFfS2RFemZWWm9EcURwMHRQSzVTVlo2WDYtUG9pNXZBZlI3cFRUT0hoN21BUDQtTE1yaVBMdG9CM2ZMMmpobmNuc3FnRmhFTFJfNUM4Z9IB9wFBVV95cUxPdWV3clB3SGU3YjVJOWpvN3J2ZEFaa0Q5UnpXMlRuMVJib3VzdmNmNWFkV1kwMFNQYlN3cGJianJtRW1pQUF0bDlTc3UzbU9CMURONnVUamhTUFFoTUVRU0czQ0pGV3lUOGM0a2tITGtqbTRmWUU0YWduZnNkYXoxYjZxUVRiejduV1U4WmJ4VzVTSExBMHNWcXVLeHRVaDdDbnpNbGxFdkItSnVsejdmTDBUdUZzRXFHMVN3Z0tZLUp5U3RXYXpNN1gxejYzRUxLd050aDZ4MTVFR3pad2d5eGlqZ29HX1NfSG8zV24xQmswN0ViUmZv?oc=5",
       "publishedAt": "2026-12-26T11:01:31+00:00"
@@ -474,6 +1074,16 @@
     },
     {
       "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "She sold her likeness to an AI firm — then watched her bot go viral - Yahoo",
+      "summary": "She sold her likeness to an AI firm — then watched her bot go viral Yahoo",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSm95SmtUc2I2bVAwaEpaQXEzYWhmaGp3cHZabkcyM2pWN2UzRThHNHF3Q1dsZnhxcGJOZVE2Y3g1QnZ5VzRXNDZpal80Z1ZCeFp2N3A2SXUxNHN2bE9LUmN4bzE2aVE4UFdxT0tOcjJPN0dKMDlnVTI5T1drbXVNM2FTRGlxaFNLSDlPVXEyWkxZU1NTUzFrU2FUMWRXazIzZTJn?oc=5",
+      "publishedAt": "2026-12-26T11:00:00+00:00"
+    },
+    {
+      "platform": "Google",
       "region": "Global",
       "language": "English",
       "title": "Carlsen Magnus vs Yuffa Daniil - 2026 FIDE World Rapid Championships | Open - Chess.com",
@@ -484,20 +1094,20 @@
     },
     {
       "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "তুষারধস ও পাথরচাপায় কাশ্মীরে নিহত ৭ - bdnews24.com",
-      "summary": "তুষারধস ও পাথরচাপায় কাশ্মীরে নিহত ৭ bdnews24.com মৌসুমের প্রথম তুষারপাতের সাক্ষী কাশ্মীর Bangla Tribune প্রতিকূল আবহাওয়ায় ভারতের শ্রীনগর বিমানবন্দরে সব ফ্লাইট বাতিল The Daily Ittefaq জম্মু-কাশ্মীরে তুষারধসে ৩ জনের মৃত্যু thenews24.com বোল্ডার পড়ে ও তুষারধসে কাশ্মীরে মৃ্ত্যু 7 জনের, শ্রীনগরে বাতিল 40টি বিমান ETV Bharat",
-      "source": "bdnews24.com",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5OYmpEQWM1Y1gzN21MR2Q1QjJSc0Z5TkFrYU1Db01Hc2MwdEs1aUVja25DOWdnZWt3YklWUGtnV1Q5SWpEbzZKbjM3YldPWm85TFVOaGdMRQ?oc=5",
-      "publishedAt": "2026-12-26T10:48:00+00:00"
+      "region": "Global",
+      "language": "English",
+      "title": "South African record-holder Munyai dies - World Athletics",
+      "summary": "South African record-holder Munyai dies World Athletics",
+      "source": "World Athletics",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNa05TamZGenhNU1E3WVYwWG9FdDN4YWk5LVNFWHR6d1RzTkZ0MzlHTDNRMzNPb0pTMHlzS0todnl5em4zS1phQmdaLU9tVi1qQmtwRnZ0emJMRmEtSGVvdDh1RjdSMDJBcnRRY0pHX19RdGNiTFlvSXZWb1E1NF9sbEJUSnhwT25NZXB4b25xVlpvd3d4VHc?oc=5",
+      "publishedAt": "2026-12-26T10:51:27+00:00"
     },
     {
       "platform": "Google",
       "region": "Bangladesh",
       "language": "English",
       "title": "Packers in peril, Bills nearing a new level and other NFL Christmas Day takeaways - The New York Times",
-      "summary": "Packers in peril, Bills nearing a new level and other NFL Christmas Day takeaways The New York Times Inbox: Nobody’s been immune from a costly mistake Green Bay Packers – packers.com Christmas tripleheader: What We Learned from Packers-Bears, Bills-Broncos, Rams-Seahawks NFL.com NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome Fox News The rivalry’s script has flipped: Br",
+      "summary": "Packers in peril, Bills nearing a new level and other NFL Christmas Day takeaways The New York Times Christmas tripleheader: What We Learned from Packers-Bears, Bills-Broncos, Rams-Seahawks NFL.com Good, bad and ugly from Bears' playoff-clinching 21-19 win vs Packers Yahoo Sports Inbox: Nobody’s been immune from a costly mistake Green Bay Packers – packers.com NFL delivers Christmas Day drama with three tight games t",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTzNXSlhfYWtZYzJIU0p4Y1dhQnZfbUJfaUNCUTVFcEV6Z1RndzYzdFVTQ081NWMtVFNqdlRqcTVHM2dQRHlQclhicElaQURxQ2h5aFExNFR5M0NfTVB0SnhKSWc2Z19JTHhFNS02SjE4SDB6cnRaX0xSOTdFWmdwTFpMbmhoQXN2N3FhTDFlTDdfbDZ0V2RhTWN1NzctZkJ3QzBoZWRsN192ay1sdVlGS0lJR2o5VlhTbElobEQwZw?oc=5",
       "publishedAt": "2026-12-26T10:30:25+00:00"
@@ -506,8 +1116,8 @@
       "platform": "Google",
       "region": "Bangladesh",
       "language": "বাংলা",
-      "title": "বিবিসি বাংলা লাইভ: বেনাপোল দিয়ে দুই দিন আমদানি-রপ্তানি বন্ধ ঘোষণা - BBC News বাংলা - BBC",
-      "summary": "বিবিসি বাংলা লাইভ: বেনাপোল দিয়ে দুই দিন আমদানি-রপ্তানি বন্ধ ঘোষণা - BBC News বাংলা BBC বেনাপোলে নিরাপত্তা জোরদার, ট্রেন চলাচল বন্ধ, সড়ক পথে পণ্য পরিবহনে ভোগান্তি প্রথম আলো যশোর থেকে বাস চলাচল বন্ধ Jugantor বেনাপোল কাস্টমসে রোব ও সোমবার কার্যক্রম বন্ধ ঘোষণা করে মাইকিং bdnews24.com ২৬-২৮ ডিসেম্বর বন্ধ ঢাকা-বেনাপোল রুটের দুটি ট্রেন, বদলাচ্ছে আরেকটির রুট The Daily Ittefaq",
+      "title": "সীমান্তে ‘কোনো পুশ ইন হবে না’: স্বরাষ্ট্রমন্ত্রী - BBC",
+      "summary": "সীমান্তে ‘কোনো পুশ ইন হবে না’: স্বরাষ্ট্রমন্ত্রী BBC আইনশৃঙ্খলা রক্ষায় বাহিনীর সদস্যরা ‘যেকোনো পর্যায়ে যাবেন’: স্বরাষ্ট্রমন্ত্রী bdnews24.com উসকানি দিয়ে লাভ নেই, সীমান্তে কোনো পুশ-ইন হবে না: স্বরাষ্ট্রমন্ত্রী The Daily Ittefaq সীমান্ত দিয়ে কাউকে পুশ-ইন করতে দেওয়া হবে না : স্বরাষ্ট্রমন্ত্রী কালের কণ্ঠ আমাদের সীমান্ত, সীমান্ত প্রহরী ও জনগণ সবাই পাহারা দিচ্ছে: স্বরাষ্ট্রমন্ত্রী swadhindesh.com",
       "source": "BBC",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44UEh5Y010d09UcWZvSUhyOFdpd28tLTRJYzJXbnUtLXl2TmF3QU9VOFV0RWNRMlRhNzgyakZUYUlFaE0ybmVfZWZxbnhOckl3Q2tuU3ZxaHZhUQ?oc=5",
       "publishedAt": "2026-12-26T10:29:12+00:00"
@@ -524,16 +1134,6 @@
     },
     {
       "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "লগি-বৈঠার মিছিলে উত্তাল মুকসুদপুর, বন্ধ মহাসড়ক - Jugantor",
-      "summary": "লগি-বৈঠার মিছিলে উত্তাল মুকসুদপুর, বন্ধ মহাসড়ক Jugantor 'বৃষ্টির মতো গুলি আইসা পড়লো'- গোপালগঞ্জ ও মাদারীপুরে প্রাণঘাতী সংঘর্ষের দিন কী ঘটেছিল? BBC গোপালগঞ্জে একদিনের স্বস্তিতে সড়কে গাড়ির চাপ, টুঙ্গিপাড়ায় সমাবেশ SAMAKAL সড়কের গাছ কেটে নৈরাজ্য সৃষ্টিকারীদের বিরুদ্ধে আইনি ব্যবস্থা নিচ্ছে বন বিভাগ bd-pratidin.com একদিন পর আবার থমকে গোপালগঞ্জ, ১১ জেলার বাস বন্ধ bdnews24.com",
-      "source": "Jugantor",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tZ1hfd01OY1l6UjByOTdDQjRhX3lzRlFMWlh6aUF6YmRETFBhdUVzalJJQ2RNaUZvaVBoYmtzMmktWXlBS1FMc0pmazlwY1ljR1B6UXQxdjM?oc=5",
-      "publishedAt": "2026-12-26T10:17:14+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Global",
       "language": "English",
       "title": "2027 World Juniors predictions: Medalists, relegation and top NHL Draft-eligible player - The Athletic - The New York Times",
@@ -541,26 +1141,6 @@
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT1g2TDUtWUdQdWxLQlp1SXB4eWs5WDJVMTRaRlB3YnJ4LWxJUlNJcHphZ1RXc2Z0QjR5YU5xUUp1Z0xZYUZuMlppdndzcE5CNUFSTTRQU0xEWk5rNjFTWGFGQ25tZTVWTUZZbmhLZGJhRGtwenlYOWF0eUQyZUpFYTJ5T0F4WjhPZ1E5WUFPX3pIOE1WWGhQankzQUZrb3kwa2x5c3FR?oc=5",
       "publishedAt": "2026-12-26T10:13:23+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "World Atlas names the 6 safest small towns to live in Georgia | Photos - Savannah Morning News",
-      "summary": "World Atlas names the 6 safest small towns to live in Georgia | Photos Savannah Morning News",
-      "source": "Savannah Morning News",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZER2QXFxcTdXSklsSTlPYU9HSDhkRmdrcW9ENTI4MEJ1b0NXY1llOHAwdTlUVF9TRUFYTDUyTlVkQm81a0F2VjVSSTFPS0U2bkYwaXhXbmVFdHBaZkJndU1vRjdpZzBrTHdyX2YtNXEyTnF4QjZZNktaTGp0Y3lxdmhoT3RkN2ZWb00ycHhaX0FKT01qdm84dUlSaEFyU3poaXhDay1na2paSWxrVXBqNWtYSUJlelcyclZBU0RLQTdkY3g0bWNZRWVyOEhCcExrQkQzVmxfWQ?oc=5",
-      "publishedAt": "2026-12-26T10:04:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push - The New York Times",
-      "summary": "G.O.P. Arrives at an Economic Crossroads as Vance Makes a Populist Push The New York Times Opinion | What Can Republicans Do on Affordability? WSJ JD Vance: Housing Affordability Is Key to GOP Winning Congress Realtor.com GOP’s battered old guard makes its move as Trump collapses Alternet JD Vance’s Economic Populism Clashes with Core GOP Beliefs National Review",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNUpKVVotSzg1eG9mM3FxR21tdUZwSUd5d2ZHSURUMDREa1lkS0M1TkE0U3pISVZ2dzMwbDRIS0FuNFgtV09hWXBfeEQzYlRLUmhtQTRPeHh6aXhpY2tiQnhtUXZWVmFaVmduNkd2WmZLWEdPZTNpZ1ZXUnIySl8yTzZlcE9tS1JR?oc=5",
-      "publishedAt": "2026-12-26T10:01:28+00:00"
     },
     {
       "platform": "Google",
@@ -584,20 +1164,10 @@
     },
     {
       "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "A list of every NHL prospect at the 2027 World Juniors - Daily Faceoff",
-      "summary": "A list of every NHL prospect at the 2027 World Juniors Daily Faceoff",
-      "source": "Daily Faceoff",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeVdEOWRwUDdFUVNWWVc5QVRYU3JlSkd0U1VtTkx0NkY0eDFqUy1VWm9sQTN1N21oeFFESVlYcTF1X29nWlZWaWxUR1pPQVZqLWdrSVZlemlLOXFhWk9rTHVpRmw1RUVRSWlZVGNnV3hWRjNxcVZkZTQ0LW4waThHNFZvaHFTZ3ktTzZCRU9OQ1JlMDVMZ21TMHdzZHEtR1Q5ZEpv?oc=5",
-      "publishedAt": "2026-12-26T10:00:00+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Bangladesh",
       "language": "English",
       "title": "Ahead of 2028, Vance navigates the VP trap - NPR",
-      "summary": "Ahead of 2028, Vance navigates the VP trap NPR Opinion | How TPUSA just showed JD Vance’s biggest vulnerabilities MS NOW Vance’s Vision of a Big-Tent GOP Collides With a Party at War With Itself WSJ Former Trump Press Secretary Shuts Down JD Vance’s Prez Hopes And Explains Why HuffPost Jewish conservatives hope far-right criticism of Vance boosts Rubio’s chances The Times of Israel",
+      "summary": "Ahead of 2028, Vance navigates the VP trap NPR Opinion | How TPUSA just showed JD Vance’s biggest vulnerabilities MS NOW Vance’s Vision of a Big-Tent GOP Collides With a Party at War With Itself WSJ Trump Defends Vance After He Was Booed: ‘He’s A Very Good Guy’ Forbes John McEntee, a Trump Loyalist, Disrupts Vance’s Political Homecoming The New York Times",
       "source": "NPR",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGIwT3NGdTUxNHF1ajhBTzFTRmZpQUZUOWtGX19FOGZMamUyT2J1OG5NN0UtclU2cHFib05CTzd3WmMxNDVFdTZ0VnktWGdpS0E0NFQyc1hZNlhFendJajJlbDYyMzYwNzJfZlZaMnVKQkFjenlVQXNhY0lENG9hcVpCYWV1OVlmWGtHMDBOSQ?oc=5",
       "publishedAt": "2026-12-26T10:00:00+00:00"
@@ -605,32 +1175,12 @@
     {
       "platform": "Google",
       "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "২০২৭ সালে বিশ্ববাজারে স্বর্ণের দাম ৪৫০০ ডলারে উঠতে পারে - Daily Naya Diganta",
-      "summary": "২০২৭ সালে বিশ্ববাজারে স্বর্ণের দাম ৪৫০০ ডলারে উঠতে পারে Daily Naya Diganta নতুন বছরে কেমন থাকবে স্বর্ণের দাম, যা বলছেন বিশ্লেষকেরা Ntvbd Gold Rate Prediction : ২০২৭ সালে ২৫ হাজার টাকা বেড়ে যেতে পারে সোনার দাম ? কত হবে ১ ভরির দাম ? News18 Bengali Silver Price Prediction : ২.৪০ লাখ টাকা না ১ লাখে চলে আসবে রুপোর দাম ? ২০২৭ সালে কী হবে দামে ? ABP Ananda টানা ৪ বছরে কেন হাজার টন স্বর্ণ কিনছে কেন্দ্রীয় ব্যাংকগুলো? CNI |",
-      "source": "Daily Naya Diganta",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaeVd0VHVkcmNBNTVMa0hhUFRJUnByN0R2OEtSdVczX1dNOW9DOHhpOXlDNFl5cHlKNjR3cmdfa0x6alVUUXJwaWtTLWR6LTM4X012RnktRmdScXFCNDJueDBCNXhoWWdnTllmOQ?oc=5",
-      "publishedAt": "2026-12-26T09:59:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
       "language": "English",
-      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far - Al Jazeera",
-      "summary": "US warship seen near Cuba after Trump’s latest threat: What we know so far Al Jazeera US warship spotted off Cuba as fears of military strike mount Reuters Cuba’s UN ambassador casts doubt on US military operation as Pentagon weighs options The Hill US warship spotted off Cuban coast as fears of a strike grow Al Jazeera US warship spotted headed for Cuba ABC News - Breaking News, Latest News and Videos",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcUNiUkE4NVRVZXpHaXlHM204bGZ3SlFydlZ4Uld3eTF4elIwVUNMQnh4aW9QUVVZWXpZLWpTcmNjNXZnN0JFOXFNNzVSbTNZREI5V2ZSbFlCS2t0WEZUaVl4aVZpdTF0bTJaOVB2dTBhekVJajk3Yno0NW94Nnh4S2RhR1ZaeXBvSlE4Y1FxMndWakVNSEVIUExsZTk0dGN3THM0eURfMmhkaHdMaTBkbVM5dy3SAboBQVVfeXFMTl9TaHNHU0tBZjNOSXdRSEt6RFZrMDBISlF0dTBOXzJqb1lkazdFM1lGaFY2SjRFOVBIVEF5TVZnUWFZUG5nQ1ZVdTNwdEtwOTdMSmlEWTNkaDExUTNSTDN6ZkxnYzdfcHRfckJ1R0N5U05pRkVUNC15SzkyUXVJRTNFZzJ5QmloSWJPelhJT0EzdVJWdEgya3R6dXhfT0gtQUJCM0dQb1lkS203SHE3TE5Uejc1Q21sdzR3?oc=5",
-      "publishedAt": "2026-12-26T09:42:42+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "World Market's $30 Piggy Cookie Jar Has Us Squealing With Delight - Yahoo",
-      "summary": "World Market's $30 Piggy Cookie Jar Has Us Squealing With Delight Yahoo",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWdFNEhQOGlaeG50aEZJajk3eDVHbXFsaU1VZklEOGxnaVRxOUV4eEZ4M1dRdHpUd0J5X2FuQlY3N3JZVXQ3UndNdHowTHMzQ2JJWmU5d2RXSUV4c0xXaWFUOUxzaWU3VFBDWDBLVzBySF9SYkJzVklHcU9BWUpLbG1HMVVkeXQ4bVUtb3RZNV9BMlZvYlF4enY1bF9JWjMyTW0wRmVTOHFWdw?oc=5",
-      "publishedAt": "2026-12-26T09:40:00+00:00"
+      "title": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now - Yahoo Finance",
+      "summary": "Prediction: This Is Where SpaceX Shares Will Trade 2 Years From Now Yahoo Finance This Space Stock Could Turn $10,000 Into $100,000 -- if 1 Thing Goes Right The Motley Fool Why SpaceX Is the Most Important Company for Industrials in 2027 Barron's SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit MarketWatch What lies ahead for the U.S. power sector next year? Keep an eye ",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWGlTNzRjRDk3RzVQZFZKM3ZOdUFKR0RxREIxSnBJOFYxUmJiTGszTXpPWGlwYTBIM0pLRDVDQzB2RlY0YkJhUklCem4tdzd0blBjOXJxdkxXQ2hOMnNwVmpJSFNZdjREenZPdTF6RTZkVjJuZVRPbWdiR0lHM2IzT2V3VXF1NDlCaWdHRk56ZmxQNWo1V1BpQXNnYkYyU1IzWHBN?oc=5",
+      "publishedAt": "2026-12-26T09:39:01+00:00"
     },
     {
       "platform": "Google",
@@ -654,26 +1204,6 @@
     },
     {
       "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Sean McVay: Rams’ loss is on me, no excuse for the fourth down quarterback sneak I called - NBC Sports",
-      "summary": "Sean McVay: Rams’ loss is on me, no excuse for the fourth down quarterback sneak I called NBC Sports McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall ESPN Seahawks handed out gifts ... and then showed why they can win Super Bowl The Seattle Times Seahawks Show 'Competitive Stamina' On Way To Their Fourth Straight Win Seattle Seahawks The Seahawks have found their formula, and that's a scary thing f",
-      "source": "NBC Sports",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZlltNGpaWHFyU3ZNNC0wVjJ0aU0tM1N4bEdwMG1ZdTlnaVJLYjVvTXBIbVlvaFRjWFE1d0xFdlJtUHd1aUswU082YnJhT2JIZ3NPRTFhVDhVR3VNWjNTSVI2eVVZQlE2SWVqQkd3S0psNFljR2pTOGtESHk5ZENJXy0zVmw4RmxoSElJOFJXTE1NSXdKaVdJb2V4Tm9hMUVTaGdCVHczbWtBUnVNT2VZVVZJM0JxMlc0WndlcjVMZjQtaDF0WnlaeW02UndPS3VlNlhNLUhrN2FnQ2pGdEgweHdR?oc=5",
-      "publishedAt": "2026-12-26T09:18:26+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "Shah Rukh Khan King: বাদ যাচ্ছে শাহরুখের King- এর দৃশ্য, প্রবল সমালোচনার মুখে কী জানালেন পরিচালক - ABP Ananda",
-      "summary": "Shah Rukh Khan King: বাদ যাচ্ছে শাহরুখের King- এর দৃশ্য, প্রবল সমালোচনার মুখে কী জানালেন পরিচালক ABP Ananda প্রথম দিনেই ১০০ কোটির পথে শাহরুখের ‘কিং’, তবু অধরা যে রেকর্ড Bhorer Kagoj দুর্গাপূজার মণ্ডপে মারামারির দৃশ্য, শাহরুখকে আইনি নোটিশ Banglanews24 ২ দিনেই ১৮৮ কোটি আয়, তবু দ্বিতীয় দিনে কমল ‘কিং’র আয় Ntvbd ‘কিং’: পরতে পরতে চমক, ছিলেন শাহরুখপুত্র আরিয়ানও bdnews24.com",
-      "source": "ABP Ananda",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNRnlsbnNGaHhyLUtwNjVHME9vNi0wZlJIbUpwWDF0dEdKbkxROXVQeF9QQ1hqOGtFZTFiVnp1elNCeGlYLTBBTE94OVlMYVRKN21qVlRQWEdNbFJES3B1dnJPQ2dRb1A4NjdtQnJVamdIQ3ZGUTNVNzdXdWNvNnY3NVZKVjVRU3B1VlAzemljQTJyaFYtMUcyVURhSkNuNDZ4aEV3akRZamJVQzhpMzA2bUdmM280c0VvUmVVWHQ2YkE4d1dZNVU4b0ttVDg3V1hfZGNtYk96UTM5OHp3Wko5dG9JVDM0WFAtaTd4bzBwblR5dkXSAfgBQVVfeXFMTkMwZl9jQ2xkcDJnOEhtQm1lcmUtcHB1NjBCZUxiamJmR2swdVdpMDdneHdIb2xxTU1vc3B3SHNXY2szbkRXSTQ1UklLYVlVX2tSaEw1eVBqQ3VXdnZLYllKQzcwSDA3MkZ6bWp3dzhlQkxIY25hZUpQeUhGUktPNGxncFo1cHFWaXhRM3lPc1FMQnZ4Nkk1UmRmVDh2cEZyMHFvM3NYLWdMbWkwNGhsRUZEZmZfQ0Z4alV5MDJDQkdla0dFNkNlSzAwVTZWS2ZTcmduZ3MtdFNNWlg5UDNsakVLS0MtdDVTcVFRbTBkbVA3QnI3Vk1RTkI?oc=5",
-      "publishedAt": "2026-12-26T09:16:09+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Global",
       "language": "English",
       "title": "Russia hits Kyiv with missiles after Christmas truce ends - NPR",
@@ -681,16 +1211,6 @@
       "source": "NPR",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQU0xXT0hQS0NWNm92bW5ndl94MDM1MHZZT2lXN1BNYkI2NFNyNVdtdjN1WU9CRFUzM0hmaG5xcHVEcTFhUllGRnNwbENqZDYyNnJUOGlQb1FiTmFHR2lvWEg4anRFYkxxdUsyODU1Y0dHR29lRWlDNUhqamxIUFhnSk1ReTMzMXpabVp3X0lTMVNjR0FrRGJveFNtVWhMYzQ5LXc?oc=5",
       "publishedAt": "2026-12-26T09:09:57+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "যান্ত্রিক ত্রুটি ছিল না, বিপজ্জনক ভাবে লরি চালানোতেই দুর্ঘটনা! পরীক্ষায় নিশ্চিত করা গিয়েছে, দাবি কৃষ্ণনগরের পুলিশ সুপারের - Anandabazar Patrika",
-      "summary": "যান্ত্রিক ত্রুটি ছিল না, বিপজ্জনক ভাবে লরি চালানোতেই দুর্ঘটনা! পরীক্ষায় নিশ্চিত করা গিয়েছে, দাবি কৃষ্ণনগরের পুলিশ সুপারের Anandabazar Patrika স্কুলগাড়িকে ধাক্কা দেওয়া সেই লরিচালক পুলিশের গুলিতে নিহত SAMAKAL ‘যান্ত্রিক ত্রুটি ছিল না, লরি চলছিল অতিরিক্ত গতিতে’, পুলকার দুর্ঘটনা নিয়ে বলল জেলা পুলিশ TheWall আঁতকে ওঠার মতো ভিডিয়ো! ২০ পড়ুয়া-সহ গাড়ি কী ভাবে চেপ্টে গেল দুই লরির মাঝখানে, ধরা পড়েছে সিসি ক্যামেরায় Anandabaz",
-      "source": "Anandabazar Patrika",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaXZoN25VVmc0NmhrRlR3NFVEMzlyWndpMVNHTDRFc0c2WVl0dlZVMVB0c3E3ZEg2WWtuRURpUms1SDBGUlRHakpPVzgwcTljWTNPLUpyTi1pamxWRndtdXUwb3I5TW5SRmxfYkpvSE90NVdGcm5PSHlfZ2FmSkdZQ0lPa0dnS1NWSUVzYmdRV1NuVTFsdlQ4cWhUNzRBdVBNUXBrejRLUURETHA3eTh2WGpIQ1BTR0JCNVV0OU1NTnYyM3lDUXR4WFl5anVpZ3Uxa0g4R2V6aGZmc0p2ZWlraHY3dXh1bG1aRGNuN0pIaVYzNmc4SkwzVlZ3YlVPeGItTEVtQ3FYQ2VOSncx0gGSAkFVX3lxTE1MUVZxQnRTWnBMMENFUjFST0YwcFVRdkJJSTUxMmlMTW9EUzM0UVRRUE1GRmVDNm04LTczb20teXpUcGdkdU5CeWxvem1IQWFUc3E1M3l2TlhpLU1PcVN6cXI4UG1TS1BhVnZnQnlBQ05SNTNoZHN3RkJHNWp3S09YekcwWElYcjVWRVFHYkNYQ25ucjNOR09ySDRYbW1rRmd4Rno2Q3BSX1lMN1E1dWlzaVRMUkJBWmVPSElWcm1ydUctM0RkRlM0U1M5aHpDQ2xmb3ZCeVdCWWl0OHNINjNnUU1xM2F4RWJ3S0hkcUtCaEV3bHBXNi1oQlJ6N3ZrYUlOX0ZGOXliMmdmMVpGVTRBc0E?oc=5",
-      "publishedAt": "2026-12-26T09:09:41+00:00"
     },
     {
       "platform": "Google",
@@ -707,7 +1227,7 @@
       "region": "Bangladesh",
       "language": "English",
       "title": "Respiratory illnesses rise ahead of New Year: See where - USA Today",
-      "summary": "Respiratory illnesses rise ahead of New Year: See where USA Today Wave of illnesses puts a damper on some holiday celebrations PBS Cases of flu, COVID and RSV are rising. What you need to know NPR 'Tripledemic' | Flu, COVID-19 and RSV circulating as doctors monitor rise in respiratory illnesses WTHR Rising flu, COVID cases put a damper on holiday celebrations KOLD",
+      "summary": "Respiratory illnesses rise ahead of New Year: See where USA Today Holiday ‘tripledemic’ warning: Doctors sound alarm over COVID, flu and RSV Surge WSOC TV Cases of flu, COVID and RSV are rising. What you need to know NPR Unwanted Holiday Traveler: a 'Tripledemic' Is Brewing Newser Rising flu, COVID cases put a damper on holiday celebrations KOLD",
       "source": "USA Today",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaWtlcjg1RXFyUWNZM3pPQXZOY0tCcmhwME4tdk9sdXRKX1M3T2lVYUhNQ1dHNGw1Ql9hR3lmLUlFYWlTS0MxaHpZXzktTTQwV2FJNkF1TzFyVkk2TU9oSnZxNFg2MUw5bUtTbFBSclVyY2dGbEJSVlNKTWhSOWg5WTZSN1B0dng2TWEtRHZjQWdNaTNwRUp2cnF4bHNNUGFD?oc=5",
       "publishedAt": "2026-12-26T09:01:00+00:00"
@@ -725,19 +1245,9 @@
     {
       "platform": "Google",
       "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "অলিম্পিক ক্রিকেটের বাছাইপর্বে বাংলাদেশের প্রতিপক্ষ যারা - Banglanews24",
-      "summary": "অলিম্পিক ক্রিকেটের বাছাইপর্বে বাংলাদেশের প্রতিপক্ষ যারা Banglanews24 অলিম্পিকে যোগ্যতা অর্জনের লড়াইয়ে কঠিন চ্যালেঞ্জের মুখে বাংলাদেশ Bangla Tribune নিশ্চিত হলো বাংলাদেশসহ অলিম্পিক বাছাইয়ের ৮ দল The Daily Ittefaq অলিম্পিকের স্বপ্নপূরণে ঘরের মাঠে কঠিন পরীক্ষায় বাংলাদেশ SAMAKAL অলিম্পিক গেমসে ফিরল ক্রিকেট, বাছাইপর্ব খেলতে হবে নিউজিল্যান্ড, পাকিস্তান-বাংলাদেশসহ ৮ দলের The Daily Campus",
-      "source": "Banglanews24",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96cXZ4c0pOa2dlM2dPVHd0dzlmWkFJVnNnX3YtV0g5Vkd5M3dpWG8zRk40WmRwNDdkV09Tek1naFNhd1EzSlJMQ2JwaC13NHFXR3lLclhFc1d5cHBPN2t6RXo1THQ2MTgwMHBV?oc=5",
-      "publishedAt": "2026-12-26T08:52:01+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
       "language": "English",
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs - The Hacker News",
-      "summary": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs The Hacker News Italy's Nexi says card data relating to 42,000 transactions affected in hack Reuters Nexi Says Cyber Incident Affected About 42,000 Transactions Bloomberg.com Nexi, Redsys and Linxo breaches expose growing cybersecurity risks across Europe's financial ecosystem Escudo Digital Bank cards: European payments giant Nexi conf",
+      "summary": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs The Hacker News Italy's Nexi says card data relating to 42,000 transactions affected in hack Reuters Nexi, Redsys and Linxo breaches expose growing cybersecurity risks across Europe's financial ecosystem Escudo Digital Bank cards: European payments giant Nexi confirms data theft FrenchBreaches Nexi news MLQ.ai",
       "source": "The Hacker News",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TlV2c2x0YzNCZXIzc09UWEFOMVlPX1E3LTlKdGVlclM0NmwzY0R2R2VFMWRmUDE5ck0xVFdmeVBGaWJiSkZUNFFjMzRPdC0wbjY1UWFiVnROVG9adE5JM0FWS0tBRUh6NFo0MU9SbGdEd3pXY2thOVJqNkNldw?oc=5",
       "publishedAt": "2026-12-26T08:47:00+00:00"
@@ -746,41 +1256,21 @@
       "platform": "Google",
       "region": "Bangladesh",
       "language": "বাংলা",
-      "title": "শেখ হাসিনার কাছে পাসপোর্ট–ট্রাভেল পারমিট নেই, দেশে ফেরার ঘোষণা প্রতারণা: দিল্লিতে নিযুক্ত প্রেস মিনিস্টার - প্রথম আলো",
-      "summary": "শেখ হাসিনার কাছে পাসপোর্ট–ট্রাভেল পারমিট নেই, দেশে ফেরার ঘোষণা প্রতারণা: দিল্লিতে নিযুক্ত প্রেস মিনিস্টার প্রথম আলো ‘গিমিক নয়, সঠিক ছকে আছি’! স্বদেশে প্রত্যাবর্তন জল্পনার মাঝে আনন্দবাজার ডট কম-কে বললেন হাসিনার সহযোগী Anandabazar Patrika শেখ হাসিনা ফিরবেন কি ফিরবেন না? বাজির বাজার রমরমা bdnews24.com ভারতে হাসিনা ও আওয়ামী লীগ নিয়ন্ত্রণে নতুন অভিবাসন আদেশ জারি Daily Naya Diganta বাংলাদেশকে জাতির স্বার্থবিরোধী শক্তির",
-      "source": "প্রথম আলো",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Gc2JiaHJpeVRDSnAzeUN5b1d5QXZ3TzRGV201d19MU3N2QmZ1dXg5QXUxeXl0VlRsZzFEbElUWUxEUFg2UG1RdlAzUXVPRjVyM1VFaC1WbUZia29V0gFqQVVfeXFMTU9qQnU1QnVDM1JLQ1IzQTNKcDJyVGh3VjlpYUowOUxGdXBFYUFfeHJQcmw5TWJhRlJmZ2tLNDB2cGtiLTFCMGNmRlprbXNXb2hhNGNGTTF2UmhaOFpLbWZwV3c0czlWMTB5UQ?oc=5",
-      "publishedAt": "2026-12-26T08:45:09+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "রাজ্য বিজেপির বৈঠকের আগেই নদিয়া এনকাউন্টার নিয়ে সরব মন্ত্রী দিলীপ ঘোষ - Aaro Ananda",
-      "summary": "রাজ্য বিজেপির বৈঠকের আগেই নদিয়া এনকাউন্টার নিয়ে সরব মন্ত্রী দিলীপ ঘোষ Aaro Ananda BJP Meet: ‘এনসিপিআই সাংসদদের অসম্মান না করা হয়, তার দায়িত্ব বিজেপির,’ বৈঠকে উল্লেখ বিজেপি শীর্ষ নেতৃত্বের News18 Bengali BJP News Update: কোয়েল, সুস্মিতাদের নতুন দায়িত্ব দিল বিজেপি, শমীক ভট্টাচার্যের লিস্টে আর কার কার নাম News18 Bengali BJP Meeting | দিল্লির পর এবার বাংলায় বিজেপির রণকৌশল বৈঠক! কী কী বিষয়ে আলোচনা? #shorts #zee24gha",
-      "source": "Aaro Ananda",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVkkydWdHaktuQkV2R1dCdS1wenpRM09nczNHY0o1cC1XUFpNTWtRQk5sNktzNzFrcWw1V0w1NjQ4Y0F4N3VaRHlreV93V0RTbkhTN3JzWXIyWS1oOXl5MVRFRmw5QW1uTDhsQndkSlhBcndKZ1JldGtQMW1GRlNGTWxRN2RxNDVlNGl1Qy15MjVyOTZYeE1NNDZHVmRnRmxzTnhDNk5XbkxMVDYzcTNTckxn?oc=5",
-      "publishedAt": "2026-12-26T08:30:47+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
       "title": "সিঙ্গুরে জমি কেনার প্রক্রিয়া শুরু, কৃষকদের বাড়ি বাড়ি সম্মতিপত্র বিলি! জিন্দালদের কারখানার উদ্যোগ - News18 Bengali",
-      "summary": "সিঙ্গুরে জমি কেনার প্রক্রিয়া শুরু, কৃষকদের বাড়ি বাড়ি সম্মতিপত্র বিলি! জিন্দালদের কারখানার উদ্যোগ News18 Bengali সিঙ্গুরে জিন্দলদের গাড়ি কারখানার জন্য জমি কেনার প্রক্রিয়া শুরু, মালিকদের থেকে সম্মতিপত্র পেতে ফর্ম বিলি প্রশাসনের Anandabazar Patrika Singur JSW EV Hub Industry: সিঙ্গুরে জমি কেনার কাজ শুরু হচ্ছে, চলতি সপ্তাহ থেকেই বসবে ক্যাম্প, ABP Ananda সিঙ্গুর ল্যান্ড পারচেজ কমিটির প্রথম বৈঠক News18 Bengali বুদ্ধদেব",
+      "summary": "সিঙ্গুরে জমি কেনার প্রক্রিয়া শুরু, কৃষকদের বাড়ি বাড়ি সম্মতিপত্র বিলি! জিন্দালদের কারখানার উদ্যোগ News18 Bengali সিঙ্গুরে জিন্দলদের গাড়ি কারখানার জন্য জমি কেনার প্রক্রিয়া শুরু, মালিকদের থেকে সম্মতিপত্র পেতে ফর্ম বিলি প্রশাসনের Anandabazar Patrika Singur JSW EV Hub Industry: সিঙ্গুরে জমি কেনার কাজ শুরু হচ্ছে, চলতি সপ্তাহ থেকেই বসবে ক্যাম্প, ABP Ananda বুদ্ধদেবের শিল্প-স্বপ্ন পূরণ করবেন শুভেন্দু? কী প্রতিক্রিয়া মীর",
       "source": "News18 Bengali",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV1Q2NlZqV2lxSHJ6N2RkTjBJZkd2Z0E3WjNJM3ZxT3lVcklSSEtxOTNXT0U4dEdjRklhcVRqUXNWbG1fc3RCTkc0a2FGalVaQWtYOFZUenF2cjg5TkowZ3ZOWWI0NzBZM2E0MU9hcXNSaEllWnZIOVJsVFozVlZHZDdlNzhpYWtINmNkMElUSDlSN2Q1elBBTk5IdmlJWmxhV052bGtPbVBHTE83YUwzYUJibWdKeGE0dGlZbFNn?oc=5",
       "publishedAt": "2026-12-26T08:24:00+00:00"
     },
     {
       "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Howard Hughes 1938 World Flight: Around the Globe in 91 Hours - MiGFlug",
-      "summary": "Howard Hughes 1938 World Flight: Around the Globe in 91 Hours MiGFlug",
-      "source": "MiGFlug",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY3BDaWQ2alJab2dWR2tnSUZjN0xJVWhWUWp1bU1obGI2RnFmN0tTY1JBUzJ2STR2WUNZa1BBZUFCU2pyUm5TQXdJaUltM3BGeW01dGUwcmszTmhOeHpockhjSXBwcV9pdkktSlJBbkVhVXVtT25RaTVsNU5VQWVwVUVaN0xBbmoxY2lNRW5MNGZZd2ZMQWdGVUJLbDZGS3JIUFp4SA?oc=5",
-      "publishedAt": "2026-12-26T08:23:48+00:00"
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "অস্ট্রেলিয়ার মাটিতে বক্সিং ডে টেস্ট খেলবে বাংলাদেশ, প্রতিপক্ষ অজিরাই! - newsg24",
+      "summary": "অস্ট্রেলিয়ার মাটিতে বক্সিং ডে টেস্ট খেলবে বাংলাদেশ, প্রতিপক্ষ অজিরাই! newsg24 GK: বক্সিং হয় না, তাও কেন ২৬ ডিসেম্বরের ম্যাচকে বলে বক্সিং ডে? TV9 Bangla কেন বলা হয় ‘বক্সিং ডে টেস্ট’, জানেন কি এর পেছনের ইতিহাস? RTV News বক্সিং ডে টেস্টে খেলার স্বপ্নপূরণের অপেক্ষায় ক্লেটন দৈনিক ইনকিলাব ভারতের মাটিতে বর্ডার-গাওস্কর ট্রফিতে নিজেকে প্রমাণ করতে মরিয়া ক্লেটন Aaro Ananda",
+      "source": "newsg24",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zQWtRLV9kZXdvU1N2aHlwbTh1NnF0azlpTWp2WG96NktKOXI1cnJyV05HalZlUjFaT1M3VU1NN2M3eGxKNXlFMU9oQmdCQzhDM2g0?oc=5",
+      "publishedAt": "2026-12-26T08:05:01+00:00"
     },
     {
       "platform": "Google",
@@ -794,20 +1284,20 @@
     },
     {
       "platform": "Google",
-      "region": "Global",
+      "region": "Bangladesh",
       "language": "English",
-      "title": "Pope says world needs 'wake-up call' about AI, suffering of children in Ukraine and Gaza - KTRE",
-      "summary": "Pope says world needs 'wake-up call' about AI, suffering of children in Ukraine and Gaza KTRE",
-      "source": "KTRE",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT2E0TEYwLTBkUWZIT1RIdjBwaTBMYkJQZjR2UlpVaG93UnNFdWczXzJSRl9sVkxrcS1EZklkMkRZcEFFZHQ0OTJkS0sxVjVGbE1McEFIa21KbUgtRm1VZkExeUVMdkJGYkQ1ZkktcGV6UE90Nm02N0czT0ZqeVRHMFBybFJhcEZWMF93ekx1bDEzbU92VWIzU01rd3JlZGwwSDJJV04wZTNNZzB0dFp6WHpONDk?oc=5",
-      "publishedAt": "2026-12-26T07:57:00+00:00"
+      "title": "Paul Krugman Says Trump Left Congress No Choice On China Chip Exports — ‘Can’t Be Trusted’ - Yahoo",
+      "summary": "Paul Krugman Says Trump Left Congress No Choice On China Chip Exports — ‘Can’t Be Trusted’ Yahoo China warns of \"chaos\" if Trump signs chip exports bill Axios Trump says he’ll sign bill restricting export of advanced chips CNN ‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs The New York Times Trump says he'll sign chip export control bill that Congress passed unanimously ABC News - Breaking Ne",
+      "source": "Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPN1FyVFpHdjlqQ0tuZDRrd2tYOVVJNXN0QzVsY3dvVDFpNnJ0NTd6THZUejg4NDdWOWNlQlRieGs5MTZGMWxkekhXRkgyc1BQU0xVdkREemxoTW1nYThZMk9QSUplSVlHbVVsanYydjZsWlhhdXdWekMyWGJSSXB2dlctRU1VNTJTdXQ5cTZDVFh0QQ?oc=5",
+      "publishedAt": "2026-12-26T07:59:00+00:00"
     },
     {
       "platform": "Google",
       "region": "Bangladesh",
       "language": "English",
       "title": "Capaccio: Arrow Up/Arrow Down: Bills at Broncos - Audacy",
-      "summary": "Capaccio: Arrow Up/Arrow Down: Bills at Broncos Audacy Bills clear path to No. 1 seed with thrilling win over Broncos ESPN Sean Payton Reacts to Broncos 24-20 Loss to Bills on Christmas Day Yahoo Sports 11 stats from Bills' remarkable Christmas win: Denver streak snapped, Joe Brady on a heater Democrat and Chronicle Sean Payton Shares Message to Team after Broncos Hard-Fought Loss to Bills Yahoo Sports",
+      "summary": "Capaccio: Arrow Up/Arrow Down: Bills at Broncos Audacy Bills clear path to No. 1 seed with thrilling win over Broncos ESPN Broncos stay upbeat after 24-20 Christmas loss to Buffalo, but 2 streaks quietly vanish at home Yahoo Sports Bills report card: Buffalo is one hell of a resilient football team Democrat and Chronicle 4 things we learned from the Broncos 24-20 loss to the Bills Yahoo Sports",
       "source": "Audacy",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaXM0SHZKcVk4U25hbUhHRS1kc3BjMG9hTURMQll0Q3RPN3dJc3N3eGxzR2YwZXRVcXdNVkQzSWJ5SXFzci01YXEtNWhyZDdOTEpjSDRJODNST2p0SkRod3V3WVZLbE9TY3ZNTXdMRU5vaHFpQV9KTm9GRFYxS0xxNmZxYjRkRU1MRW5VMk9POWViZw?oc=5",
       "publishedAt": "2026-12-26T07:48:00+00:00"
@@ -815,32 +1305,12 @@
     {
       "platform": "Google",
       "region": "Bangladesh",
-      "language": "English",
-      "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas - Fox News",
-      "summary": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas Fox News Court records detail alleged family cover-up following deadly Spring hit-and-run Click2Houston 2 women arrested in deadly Spring Cypress Road hit-and-run cover-up, deputies say ABC13 Houston Spring Father Of Four Killed In Hit-And-Run, Driver Also Wanted By ICE Hoodline Deported illegal immigrant wanted in fat",
-      "source": "Fox News",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONmR3djBndWh6RjY0MWlGTGtEbzNrOUx2bTdLaWdHSkJBMkNab1JVTkVvUGFpUnVQVWtzWlJVNkVwVS1ZU0FxSGpKemM1SG9YOE9Rd2w2MjlMenlNQU1mbDV2U1hDYk1CcUQ3eFZqalBZdjQ3UWFEakxKUEZQd0NYdTRYYTdfWFEzNnM0SVRvdWVwOGlLN3RHblJzZWREdVE0OS0tbXBVdDRZSFNpUnRSUVpn0gG3AUFVX3lxTFBfcjdfMW96SGRIWUVRVGNHbVRzNXhDNHhweDh4ODB1cy14NXE3UUhWTDdLdHU1cFFxb3pJT2o0Z0tOVEw2ZUhoQkhvcFEwODZzVzFKTnRNQmpKVVFJVklwU2ZZMmZYLXFhQWY4OUlDZTFibzRnb3FkUDZkdlpJVVcyV1JmMnc3Mkk1WFVmcm50MjcyMFNlNTBzSXRWSHVraXJodjlfb3lSMkJON3E2ME1Sd2puLVA0WQ?oc=5",
-      "publishedAt": "2026-12-26T07:30:24+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "The Longest Runway in the World Is Painted on a Dry Lake - MiGFlug",
-      "summary": "The Longest Runway in the World Is Painted on a Dry Lake MiGFlug",
-      "source": "MiGFlug",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRENiamoxN2xEMmhtOGhJbVRaYy1hak9qVVVqdGUwQmhzNVhRYjF4bTVKVmQ0emtUc3RadU80b1FWSGk2aWdoY3F6Ylgteno1MTJWWVVaRE1xY3I1cXdsWlJxN0M1UDJxTG5adFZIU2pxQ3NSRDczaUM2TXBybUFZMVN6MG1CeWhybVM2NFI4Wkw2WEdhd0dJWWpLMDh3YzJoRlh5aA?oc=5",
-      "publishedAt": "2026-12-26T07:20:22+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
       "language": "বাংলা",
-      "title": "Agnimitra Paul: ‘জাস্টিফাই করতে পারেন বাচ্চাগুলোকে পিষে দেওয়া হল কেন?’ ট্রাক চালকদেরই... - TV9 Bangla",
-      "summary": "Agnimitra Paul: ‘জাস্টিফাই করতে পারেন বাচ্চাগুলোকে পিষে দেওয়া হল কেন?’ ট্রাক চালকদেরই... TV9 Bangla Agnimitra Paul: শিশুদের পিষে দেওয়ার ঘটনা নিয়ে ট্রাক চালকদের প্রশ্ন অগ্নিমিত্রার Bangla Hunt",
-      "source": "TV9 Bangla",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVWh3dUM1M3paYlp1VVJYWWdkdzFjOFlTdVFuZXdTVndxTFFoblVkak53ZWhUNXUzU3RRZ0tzS1Brd3hhbmxfRHRXVnJmalBFNlVNM2dEUnV3cGxaYnoxX2trdlQyYlh2cHZKNVoteGpOMzRJYmpuMTI4am9JQ2RuRUR3V2phT0xobUVUamlWNVYxYlY4V1FPLVUxT0ZnbkZKX2NmSkF0WnZ1eEZLRWp6NHJ2ZE9SRWpjTmJwV1ZZc0JtMk5wTklhVDgxa3dtLUxYbVF0LXIwSzdPOHVvYzNUMHRiSGNyRHfSAewBQVVfeXFMTWlmRi0yWERzYXdJRkhSaTJHVEtERVNldjNGVWIxODFlRGJWY1FnM3hydGZ2SUY1cGN0LUZVTTcxTGk0d0xRY2YwOHAyc2ItVDl1S3o1NG1tMnBSeWJGOXhuZXF3YmZzMDZvMUFGQWhFaEtvRlV4cG5sM21LazZtSFJBQXFXLVVhQ1hVa08zTlNWcXNjcmEtbXNjLUFqa2pFaFF2bllqTDNoZ0NvNHhFVWNsU0lzS1RyZE10MDJyUFVuZHJ3eDB4dWVYRjM4eWZNdnE0dVljX01XYThkOEZsLVd6OS1RT0dTWFdQcF8?oc=5",
-      "publishedAt": "2026-12-26T07:19:07+00:00"
+      "title": "অস্ট্রিয়ায় হানিমুনে মিমি চক্রবর্তী - বাংলাদেশ টাইমস",
+      "summary": "অস্ট্রিয়ায় হানিমুনে মিমি চক্রবর্তী বাংলাদেশ টাইমস মিরর সেলফিতে স্বামীর সঙ্গে মিমি, হানিমুনে কোথায় গেলেন নায়িকা প্রথম আলো Mimi Chakraborty: আমি কর্মফলে বিশ্বাস করি.., মধুচন্দ্রিমায় বিদেশ সফরে যাওয়ার আগে লিখলেন ABP Ananda সবার সামনেই এত্ত..., অস্ট্রিয়ায় হানিমুনের আদুরে মুহূর্ত দেখিয়ে স্বামী সিদ্ধার্থকে ভালোবাসায় ভরালেন মিমি Sangbad Pratidin 'ভালো কর্ম যেন দীর্ঘমেয়াদি বিনিয়োগ', সিদ্ধার্থকে ‘ভালো কাজের ফল’ বললেন মিমি",
+      "source": "বাংলাদেশ টাইমস",
+      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNaFJMdHF0Y1MzLWd5aUlMR25qM1NPWGRiV2hNUjBGNjBFalpnSnJNcGZ1YlVvYjlzQ1R1TW15dHRfcTE0ajBnU3ZPRi1XUHRKanRNcUs5SHcyb1FkM19VOHBwenhMcTNqZF91Tmw2OUlrSHhlNnVucFktVkhla3R2VkVwaVFqMXpSYXNrYTFlTEpWbUVCdThqb1VBTDFvMUVqQjQzOVpZaW1wS0taa19obUcxRE5VU0lFV3JZU3o4Nk9qbXVoZnFJQ0F0VUFJZFgyak1fUHBzU1JpVko3QjcwRWFIazRFSjc5MGdGLUQ2RFNWdUNjc0pRc2FkVWF2QV9jVlZfVnpYUmxnSHhJS0xfazExLXQ1MFdXMzRqbkVRUjhHS1MyNVpOTXI3R3ZESEdEYTgzZFJSOURhc3hpNTFYYmdza3lzZmhlYnlYYVRuT21ZbFVMVzMxbVRTc042b3MydzdtZ3VVY2NDbVhxaW5fVFhibjM5S3ZjSFV4bFFBNDE4WDVxeDYxS0xsYl9FMTBCRl96QWZjUWZieEdSd1c5cGJpRVl1b3haeUg4TVhQZXpGdFAxbTNwakFfdENMclViMjJaVlVZbnBjVEwtdkE?oc=5",
+      "publishedAt": "2026-12-26T07:31:00+00:00"
     },
     {
       "platform": "Google",
@@ -856,61 +1326,11 @@
       "platform": "Google",
       "region": "Bangladesh",
       "language": "English",
-      "title": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint - Deadline",
-      "summary": "Francesca Eastwood Joins Siblings In Paying Tribute To Dad Clint Deadline Clint Eastwood’s Parallel Career as a Real Estate Developer The New York Times Goldman Sachs says these stocks are too attractive to ignore in 2027 CNBC Scott Eastwood Speaks Out After Father Clint Eastwood’s Death, Says “Family Can Feel” the “Love and Support” The Hollywood Reporter Movie legend, Seattle-born artist are among those we lost rec",
-      "source": "Deadline",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeDJySUJqTVlmUm0tLU16YkZXUVplTzFFODJXY2FNZXhLbk1fYjVuUXl3ZDdtTFNNOVVkdGs0M3NLUkJhS2NYd2hmU09BZG80Z2dLQkxRVkJZNHFtaU40dzBVc29neVVqeksxR0h6b3hGR2tQRE80LUJZdm9xRHVxSUhDZw?oc=5",
-      "publishedAt": "2026-12-26T06:50:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Northern California storm impacts: More rain and snow expected to impact travel Saturday - KCRA",
-      "summary": "Northern California storm impacts: More rain and snow expected to impact travel Saturday KCRA Northern California storms bring heavy rain, Sierra snow and gusty winds starting Saturday KCRA Small Christmas Storm, Bigger Saturday Storm Palisades Tahoe California holiday storms are coming. Here are the best windows to travel before and after Christmas San Francisco Chronicle Weekend storm trending wetter and windier wi",
-      "source": "KCRA",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa0VNUWxiZUpRZGxpZlljTG5DT1VlTlNqNmxQWkNZMmE4UnhVX1RfWFVqVnQ2UkdUdTktU0RGMUdUYTVVYnBQRnNWckM5ZEg2N1BLVlBVM1Fmd3hRY2huWEo0enBlS1JsX19sU1RoQjBpUnRKRVJrdHVMWVJjdVFjOWtOcHlvYnRUd2tNZFU1REQtc0RO?oc=5",
-      "publishedAt": "2026-12-26T06:40:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Devon Witherspoon: \"We Have The Best Fans In The World\" - Seattle Seahawks",
-      "summary": "Devon Witherspoon: \"We Have The Best Fans In The World\" Seattle Seahawks",
-      "source": "Seattle Seahawks",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRlRkMmdXZUszUWNqeVlJcF9RNmNKQzJuNTVIUVdhMzhpVlNVQ3lUYUdqcm1HUHpmZnJPclY1QVVPSXRfdHY1bGRwYWVXQVcwaU1ja1h6S1FhYnd4UVRYSUp1Y1l2T2tyaENCb0lhSnpXT2E0UG5FR3c5YnpXY0kwZ2FIVUt3VkVheU1J?oc=5",
-      "publishedAt": "2026-12-26T06:23:41+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "অস্ট্রেলিয়ায় বক্সিং ডে টেস্ট খেলবে বাংলাদেশ - প্রথম আলো",
-      "summary": "অস্ট্রেলিয়ায় বক্সিং ডে টেস্ট খেলবে বাংলাদেশ প্রথম আলো কেন বলা হয় ‘বক্সিং ডে টেস্ট’, জানেন কি এর পেছনের ইতিহাস? RTV News বক্সিং ডে টেস্টে খেলার স্বপ্নপূরণের অপেক্ষায় ক্লেটন দৈনিক ইনকিলাব ভারতের মাটিতে বর্ডার-গাওস্কর ট্রফিতে নিজেকে প্রমাণ করতে মরিয়া ক্লেটন Aaro Ananda মৌসুমে অস্ট্রেলিয়ায় বক্সিং ডে টেস্ট খেলতে পারে বাংলাদেশ NewsNow24",
-      "source": "প্রথম আলো",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02MnktNjBNMmxtU1pvQWF5NUwyeFVKeklyc1l0TjFoamFjam5UWFZBaWtmU2EwWnBqeDR5amhpYUF1QkoxT3cxM1FXNUk3bHIzUDB4NkZpX3ZNZG01UTRfNFZn0gFvQVVfeXFMT2RBQmlfbVBpWThMWjFvcG4xdERGUDBhT0FjWjdUMWkyNjVoeGxGVjhkNVRzZVVfaXNUOHVlYlplcVZEYzdNXzl0djUwRWxBM1MtODVsSnhNNjVsUDRCcW1KZ1NZVzB3Rk5yRkh4OWlr?oc=5",
-      "publishedAt": "2026-12-26T06:16:07+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "J.K. Rowling heaps praise on HBO’s new Harry Potter show, fiercely defends its most controversial casting - Page Six",
-      "summary": "J.K. Rowling heaps praise on HBO’s new Harry Potter show, fiercely defends its most controversial casting Page Six The Surprising Thing About the New ‘Harry Potter’ Series The Atlantic ‘Harry Potter and the Philosopher’s Stone’ Premiere Recap: Back to Hogwarts The New York Times Harry Potter and the Philosopher’s Stone review – the most magical TV imaginable The Guardian I'm a TV critic who watches nearly every show.",
-      "source": "Page Six",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTTNNNjE1VXpJN1JxVXFyUWpkLU44SEJOQTZaZWt5cnRTdUdQTk1SX1kxbkIzbUFNaXVwMWNhQk9rZVhuY0pzVk8xWTFlTW1aZV9IbVJTSzNBN0QyU0VSakszc2g0WXZfX1RYcFl5TEZ1MV91UzR0RHN5YWt2SUdDdXRnbS1NQ2E2MTgyTVlHQzFVdFA4Y1lFZFQ3Z2lzYW4wdHdWVjVBOGlyQkw0b3Fla1pRZw?oc=5",
-      "publishedAt": "2026-12-26T06:10:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Senegal Receives $490 Million in World Bank Support for Jobs and Social Protection - The Voice of Africa",
-      "summary": "Senegal Receives $490 Million in World Bank Support for Jobs and Social Protection The Voice of Africa",
-      "source": "The Voice of Africa",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQ2JoQ09XQkxGd0pZbmNaYm94dUp3bVlNVWpJeWlhR3FZUzJ4UUo5dUdJcmNDSUl6Wi0yZHo2dlg4VGlFOGpDdUFjYmZuNzZTYVpCUTdFS1NOSGotdmc4VVRXX3RXdWxSQXYyRkRoVzBMbVZDVFl6N3I5a2g5MDNiTnExU2xZQUxtbmVMZXRuaHdoRzBuR2hxWDFR?oc=5",
-      "publishedAt": "2026-12-26T06:07:28+00:00"
+      "title": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall - ESPN",
+      "summary": "McVay takes blame for ill-fated QB sneak as Rams' playoff odds fall ESPN Sean McVay: ‘No excuse’ for 4th-down play call in Rams’ loss to Seahawks Seattle Sports Seahawks, on the verge of a playoff berth, relish in Christmas Day win over Rams: 'We're on a roll right now' Yahoo Sports Seahawks Show 'Competitive Stamina' On Way To Their Fourth Straight Win Seattle Seahawks Seahawks handed out gifts ... and then showed w",
+      "source": "ESPN",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbnhTN1ZQUWdTSHVXWmNobWlwbld1bmNsV0N2YXl1MnA4S3dYNnp5bFZFVGFfcERDRi1ZQlBfUTJrTFhDZDdfRm9VTm9IdWRSb25FaWhRcnlqVE5mYTJsYThvOFBtZVEteGpHSHo3NHFGZlpWUUM1VUVkbEJYdDZOT2ZIU1hwcUM4SjJkdmpIOHM4YjgyWVJjb1BxZWM?oc=5",
+      "publishedAt": "2026-12-26T06:14:00+00:00"
     },
     {
       "platform": "Google",
@@ -934,26 +1354,6 @@
     },
     {
       "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Barbara Rytting Obituary (2026) - Lawrence, KS - Lawrence Journal-World",
-      "summary": "Barbara Rytting Obituary (2026) - Lawrence, KS Lawrence Journal-World",
-      "source": "Lawrence Journal-World",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZFJXUUdjOFVJWGlJUEd5STdNYVZCVzRSajFneUc4LW5laFB6R1dwWjVDZzZubXlSbUlyVjlJVWhtOE5LSTkwdEZ4SE1NRmJWeGxWNFZyZGtBZ3VtaFFPM3BNV0psc0h1bFJSQkdRU1Y5R24wYXF3R2J4TlR2WEU1YmJZNnI5SlJzUGVYaVlXeWNOTm1UaVhQaER3?oc=5",
-      "publishedAt": "2026-12-26T05:44:56+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "2026 in review: Double joy for Germany at U18 Beach Worlds in Netherlands - FIVB",
-      "summary": "2026 in review: Double joy for Germany at U18 Beach Worlds in Netherlands FIVB",
-      "source": "FIVB",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOcURSNU5uX1dYdVp0anVLV3B2akxmcDY5cnh6YWxidmIxZ0tRZ2hJeENxSGRyVDFiNHhzNFhQbEU4MVQwMmNhM284Vmc1WW56eWF6SjVGZzNUUjZHdzEtVWZNWGtfazZnUXZoeWRsbXlZS3lXd18yMXlkcDFZWWh0blRGXzNrUzlBQU1qSFJfVE9NOThJVTNnalF3?oc=5",
-      "publishedAt": "2026-12-26T05:28:01+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Bangladesh",
       "language": "বাংলা",
       "title": "এআই অবকাঠামোয় ৭৯০ বিলিয়ন ডলার বিনিয়োগ, মুনাফা নিয়ে বাড়ছে সংশয় - Somoy News",
@@ -964,163 +1364,33 @@
     },
     {
       "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "At least 14 die in retirement home fire in Brazil - The Guardian",
-      "summary": "At least 14 die in retirement home fire in Brazil The Guardian",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmpHandOUndmaUNmNXd3MmgtMjlYbnI1VHU5ajExTlJuSGU5R1pibDZHVU1mQzNTTVItM2gtR2Nta3JVaWtFaG52TTVjcTJUR2I2UnlmbVlCTVBtNk44RllhNnBhM0gtRmp5cUpQS3pwbEJ0NF9SMXY1Q3pSNHJCZWtVRk93b0U?oc=5",
-      "publishedAt": "2026-12-26T05:27:00+00:00"
+      "region": "Bangladesh",
+      "language": "বাংলা",
+      "title": "বিটকয়েনের দর ৫০ হাজার ডলার ছাড়াল - Daily Naya Diganta",
+      "summary": "বিটকয়েনের দর ৫০ হাজার ডলার ছাড়াল Daily Naya Diganta বিটকয়েনের দরবৃদ্ধিতে মার্কিন পুঁজিবাজারে ক্রিপ্টো-সংশ্লিষ্ট শেয়ারে ঊর্ধ্বগতি অর্থসূচক আর্থার হেইস পূর্বাভাস দিয়েছেন যে বিটকয়েন ২০২৭ এর প্রথম ত্রৈমাসিকে $70,000–$90,000 পর্যন্ত পৌঁছাতে পারে KuCoin বিশ্ববাজারে ঘুরে দাঁড়াচ্ছে বিটকয়েন দৈনিক এদিন Coinbase স্টেবলকয়েনের পূর্বানুমান $720 বিলিয়ন কমিয়ে দিয়েছে, যা বিটকয়েনের দৃষ্টিভঙ্গি প্রভাবিত করেছে KuCoin",
+      "source": "Daily Naya Diganta",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1OTXhvMTd0T2R0ZElJZEFFMlduTV9YaXQ2NU9NcVY5SXZ4MmdnQTlRRXF4Wm9KNFRqX19hNW9yWFFVX2Z1bGpsSG1YTDFRWFdUeWRZMkE2RGNoSUNqbVlUTjBqLW5Jdw?oc=5",
+      "publishedAt": "2026-12-26T04:47:00+00:00"
     },
     {
       "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "Longines FEI Jumping World Cup™ 2026/2027 Western European League season recap - World of Showjumping",
-      "summary": "Longines FEI Jumping World Cup™ 2026/2027 Western European League season recap World of Showjumping",
-      "source": "World of Showjumping",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObHZOTFp4bHIta3BvRDBkRG15SmcwTHYzTVlwOFVQRjRsb2FsS25vNzFtNHhyMlhNaDFqZmJjTFhVQ2NLOFluOUstVFlpYlNMc1JzbU9uTk9JNmx5RUFSNHMyNm45RG9sc3N5RnRldlZqMlRsaTFCZmhhUmo0U1hka01BLWktVXJFX1hucEZCZXpCMjFpQ3RfSzg1OE1FRThFblR4TkNuTDVOb3duUDJUMmxISHhzTUdqQnVRQ2VoU1lRcFR0b1dtemVEUjRMb1E?oc=5",
-      "publishedAt": "2026-12-26T05:14:58+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Starc provides update on injured hamstring ahead of SCG Test - ICC",
-      "summary": "Starc provides update on injured hamstring ahead of SCG Test ICC",
-      "source": "ICC",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUHpJMnNBQ3NmS2hKMUNpcUhsaTVHOHpDanZYM3pSNExvMmMxal9iNkM4TXhJbU1ZTDgyeUdRb0tuN0ctbHFQSGhRM01ic3lXMV9Rdmc0cEpYUGdOeS1tU3dYNW4wODVJZzhCdmdfbHpFRHdCeXFFNFJlZGplM2R4bmVQYW1YOUo3LTFCOUtfUHNJbVFVNUwtRVVjQUhROGd5OVJsd3REeUpiWlJoZGF3cXppMjJnMWZyaXlpSGdkSm1TM0E2ZjJhWA?oc=5",
-      "publishedAt": "2026-12-26T05:12:52+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says - The Guardian",
-      "summary": "Kyiv hit with missiles shortly after Christmas ceasefire ends, mayor says The Guardian",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNR2xQVTF3aDJuR2VlOG1uLTdMNnEzTDFndG5sVTNaNWdJOXBiZ0k5RzNUdzB4ODZqRXdEa3FoSW1odUp2RFd4cVhSQVotU2szUnFCUzFnZzAtMHpPdmhFRE53MUxBamVST00wRDJYbUJEZlotcEkxQkM3NmRyZ3REN2Z5OTQ0cE5PODBYZkV3RXY4SHZEZzR2NEdkdGtBc0hUUmRz?oc=5",
-      "publishedAt": "2026-12-26T05:10:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "India's most important player for 2027 World Cup: Coach and selectors banking on Hardik Pandya's return to fitness for IPL - Yahoo Sports",
-      "summary": "India's most important player for 2027 World Cup: Coach and selectors banking on Hardik Pandya's return to fitness for IPL Yahoo Sports",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxON1c0OEtkdWtvSEZpMEtGWjE1RHZRaGRmTEh0M29RMnpYcUJ5dllWTUJUV0tyWnJqNjQwdThUcjBva3o2WTdhMHM1bklacXNpcnFLQkZzdzQwX2RWNkhyQjJMS1VKRGFZM29iQlF6RWFfdVY3NUxBODViU1BhQTk0WVdQMlRzVFlNTmRrUTVsWjduUGxT?oc=5",
-      "publishedAt": "2026-12-26T05:05:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "‘Filthy!’ ‘Jaxon Smith-Njigba Just Ended The Rams’ Season’ — NFL World Running Out of Words for Seahawks WR After Christmas Night Win Over Rams - Yahoo Sports",
-      "summary": "‘Filthy!’ ‘Jaxon Smith-Njigba Just Ended The Rams’ Season’ — NFL World Running Out of Words for Seahawks WR After Christmas Night Win Over Rams Yahoo Sports",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZlRpOUtqLTFqQjIxNm5FWkRobDJ3aTQ1VEZpT0U2dDdsSDNsSjRBVk41ZEFlR2tRZWg5cVRlcVlpcGZrRnZhakF6RWxaeHpnZkVRQnZJT2FBMnVZQUNaQlRPMmhHQ2ZfZV8xTVlBbkF1TFNsV1BjeUljZ3QzTWtjeTJCY21qNVpNUlcw?oc=5",
-      "publishedAt": "2026-12-26T05:03:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Dune — how Frank Herbert built a whole new world - Financial Times",
-      "summary": "Dune — how Frank Herbert built a whole new world Financial Times",
-      "source": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Qc21BLWFYZ2c1d0tZM0EwVXh4SmR0bDE5TzBoMUM5Z0tEbWppWHc3Vmw0b194cnotSmN3U1VZT0w0UXhBci1UUlVEV1g0UHJGcHpMa0J1cU1ZeVNUTk9VTU9tZkt5andPM0pkaVdwbVg?oc=5",
-      "publishedAt": "2026-12-26T05:02:06+00:00"
+      "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality - The New York Times",
+      "summary": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUdnRVFsb1VmUFlRcFpQcGt5U1E4c3FzclJDTDRNT2RaYTIyVDNhRm1TbE1vQ0pOT0tpTGd3bWhlNlo0TDUwUlY1dFdhbkhHem55ZWhVU09VNi1ES1RvM0FpZjNQM0FWVkNaMF8zdllsRDlaM0p0dDZ3TWl1RHEwZVZuWUpTbDZQS3lNODJibw?oc=5",
+      "publishedAt": "2026-12-26T04:12:17+00:00"
     },
     {
       "platform": "Google",
       "region": "Bangladesh",
       "language": "বাংলা",
-      "title": "লালন মিয়াঁ সাবধান: কাটোয়ার সভা থেকে বালি মাফিয়াদের কড়া হুঁশিয়ারি মুখ্যমন্ত্রীর - Ei Samay",
-      "summary": "লালন মিয়াঁ সাবধান: কাটোয়ার সভা থেকে বালি মাফিয়াদের কড়া হুঁশিয়ারি মুখ্যমন্ত্রীর Ei Samay Farmers Scheme: স্বামী-স্ত্রী কি একসঙ্গে পাবেন অটল কৃষক সম্মান নিধির টাকা? আপনিও কি পাবেন এই যোজনার টাকা ? জেনে নিন নিয়ম News18 Bengali West Bengal New Updates: রাজ্যে চালু হল অটল কৃষক সম্মান নিধি, ১৬০০ কোটি টাকা বরাদ্দ TV9 Bangla শহরের চাষিদের সুখবর শোনালেন খাদ্যমন্ত্রী India Hood Bangla নামবদল কৃষক প্রকল্পের, বন্যা নিয়ন্ত্",
-      "source": "Ei Samay",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZS1TNzdtV0FiSzlwbnN0UXdKMEg4LXQ3RFU5cmlhZGZ3RjQyM0FQOEwxNFV5Nk93Zy1ld0hOdHI5cVZYY2JLei1TdUJxQVZFNVExMVZuc0lBNWhMYkpSejJWUnM5eWR3R2w0RVBSdUlxZ2dCTUhhM0Y3Qk80QTNkZVpOUC1kQkxGWklHU01wRWRYU2w1NUs4ZGNkQWtralN4bUx0LUZZWDJrOXFSdXB2dTB0aDNNVUpDM1l5TXhybEV5MWpwbWptNUhSMGdwY080R3ZBZmNYWTZLRERRZEg2N0VRblVwY0V1c0M1NGFn0gH7AUFVX3lxTE9WLUlYQkVVUEM4X1pNNENqM2pOX2U5S3l1YmxxXzY4NndoUmMtU1NSQXhwOWdtdlk0TFEtS0NhMmcxZDh5aGNhUnoxX19rbldabmtsRkNySDZKN1BFQnA4My1HTUxJa2ZWTmxyWTRPblFzRS1iRy03cVZRaXQzRlNBMTkwYUN6M2dSZ2FaT3lvOWlLWXRhMVZEQThfNkxhNUk5Mk9LYUxzaUlZdjN4LTB6S0p1M3FqdERPRU91MVBDeDlJaW8ybk83T3JVZ01nMjdJcTNNYm0xeFBMQ0FCaE1sbnRHdUJHdDZQcVpqQkFYVzZoMWFjcUczcTRZ?oc=5",
-      "publishedAt": "2026-12-26T04:18:46+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Man pays cash for 5 items at a Walmart self checkout, then says a worker allegedly ran up and snatched his bag: ‘You didn’t pay for that’ - Yahoo",
-      "summary": "Man pays cash for 5 items at a Walmart self checkout, then says a worker allegedly ran up and snatched his bag: ‘You didn’t pay for that’ Yahoo Tennessee man says Walmart worker accused him of stealing, then confronts her after his items are checked: ‘You ain’t got nothing to say now?’ We Got This Covered Walmart worker accusing a self-checkout shopper over five paid items explained Attack of the Fanboy",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdGlWdlNwRkQxeFBtMUN5dm51bUczX3RuMXJUYzU0YUtZSjZ2MmZUVlB1UF9vT3VudUhRVlA2ajJiRnJ5S2lnQi14c2xNU2tFQ0taUUJDRy1LbFk2enVqZ1hEQXB5TEhaMWVFMnJZT0pyV21xVTFqMi1iWlNSdUJHcA?oc=5",
-      "publishedAt": "2026-12-26T04:15:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Lukas Tomka suspended - IIHF",
-      "summary": "Lukas Tomka suspended IIHF",
-      "source": "IIHF",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1iS0xTZDFDb0V2dGdwajJhVFlXQVY5UTdzblJ2YVBzbGxGNjBpQnlYd0ItVjYyTDZvN2xIZHdNUEVBcnJ5OFEwY3VHbFliLV9aeWU5UGExTHlNT0M4R0tLRlAzUFgycmhVQmtoaXloOA?oc=5",
-      "publishedAt": "2026-12-26T03:36:03+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Swanson: LeBron wanted to be more appreciated in L.A. Luka Doncic is showing how you earn it - Los Angeles Times",
-      "summary": "Swanson: LeBron wanted to be more appreciated in L.A. Luka Doncic is showing how you earn it Los Angeles Times LeBron James gets mixed reception but reflects fondly on time in L.A. ESPN LeBron James cheered and booed before silencing Lakers fans in return to Los Angeles - The Athletic The New York Times LeBron Puts a Bow on His Complicated Lakers Legacy Sports Illustrated \"I tried to give everything I could to the or",
-      "source": "Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNHVJUVRaQTVueGhIb0oxV2ZnY0ZMYjhsZFZ3UGYzZkF1VFZnOV81UHZGeGpHS3czaHpkZnJDeF9yYTNma1BPTEZRcVpxZ2JYSEVPSHZTVjRCN3NyZk9LcHB4bkZzVUs2LTY2QmtLZEJMZXByTFhFU1gxR2VoOUhaUkptWnR2ZVFzM0tJVjVvX0dpRmc?oc=5",
-      "publishedAt": "2026-12-26T03:14:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Six Kings Prospects Set To Compete at 2027 World Junior Championships - LA Kings Insider",
-      "summary": "Six Kings Prospects Set To Compete at 2027 World Junior Championships LA Kings Insider",
-      "source": "LA Kings Insider",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMG0tRGdZYzViekJhYlZVMkh1d2ZxM0N4cXE4cmtQVS1QcGZRMTVIX2V1UG5qeFJqN1M4ZllFRE1mMTU2bUg1WThWRnVUQU5UYXE4OENtSlh3dktNdjJid3VXYnpoRS1lbmtldm5ZUEw0RHBuZkJydW9MSU5qbVB2eVo2OGdvT3BWcUhKYWZ1bkVXRC1uYndUWF9PREFZY1FTX0VvM0VWRzk4dkst?oc=5",
-      "publishedAt": "2026-12-26T02:32:42+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "As ‘Jumanji: Open World’ Hits Theaters On Christmas, The Rock’s Latest Answer On Wrestling Roman Reigns Keeps WWE Fans Guessing - Yahoo Sports",
-      "summary": "As ‘Jumanji: Open World’ Hits Theaters On Christmas, The Rock’s Latest Answer On Wrestling Roman Reigns Keeps WWE Fans Guessing Yahoo Sports",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdERaLWRVbGJTdlJnWndfZ0IyQ0dpME1Td0lubGNBV1gyWVRJX0pCMFE1TmQtbDRlTWhxeDZmUGVPc3ptUjNNeEpfMmZaVEJUbDcwVTBCZ2lWaVIwNjk0ZmkwM0ZQbGJjN1JuWTlERC02akJfcFRJUE9STS1fcW9ic09HZVpTN1F4V1AtYk01eUo3b0ZFQkE?oc=5",
-      "publishedAt": "2026-12-26T02:31:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Fear among doctors after AI found to abandon medical advice as patients push back - The Guardian",
-      "summary": "Fear among doctors after AI found to abandon medical advice as patients push back The Guardian A.I. Models Gave Sound Health Advice, Until They Faced Pushback The New York Times AI chatbots abandon safe medical advice when facing patient resistance Medical Xpress AI chatbots can give safe medical advice — until they get pushback STAT AI chatbots quickly abandon safe medical advice when pushed, study finds NPR",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5",
-      "publishedAt": "2026-12-26T02:30:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Pink and estranged husband Carey Hart reunite to celebrate Christmas together with their kids - Page Six",
-      "summary": "Pink and estranged husband Carey Hart reunite to celebrate Christmas together with their kids Page Six See more headlines & perspectives on Google News",
-      "source": "Page Six",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFdZOVBiSXhfSmFodUxESmcwRG5iUm1kWXYzTVQxU1l6NTUyYlJES1FTMjZ2OUVPM2xQYzRRdzV3dnhwR0dQa3RfZlc5NWpkTHpkN0hSZHBBQ0V5eFI5Q0lvQ0dyQ1Y2akN4RVFYTFJJSk8taFEtc1ZFVklsSnEzVGp2MHo0OG02OWNtMS1lM25QWEhGZUY4aXgweW9yZWdjWTFMQlp3ck1Hdw?oc=5",
-      "publishedAt": "2026-12-26T02:10:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’ - Gizmodo",
-      "summary": "Trump Says He’ll Sign Chip Export Bill. China Warns of ‘Countermeasures’ Gizmodo ‘Unnecessary and Unwise’: China, Europe and Japan Blast U.S. Chip Curbs The New York Times China warns of \"chaos\" if Trump signs chip exports bill Axios Trump will sign sweeping export controls bill despite reservations NBC News Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation Reuters",
-      "source": "Gizmodo",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVmp0Z1hOLVhVRkVpU3lGbkZNQTVvdUtWUXh3V0FUYmJNRUVJVVV4cGxJSC0zdzFmaXVxdk5fQ2Q0a1MySFBLRUVDeWFmOHNHQUczbHNsSmpyNjVkblBkUWFLSmlKSlIteHRtNWtkWHpOaXh6bEVEQ2JZVzlmbkdrNXJ6NDR1V0p1UFkxakl2RTFqOF9HNFdoQmdFYmpxa0RV?oc=5",
-      "publishedAt": "2026-12-26T02:01:43+00:00"
+      "title": "শেখ হাসিনার ফেরার বাস্তবতা দেখা যাচ্ছে না - প্রথম আলো",
+      "summary": "শেখ হাসিনার ফেরার বাস্তবতা দেখা যাচ্ছে না প্রথম আলো পত্রিকা: 'শেখ হাসিনা দেশে ফেরার সিদ্ধান্ত নেবেন কলকাতায়!' BBC হাসিনার চলাচল সীমিত করছে ভারত, আওয়ামী লীগ নেতাদের যাতায়াতেও বিধিনিষেধ bd-pratidin.com গুজবের ডিসেম্বর: ২৫ দিনে পৌনে ৪০০ ভুয়া খবর Channel i Online ‘আওয়ামী লীগের একজন নেতা-কর্মী-সমর্থকের বেনাপোলে জড়ো হওয়ার মতো নৈতিক সাহস নাই’ The Daily Ittefaq",
+      "source": "প্রথম আলো",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiQmVHaEw3b2I4dS1EdUg0M2J0NVBva1dQcjloZ2RzeTl3aVE3eGc1bmpJWU4yLVd0MnZ4bjJTSnFSbjJQOUFnVF9ldG9DS2pSbWlsclpoQmNCSE5p0gFqQVVfeXFMT1lxM2E5UnUyVUROdFhXeDVpUjRYNTQyMWI3QXljbU5PbGRYMjZBbmFfZEdkTzBUNzVMNVRUZzE5MWxsVV9WLUNhcTdjc08tWTJCSnJmNkZNbm13c2pkLS1vRFMzNWxYay1WUQ?oc=5",
+      "publishedAt": "2026-12-26T02:12:34+00:00"
     },
     {
       "platform": "Google",
@@ -1134,16 +1404,6 @@
     },
     {
       "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Christmas Day temperatures drop into the 40s and 50s across South Florida - WPBF",
-      "summary": "Christmas Day temperatures drop into the 40s and 50s across South Florida WPBF Miami's Christmas Day cold snap surprises tourists expecting tropical weather CBS News Storms, heavy rain and a blast of cold air expected across Northeast Florida, Southeast Georgia News4JAX Tampa weather: Rain, wind and chilly temperatures expected for Christmas FOX 13 Tampa Bay Impact Weather: Front brings 50 mph gusts, strong storms to",
-      "source": "WPBF",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxObFNCZUxNdktNVnEwRVpYM0d0bDJlRTFLOVdwRjcxVVRYMUJyeFk2ZXQ1WFBmZHVFTTg3VGdkNjNhMHV4MC1Gc1BURmMwNUlJT0EwSUlZWkx2SENVcWI1SEw0QThsYUIzYVJ5SlM2TDUxMk9SMnFLNXJKYU5VYy1CTnVpZ0xYQjM0WHc?oc=5",
-      "publishedAt": "2026-12-26T01:46:00+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Global",
       "language": "English",
       "title": "Shai Gilgeous-Alexander isn’t just designing sneakers. He’s building a world at Nike - Andscape",
@@ -1154,53 +1414,13 @@
     },
     {
       "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027 - The Motley Fool",
-      "summary": "If Wall Street’s Most Bullish Analyst Is Right, Nvidia Will Be an $8.4 Trillion Company by the End of 2027 The Motley Fool 4 Reasons Nvidia’s Biggest Fan on Wall Street Cut His Stock Target Barron's Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell? Yahoo Finance Tigress Financial Cuts Price Target on Nvidia to $360 From $425, Maintains Strong Buy Rating marketscreener.com Nvidia’s biggest bu",
-      "source": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPNDJaXzBxT0hndmJWdWVIWU1FUmZxRUZyNW1mcVRrZVhaNHZwLXVqenZIQWR3NFJ6cVUzUmZqZVNhYlB1bm9LTnBvaUpPVzBETXViRXhIT1JldHdidGwwRy1fUUU2aEZUZnR6b3NZSjJvekI3eWREaXVTTnhiZlhmZlFtQ0xCUUg4cEp2Zk5qQzBPb1drS3p6N3JqbzlzZ09reGxNY2R3dXQzTDByc1NNTW1LeTNLNDVselZ6LXNXbFdsNGo3U3hwRlNrTlF1WkhCNF9yb09YVTBzbzlDdW1V?oc=5",
-      "publishedAt": "2026-12-26T01:00:00+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "Everything you need to know ahead of the 2027 World Junior Championship - Deseret News",
-      "summary": "Everything you need to know ahead of the 2027 World Junior Championship Deseret News",
-      "source": "Deseret News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWFF0Yk1IX0llaWl4Smh6aThnbF92dW1hemFsc0tOQ2JRZjJMeENQMmFKcjAxU3ZvUkRlcXpqemNRMTdNUHlldDBBNTBISkIyQmtXdXdWQ2YwNkxfZy0zZDdPc2p3Um1DdHYxYWhDQkFZcTBfdGVqU05QTHlHTVNsUFRPS1pIMkRFZlFqTXF0bDFGX1JZcXJDb19fYk1wcDlaakRDbA?oc=5",
-      "publishedAt": "2026-12-26T00:59:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "How the world celebrated Christmas 2026 - CBS News",
-      "summary": "How the world celebrated Christmas 2026 CBS News",
-      "source": "CBS News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11UF8yY1dSVUF1VUJwQmlvX216clg1al93RDg2dVN5R2k3WFIwTmJHVkNPaU15ZEU2OUc1T3VCeU03WWdfOE9sT3h2T19MN1oteVhWbVpqVzRPaXp4U3l0MjhwODNBQVRoMlYyQk4wcmZZdUNaWnIxS0pB?oc=5",
-      "publishedAt": "2026-12-26T00:01:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Trump Admin Offers US Tourists Consular Help Over Maldives Christmas Ban - Newsweek",
-      "summary": "Trump Admin Offers US Tourists Consular Help Over Maldives Christmas Ban Newsweek Maldives reassures tourists over Christmas celebrations after ban drew criticism Reuters ‘Contrary to Islamic faith’: Maldives orders Christmas festivities shut down EWTN News Maldives bans Christmas celebrations Yahoo EXPLAINED | Did the Maldives Ban Christmas? Why Was Its Official Tourism Website Still Advertising Santa Claus? Open Ma",
-      "source": "Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTVZGaF9QalhDYnJvRk1yUEpVeDRSa21HQWZ0Q2FfOFVGeTQtQXNRYWVIQkZ3bWhWLUVKQ01oRGxTVjRKZW0yOVR3cjFvSE1Ydy0xTEx1VlNEQmpCMFNPelUybXVRbzZIeTBTaXhEMzlDYXFvMk1rbE9LcUFFemFaMkpSX3NSeWJPY2VSMG9hVm9fM2trdjlGSDhLb3lxOGFaTXdjY3pBRjZ0UQ?oc=5",
-      "publishedAt": "2026-12-25T23:18:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "কঠোর অবস্থানে সরকার, সীমান্তে বাড়তি নজরদারি - প্রথম আলো",
-      "summary": "কঠোর অবস্থানে সরকার, সীমান্তে বাড়তি নজরদারি প্রথম আলো গোপালগঞ্জ ও বেনাপোল-পেট্রাপোলে পরিস্থিতি কী? BBC বেনাপোলে তিন মিছিল, আ.লীগ নেতাকর্মীদের ঢুকতে না দেওয়ার ঘোষণা Bangla Tribune বেনাপোলে থমথমে পরিবেশ, হোটেলে অতিথি নিতে মানা SAMAKAL বেনাপোল সীমান্তে বিএনপি নেতাকর্মীদের রাতভর পাহারা দ্য ডেইলি স্টার বাংলা",
-      "source": "প্রথম আলো",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE52dTQ3dHl3TmxIbl9TRUh4QThncTdTZzFMbTBuR1RZRVplVXpVaEJhTGdHWkMyX0o5OFp2NWpqMlo0bUFLQmNwMTlKM2NKWTZwc29Md3BET21NNDJL0gFqQVVfeXFMUFNZdG53Q3V4UEc1aXNNMzZMTVI2RDBsYVdyVUs3Z2h6VkU3WV9aVlZEdVowSHp2UnJlakFwdmI5TG1UZEJreU1tQUh2M1ZuMWI1LVZkbldwVzB2by13SG5ZWE02VUtKZk9FUQ?oc=5",
-      "publishedAt": "2026-12-25T22:03:57+00:00"
+      "title": "The World in Brief: Finland accuses Russia of another incursion; snowstorms threaten holidays - The Economist",
+      "summary": "The World in Brief: Finland accuses Russia of another incursion; snowstorms threaten holidays The Economist",
+      "source": "The Economist",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZk9Tc0xZNWtEd3RaQTVMVTNUVS0zUlAzTFlJamlnT3hSNHRpZGRTQ1otWVZSYzEzWEltZER1V3hEY0lGdVpGc2JXVHMyckVEQXpHWUNIV3FOMEJzMFp2ckN1QWVGWGlFVDRYSmUtNEdDZVJjazY0blhLRzl1Z2FUTjlBeVZuMGkydzhCc2JWZVBXQ1JidnRF?oc=5",
+      "publishedAt": "2026-12-26T00:00:00+00:00"
     },
     {
       "platform": "Google",
@@ -1216,21 +1436,31 @@
       "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "IIHF World Junior Championship 2027: Exhibition Roundup - IIHF",
-      "summary": "IIHF World Junior Championship 2027: Exhibition Roundup IIHF",
-      "source": "IIHF",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGRFb3F4bVNhWk5FdTRYT21KUWppcjllVFhQQThEb0YxNGpSQWZpWk1VQWxlN0tLUjMwWUxZbkdpaFBqVXVuVjBqTmx3WDB1akFfUk1sb1lmQmRHd21qS3FGelNfM0ZDeVFRNWtjeTJNVGFYcnF6ZXc0U2hzcWt0MVJ6aGhVRTlrY0lMdUlPZ1dRRWVBSUxOa2llRQ?oc=5",
-      "publishedAt": "2026-12-25T20:04:44+00:00"
+      "title": "Francesca Eastwood Mourns ‘the Best Dad in the World’ Clint Eastwood in Sweet Throwback Photo - People.com",
+      "summary": "Francesca Eastwood Mourns ‘the Best Dad in the World’ Clint Eastwood in Sweet Throwback Photo People.com",
+      "source": "People.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZ1lIc2NZOWVvZWt5VTYtdXdzQWhYR1B5MEpIMXFsbE1EZmNISUoyRl9EZDdvWndMd2tIYzRSaXZRVzl4R3FKRlNDYlRWYzkwbHNOeUN3N2h1TEFxSkNDaTdJdWhMQnc5LUgyc1NPSWtOSW1RR2hReUdVSHgtbF85Q2xwaUVjUFl3VjBLYXVrdUdmT0c0?oc=5",
+      "publishedAt": "2026-12-25T21:19:50+00:00"
+    },
+    {
+      "platform": "Google",
+      "region": "Bangladesh",
+      "language": "English",
+      "title": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago - Phys.org",
+      "summary": "Fossils reveal a tiny hoofed mammal that roamed India millions of years ago Phys.org Lilliputia: Tiny Eocene Hoofed Mammal Found in India dukagjini.com",
+      "source": "Phys.org",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DMmViN09hZkoyTVB5Tl80NFhZYlczU1BLSDIxOFplQ0RjdU10MGhKb0E4Q1UxVkVsZ0FLYTl2dmRJeUNmNU8tVGFiZUdqN1VuYks5N3BDR1Z4dF9LcmhHaTBfTEptbzhQUTFyS2l5OTlycTJLTkVv?oc=5",
+      "publishedAt": "2026-12-25T20:20:01+00:00"
     },
     {
       "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "Merry Christmas, now let’s watch the Braves win the 2021 World Series - Battery Power",
-      "summary": "Merry Christmas, now let’s watch the Braves win the 2021 World Series Battery Power",
-      "source": "Battery Power",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQbzFpX2FNdjBDWFNWa0VjYmpOZGVITm1HcjlaSjNrX1g1MW1IcnF2ZUUydThRS3l4VEhNaUxNRTE2N1BlbmQ2SHFwd3BlTG9NTFA4VVU0a015TFRQRFRqeGhTNUVwVTRCYXVNT1pvVWd5bV9RRzEtVzVNbzlmaHN0ZU5KLXk5MHJlUHl2amlFc3hJV0hzakh3dWE0V1U1SF9xbjN6ZDRwS2Q5eVdqbVlGWVZpVzBrbUFjODhfeF9mUllZcFFlNlFwWWtxbk1LbjA?oc=5",
-      "publishedAt": "2026-12-25T20:00:00+00:00"
+      "title": "IIHF World Junior Championship 2027: Exhibition Roundup - IIHF",
+      "summary": "IIHF World Junior Championship 2027: Exhibition Roundup IIHF",
+      "source": "IIHF",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGRFb3F4bVNhWk5FdTRYT21KUWppcjllVFhQQThEb0YxNGpSQWZpWk1VQWxlN0tLUjMwWUxZbkdpaFBqVXVuVjBqTmx3WDB1akFfUk1sb1lmQmRHd21qS3FGelNfM0ZDeVFRNWtjeTJNVGFYcnF6ZXc0U2hzcWt0MVJ6aGhVRTlrY0lMdUlPZ1dRRWVBSUxOa2llRQ?oc=5",
+      "publishedAt": "2026-12-25T20:04:44+00:00"
     },
     {
       "platform": "Google",
@@ -1244,36 +1474,6 @@
     },
     {
       "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "River flooding and hazardous travel still a concern - WMTW",
-      "summary": "River flooding and hazardous travel still a concern WMTW Flooding leads to evacuations and emergency shelters across New England The Boston Globe Gov. Ayotte visits flood-hit northern NH, thanks first responders WMUR Heavy rain, strong winds and flooding concerns return to Maine Monday WMTW Christmas storm departs, though some rivers won’t peak until midnight The Portland Press Herald",
-      "source": "WMTW",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOencxcW9DUl91NnNDU0VCWVM0b0VXX2MxYnB2WVVwOHEwWVVieVkxbVNVNXprc1ZLWWtKLWE3UnRjWUpxeXVQUGVpQ3RJRVpBcHVaX3NCcU91M1JicTRydkRhUTNtVnhTZ3ViSGN2amVvVTlyV2VHQ3MzVWtzdDVHNDR3MXVnWTlkSW1KY25ZY2ctN0ZZZnBHWQ?oc=5",
-      "publishedAt": "2026-12-25T18:28:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Bangladesh",
-      "language": "বাংলা",
-      "title": "ঝুঁকির মধ্যেই বিটকয়েনের দামে বড় উত্থান - bvnews24",
-      "summary": "ঝুঁকির মধ্যেই বিটকয়েনের দামে বড় উত্থান bvnews24 বিটকয়েনের দরবৃদ্ধিতে মার্কিন পুঁজিবাজারে ক্রিপ্টো-সংশ্লিষ্ট শেয়ারে ঊর্ধ্বগতি অর্থসূচক আর্থার হেইস পূর্বাভাস দিয়েছেন যে বিটকয়েন ২০২৭ এর প্রথম ত্রৈমাসিকে $70,000–$90,000 পর্যন্ত পৌঁছাতে পারে KuCoin বিশ্ববাজারে ঘুরে দাঁড়াচ্ছে বিটকয়েন দৈনিক এদিন Coinbase স্টেবলকয়েনের পূর্বানুমান $720 বিলিয়ন কমিয়ে দিয়েছে, যা বিটকয়েনের দৃষ্টিভঙ্গি প্রভাবিত করেছে KuCoin",
-      "source": "bvnews24",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05TUphSkFPRHZxakMtTmpzUDFwOWlRX096UEVmMWRRWlZOREp1U1prZWdJYVJYclU3MlVfS1pFNndzV2o4VWRTQ0tuSmxzRGpyN3lMVE1Gcw?oc=5",
-      "publishedAt": "2026-12-25T18:09:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "“This Is a Violation of Our First Amendment”: NFL World Reacts After Eagles Fan Gets Seemingly Thrown Out of Stadium by Security for Displaying “Fire Nick Sirianni” Sign - Yahoo Sports",
-      "summary": "“This Is a Violation of Our First Amendment”: NFL World Reacts After Eagles Fan Gets Seemingly Thrown Out of Stadium by Security for Displaying “Fire Nick Sirianni” Sign Yahoo Sports",
-      "source": "Yahoo Sports",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUmhpYW5EOUF6RjREemlTYTJzOEZLMW1Qek9mSHM1d2E3bkE4cXlDSjByRmRUUVVHOWJKcnhxc1NfMHJDQ0pnY2h1Nlc3NEZPYXlnNFIxcEZVRFFxdng5SDZyb0tMSjZ5VERiNWpBT2l3LVJjSFFCLVBwYmNTV2VSMDhJZVVwd09sTkdOemVCTVdGdw?oc=5",
-      "publishedAt": "2026-12-25T17:44:40+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Global",
       "language": "English",
       "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn - Nautilus | Science Connected",
@@ -1284,63 +1484,13 @@
     },
     {
       "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality - The New York Times",
-      "summary": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality The New York Times",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUdnRVFsb1VmUFlRcFpQcGt5U1E4c3FzclJDTDRNT2RaYTIyVDNhRm1TbE1vQ0pOT0tpTGd3bWhlNlo0TDUwUlY1dFdhbkhHem55ZWhVU09VNi1ES1RvM0FpZjNQM0FWVkNaMF8zdllsRDlaM0p0dDZ3TWl1RHEwZVZuWUpTbDZQS3lNODJibw?oc=5",
-      "publishedAt": "2026-12-25T16:51:43+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "'Jumanji: Open World' Rotten Tomatoes Score Officially Breaks a Franchise Record - IMDb",
-      "summary": "'Jumanji: Open World' Rotten Tomatoes Score Officially Breaks a Franchise Record IMDb",
-      "source": "IMDb",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDN2thMzZXRGQ2dVlIZTBpU0JhQ3g5UHU5OGllV0JxdXpRNDhlYXFxcVk0RWRiT2l0ODkzLXJ1OENvaWM3RWdsRGlOaE5rc3BQV21FdldHYXBpdXlaWTVtR0VGY1BFOXc?oc=5",
-      "publishedAt": "2026-12-25T16:01:18+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "The World in Brief: Russia-Ukraine Christmas ceasefire frays; Trump’s chip U-turn - The Economist",
-      "summary": "The World in Brief: Russia-Ukraine Christmas ceasefire frays; Trump’s chip U-turn The Economist",
-      "source": "The Economist",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUndsQU83ZDZOR3RFbjJNekU1V3JpTEdRWTZ1dm5qQ1pCSmJ5ZXBTeENrczZaeW5CTGNSek9OWHNxUjhNT0hXbWwxOFk5OHU2cHk0TzdJU2F3YWNkdTdXWFJCT2w1dkdtV1pRX2ROMmg5RnRmZ3dKVmdiNnJsR2UtdXpnVWNUdE5ZbUJpVXVYeWxsV0hwVlJ3?oc=5",
-      "publishedAt": "2026-12-25T16:01:06+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Bangladesh",
       "language": "English",
-      "title": "New mouse brain map offers a clearer picture of how mammalian brains are wired - Phys.org",
-      "summary": "New mouse brain map offers a clearer picture of how mammalian brains are wired Phys.org",
-      "source": "Phys.org",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE04Z0NreTVjZld2aWZLM1hOVk9LblBueEVxejdtN19ob3RaNVdIa3FxbU1IYUlJblpteGRkNnhvckNRR3V1QXBjbEhVYVJCaG56UW9pQ2xLWklQaUZwazRnUHlURHNLUG9mX0w4WnlGNVhRdFRnTEhBTVZnMWw?oc=5",
-      "publishedAt": "2026-12-25T16:00:02+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "World Central Kitchen's Founder on Needing Israel's Help to Aid Gaza - Haaretz",
-      "summary": "World Central Kitchen's Founder on Needing Israel's Help to Aid Gaza Haaretz",
-      "source": "Haaretz",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRVVic1RfeUUzaUZ2Ny1IZ0g0QmJCRFBZeG9LSHlRckFxaUs5THVGYzJ5bmh4RVFTNlFxYk52Und5NUozZVZMSnhKSFBqcDUzMEZkaVdOb1dzdDh6aklyTkVfNXdiUGMwYURXdW5XeTk4Tmx3LUtrZ0ZDVTZuM0lOSmpUOVNVU0R6WHBVRFR3SDFzTTc0NFp4Zi1TdTBYOGFabTZxRUpZZEpRUnRSdi1kdTZ2RkE2Zm9zeUthV0tXTGtCY1dKSWVrc3NoX29OVXNVRGRSZGZUcWlFU2RtSVJHUm53Z2kxNnpoSkRfQjAzclN3c3N6WEdESjlsTnU2c3BWdHc?oc=5",
-      "publishedAt": "2026-12-25T13:14:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "We can be heroes: the inspiring people we met around the world in 2026 - The Guardian",
-      "summary": "We can be heroes: the inspiring people we met around the world in 2026 The Guardian",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZlpMbE1hLXBTSlpxa0VhVjlQOTFBS0xKMVJlTGVpMTUwdVBqVXYteTdTQjFxYmdMeHZTYWp6SnloSVJmMHBJYUR2eU9uMVk2NkJIX2hqWGZVZkhVcG05MngzY1huSUVUQUpNaDFOQjgwQWlvVm55RENndzZIZGNlRzVRbnB3MDRqLVVEZnp6RlpUTzY3ZGxHOUVwbWg3RFJWMzNGZ29n?oc=5",
-      "publishedAt": "2026-12-25T13:03:00+00:00"
+      "title": "Apple manufacturer leaks iPhone 20 Pro - PhoneArena",
+      "summary": "Apple manufacturer leaks iPhone 20 Pro PhoneArena Why Apple won’t release an iPhone 19 next year Mashable Apple Stock: 2027 Will Be a Product-Heavy Year Barron's If this is the iPhone 20 design, Apple can count me in Creative Bloq Here's another look at the iPhone 20 Pro's quad-curved front glass - GSMArena.com news GSMArena.com",
+      "source": "PhoneArena",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVHVxejhiVkxXZGdlaGptaldhN3Bra2lJaDlibkszWWdpT0pHd3o2eC1BN2FJMXNKbTVJYUNncnpOanVTNGZZSjZib0Q1T2VmeldVQW1wY1ByTEFMOHNHSVpfdkhKMTNHY282YjBQQ1NYTUR4dnNEdGs5QzVlb2haUGVxQ0JzQQ?oc=5",
+      "publishedAt": "2026-12-25T14:10:46+00:00"
     },
     {
       "platform": "Google",
@@ -1374,43 +1524,13 @@
     },
     {
       "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "He Lies in a Manger, He Upholds the World - Desiring God",
-      "summary": "He Lies in a Manger, He Upholds the World Desiring God",
-      "source": "Desiring God",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNX0pTY1ZWNFZRRlpKc1dmR2N2a3FwaFlwamdQcGhWUUpSNV81alNPUENrMHM1NkdnRFlKWHQtZjU0SlBtQmlfLUtfY0NUMEtjQVZZOU9sMElWVzFQbjBvQzdaaHV4bXg2dVFsSGZvRzNwTXdUOWJ5ekdHbXRudjh0ZUxfQQ?oc=5",
-      "publishedAt": "2026-12-25T11:11:28+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Bangladesh",
       "language": "English",
       "title": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system - Reuters",
-      "summary": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system Reuters Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station BBC NASA Updates Spacewalk Dates to Replace Space Station Pump Module NASA (.gov) Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure CNN NASA plans Christmas Eve spacewalk to repair critical spa",
+      "summary": "Astronauts conduct 6 hour spacewalk in bid to repair critical space station cooling system Reuters Astronauts grapple with stuck hose during spacewalk to fix station cooling system failure CNN Spacewalkers Exit Station to Replace Faulty Pump with Spare NASA (.gov) NASA schedules emergency spacewalks for space station due to thermal issue Ars Technica Christmas Eve spacewalk disrupted by 'finicky' connector on Interna",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOGJBRGJvVVQ0YXRpX2p1Umo4UFdDMkRMZlI4aTJiMDdpX2tiLW9yNEhPcVBHSm1oMlAwdlM5alR5NUZhZXdHYTJxMzNFZlpDQWg1UTlEWHc3NUg3UHVxLW8zbm1QNURtSkV4bHppTzJFTDZ2RXhHNTRQQ0ZLbDMtWl91Z3NuNVVxMkxZZXdzOHlhMENybWYwUmJrSkxvY3dEVDg4N2tvNEhaNGFDS2M3Y3RDRmdxYmIxZ29uT2Vn?oc=5",
       "publishedAt": "2026-12-25T08:17:08+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Opinion | Jesus’ Kingdom Was Not of the World - The New York Times",
-      "summary": "Opinion | Jesus’ Kingdom Was Not of the World The New York Times",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQelRYejBPR1lMSlpwMHZQd1psMTdRaGlvSi0ta2JZT2tRLVFJLUVDTngyakltd25lVTdVUlp1d2E5YVJpRGhoblN2MmJYelI5c045eGhHMVQyUVhXd1JvWGJRZ1UyazFHZ2tmeDVNcmJ6amJIaUFJVEV6UUlNZ1VnTEJRR1JaT0xHWDFsYw?oc=5",
-      "publishedAt": "2026-12-25T06:00:05+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Global football quiz of 2026: World Cups, guess the scorer, sensational stats and ‘finals’ - The New York Times",
-      "summary": "Global football quiz of 2026: World Cups, guess the scorer, sensational stats and ‘finals’ The New York Times",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMmpYaTN5bl9aYzVFT0dVRm9ZMjI0Yzk4VW5jVUhsOFpPODh0WnFHVHJfaExlS3V5aUt6b19rc184VTFpR1lTdzhpb0JUMmFfTjdyN1VZZFROcVFCSDFBSEVfWWdzWkluenRrSm1hRFZ3MVVuc0E4a3c1c043QldVOVRVS0R4N1lQLU44OXhtbUdxQ1RDMjF1YjM5WXhPRDJEaDFGbHBTNkRmMUxpSGIzei0xQWo1RlN3ZkQwTGJkX0JFVEF1ZEJRVUhlMEJTVHFZcVdYNA?oc=5",
-      "publishedAt": "2026-12-25T05:10:37+00:00"
     },
     {
       "platform": "Google",
@@ -1424,32 +1544,12 @@
     },
     {
       "platform": "Google",
-      "region": "Bangladesh",
-      "language": "English",
-      "title": "Update | 10th Epic Games Store mystery free game for Christmas Day 2026 may be an AAA hit - Notebookcheck",
-      "summary": "Update | 10th Epic Games Store mystery free game for Christmas Day 2026 may be an AAA hit Notebookcheck Got a gamer on your holiday list? We've got you covered NPR Weekend PC Game Deals: Daily giveaways and more winter specials Neowin Our Holiday Sale Is Here: A Whole World of Holiday Savings on PC Games Green Man Gaming Epic Games Holiday Sale 2026: Best US Deals (Up to 90% Off), Steam Comparison & End Times theopti",
-      "source": "Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRlZ1VDN1SGIzcnVwQUZHQlZNcTRwTHJCQlhGZ245aDhEVXBSWmI2dy1GdUpSbDdpSFNjdTdLYWhlblNaZy1xVjJsY054YjNHRGRxVHQtU1VzM1ZiNEJjSFVlb3d2R002czFTQlJ5TkVHTmtIRVd1RXVKYlpybi1laW1icEUzemZRQ3FQWmIwU3VQZ3BBQkd0ZkdtT29rVzB5R0l6MUNyT1ZUaDdmWmotUFhLS0YwZlA5ZkpJdThXdzRJbkU?oc=5",
-      "publishedAt": "2026-12-24T23:57:00+00:00"
-    },
-    {
-      "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "Predators have NHL-high 7 prospects at 2026 World Junior Championship - NHL.com",
-      "summary": "Predators have NHL-high 7 prospects at 2026 World Junior Championship NHL.com",
+      "title": "Predators have NHL-high seven prospects at World Junior Championship - NHL.com",
+      "summary": "Predators have NHL-high seven prospects at World Junior Championship NHL.com",
       "source": "NHL.com",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56ZFNsRkQ5bVRmN1NiU3M2eV9vaXhtQ2UwalVxOEhtZzh1cmJCbUd0ZXpHSjZ2RE96ZUR0d3BGMDg2QTRNemdSaWVEUDNqUVNJaGFsLVJrbV9kZ2U0aEl3cjl3ZFhHVFhHTFVXUmFUMko?oc=5",
-      "publishedAt": "2026-12-24T23:19:56+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "On Tap: Day 1 of 2027 World Junior Championship - NHL.com",
-      "summary": "On Tap: Day 1 of 2027 World Junior Championship NHL.com",
-      "source": "NHL.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONHNPU0Fsd2NtODJFQXpmU2k1ckpGd2FNU2tEdkIwWVQwaHZTZ1JHOXFHY21maDRKaThsSjV0TDFmTWIyYTgxd3g3R0tFT2JpcllaWXV5U0Q4Q0M0a0VoWFg5Y0QySVRJYkNtclpXUDYyNEVFMUVGYnUzZEJ0VTJOMUZleUMxSDBCQW8xbUNxV0tZS05wWmdKWHF5c2NnYTN1Mk1oUDV0SmF3S2FqU3RaaUpfdWw5MFA4d3laQjV3?oc=5",
       "publishedAt": "2026-12-24T23:19:56+00:00"
     },
     {
@@ -1466,26 +1566,6 @@
       "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "‘Jumanji: Open World’ Review: Snipe Hunt of a Safari - WSJ",
-      "summary": "‘Jumanji: Open World’ Review: Snipe Hunt of a Safari WSJ",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLV9DQ1VyVVdaTlJTT0lXOHhvWUJ6MTBYWlRVVmE5WU5aYm8ySFY3VWxzbXJuaDFiSUhIaHlJalIwdXJUdTROMkJuRzhMUHVudFRLUkdtVTdJSkhyNDl1VmM0RTVsYlJMTzllcTZneFJISTYzTVpHOTFWRUtjUE43NFhTVUFMckVxeGJHRjdlYnJQNG5rQU13Z19lYw?oc=5",
-      "publishedAt": "2026-12-24T21:39:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win - The Hollywood Reporter",
-      "summary": "‘Jumanji: Open World’ to Lead New Christmas Box Office Options as ‘Doomsday’ Eyes Repeat Win The Hollywood Reporter",
-      "source": "The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2Z0ZkhxTWpRY0RfYmpqNVozOWxQSEt5eFczM0xjWmVCenliSjVRSzdNdGJJVmRPdl9yZXoyZzZyTzZQa3RlUzF3N25uZjAyNW9hUU9Kd25ZWnN4SmFLMW9MOFRPM2IzVjRRVzJ1eFZYQ1JwTWh2VU5sdEVFVjlKSDJJUmFmRjdSYVZvUzFJWkdSb2N4TDFCSXdFTEgxRWhLU1FoT1Y1azROQ3ZxNW5HM1llLWs0Z2dZZEtWSw?oc=5",
-      "publishedAt": "2026-12-24T21:27:53+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
       "title": "Christmas Around the World, Seen Through the Eyes of Nat Geo Photographers - National Geographic",
       "summary": "Christmas Around the World, Seen Through the Eyes of Nat Geo Photographers National Geographic",
       "source": "National Geographic",
@@ -1497,7 +1577,7 @@
       "region": "Bangladesh",
       "language": "English",
       "title": "We made some big predictions for 2026 in spaceflight. How did we do? - Ars Technica",
-      "summary": "We made some big predictions for 2026 in spaceflight. How did we do? Ars Technica NASA’s Golden Age: Historic 2026, From Moon to Mars NASA (.gov) 5 groundbreaking aerospace innovations of 2026 Popular Science Behold! The top 10 space images of 2026 Scientific American The Top 5 Space Stories of 2026 IEEE Spectrum",
+      "summary": "We made some big predictions for 2026 in spaceflight. How did we do? Ars Technica NASA’s Golden Age: Historic 2026, From Moon to Mars NASA (.gov) Behold! The top 10 space images of 2026 Scientific American 5 groundbreaking aerospace innovations of 2026 Popular Science The Top 5 Space Stories of 2026 IEEE Spectrum",
       "source": "Ars Technica",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTjBDSmtPMnhnZmtkcG5UZTBWZmJxZkc5cTlZMWwxVWk3SU50UWh3QVNDWUkyVmlMWlJoUk9NRTExQ2d6eXc3RWRoN3JNWUYyaER6cVhGa2E5dTlJTWNBTk1DZkVKbjNBN1JVb1FRRjB5d2ZmdGRUQVdjeDBIMk5DWWs4SWhLR0lVeFRJTmhCU1JBeGtud2ZHcDdfdnItdGRSUG80dGlQUEg?oc=5",
       "publishedAt": "2026-12-24T12:00:10+00:00"
@@ -1507,60 +1587,10 @@
       "region": "Bangladesh",
       "language": "English",
       "title": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos) - Space",
-      "summary": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos) Space December supermoon is the closest full moon of 2026 WRAL The midwinter magic of a Christmas Eve supermoon Financial Times Supermoon and Christmas Eve: photos of the day – Thursday The Guardian Christmas supermoon shines in festive skies BBC",
+      "summary": "Biggest supermoon of 2026 dazzles skywatchers as December's full Cold Moon lights up the night (photos) Space The midwinter magic of a Christmas Eve supermoon Financial Times Supermoon and Christmas Eve: photos of the day – Thursday The Guardian Christmas supermoon shines in festive skies BBC The Sky Today on Wednesday, December 23: December’s Full Cold Super Moon shines Astronomy Magazine",
       "source": "Space",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZTZEc3lmUDZENGdJMzl0UGpuYjVsdUxLdEp2OUJmZmxvV082Z0VUQnMzZlBsUGRZeloyWUdxUVIweUU0ZDctd0VlMUVzTVdGeW14YlBqemctZnFXN196RnZNNTBqb2FqaDUxOGFDS0NyRDE5cHVmbTlKMWNPUmlXdE05bHZlZ18ycDNldjZ5VnZaejZyME1NR1I3U0x1b1pWRENtd2Vxb1RHM3lKODZJZnpyYnBGcHpVRlVJalBDcGk3bnBTYmJBSk9CMk5lZw?oc=5",
       "publishedAt": "2026-12-24T11:30:37+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye - The Guardian",
-      "summary": "Harry Potter belongs to a world we no longer live in. Why is it back? | Jason Okundaye The Guardian",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSFRNMFUzcUdKMWJSSFpxN2tEWjJMQU5kRGN0dHhrZ0ZZMEZIZGt3OFlEXzlBMzJpdmVFTW5SVzhoTEZZbnozQ2xIZlhvb1k2QVNBNkNzelNoV2lvUW9MWDNQUjl2VnVEMnk3MXk2RVlHdUNSaWMyS3ZzdklKa181MDFmUjVlNWc4RWtyVmJ5MXVkRVg0d3RPc05nTjEybkxlN3NXVkxn?oc=5",
-      "publishedAt": "2026-12-24T10:35:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "World Darts Championship 2027: How many seeds have been knocked out at Alexandra Palace? - BBC",
-      "summary": "World Darts Championship 2027: How many seeds have been knocked out at Alexandra Palace? BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ob1ZKVFFtd1QzWHdBZnlNeTR0NklqYmhhYURBMzR2Rjg5dmZ1SjVHS2ZlWTFXT29WSFBZSTRvb0lOaVhwRERhRHlRZjVvM0JfRENMdnVsMnBnUk1YYnBZQjMwSmE?oc=5",
-      "publishedAt": "2026-12-24T09:29:12+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "What's It Like Inside the World's Largest Luxury Sailing Yacht - National Geographic",
-      "summary": "What's It Like Inside the World's Largest Luxury Sailing Yacht National Geographic",
-      "source": "National Geographic",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTGh0alhoNzc0QlBjWW9lTHlxQkhfS2FwMmt1S3lHSVZwS01zT0JhRVlMUndaUUYxczdKakJTaTdzVHpwWThSWjJ0WjFYSEFDRDlfOUxiRUJyTG1OQ0lqcnZxbjA0V2Fyam0yNXFYYl9qQS1QMHZHVG56NE9tQTFyRzM0TWJsUlF5TzNTamJOUXBUY3EwMjhReE9xZmRoZV9lSVhYRXYwakdKUU5WNmhZODRjMU9ERWh1eHJIYk1MRjdJd1ktWUUtMThNYVl0bmtPSFE?oc=5",
-      "publishedAt": "2026-12-24T09:06:42+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Christmas lights around the world – in pictures - The Guardian",
-      "summary": "Christmas lights around the world – in pictures The Guardian",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRWxRUjk2TE1tc3B3WkRzbTFtNEptb2RVSENTUGhpQXp2SzhhMTJHUnBMX3QxcHUyYjJjSE9YLUlCOHhZelB3b0lmTV9idXJTZFI4Y1ZiNHZPOXRzLTJvMGhyc1puaUkxX0VtajVxTXF4djM0S1FPVHlDTW9YcTNNblpQckxqVjhqZzA1V29GSXZaSDVOZFFnVlRPMDRKWU5qMWFtUkJ4bF9IZw?oc=5",
-      "publishedAt": "2026-12-24T08:00:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "Watch: Santa's many faces and festivities around the world - BBC",
-      "summary": "Watch: Santa's many faces and festivities around the world BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1VUtvOERJRzZlWWhFMU9lMHE3RFZXcklGNmlqN3pPTF9PSml5X1BlVUZPdEFKMjlTNVRTN3g0aHJSYUdiUi1KNVJ6UFl3WFFBcEIzSUZwcFQ?oc=5",
-      "publishedAt": "2026-12-24T02:57:57+00:00"
     },
     {
       "platform": "Google",
@@ -1576,16 +1606,6 @@
       "platform": "Google",
       "region": "Global",
       "language": "English",
-      "title": "World Junior Championship preview: Top contenders, key players to watch - ESPN",
-      "summary": "World Junior Championship preview: Top contenders, key players to watch ESPN",
-      "source": "ESPN",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbG03TnBsUmdwODBSUF82OE4tbW00LXlOTGVmTG1NQ3FaVGJjb3JhMDdrMlJrTTBLYUxrWGx0VmJQRzFHYmVuaV9Rb21Qbkt5X3NDRGcwbTU2a3UwTkEzOTYwMTNNcE94bmdiUU1TWW9CaENvY1Q3Zlg0d3pIT0JRUjhWOURsVHh6aHdHSklVdXJSYnBxUjdrWm5LOU9mdmkteHltX0tnOGU0Qnk4bXkyZ2dYQldtNndTTFRVNkFBdDd0ckJ5?oc=5",
-      "publishedAt": "2026-12-23T12:00:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
       "title": "Nuclear Power in Iran - World Nuclear Association",
       "summary": "Nuclear Power in Iran World Nuclear Association",
       "source": "World Nuclear Association",
@@ -1594,43 +1614,23 @@
     },
     {
       "platform": "Google",
+      "region": "Global",
+      "language": "English",
+      "title": "How Trump’s Crypto Company Funneled $366M to Him and His Sons - ProPublica",
+      "summary": "How Trump’s Crypto Company Funneled $366M to Him and His Sons ProPublica",
+      "source": "ProPublica",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMzd2MGJUalhGWTY4dG1ka2lsWjhNb1lJbkhickNtRmFaZUxjTHUyTkZ1a1UzSzBSemIwaUd4UldVSjRXNmVfc21oVTFPRllDcjZtdm5fcWJmWHQ3amNLaDhZbmNlNzZPQldURTYzdlFoZ3BWYTE2S3B3ZVlnZENha1NWS1AxYkxMeHFhaA?oc=5",
+      "publishedAt": "2026-12-22T21:55:00+00:00"
+    },
+    {
+      "platform": "Google",
       "region": "Bangladesh",
       "language": "English",
       "title": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status - The New York Times",
-      "summary": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status The New York Times CDC estimates it will take three to seven years for US to regain measles elimination status CNN Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill US plan to tackle deadly measles outbreak fails to prioritize vaccination The Guardian Measles cases surge in Georgia as vaccine exemptions rise Appen M",
+      "summary": "C.D.C. Announces Strategy for U.S. to Regain Measles Elimination Status The New York Times CDC estimates it will take three to seven years for US to regain measles elimination status CNN Public health officials warn RFK Jr. could undermine CDC’s measles plan The Hill US plan to tackle deadly measles outbreak fails to prioritize vaccination The Guardian Wastewater reveals measles virus in counties with no confirmed ca",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMVNZRGYtbEtnU1Z4aHFtSm1SZUtQTFR4Z2JhX3oxamEzcFJoWEY2TnFzZjFwajFrTnczbDhoSURnTG5KWFNUVXJUUUxTSHNBZEx1VmNvNDViUk9Zb0Y2bFZOQVdKMW1MYkpIQUhXRzZVY3JZY0hxTHJHOG5mT2V6WQ?oc=5",
       "publishedAt": "2026-12-22T16:09:59+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "El Niño / La Niña Phenomena - World Meteorological Organization WMO",
-      "summary": "El Niño / La Niña Phenomena World Meteorological Organization WMO",
-      "source": "World Meteorological Organization WMO",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80X1h2alZkeU9fZTBLckNKMjdVYmd2SGYxNFdPSE9XUzhFVmNUbTQ1OHk3Mmg5RGo4RG1BdU8tblhjXzl0S2hmdUpxQmF0bENtVHhpQmc2M1Nid1hK?oc=5",
-      "publishedAt": "2026-12-22T08:00:00+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding' - BBC",
-      "summary": "OpenAI shuts down AI model after it created virtual world for 'wedding' BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bG4takNDeEZCblZ0WGRXaG92Y2k4WndXWVlVRGFfWXVyN0d5Y1NKYWFIUmZUN3FwdFNLX3VkOWk2SFBCOWhiaVRGaElZN25WbzQ3a2o2Vk5GZE0?oc=5",
-      "publishedAt": "2026-12-21T22:46:57+00:00"
-    },
-    {
-      "platform": "Google",
-      "region": "Global",
-      "language": "English",
-      "title": "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition - Foreign Affairs",
-      "summary": "China’s New World Order: How Global Rupture Supercharged Xi Jinping’s Ambition Foreign Affairs",
-      "source": "Foreign Affairs",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8ydEUyWWFzYjhLZzlNV24weW9mVGlpS1haNEhranRVeHV3QjdKY2FtMjNVMWRsWUNDajROU0Y2dmxnY2R1bnZ1dE03TUlLSllGRWxVX2Q2U2tacUlkWkJUNEFSVEd6Qm1wdFoyMWNFNWFSaVJkVHVPRlNB?oc=5",
-      "publishedAt": "2026-12-15T08:00:00+00:00"
     },
     {
       "platform": "Google",
