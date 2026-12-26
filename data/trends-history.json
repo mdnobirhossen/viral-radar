@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-26T18:39:31.058665+00:00",
+  "updatedAt": "2026-12-26T22:27:10.015631+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 30,
   "snapshots": [
-    {
-      "timestamp": "2026-12-19T21:35:56.951060+00:00",
-      "trends": [
-        {
-          "title": "colin simmons",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "rosie o'donnell",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "jack nicklaus",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "cam coleman",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "stephenville football",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "bryan battle",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "rasean jones",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "wisconsin vs auburn",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "harding football",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "will muschamp",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "pakistanis",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "gerard martín",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "fc barcelona vs real sociedad lineups",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "barca match",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "raphinha",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "mikel oyarzabal",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "rb leipzig vs borussia dortmund standings",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "saint-pierre milizac vs psg",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "serie a",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "french cup",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-20T00:02:59.197114+00:00",
       "trends": [
@@ -4347,6 +4202,151 @@
         },
         {
           "title": "kareena kapoor",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-26T22:27:10.015631+00:00",
+      "trends": [
+        {
+          "title": "lightning vs panthers",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "nick sirianni",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "steelers lineup changes before panthers",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "pelicans vs nets",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "game of thrones",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "mike tyson",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "spencer shrader",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "west weeks",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "marshall vs central mi",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "daniel jones",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "newcastle vs man city",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "alexis mac allister",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "fortune vs blue star",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "polymarket",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "tottenham vs afc bournemouth standings",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "hull vs liverpool",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "sa-w vs indw",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "south africa vs india",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "ডাকাতি",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "wolves vs swansea",
           "geo": "BD",
           "rank": 10,
           "traffic": "200+",
