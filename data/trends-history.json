@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-26T00:26:42.029184+00:00",
+  "updatedAt": "2026-12-26T06:30:35.133960+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 31,
   "snapshots": [
-    {
-      "timestamp": "2026-12-19T02:12:09.451890+00:00",
-      "trends": [
-        {
-          "title": "sheriff country",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "winter storm warning",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "dillon brooks",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "flyers",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "jennifer garner",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "nfl mock draft",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "detención",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "anaheim ducks",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "fernando mendoza brother",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "bill murray",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "vancouver vs new england",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "তাপমাত্রা",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "travis head",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "vice president sara duterte impeachment",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "anna archive",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "দৈনিক প্রথম আলো",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "west brom vs sheffield united standings",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "lautaro martínez",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "frosinone calcio vs lazio",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "bayern munich vs sv werder bremen standings",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-19T07:57:58.837231+00:00",
       "trends": [
@@ -4496,6 +4351,151 @@
           "rank": 10,
           "traffic": "2000+",
           "trafficValue": 2000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-26T06:30:35.133960+00:00",
+      "trends": [
+        {
+          "title": "seth meyers",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "julian strawther",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "martin short",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "charles bassey",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "anya taylor-joy",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "warriors game today",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "anderson cooper",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "paddy pimblett",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "stephen amell",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "iren",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ঈশান কিষাণ",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "৬ জানুয়ারি",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "সংবাদ",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "kyle jamieson",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "কর্মচারী সুবিধা",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "নাটক",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "todd murphy",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "উড়োজাহাজ",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "নগদ",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "jack clayton",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
