@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-25T20:26:16.347993+00:00",
+  "updatedAt": "2026-12-26T00:26:42.029184+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 31,
   "snapshots": [
-    {
-      "timestamp": "2026-12-18T23:07:06.782031+00:00",
-      "trends": [
-        {
-          "title": "ps5 pro",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "is steph curry playing tonight",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "is curry playing tonight",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "ashton kutcher",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ray gunn cast",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "lawsuit",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "cfp playoff schedule",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "maría elvira salazar",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "vanderbilt basketball",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "missouri vs indiana",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "bayern munich vs sv werder bremen standings",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "serie a",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "west brom vs sheffield united",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "lecce vs inter",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "polymarket",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "bayern vs werder",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "নাহিদ রানা",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "সারজিস আলম",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "udta teer",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "মেডিকেল ভর্তি পরীক্ষা",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "500+",
-          "trafficValue": 500
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-19T02:12:09.451890+00:00",
       "trends": [
@@ -4496,6 +4351,151 @@
           "rank": 10,
           "traffic": "1000+",
           "trafficValue": 1000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-26T00:26:42.029184+00:00",
+      "trends": [
+        {
+          "title": "thunder vs timberwolves",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "anfernee simons",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "khalil shakir",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "glen powell",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "jean smart",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "kobe bryant",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "mardi gras 2027",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "zach allen",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "nfl officiating packers vs bears",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "tyler bass",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "australia vs new zealand",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "bangladesh prime minister sheikh hasina",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "nrb bank stolen funds recovered",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "bcb d3 trophy t20",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "news",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "এমপিওভুক্ত শিক্ষকদের পে স্কেল",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "oppo a7 ultra",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "dada movie",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "শেখ ফজলুল করিম সেলিম",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "hbo max harry potter series",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
         }
       ]
     }
