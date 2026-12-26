@@ -1,322 +1,35 @@
 {
-  "updatedAt": "2026-12-26T06:30:35.133960+00:00",
+  "updatedAt": "2026-12-26T13:45:18.712825+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 31,
   "feedErrors": [],
   "trends": [
     {
-      "title": "seth meyers",
+      "title": "retirement",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 21:50:00 -0800",
+      "publishedAt": "Sat, 26 Dec 2026 05:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Seth Meyers Says His Slammed Fingernail Has Become a 'Tattoo'",
-          "source": "BroadwayWorld",
-          "url": "https://www.broadwayworld.com/bwwtv/article/Seth-Meyers-Says-His-Slammed-Fingernail-Has-Become-a-Tattoo-20261223"
+          "title": "California’s next retirement boom is coming to a backyard near you",
+          "source": "New York Post",
+          "url": "https://nypost.com/2026/12/25/opinion/californias-next-retirement-boom-is-coming-to-a-backyard-near-you/"
         },
         {
-          "title": "Seth Meyers details how he sustained bloody fingernail injury: ‘I’ve fallen in love with it’",
-          "source": "Entertainment Weekly",
-          "url": "https://ew.com/seth-meyers-details-how-he-sustained-bloody-fingernail-injury-12411276"
+          "title": "A New York Cop Retired at 47 and Left $101,670 in Retirement Checks on His Dresser for More Than a Month. The IRS Wanted $37,918. The Tax Court Learned Why and Let Him Keep the Rollover",
+          "source": "24/7 Wall St.",
+          "url": "https://247wallst.com/personal-finance/2026/12/25/a-new-york-cop-retired-at-47-and-left-101670-in-retirement-checks-on-his-dresser-for-more-than-a-month-the-irs-wanted-37918-the-tax-court-learned-why-and-let-him-keep-the-rollover/"
         },
         {
-          "title": "Democrats ask GAO to probe whether Trump can use TikTok money for construction",
-          "source": "The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-seek-ruling-trump-use-tiktok-money-construction/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "julian strawther",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 21:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Nuggets 126-88 Clippers (Dec 21, 2026) Game Recap",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/recap/_/gameId/401910168"
-        },
-        {
-          "title": "Game Recap: Nuggets 126, Clippers 88 (Dec. 21)",
-          "source": "NBA.com",
-          "url": "https://www.nba.com/watch/video/game-recap-nuggets-126-clippers-88-dec-21"
-        },
-        {
-          "title": "In Nuggets’ first game against Aaron Gordon, ex-Clippers steal the show",
-          "source": "The Denver Post",
-          "url": "https://www.denverpost.com/2026/12/21/nuggets-clippers-stats-rui-hachimura-aaron-gordon-kris-dunn/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "martin short",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 21:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "The 1 Food Martin Short Refuses to Eat—Even for $10,000",
-          "source": "Allrecipes",
-          "url": "https://www.allrecipes.com/martin-short-raw-tomatoes-12393119"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "charles bassey",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 25 Dec 2026 21:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Steve Kerr and the Warriors are out of excuses not to start Charles Bassey",
-          "source": "Blue Man Hoop",
-          "url": "https://bluemanhoop.com/steve-kerr-warriors-out-excuses-not-start-charles-bassey"
-        },
-        {
-          "title": "Draymond Green's absence has made Charles Bassey's vital Warriors role even clearer",
-          "source": "Blue Man Hoop",
-          "url": "https://bluemanhoop.com/draymond-green-s-absence-has-made-charles-bassey-vital-warriors-role-even-clearer"
-        },
-        {
-          "title": "Warriors Face Center Problem After Horford Struggles Against Clippers",
-          "source": "bsinews.id",
-          "url": "https://bsinews.id/en/warriors-horford-center-struggles-clippers"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "anya taylor-joy",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Fri, 25 Dec 2026 21:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Anya Taylor-Joy’s 3-Part Thrilling Miniseries Is Perfect From Start to Finish",
-          "source": "Collider",
-          "url": "https://collider.com/anya-taylor-joy-miniaturist-thrilling-miniseries-perfect-start-to-finish/"
-        },
-        {
-          "title": "Anya Taylor Joy Leads The Miniaturist Historical Thriller",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/miniaturist-historical-thriller"
-        },
-        {
-          "title": "Anya Taylor-Joy Leads The Miniaturist Period Drama",
-          "source": "Peradaban.id",
-          "url": "https://peradaban.id/en/anya-taylor-joy-miniaturist-period-drama"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "warriors game today",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 25 Dec 2026 20:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Stephen Curry plays through elbow injury as Warriors lose to Clippers",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/story/_/id/50872572/stephen-curry-plays-elbow-injury-warriors-lose"
-        },
-        {
-          "title": "Game Recap: Clippers 114, Warriors 109 (Dec. 23)",
-          "source": "NBA.com",
-          "url": "https://www.nba.com/watch/video/game-recap-clippers-114-warriors-109-dec-23"
-        },
-        {
-          "title": "Western Notes: Curry, Warriors, Flagg, Durant",
-          "source": "Hoops Rumors",
-          "url": "https://www.hoopsrumors.com/2026/12/western-notes-curry-warriors-flagg-durant.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "anderson cooper",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 20:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Andy Cohen and Anderson Cooper: Still Tipsy on New Year’s Eve",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/24/nyregion/andy-cohen-anderson-cooper-new-years-eve.html"
-        },
-        {
-          "title": "New Year’s Eve TV guide: how to watch the ball drop at home",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66167482/?ref_=nmnw_art_perm"
-        },
-        {
-          "title": "Pack Your Lunch, Because Anderson Cooper & Andy Cohen Are Total Snacks In 10th New Year's Anni Pics",
-          "source": "Cinemablend",
-          "url": "https://www.cinemablend.com/television/anderson-cooper-andy-cohen-total-snacks-10th-new-years-live-anniversary-pics"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "paddy pimblett",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 25 Dec 2026 20:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "UFC's Paddy Pimblett Has a New Rival He Hates More Than Ilia Topuria",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/fannation/mma/news/ufc-s-paddy-pimblett-has-a-new-rival-he-hates-more-than-ilia-topuria"
-        },
-        {
-          "title": "Arman Tsarukyan calls Paddy Pimblett ‘bigger fight than’ Justin Gaethje",
-          "source": "MMA Fighting",
-          "url": "https://www.mmafighting.com/ufc/525739/arman-tsarukyan-calls-paddy-pimblett-bigger-fight-than-justin-gaethje"
-        },
-        {
-          "title": "Joe Rogan calls for Paddy Pimblett to fight for UFC title next as he suggests Justin Gaethje retirement",
-          "source": "Bloody Elbow",
-          "url": "https://bloodyelbow.com/2026/12/24/joe-rogan-calls-for-paddy-pimblett-to-fight-for-ufc-title-next-as-he-suggests-justin-gaethje-retirement/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "stephen amell",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 25 Dec 2026 20:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "‘Baywatch’ Gets Early Premiere Following Fox NFL Doubleheader",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/baywatch-gets-early-premiere-following-200000452.html"
-        },
-        {
-          "title": "'Arrow' Star's Reboot of an Iconic '90s Series Officially Arrives in 2 Weeks",
-          "source": "Collider",
-          "url": "https://collider.com/fox-baywatch-reboot-release-date-january-2027/"
-        },
-        {
-          "title": "Brooks Nader teases rivalry between her character and Stephen Amell’s on Baywatch : ‘Praying on his downfall’",
-          "source": "Entertainment Weekly",
-          "url": "https://ew.com/baywatch-brooks-nader-teases-rivalry-with-stephen-amell-character-12391436"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "iren",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 20:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Santa Claus Rally Sends IREN Ltd. (IREN) Stock Soaring",
+          "title": "Jim Cramer urges investors to ditch short-term gains: Protect your retirement future with these 3 core assets",
           "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/santa-claus-rally-sends-iren-114137410.html"
-        },
-        {
-          "title": "Why Is IREN Stock Surging Thursday?",
-          "source": "Benzinga",
-          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64432718/why-is-iren-stock-surging-thursday-2"
-        },
-        {
-          "title": "The Hours Sell. The Buildings Bill.",
-          "source": "Quantisnow",
-          "url": "https://www.quantisnow.com/desk/ryan-holt/ryan-the-hours-sell-the-buildings-bill-2026-12-23"
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-urges-investors-ditch-124000913.html"
         }
       ],
       "previousRank": null,
@@ -326,30 +39,327 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ঈশান কিষাণ",
+      "title": "world juniors 2027",
+      "region": "Global",
+      "geo": "US",
+      "rank": 2,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 26 Dec 2026 05:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "On Tap: Day 1 of 2027 World Junior Championship",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/topic/world-junior-championship/on-tap-world-junior-championship-news-and-notes-december-26-2026"
+        },
+        {
+          "title": "World juniors hockey players to watch include projected No. 1 pick in NHL draft",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/articles/world-juniors-hockey-players-watch-120048810.html"
+        },
+        {
+          "title": "Red Wings well represented at prestigious World Junior Championship",
+          "source": "The Detroit News",
+          "url": "https://www.detroitnews.com/story/sports/nhl/red-wings/2026/12/24/red-wings-well-represented-at-prestigious-world-junior-championships/93316114007/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "club brugge",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 26 Dec 2026 05:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "LIVE - Sluit Club Brugge zijn jaar af met een knaller tegen ongewijzigd Charleroi",
+          "source": "Sporza",
+          "url": "https://sporza.be/nl/matches/voetbal/jupiler-pro-league/2026-2027/regulier/16/club-brugge-charleroi-live-sluit-club-brugge-zijn-jaar-af-met-een-knaller-tegen-ongewijzigd-charleroi~1781872329992/"
+        },
+        {
+          "title": "LIVE (13u30). Potts en Virgili staan aan de aftrap, Diakhon niet in de selectie: dit is de opstelling van Club Brugge voor duel met Charleroi",
+          "source": "HLN",
+          "url": "https://www.hln.be/jupiler-pro-league/live-13u30-potts-en-virgili-staan-aan-de-aftrap-diakhon-niet-in-de-selectie-dit-is-de-opstelling-van-club-brugge-voor-duel-met-charleroi~aec226ce/"
+        },
+        {
+          "title": "Club - Charleroi: de selectie",
+          "source": "Club Brugge",
+          "url": "https://www.clubbrugge.be/nl/news/club-charleroi-de-selectie-6"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "marisol vista apartments",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 26 Dec 2026 05:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Multiple people dead, including children, at St. Petersburg apartment complex, police say",
+          "source": "wtsp.com",
+          "url": "https://www.wtsp.com/article/news/crime/multiple-people-dead-including-children-st-petersburg-apartment-complex/67-f4150d5c-323c-46f3-a62b-4f03ccd0d460"
+        },
+        {
+          "title": "St. Petersburg police respond to ‘multiple fatalities’ at apartment complex, including children",
+          "source": "WFLA",
+          "url": "https://www.wfla.com/news/st-petersburg-police-respond-to-multiple-fatalities-at-apartment-complex-including-children/"
+        },
+        {
+          "title": "Police: 4 dead, including 3 children, in stabbing at apartment complex in Petersburg, Florida",
+          "source": "WFAA",
+          "url": "https://www.wfaa.com/article/news/nation-world/deadly-stabbing-attack-apartment-complex-st-petersburg-florida/507-1dbafc97-6fc6-4df5-a338-16bf95c9eb3e"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "penn state football",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 26 Dec 2026 05:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Penn State vs. Kentucky: Music City Bowl Expert Score Predictions From Lions247",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/penn-state/longformarticle/penn-state-vs-kentucky-music-city-bowl-expert-score-predictions-from-lions247--294827640/"
+        },
+        {
+          "title": "Kentucky football to play in Music City Bowl against Penn State. What to know",
+          "source": "Lexington Herald Leader",
+          "url": "https://www.kentucky.com/sports/college/kentucky-sports/article318608057.html"
+        },
+        {
+          "title": "It's Penn State-Kentucky week: Game time, spread, channel, streaming info, storylines, more",
+          "source": "On3",
+          "url": "https://www.on3.com/teams/penn-state-nittany-lions/news/its-penn-state-kentucky-week-game-time-spread-channel-streaming-info-storylines-more/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "finebaum cignetti urban meyer feud",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 26 Dec 2026 05:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Alabama Legend Hurls Accusations at Paul Finebaum Following Curt Cignetti Controversy",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/fannation/college/cfb-hq/news/alabama-legend-hurls-accusations-at-paul-finebaum-following-curt-cignetti-controversy"
+        },
+        {
+          "title": "Urban Meyer Accuses Paul Finebaum of Making Personal Attacks for Viewership Over Curt Cignetti Disrespect: “Crazy”",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/urban-meyer-accuses-paul-finebaum-103000558.html"
+        },
+        {
+          "title": "Two-time national champion Urban Meyer on Indiana's Curt Cignetti: 'Best job in my lifetime'",
+          "source": "IndyStar",
+          "url": "https://www.indystar.com/story/sports/college/indiana/2026/12/22/what-two-time-national-champion-coach-urban-meyer-thinks-of-indianas-curt-cignetti/93347032007/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "covid symptoms",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 26 Dec 2026 05:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "The New PJ.2.1 ‘Perijove’ COVID Variant Now Dominant in the US. What Are the Symptoms?",
+          "source": "TODAY.com",
+          "url": "https://www.today.com/health/coronavirus/new-covid-variant-pj21-perijove-symptoms-2026-what-know-rcna612620"
+        },
+        {
+          "title": "COVID-19: New Variants Including PJ.2.1, Testing, and Treatment",
+          "source": "Medical Park",
+          "url": "https://www.medicalpark.com.tr/en/health-guide/covid-19"
+        },
+        {
+          "title": "Maps Show 3 States Where COVID Perijove Will Bring Misery for Christmas",
+          "source": "Newsweek",
+          "url": "https://www.newsweek.com/maps-show-3-states-where-covid-perijove-will-bring-misery-for-christmas-12856243"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "the five",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 26 Dec 2026 05:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "The five WTA players who hit the most aces in 2026, including Aryna Sabalenka",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/tennis/articles/five-wta-players-hit-most-120000102.html"
+        },
+        {
+          "title": "The Submissions | UFC.com 2026 Awards",
+          "source": "UFC.com",
+          "url": "https://www.ufc.com/news/the-submissions-ufccom-2026-awards"
+        },
+        {
+          "title": "MMA Fighting’s 2026 Knockout of the Year: Alexa Grasso vs. Maycee Barber",
+          "source": "MMA Fighting",
+          "url": "https://www.mmafighting.com/ufc/527514/mma-fightings-2026-knockout-of-the-year-alexa-grasso-vs-maycee-barber"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "coinbase hacked",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 26 Dec 2026 05:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Coinbase confirms exploit",
+          "source": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/crypto/articles/coinbase-confirms-exploit-173839114.html"
+        },
+        {
+          "title": "Coinbase exploited for more than $80 million through deposit-processing bug",
+          "source": "CoinDesk",
+          "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+        },
+        {
+          "title": "Coinbase Confirms Hack of Corporate Funds",
+          "source": "The Information",
+          "url": "https://www.theinformation.com/briefings/coinbase-confirms-hack-corporate-funds"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "olivia ponton",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 26 Dec 2026 05:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Joe Burrow’s rumored gf Olivia Ponton flaunts Victoria’s Secret Christmas collection",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/joe-burrow-rumored-gf-olivia-191210195.html"
+        },
+        {
+          "title": "Joe Burrow's rumored model girlfriend Olivia Ponton stuns in Victoria's Secret style workout video",
+          "source": "The Big Lead",
+          "url": "https://www.thebiglead.com/joe-burrow-model-girlfriend-olivia-ponton-stuns-victorias-secret-style-workout-video/"
+        },
+        {
+          "title": "Joe Burrow’s Reported Girlfriend Olivia Ponton Stuns In Daring Christmas Lingerie & Even Livvy Dunne Had To Comment [PHOTOS + VIDEO]",
+          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5091389599207-joe-burrow-s-reported-girlfriend-olivia-ponton-stuns-in-daring-christmas-lingerie-even-livvy-dunne-had-to-comment-photos-video"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "নিয়োগ",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Fri, 25 Dec 2026 21:40:00 -0800",
+      "publishedAt": "Sat, 26 Dec 2026 05:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "অভিষেক হল না, তার আগেই ভারতের জার্সিতে মাঠে নেমে পড়লেন ক্রিকেটার! টি২০ ম‍্যাচে অদ্ভুত ঘটনার নেপথ্যে ঈশান",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/sports/cricket/indian-cricketer-ishan-kishan-did-not-take-field-after-batting-against-sri-lanka-in-2nd-t20i-dgtl/cid/1735269"
+          "title": "এনসিসি ব্যাংকে চাকরি, আবেদন চলছে",
+          "source": "CZN24",
+          "url": "https://www.czn24.com/jobs/private/cj25xuim0tfz"
         },
         {
-          "title": "চোট নিয়েও লড়াকু ইনিংসে বিশ্বরেকর্ড ঈশানের, পাক তারকাকে টপকে যা বললেন…",
-          "source": "Ei Samay",
-          "url": "https://eisamay.com/sports/cricket/ishan-kishan-breaks-pakistan-star-mohammad-rizwan-record-1000-plus-t20-runs-in-a-calender-year/200583959.cms"
+          "title": "স্নাতক পাশেই নিয়োগ দেবে এনসিসি ব্যাংক",
+          "source": "CNI | CREATIVE NEWS INTERNATIONAL",
+          "url": "https://cniasia.news/post-details/208816"
         },
         {
-          "title": "কিষানের ঝড়ো ইনিংসের পর বোলারদের নৈপুণ্যে সিরিজ ভারতের",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/cricket/ffrvcltesq"
+          "title": "নিয়োগ বিজ্ঞপ্তি প্রকাশ এনসিসি ব্যাংকে",
+          "source": "MTnews24",
+          "url": "https://bn.mtnews24.com/bdjobs/585937/%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%8B%E0%A6%97-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B6-%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%BF-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%82%E0%A6%95%E0%A7%87"
         }
       ],
       "previousRank": null,
@@ -359,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "৬ জানুয়ারি",
+      "title": "জিম্মি",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 25 Dec 2026 21:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 26 Dec 2026 05:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "৬ জানুয়ারি কি সরকারি ছুটি, যা জানা গেল",
-          "source": "bvnews24",
-          "url": "https://www.bvnews24.com/national/news/226632"
+          "title": "কেএনএফ এর হাতে জিম্মি তিন জনের মুক্তি মেলেনি তিন সপ্তাহেও",
+          "source": "BBC",
+          "url": "https://www.bbc.com/bengali/articles/c9p88n1342zlo"
         },
         {
-          "title": "আগামী ৫ জানুয়ারি শবে মেরাজ, ছুটি নিয়ে যা জানা গেল",
-          "source": "Bhorer Kagoj",
-          "url": "https://www.bhorerkagoj.net/national/805753"
+          "title": "২১ দিনেও ফেরেননি বিজিবি সদস্য, স্বামীকে ফিরে পেতে স্ত্রীর আকুতি",
+          "source": "Shomoyer Alo",
+          "url": "https://www.shomoyeralo.com/news/403692"
         },
         {
-          "title": "থাকছে না শবে মেরাজের ছুটি, প্রজ্ঞাপন জারি",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828196/%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%9B%E0%A7%87-%E0%A6%A8%E0%A6%BE-%E0%A6%B6%E0%A6%AC%E0%A7%87-%E0%A6%AE%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%87%E0%A6%B0-%E0%A6%9B%E0%A7%81%E0%A6%9F%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%9C%E0%A7%8D%E0%A6%9E%E0%A6%BE%E0%A6%AA%E0%A6%A8-%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A6%BF"
+          "title": "২৩ দিনেও মুক্তি নেই তিন জিম্মির: আতঙ্কে পাহাড়, পর্যটকশূন্য বান্দরবান",
+          "source": "Dhaka Mail",
+          "url": "https://dhakamail.com/country/352137"
         }
       ],
       "previousRank": null,
@@ -392,63 +402,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সংবাদ",
+      "title": "emiliano buendía",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Fri, 25 Dec 2026 21:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 26 Dec 2026 05:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "৬ ঘণ্টা পর উত্তরবঙ্গের সঙ্গে রেল যোগাযোগ স্বাভাবিক",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/national/news/bd/1702136.details"
+          "title": "Aston Villa’s Emiliano Buendia signs new contract through to 2029",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7887485/2026/12/25/emiliano-buendia-aston-villa-contract/"
         },
         {
-          "title": "সময় টিভির সাবেক চেয়ারম্যান ও চলচ্চিত্র নির্মাতা মোরশেদুল ইসলাম গ্রেপ্তার",
-          "source": "স্টার নিউজ",
-          "url": "https://starnews.com.bd/national/32423/morshedul-islam-the-former-chairman-of-time-tv-and-filmmaker-was-arrested.html"
+          "title": "Aston Villa transfer news: Christmas Day contract renewal for key player",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/aston-villa/transfer-talk/news/one-more-christmas-gift-for-you-aston-villa-announce-new-contract-for-key-player_611799.html"
         },
         {
-          "title": "সময় টিভির সাবেক চেয়ারম্যান ও চলচ্চিত্র নির্মাতা মোরশেদুল ইসলাম গ্রেপ্তার",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangla/bangladesh/news-details-583151"
+          "title": "Emi Buendia celebrates birthday and Christmas with new Aston Villa contract",
+          "source": "Express and Star",
+          "url": "https://www.expressandstar.com/sport/football/aston-villa/emi-buendia-celebrates-birthday-and-christmas-with-new-aston-villa-contract-9526602"
         }
       ],
-      "previousRank": 1,
-      "rankChange": -2,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "500+",
-      "previousTrafficValue": 500
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "kyle jamieson",
+      "title": "বাংলাদেশ আওয়ামী স্বেচ্ছাসেবক লীগ",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 25 Dec 2026 21:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 26 Dec 2026 05:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Jamieson dismisses Head for his 100th Test wicket before rain returns",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-report"
+          "title": "ব্যাপক প্রচারণার পরেও ভারত ও ফ্যাসিস্ট আ. লীগ সমার্থিত গণমঞ্চের ডাকে শাহাবাগে কেউ আসেনি",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/motropolis/news/978550"
         },
         {
-          "title": "New Zealand hold Australia to 81/3 at Tea in rain-affected Boxing Day Test",
-          "source": "ANI News",
-          "url": "https://www.aninews.in/news/sports/cricket/new-zealand-hold-australia-to-813-at-tea-in-rain-affected-boxing-day-test20261226111451/"
+          "title": "‘বাংলাদেশ গণমঞ্চ’র আড়ালে সক্রিয় স্বেচ্ছাসেবক লীগ ও সাবেক ছাত্রলীগ নেতারা!",
+          "source": "Bdtoday",
+          "url": "https://bdtoday.net/national/158895"
         },
         {
-          "title": "Fastest to 100 Test wickets in cricket history: Where Kyle Jamieson ranks after matching Richard Hadlee",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/cricket/articles/fastest-100-test-wickets-cricket-035003527.html"
+          "title": "নড়াইলের লোহাগড়া উপজেলা স্বেচ্ছাসেবক লীগ সভাপতি’র পদত্যাগ",
+          "source": "The Bangladesh Today",
+          "url": "https://thebangladeshtoday.com/bangla/country/2026/12/25/177482"
         }
       ],
       "previousRank": null,
@@ -458,30 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "কর্মচারী সুবিধা",
+      "title": "nicolas jackson",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 25 Dec 2026 21:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 26 Dec 2026 05:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "শিক্ষামন্ত্রী ও সচিবের কৃতিত্ব, শিক্ষকদের পে-স্কেলভুক্তির জিওর কপি প্রকাশ",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/all-credit-goes-to-edn-minister-and-senior-secretary-copy-of-pay-sacle-govt-order-394649"
+          "title": "Chelsea’s £65m summer transfer proving Palmer right ahead of reunion",
+          "source": "London Evening Standard",
+          "url": "https://www.standard.co.uk/sport/football/chelsea-fc-palmer-jackson-transfer-b1309810.html"
         },
         {
-          "title": "তিন শর্তে বাস্তবায়ন হবে এমপিওভুক্ত শিক্ষকদের পে-স্কেলের নতুন সুবিধা",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/government/289053"
+          "title": "Unai Emery sends clear message over Nicolas Jackson and what Aston Villa need to do next",
+          "source": "Birmingham Live",
+          "url": "https://www.birminghammail.co.uk/sport/football/football-news/unai-emery-sends-clear-message-35082976"
         },
         {
-          "title": "তিন শর্তে নতুন বেতনস্কেলে যুক্ত হচ্ছেন এমপিওভুক্ত শিক্ষক-কর্মচারীরা",
-          "source": "ঢাকা ডায়েরি",
-          "url": "https://thedhakadiary.com/news/34457/tin-srte-ntun-betnskele-zukt-hcchen-empioovukt-sikshk-krmcareera"
+          "title": "Ex-Villa scout drops verdict on Aston Villa player likened to Ollie Watkins",
+          "source": "Football Insider",
+          "url": "https://www.footballinsider247.com/aston-villa/ex-villa-scout-drops-verdict-on-aston-villa-player-likened-to-ollie-watkins"
         }
       ],
       "previousRank": null,
@@ -491,20 +501,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "নাটক",
+      "title": "bolton vs burnley",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 25 Dec 2026 19:30:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 26 Dec 2026 05:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ফেনী থিয়েটারের নাটক ‘হানিট্র্যাপ’: সাইবার অপরাধের বিরুদ্ধে সচেতনতার বার্তা",
-          "source": "Daily Bangla Post",
-          "url": "https://dailybanglapost.com/entertainment/79664"
+          "title": "Current Form - Bolton",
+          "source": "Flashscore.com",
+          "url": "https://www.flashscore.com/match/football/bolton-Or1bBrWD/burnley-z3dmTMMO/summary/lineups/?mid=GCq3Pjvo"
+        },
+        {
+          "title": "English Premier League live streams from anywhere",
+          "source": "Steady",
+          "url": "https://steady.page/en/live-score/posts/01ef8b76-37a0-43c7-9a8a-af423f45ba4f"
+        },
+        {
+          "title": "STRAIGHT FROM THE STANDS | Wanderers' wing dilemma for Burnley Boxing Day clash",
+          "source": "The Bolton News",
+          "url": "https://www.theboltonnews.co.uk/sport/26843488.bolton-wanderers-fan-column---burnley-clash-wing-dilemma/"
         }
       ],
       "previousRank": null,
@@ -514,30 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "todd murphy",
+      "title": "মাংস",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 18:40:00 -0800",
+      "publishedAt": "Sat, 26 Dec 2026 04:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Renshaw hopeful for Sydney Test, Starc unsure amid hamstring recovery",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/matt-renshaw-hopeful-for-sydney-test-mitchell-starc-unsure-1568344"
+          "title": "এক দেশেই আটকে আছে বাংলাদেশের মাংস রপ্তানি",
+          "source": "https://citizensvoicebd.com/",
+          "url": "https://citizensvoicebd.com/economy/167490/"
         },
         {
-          "title": "Australia make four changes for Boxing Day Test with Pat Cummins back as captain",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/sport/2026/dec/25/australia-make-four-changes-for-boxing-day-test-with-pat-cummins-back-as-captain"
+          "title": "মুরগির মাংস সেদ্ধ করেও দূর হয় না অ্যান্টিবায়োটিক",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/bangladesh/article/389761/%E0%A6%AE%E0%A7%81%E0%A6%B0%E0%A6%97%E0%A6%BF%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%82%E0%A6%B8-%E0%A6%B8%E0%A7%87%E0%A6%A6%E0%A7%8D%E0%A6%A7-%E0%A6%95%E0%A6%B0%E0%A7%87%E0%A6%93-%E0%A6%A6%E0%A7%82%E0%A6%B0-%E0%A6%B9%E0%A7%9F-%E0%A6%A8%E0%A6%BE-%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A7%8B%E0%A6%9F%E0%A6%BF%E0%A6%95%C2%A0"
         },
         {
-          "title": "Murphy, Weatherald recalled amid four Boxing Day changes",
-          "source": "cricket.com.au",
-          "url": "https://www.cricket.com.au/news/4627966/pat-cummins-australia-xi-boxing-day-test-mcg-konstas-weatherald-renshaw-starc-injuries-melbourne-new-zealand-tom-latham"
+          "title": "রান্নার পরও ঝুঁকি: ব্রয়লার মাংসে অ্যান্টিবায়োটিকের অবশিষ্টাংশ থেকে তৈরি হচ্ছে নতুন রাসায়নিক উপজাত",
+          "source": "The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/sci-tech/rannar-proo-jhunnki-brylar-mangse-azntibayotiker-obsishtangs-theke-toiri-hcche-ntun-rasaynik-upjat"
         }
       ],
       "previousRank": null,
@@ -547,63 +567,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "উড়োজাহাজ",
+      "title": "মার্কিন যুক্তরাষ্ট্র",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Fri, 25 Dec 2026 18:20:00 -0800",
+      "publishedAt": "Sat, 26 Dec 2026 04:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "তিন ঘণ্টা আকাশে চক্কর দিয়ে ঢাকায় শারজাহগামী ফ্লাইটের জরুরি অবতরণ",
+          "title": "কিউবার উপকূলে যুক্তরাষ্ট্রের যুদ্ধজাহাজ, বাড়ছে হামলার আশঙ্কা",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/usa/1707gxqp33"
+        },
+        {
+          "title": "কিউবায় সামরিক হামলার ভাবনা ট্রাম্পের, সম্পর্ক ছিন্ন করলো ত্রিনিদাদ ও টোবাগো",
           "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828277/%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE-%E0%A6%86%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A7%87-%E0%A6%9A%E0%A6%95%E0%A7%8D%E0%A6%95%E0%A6%B0-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B6%E0%A6%BE%E0%A6%B0%E0%A6%9C%E0%A6%BE%E0%A6%B9%E0%A6%97%E0%A6%BE%E0%A6%AE%E0%A7%80"
+          "url": "https://www.ittefaq.com.bd/828250/%E0%A6%95%E0%A6%BF%E0%A6%89%E0%A6%AC%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BF%E0%A6%95-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A6%A8%E0%A6%BE-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95"
         },
         {
-          "title": "উড্ডয়নের পর ইঞ্জিনে ত্রুটি, ঢাকার আকাশে ঘুরছে বিমান",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/national/1204217"
-        },
-        {
-          "title": "শারজাহগামী ফ্লাইটের ইঞ্জিনে 'ভাইব্রেশন', আড়াই ঘণ্টা আকাশে চক্করের পর ঢাকায় অবতরণ",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/ctg/wwynmfa0uq"
+          "title": "কিউবার বিরুদ্ধে সামরিক হুমকি বন্ধ করতে যুক্তরাষ্ট্রকে বলল চীন",
+          "source": "Channel i Online",
+          "url": "https://www.channelionline.com/cuba-china-us-military-threats-sanctions/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 2,
+      "rankChange": -6,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     },
     {
-      "title": "নগদ",
+      "title": "দৈনিক প্রথম আলো",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Fri, 25 Dec 2026 18:10:00 -0800",
+      "publishedAt": "Sat, 26 Dec 2026 04:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সাইবার হামলায় কোনো গ্রাহকের আর্থিক ক্ষতি হয়নি: নগদ",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/bank/1203746"
+          "title": "সাবেক সচিব মোহাম্মদ আসাফউদ্দৌলার মাগফিরাত কামনায় দোয়া আজ",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/978799"
         },
         {
-          "title": "নগদের বিশেষ বিজ্ঞপ্তি, বন্ধ থাকবে সেবা",
+          "title": "একুশে পদকপ্রাপ্ত সাবেক সচিব মোহাম্মদ আসাফুদ্দৌলা আর নেই",
           "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/economics-business/289012"
+          "url": "https://thedailycampus.com/country-others/287818"
         },
         {
-          "title": "শিক্ষার্থীদের এআই গবেষণায় এগিয়ে আসার আহ্বান মেটা গবেষক ড. রাসেলের",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/corporatecorner/2026/12/24/1784546"
+          "title": "মোহাম্মদ আসাফ্উদ্দৌলাহর চলে যাওয়া আমার জন্য গভীর ব্যক্তিগত ক্ষতি: জিল্লুর রহমান",
+          "source": "ঢাকা ডায়েরি",
+          "url": "https://thedhakadiary.com/news/33840/mohammd-asafuddoulahr-cle-zawa-amar-jnz-gveer-bzktigt-kshti-jillur-rhman"
         }
       ],
       "previousRank": null,
@@ -613,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "jack clayton",
+      "title": "club brugge vs charleroi",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 25 Dec 2026 18:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 26 Dec 2026 04:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "One Test after making a ton, this Australian batter is in the firing line: First Test player ratings",
-          "source": "SMH.com.au",
-          "url": "https://www.smh.com.au/sport/cricket/one-test-after-making-a-ton-this-australian-batter-is-in-the-firing-line-first-test-player-ratings-20261213-p61m39.html"
+          "title": "Club Brugge KV vs Charleroi – Prediction, Where to Watch, Kick-off Time and Lineups 26-12",
+          "source": "Odds Scanner",
+          "url": "https://oddsscanner.com/predictions/football/club-brugge-kv-x-charleroi-26-12-2026"
         },
         {
-          "title": "Clayton shines in the fading aura of Smith",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/aus-vs-nz-1st-test-jack-clayton-shines-in-the-fading-aura-of-steven-smith-1566717"
+          "title": "Club Brugge vs Charleroi: Where to Watch, TV Channel, Live Stream and Kick-off Time",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/live-stream-online-tv-where-to-watch-club-brugge-v-sporting-charleroi/blt54dc19278d309f0b"
         },
         {
-          "title": "Clayton, Smith steady Australia after Blundell ton",
-          "source": "ICC",
-          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/clayton-smith-steady-australia-after-blundell-ton"
+          "title": "Club Brugge Faces Charleroi in Belgian Pro League Clash",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/club-brugge-charleroi-pro-league"
         }
       ],
       "previousRank": null,
