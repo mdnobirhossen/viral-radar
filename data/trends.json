@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-27T08:20:48.464804+00:00",
+  "updatedAt": "2026-12-27T15:32:50.281398+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 30,
   "feedErrors": [],
   "trends": [
     {
-      "title": "snl tonight",
+      "title": "al-nassr - al wasl",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Sun, 27 Dec 2026 00:00:00 -0800",
+      "publishedAt": "Sun, 27 Dec 2026 07:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Is SNL New Tonight? (December 26, 2026)? Host, Musical Guest, Episode Details",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66168627/?ref_=nm_nwr_1"
+          "title": "Al-Nassr leave out all but two foreign players for Asian clash with Al-Wasl",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/al-nassr-leave-out-all-but-two-foreign-players-for-asian-clash-with-al-wasl/blt007443df978a92d1"
         },
         {
-          "title": "Is SNL New Tonight? (December 26, 2026)? Host, Musical Guest, Episode Details",
-          "source": "TVLine",
-          "url": "https://www.tvline.com/2356241/is-snl-new-tonight-december-26-2026-host-musical-guest-watch-details/"
+          "title": "Cristiano Ronaldo's 1,000-Goal Pursuit Faces Pause as Ange Postecoglou Weighs Squad Rotation for Al Wasl Clash",
+          "source": "Soy Futbol",
+          "url": "https://www.soyfutbol.com/en/news/cristiano-ronaldos-1000-goal-pursuit-faces-pause-as-ange-postecoglou-weighs-squad-rotation-for-al-wasl-clash-20261225-0028.html"
         },
         {
-          "title": "Is 'SNL' new tonight? See show's schedule for rest of 2026",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/26/snl-host-musical-guest-december-26/93364881007/"
+          "title": "Ronaldo flew to Portugal after the Super Cup, and Al-Nassr can go top of the ACL Elite West against Al Wasl",
+          "source": "SportsAdda",
+          "url": "https://www.sportsadda.asia/football/news-football/ronaldo-flew-to-portugal-after-the-super-cup-and-al-nassr-can-go-top-of-the-acl-elite-west-against-al-wasl/"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "zac efron",
+      "title": "maldives christmas ban",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 27 Dec 2026 00:00:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 27 Dec 2026 07:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Will Ferrell & Zac Efron's New Prime Video Action Movie Gets First Look Ahead of 2027 Release",
-          "source": "MovieWeb",
-          "url": "https://movieweb.com/judgment-day-first-look/"
+          "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism-2026-12-26/"
         },
         {
-          "title": "Zac Efron-Will Ferrell Comedy ‘Judgment Day’ Gets Spring Prime Video Release Date",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/will-ferrell-zac-efron-judgment-day-prime-video-1237257412/"
+          "title": "US criticises Maldives for banning Christmas celebrations; Male says circular was not approved",
+          "source": "Deccan Herald",
+          "url": "https://www.deccanherald.com/world/rest-of-world/after-enticing-international-visitors-us-criticises-maldives-for-banning-christmas-celebrations-4267990"
         },
         {
-          "title": "Zac Efron takes Will Ferrell’s TV judge hostage in ‘Judgment Day’ first look (exclusive)",
-          "source": "Entertainment Weekly",
-          "url": "https://ew.com/will-ferrell-zac-efron-judgment-day-first-look-12328053"
+          "title": "Trump Admin Offers US Tourists Consular Help Over Maldives Christmas Ban",
+          "source": "Newsweek",
+          "url": "https://www.newsweek.com/trump-admin-offers-us-tourists-consular-help-over-maldives-christmas-ban-12874322"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ai mathematics",
+      "title": "malik washington",
       "region": "Global",
       "geo": "US",
       "rank": 3,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 23:50:00 -0800",
+      "publishedAt": "Sun, 27 Dec 2026 07:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-          "source": "Science Daily",
-          "url": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm"
+          "title": "Maryland QB Malik Washington plans to enter NCAA Transfer Portal",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/maryland-qb-malik-washington-plans-144955665.html"
         },
         {
-          "title": "The year AI came for math",
-          "source": "Scientific American",
-          "url": "https://www.scientificamerican.com/article/ai-comes-for-math/"
+          "title": "Inside the numbers: Malik Washington’s 2026 regression, explained",
+          "source": "Testudo Times",
+          "url": "https://www.testudotimes.com/maryland-terps-football/97282/inside-the-numbers-malik-washingtons-2026-regression-explained"
         },
         {
-          "title": "The Glass Bead Game",
-          "source": "Quillette",
-          "url": "https://quillette.com/2026/12/25/the-glass-bead-game-ai-mathematics/"
+          "title": "Will it be Malik Washington, Broc Lowry or a wildcard transfer at quarterback for Maryland?",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/maryland/article/will-it-be-malik-washington-broc-lowry-or-a-wildcard-transfer-at-quarterback-for-maryland-294821906/"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "noah jupe",
+      "title": "ted turner",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 26 Dec 2026 23:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 27 Dec 2026 07:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Netflix's Wild New \"Don't Breathe Meets 1917\" World War II Thriller Gets Tense First Look",
-          "source": "MovieWeb",
-          "url": "https://movieweb.com/play-dead-thriller-netflix-first-look/"
+          "title": "In 2000, Jane Fonda fell in love with a 2,300-acre New Mexico ranch at first sight and began a new chapte",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/in-2000-jane-fonda-fell-in-love-with-a-2300-acre-new-mexico-ranch-at-first-sight-and-began-a-new-chapter-after-her-split-from-ted-turner/articleshow/137061861.cms"
         },
         {
-          "title": "Play Dead or Die in the New Thriller from Jaume Collet-Serra",
-          "source": "Netflix",
-          "url": "https://www.netflix.com/tudum/articles/play-dead-plot-photos-cast"
+          "title": "In 2000, Jane Fonda Purchased a 2,300-Acre Ranch in New Mexico After Her Split From Ex-Husband Ted Turner",
+          "source": "People.com",
+          "url": "https://people.com/jane-fonda-purchased-a-2-300-new-mexico-ranch-after-ted-turner-split-12293171"
         },
         {
-          "title": "Sam Raimi’s World War II Movie First Look Sees Noah Jupe Trying to Survive Nazis’ Attacks",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/comingsoon-1584027/5085382275522-sam-raimi-s-world-war-ii-movie-first-look-sees-noah-jupe-trying-to-survive-nazis-attacks"
+          "title": "Massive Ted Turner ranch to become New Mexico-owned",
+          "source": "High Country News",
+          "url": "https://www.hcn.org/articles/massive-ted-turner-ranch-to-become-new-mexico-owned/"
         }
       ],
       "previousRank": null,
@@ -138,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "israeli military",
+      "title": "red dead redemption 2",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 26 Dec 2026 23:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 07:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Hezbollah's top military commander killed in Israeli air strike",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cw5yy4l24873o"
+          "title": "Red Dead Redemption 2 takes a page out of the GTA 6 playbook with this new immersive banking add-on",
+          "source": "GAMINGbible",
+          "url": "https://www.gamingbible.com/news/platform/pc/red-dead-redemption-2-banking-framework-mod-915355-20261221"
         },
         {
-          "title": "Eisenkot, Liberman hail killing of Hezbollah military chief after IDF confirms his death",
-          "source": "The Times of Israel",
-          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-liberman-hail-killing-of-hezbollah-military-chief-after-idf-confirms-his-death/"
+          "title": "Red Dead Redemption 2 gets unofficial PS5 port mod with 60 fps, full 4K mode and DualSense adaptive triggers",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Red-Dead-Redemption-2-gets-unofficial-PS5-port-mod-with-60-fps-full-4K-mode-and-DualSense-adaptive-triggers.1489318.0.html"
         },
         {
-          "title": "Iran war live: Tanker attacked off Saudi Arabia; ships ablaze in Hormuz",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
+          "title": "Developer Releases Unofficial Red Dead Redemption 2 PS5 Mod",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/red-dead-redemption-2-ps5-mod"
         }
       ],
       "previousRank": null,
@@ -171,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "criminal minds",
+      "title": "jalen coker",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 26 Dec 2026 23:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 07:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "‘Criminal Minds’ Meets ‘Monk’ in CBS’ New 13-Episode Crime Series Debuting in 2 Months",
-          "source": "Collider",
-          "url": "https://collider.com/matthew-gray-gubler-einstein-cbs-release-date/"
+          "title": "Three takeaways from Friday, including hope for Jalen Coker and Darren Waller",
+          "source": "Carolina Panthers",
+          "url": "https://www.panthers.com/news/three-takeaways-from-friday-including-hope-for-jalen-coker-and-darren-waller-jaycee-horn-ikem-ekwonu"
         },
         {
-          "title": "Melissa Fumero: Einstein, Brooklyn Nine-Nine and More",
-          "source": "Digital Boom",
-          "url": "https://adigitalboom.com/culture/melissa-fumero/"
+          "title": "Is Jalen Coker Playing Today? (Injury Update, Betting Impact for Panthers vs. Steelers in NFL Week 16)",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/betting/jalen-coker-injury-update-betting-impact-for-panthers-vs-steelers-in-nfl-week-16-2026"
         },
         {
-          "title": "Einstein - Episode 1.01 (Series Premiere) - X Equals a Dismembered Doctor - Promotional Photos + Press Release",
-          "source": "SpoilerTV",
-          "url": "https://www.spoilertv.com/2026/12/einstein-episode-101-series-premiere-x.html?m=1"
+          "title": "1 Panther ruled out for Week 16 vs. Steelers",
+          "source": "Carlisle Sentinel",
+          "url": "https://cumberlink.com/sports/professional/nfl/article_d6beac2e-0b90-5f0e-89fa-a23fd97f3149.html"
         }
       ],
       "previousRank": null,
@@ -204,25 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "kirsten dunst",
+      "title": "rhamondre stevenson",
       "region": "Global",
       "geo": "US",
       "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 26 Dec 2026 23:20:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 27 Dec 2026 06:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Kirsten Dunst, ‘The Secret Garden’ and the emotional pressures of child stardom",
-          "source": "Far Out Magazine",
-          "url": "https://faroutmagazine.co.uk/kirsten-dunst-the-secret-garden-and-the-emotional-pressures-of-child-stardom/"
+          "title": "Patriots looking to lighten Rhamondre Stevenson's workload",
+          "source": "ESPN",
+          "url": "https://www.espn.com/video/clip/_/id/50879573/patriots-looking-lighten-rhamondre-stevenson-workload"
         },
         {
-          "title": "Spotted in Studio City: The Jeans-and-Flats Uniform Chic Women Are Bringing Into 2027",
-          "source": "Who What Wear",
-          "url": "https://www.whowhatwear.com/fashion/celebrity-style/dark-wash-jeans-high-vamp-flats-outfit-kirsten-dunst"
+          "title": "DeVito, Stevenson questionable vs. Jets; Henderson ruled out",
+          "source": "NBC Sports Boston",
+          "url": "https://www.nbcsportsboston.com/nfl/new-england-patriots/tommy-devito-rhamondre-stevenson-questionable-vs-jets-henderson-ruled-out/821803/"
+        },
+        {
+          "title": "Is Rhamondre Stevenson Playing Today? (Injury Update, Betting Impact for Patriots vs. Jets in NFL Week 16)",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/betting/rhamondre-stevenson-injury-update-betting-impact-for-patriots-vs-jets-in-nfl-week-16-2026"
         }
       ],
       "previousRank": null,
@@ -232,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ubisoft",
+      "title": "kate o'flynn",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 26 Dec 2026 23:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 06:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Ubisoft Just Gave Gamers the Best Christmas Present: No Internet Required",
-          "source": "Yahoo Tech",
-          "url": "https://tech.yahoo.com/gaming/articles/ubisoft-just-gave-gamers-best-110117841.html"
+          "title": "Mike Leigh’s ‘Tender Loving Care’ is one of the year’s best movies",
+          "source": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/23/arts/kate-oflynn-tender-loving-care/"
         },
         {
-          "title": "Ubisoft Adds Offline Play and Expands Visa Gaming Deal in Asia",
-          "source": "Limapagi",
-          "url": "https://www.limapagi.id/en/ubisoft-offline-play-visa-asia"
+          "title": "Actor Kate O'Flynn discusses her role in 'Tender Loving Care'",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/27/nx-s1-5931744/actor-kate-oflynn-discusses-her-role-in-tender-loving-care"
         },
         {
-          "title": "Riders Republic \"Switch 2 vs. PS5\" graphics comparison",
-          "source": "GoNintendo",
-          "url": "https://gonintendo.com/contents/68396-riders-republic-switch-2-vs-ps5-graphics-comparison"
+          "title": "Award nominations cap stellar year for Kate O’Flynn",
+          "source": "Boston Herald",
+          "url": "https://www.bostonherald.com/2026/12/27/award-nominations-cap-stellar-year-for-kate-oflynn/"
         }
       ],
       "previousRank": null,
@@ -265,25 +270,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "mason thames",
+      "title": "princess charlotte christmas walkabout",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 26 Dec 2026 23:00:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 06:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Mckenna Grace, Mason Thames breakup rumours sets tongues wagging",
-          "source": "Geo News",
-          "url": "https://www.geo.tv/latest/696503-mckenna-grace-mason-thames-breakup-rumours-sets-tongues-wagging"
+          "title": "Princess Charlotte Wore a Burgundy Coat and Bow to the 2026 Royal Family Christmas Service",
+          "source": "ELLE",
+          "url": "https://www.elle.com/culture/celebrities/a74655885/princess-charlotte-outfit-photos-royal-family-christmas-service-2026/"
         },
         {
-          "title": "McKenna Grace sparks Mason Thames breakup rumours amid Joseph Zada dating speculation; fans find clues in her ‘heartbreak watchlist’",
-          "source": "Indiatimes",
-          "url": "https://www.indiatimes.com/trending/mckenna-grace-sparks-mason-thames-breakup-rumours-amid-joseph-zada-dating-speculation-fans-find-clues-in-her-heartbreak-watchlist/articleshow/137070936.html"
+          "title": "Princess Charlotte, 11, is the picture of 'understated elegance and confidence' on Christmas Day walkabout",
+          "source": "HELLO!",
+          "url": "https://www.hellomagazine.com/royalty/943018/princess-charlotte-understated-elegance-christmas-day-walkabout/"
+        },
+        {
+          "title": "Princess Charlotte's Gorgeous Brooch Boasts a 97-Year Royal History",
+          "source": "PureWow",
+          "url": "https://www.purewow.com/news/princess-charlotte-brooch-together-at-christmas-2026"
         }
       ],
       "previousRank": null,
@@ -293,30 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "nfl football playoff picture",
+      "title": "sam leavitt",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "20000+",
-      "trafficValue": 20000,
-      "publishedAt": "Sat, 26 Dec 2026 22:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 06:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Live tracking the NFL playoff picture: Updated chances to make the postseason, win divisions",
-          "source": "ESPN",
-          "url": "https://www.espn.com/espn/feature/story/_/id/50725352/2026-nfl-playoff-live-bracket-projections-seed-chances"
-        },
-        {
-          "title": "Week 16 NFL playoff scenarios: Bills approaching No. 1 seed; Rams, Commanders stay alive",
+          "title": "LSU QB Sam Leavitt Under Fire After Leaving Future College Decision Entirely on Money",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/breaking-news/article/week-16-nfl-playoff-scenarios-bills-approaching-no-1-seed-rams-commanders-stay-alive-041634113.html"
+          "url": "https://sports.yahoo.com/college-football/articles/lsu-qb-sam-leavitt-under-113000024.html"
         },
         {
-          "title": "Playoff-clinching scenarios for Week 16 of 2026 NFL season",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season"
+          "title": "SEC transfer portal update: Bid or pass on Sam Leavitt?",
+          "source": "LouisianaSports.Net",
+          "url": "https://www.louisianasports.net/2026/12/23/will-pcsa-decision-flood-portal-market/lsu-sports/"
+        },
+        {
+          "title": "Why it Makes Sense, Why It Doesn't: LSU 2027 QB edition",
+          "source": "On3",
+          "url": "https://www.on3.com/teams/lsu-tigers/news/why-it-makes-sense-why-it-doesnt-lsu-2027-qb-edition/"
         }
       ],
       "previousRank": null,
@@ -326,16 +336,32 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বাংলাদেশ জাতীয়তাবাদী দল",
+      "title": "গ্রেফতার",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 27 Dec 2026 00:10:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 27 Dec 2026 07:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [],
+      "relatedNews": [
+        {
+          "title": "এখনও সময় আছে, সংলাপ করুন: সরকারকে নাহিদ ইসলাম",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/politics/h6o2q78x2p"
+        },
+        {
+          "title": "‘শেখ হাসিনা যদি বাংলাদেশের মাটিতে পা রাখেন, তবে তাকে অবিলম্বে গ্রেপ্তার করা উচিত’",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828429/%E2%80%98%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%AF%E0%A6%A6%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A7%87%E0%A6%A8-%E0%A6%A4%E0%A6%AC%E0%A7%87"
+        },
+        {
+          "title": "চুক্তি ছাড়া হাসিনা ফিরলে সরকার পতনের আন্দোলন শুরু",
+          "source": "The Daily Campus",
+          "url": "https://thedailycampus.com/politics/289291"
+        }
+      ],
       "previousRank": null,
       "rankChange": 0,
       "trendStatus": "New",
@@ -343,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "dare nijaat drama episode 42",
+      "title": "al-nassr vs al wasl",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 23:20:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sun, 27 Dec 2026 07:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Dar-e-Nijaat: Why were new episodes delayed and when will the Pakistani drama's finale air?",
-          "source": "Gulf News",
-          "url": "https://gulfnews.com/entertainment/pakistani-cinema/dar-e-nijaat-why-were-new-episodes-delayed-and-when-will-the-pakistani-dramas-finale-air-1.500788196"
+          "title": "Al-Nassr vs Al Wasl Prediction: Super Cup Winners Al-Nassr to Edge Al Wasl in Open Game",
+          "source": "Telecom Asia Sport",
+          "url": "https://www.telecomasia.net/sports-betting/tips/football/afc-champions-league/al-nassr-vs-al-wasl-match-prediction-27-december-2026/"
         },
         {
-          "title": "Sheheryar Munawar Teases Surprise Gift for Dar-e-Nijaat Fans",
-          "source": "UrduPoint",
-          "url": "https://www.urdupoint.com/showbiz/en/showbiz-updates/sheheryar-munawar-teases-surprise-gift-dar-e-nijaat-fans.html"
+          "title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
+          "source": "jadwallive.com",
+          "url": "https://jadwallive.com/en/news/22048"
         },
         {
-          "title": "Dar-e-Nijaat episode 41: Will a new episode drop tonight or no?",
-          "source": "The Siasat Daily",
-          "url": "https://www.siasat.com/dar-e-nijaat-episode-41-will-a-new-episode-drop-tonight-or-no-3607637/"
+          "title": "Postecoglou opens fire before Al-Wasl clash: Al-Nassr victims of an unfair schedule!",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en-in/news/postecoglou-opens-fire-before-al-wasl-clash-al-nassr-victims-of-an-unfair-schedule/blt90effe869d28093d"
         }
       ],
       "previousRank": null,
@@ -376,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "premier league highlights",
+      "title": "apple iphone 18",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 26 Dec 2026 23:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 07:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Premier League results today: Reports, full scores and video highlights",
-          "source": "101 Great Goals",
-          "url": "https://www.101greatgoals.com/match-reports/premier-league-results-today-reports-scores-watch-highlights-fulham-vs-brighton-tottenham-vs-bournemouth-everton-vs-sunderland-and-ipswich-vs-brentford/"
+          "title": "The 5 Coolest New iOS 27 Features That Came Out In 2026",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/"
         },
         {
-          "title": "EPL: Newcastle, Leeds win, Arsenal prepare for Manchester United showdown",
-          "source": "Blueprint Newspapers",
-          "url": "https://blueprint.ng/epl-newcastle-leeds-win-arsenal-prepare-for-manchester-united-showdown/"
+          "title": "5 reasons to give Siri another chance after Apple's latest iPhone update",
+          "source": "TechRadar",
+          "url": "https://www.techradar.com/ai-platforms-assistants/got-a-new-iphone-for-christmas-here-are-5-amazing-things-you-should-try-with-siri-ai-straight-away"
         },
         {
-          "title": "Fulham 0-4 Brighton: Hinshelwood double helps Brighton move second in Premier League",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cmx22kxzd1z9t"
+          "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+          "source": "The Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/"
         }
       ],
       "previousRank": null,
@@ -409,30 +435,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "রশ্মিকা মন্দানা",
+      "title": "দীনেশ ত্রিবেদী",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 23:00:00 -0800",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Sun, 27 Dec 2026 07:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "স্লিপ ডিস্কের ব্যথায় কাতর, পেশির খিঁচুনিতে ভুগছেন রশ্মিকা মন্দানা, শিরদাঁড়ার সমস্যাটি কেন হয়?",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/health-and-wellness/rashmika-mandanna-battles-slipped-disc-and-spasm-why-risk-rises-what-warning-signs-to-watch-dgtl/cid/1735644"
+          "title": "শেষ মুহূর্তে শেখ হাসিনার পরিকল্পনায় পরিবর্তন",
+          "source": "Jugantor",
+          "url": "https://www.jugantor.com/awami-league/1205017"
         },
         {
-          "title": "রাশমিকাকে নিয়ে কেন এত দুশ্চিন্তায় ছিলেন বিজয়?",
-          "source": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/entertainment/2026/12/26/1343936"
+          "title": "প্রত্যর্পণ ছাড়া শেখ হাসিনার ফেরার সুযোগ নেই, নয়াদিল্লিকে বার্তা ঢাকার",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/politics/news-3993711"
         },
         {
-          "title": "রাশমিকার জন্য বিজয়ের বিশেষ সতর্কবার্তা",
-          "source": "Jagonews24",
-          "url": "https://www.jagonews24.com/entertainment/news/1194168"
+          "title": "'যে কোনও পরিস্থিতিতে লড়াই জারি থাকবে'",
+          "source": "TheWall",
+          "url": "https://www.thewall.in/video-story/the-struggle-will-continue-under-any-circumstances/tid/212837"
         }
       ],
       "previousRank": null,
@@ -442,30 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "australia national cricket team vs new zealand national cricket team",
+      "title": "david bedingham",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Sat, 26 Dec 2026 22:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 07:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Ravindra four-for puts New Zealand in control after Cummins' fighting fifty",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-report"
+          "title": "Iran war live: Iran says Israel ‘gripped by madness’ after Lebanon attacks",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
         },
         {
-          "title": "Australia fight back with late wickets, but NZ well placed in Boxing Day test",
-          "source": "NZ Herald",
-          "url": "https://www.nzherald.co.nz/sport/cricket/black-caps/boxing-day-test-late-wickets-see-australia-roar-back-but-new-zealand-poised-to-take-lead-in-melbourne/K5FO2A7DHFDPTCHVBSP5J7GXM4/"
+          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
+          "source": "NPR",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
         },
         {
-          "title": "New Zealand strike early as Australia take shelter in rain-hit Melbourne test",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/sports/cricket/new-zealand-win-toss-field-third-test-v-australia-2026-12-25/"
+          "title": "Israel’s new leader faces turmoil at home and escalates abroad, killing Hezbollah’s commander in Lebanon",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570"
         }
       ],
       "previousRank": null,
@@ -475,25 +501,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "গ্রিনল্যান্ড",
+      "title": "কিং",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 21:50:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 27 Dec 2026 06:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "গ্রিনল্যান্ডের বরফের নিচে গোপন মার্কিন ঘাঁটি, মিললো ৪ লাখ বছরের পুরোনো সতর্কবার্তা",
-          "source": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/foreign/europe/990058/%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%A8%E0%A6%B2%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A1%E0%A7%87%E0%A6%B0-%E0%A6%AC%E0%A6%B0%E0%A6%AB%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%9A%E0%A7%87-%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%A8-%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF%E0%A6%A8-%E0%A6%98%E0%A6%BE%E0%A6%81%E0%A6%9F%E0%A6%BF"
+          "title": "‘কিং’-বিরোধিতা শিলিগুড়ির মতো কৃষ্ণনগরেও! ‘জয় শ্রীরাম’ ধ্বনি দিয়ে বন্ধ করে দেওয়া হল শাহরুখের ছবির প্রদর্শনী",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/west-bengal/after-siliguri-a-few-protesters-also-halted-screenings-of-the-shah-rukh-khan-starrer-film-king-in-krishnanagar-dgtld/cid/1735677"
         },
         {
-          "title": "গ্রিনল্যান্ডের বরফের নিচে গোপন মার্কিন ঘাঁটির মাটিতে মিলল ৪ লাখ বছরের পুরোনো সতর্কবার্তা",
-          "source": "আমেরিকা বাংলা",
-          "url": "https://americabangla.com/world/122626232251"
+          "title": "‘কিং’: পরতে পরতে চমক, ছিলেন শাহরুখপুত্র আরিয়ানও",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/glitz/5z42bcjdvr"
+        },
+        {
+          "title": "‘গুরুতর অপরাধ করেছে...’, ‘কিং’-এর বিতর্কিত দৃশ্য নিয়ে মুখ খুললেন শুভেন্দু অধিকারী",
+          "source": "Ei Samay",
+          "url": "https://eisamay.com/entertainment/shah-rukh-khan-king-durga-puja-scene-controversy-protest/200584716.cms"
         }
       ],
       "previousRank": null,
@@ -503,30 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "inter miami cf",
+      "title": "emiliano martínez",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 21:00:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 27 Dec 2026 06:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Inter Miami CF (ASSASSIN) v Atlanta United (CHASER) Odds",
-          "source": "FanDuel Sportsbook",
-          "url": "https://sportsbook.fanduel.com/soccer/esoccer-h2h-gg-league-2x4mins/inter-miami-cf-(assassin)-v-atlanta-united-(chaser)-36472635"
+          "title": "¡Hostigamiento total! – Lluvia de chiflidos para Dibu Martínez en Coventry",
+          "source": "Yahoo",
+          "url": "https://es-us.noticias.yahoo.com/deportes/hostigamiento-lluvia-chiflidos-dibu-mart%C3%ADnez-144600703.html"
         },
         {
-          "title": "Inter Miami CF (DIRECTOR) v Atlanta United (DECIMATOR) Odds",
-          "source": "FanDuel Sportsbook",
-          "url": "https://sportsbook.fanduel.com/soccer/esoccer-h2h-gg-league-2x4mins/inter-miami-cf-(director)-v-atlanta-united-(decimator)-36470121"
+          "title": "Buendía ganó el duelo marplatense de la Premier",
+          "source": "Diario La Capital de Mar del Plata",
+          "url": "https://www.lacapitalmdp.com/buendia-gano-el-duelo-marplatense-de-la-premier/"
         },
         {
-          "title": "Messi loses MLS champion: Falcón agrees Inter Miami exit, not for Colo Colo",
-          "source": "OneFootball",
-          "url": "https://onefootball.com/en/news/messi-loses-mls-champion-falcon-agrees-inter-miami-exit-not-for-colo-colo-44028620"
+          "title": "Noche para el olvido del Dibu Martínez: los cánticos de los hinchas del Aston Villa en la derrota del Chelsea",
+          "source": "Lmneuquen.com",
+          "url": "https://www.lmneuquen.com/deportes/noche-el-olvido-del-dibu-martinez-los-canticos-los-hinchas-del-aston-villa-la-derrota-del-chelsea-n1265967"
         }
       ],
       "previousRank": null,
@@ -536,63 +567,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "হাসনাত আবদুল্লাহ",
+      "title": "tilak varma",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 20:50:00 -0800",
+      "publishedAt": "Sun, 27 Dec 2026 06:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "আমরাও পালাইতেছি, আপনারাও যার যার অবস্থান থেকে পালান: হাসনাত আবদুল্লাহ",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828329/%E2%80%98%E0%A6%97%E0%A7%8B%E0%A7%9F%E0%A6%BE-%E0%A6%B8%E0%A7%80%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4-%E0%A6%A6%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%B8%E0%A6%AC%E0%A6%BE%E0%A6%87-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%A2%E0%A7%81%E0%A6%95%E0%A6%A4%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%AE%E0%A7%8B%E0%A6%A6%E0%A6%BF-%E0%A6%AF%E0%A7%87%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%87"
+          "title": "If everything goes well, I will play the ODI World Cup: Tilak Varma",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-videos/226305/if-everything-goes-well-i-will-play-the-odi-world-cup-tilak-varma"
         },
         {
-          "title": "আ.লীগের রাজনৈতিক অস্তিত্ব চিরতরে শেষ: হাসনাত আবদুল্লাহ",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/politics/1204654"
+          "title": "Tilak Varma targets ICC Men's Cricket World Cup 2027 berth",
+          "source": "ICC",
+          "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/tilak-varma-targets-icc-men-s-cricket-world-cup-2027-berth"
         },
         {
-          "title": "আওয়ামী লীগের খেলা শেষ : হাসনাত আব্দুল্লাহ",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/social-media/2026/12/27/1785471"
+          "title": "December 27 Sports Bulletin: Tilak Varma Eyes 2027 World Cup Spot, Shafali Shines, Richa Ghosh Makes History",
+          "source": "myKhel",
+          "url": "https://www.mykhel.com/more-sports/december-27-sports-bulletin-tilak-varma-eyes-2027-world-cup-spot-shafali-shines-richa-ghosh-makes-463155.html"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 10,
+      "rankChange": 2,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
-      "title": "জন্ম নিবন্ধন অনলাইন যাচাই",
+      "title": "জাহাঙ্গীর কবির নানক",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 20:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 27 Dec 2026 06:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "জন্মনিবন্ধনের তথ্য অনলাইনে সংশোধন করবেন যেভাবে",
-          "source": "Bangla Tribune",
-          "url": "https://www.banglatribune.com/tech-and-gadget/tricks/989542/%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AE%E0%A6%A8%E0%A6%BF%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A7%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%A5%E0%A7%8D%E0%A6%AF-%E0%A6%85%E0%A6%A8%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A7%87-%E0%A6%B8%E0%A6%82%E0%A6%B6%E0%A7%8B%E0%A6%A7%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A6%AC%E0%A7%87%E0%A6%A8-%E0%A6%AF%E0%A7%87%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87"
+          "title": "বরিশালে নানকের পৈত্রিক বাড়িতে ভাঙচুর-অগ্নিসংযোগ",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/samagrabangladesh/lui247hbf4"
         },
         {
-          "title": "মোবাইলে যাচাই করুন জন্ম নিবন্ধন, লাগবে না কোনো খরচ",
-          "source": "RTV News",
-          "url": "https://rtvonline.com/feature/423393"
+          "title": "জাহাঙ্গীর কবির নানকের বাড়িতে হামলা-ভাঙচুর",
+          "source": "Ntvbd",
+          "url": "https://www.ntvbd.com/bangladesh/news-1858521"
         },
         {
-          "title": "মোবাইলে জন্ম নিবন্ধন যাচাই করবেন যেভাবে",
-          "source": "স্টার নিউজ",
-          "url": "https://starnews.com.bd/information-technology/32377/mobile-birth-registration-verification-how-to.html"
+          "title": "নানকের বরিশালের বাড়িতে হামলা-ভাঙচুর",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/national/news/979567"
         }
       ],
       "previousRank": null,
@@ -602,30 +633,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "76ers",
+      "title": "রমজান",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sat, 26 Dec 2026 20:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 27 Dec 2026 06:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Lopez and Los Angeles take on the 76ers in non-conference play",
-          "source": "Herald Bulletin",
-          "url": "https://www.heraldbulletin.com/sports/national_sports/lopez-and-los-angeles-take-on-the-76ers-in-non-conference-play/article_d5b2f1d9-46da-57f7-ab09-5c6ee0f2fcb0.html"
+          "title": "রমজানে অফিস সময়সূচি মন্ত্রিসভায় অনুমোদন",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/office-schedule-for-ramadan-approved-by-the-cabinet-394918"
         },
         {
-          "title": "76ers vs Clippers Prediction (Dec 27): 76ers 70% — Odds, TV Channel & Live Score",
-          "source": "AccuScore",
-          "url": "https://www.accuscore.com/game/cmxwn0qc1notspn01f2an7u3w"
+          "title": "পবিত্র রমজানে সরকারি অফিসের নতুন সময়সূচি",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangla/bangladesh/news-details-583816"
         },
         {
-          "title": "Clippers vs 76ers Prediction 12/27/26 NBA Picks Today | Sports Chat Place",
-          "source": "Sports Chat Place",
-          "url": "https://sportschatplace.com/nba-picks/la-clippers-vs-philadelphia-76ers-prediction-12-27-26-nba-picks-today/"
+          "title": "জানুয়ারিতে প্রাথমিক শিক্ষকদের বেতন বাড়বে কত টাকা?",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/national/2026/12/26/1785289"
         }
       ],
       "previousRank": null,
