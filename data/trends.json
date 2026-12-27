@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-27T15:32:50.281398+00:00",
+  "updatedAt": "2026-12-27T20:04:52.659997+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 30,
+  "historySnapshots": 29,
   "feedErrors": [],
   "trends": [
     {
-      "title": "al-nassr - al wasl",
+      "title": "elijah sarratt",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Sun, 27 Dec 2026 07:10:00 -0800",
+      "publishedAt": "Sun, 27 Dec 2026 11:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Al-Nassr leave out all but two foreign players for Asian clash with Al-Wasl",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/al-nassr-leave-out-all-but-two-foreign-players-for-asian-clash-with-al-wasl/blt007443df978a92d1"
+          "title": "Elijah Sarratt or Hunter Long: Who Should I Start in Week 16? Fantasy Football",
+          "source": "RotoBaller",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-elijah-sarratt-hunter-long"
         },
         {
-          "title": "Cristiano Ronaldo's 1,000-Goal Pursuit Faces Pause as Ange Postecoglou Weighs Squad Rotation for Al Wasl Clash",
-          "source": "Soy Futbol",
-          "url": "https://www.soyfutbol.com/en/news/cristiano-ronaldos-1000-goal-pursuit-faces-pause-as-ange-postecoglou-weighs-squad-rotation-for-al-wasl-clash-20261225-0028.html"
+          "title": "Deven Thompkins or Elijah Sarratt: Who Should I Start in Week 16? Fantasy Football",
+          "source": "RotoBaller",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-deven-thompkins-elijah-sarratt"
         },
         {
-          "title": "Ronaldo flew to Portugal after the Super Cup, and Al-Nassr can go top of the ACL Elite West against Al Wasl",
-          "source": "SportsAdda",
-          "url": "https://www.sportsadda.asia/football/news-football/ronaldo-flew-to-portugal-after-the-super-cup-and-al-nassr-can-go-top-of-the-acl-elite-west-against-al-wasl/"
+          "title": "Cedrick Wilson Jr. or Elijah Sarratt: Who Should I Start in Week 16? Fantasy Football",
+          "source": "RotoBaller",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-cedrick-wilsonjr-elijah-sarratt"
         }
       ],
       "previousRank": null,
@@ -39,15 +39,296 @@
       "previousTrafficValue": null
     },
     {
-      "title": "maldives christmas ban",
+      "title": "adonai mitchell",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 27 Dec 2026 07:10:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 11:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Are New York Jets Closer To Success Than Fans Realize?",
+          "source": "ABC10",
+          "url": "https://www.abc10.com/video/sports/locked-on/lo-new-york/ny-jets-show/are-new-york-jets-closer-to-success-than-fans-realize/535-585b58ab-346b-4e72-b9ea-e3526357880f"
+        },
+        {
+          "title": "New York Jets May Be Closer to Success Than Their Record Suggests",
+          "source": "Athlon Sports",
+          "url": "https://athlonsports.com/nfl/new-york-jets/new-york-jets-david-bailey-adonai-mitchell-azareyeh-thomas-2027-nfl-draft"
+        },
+        {
+          "title": "Jets Rookie & Sophomore Power Rankings See Plenty of Movement Before Week 16 vs. Patriots",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/nfl/jets/onsi/jets-rookie-sophomore-power-rankings-plenty-movement-before-week-16-patriots-01mad60y5ejf"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "tamyra mensah stock",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sun, 27 Dec 2026 11:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Ex-Olympian, former WWE prospect fires off critical essay about pro wrestling: 'Smut rewarding industry'",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/outkick-sports/ex-olympian-former-wwe-prospect-fires-critical-essay-pro-wrestling-smut-rewarding-industry"
+        },
+        {
+          "title": "Wrestlers React To Tamyra Mensah Stock Claiming The Wrestling Industry ‘Prioritizes Megalomaniacal Thots’",
+          "source": "Fightful",
+          "url": "https://www.fightful.com/wrestling/wrestlers-react-to-tamyra-mensah-stock-claiming-the-wrestling-industry-prioritizes-megalomaniacal-thots/"
+        },
+        {
+          "title": "Former NXT talent regrets lowering her moral standards ‘for a chance at a greater income in a smut rewarding industry’",
+          "source": "Wrestleview.com",
+          "url": "https://www.wrestleview.com/wwe-news/400768-former-nxt-talent-regrets-in-wwe/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "marcus freeman",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 11:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Notre Dame HC Marcus Freeman Linked to Intriguing NFL Landing Spot",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/notre-dame-hc-marcus-freeman-040333824.html"
+        },
+        {
+          "title": "Notre Dame WR Jordan Faison Sends Message to Departing Teammates Ahead of CFP",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/notre-dame-wr-jordan-faison-150500259.html"
+        },
+        {
+          "title": "Marcus Freeman's portal policy could help Notre Dame avoid an unnecessary CFP distraction",
+          "source": "Slap the Sign",
+          "url": "https://slapthesign.com/notre-dame-football-marcus-freeman-transfer-portal-cfp-player-policy"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "david krumholtz",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 11:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "‘Mr. Irrelevant’ star David Krumholtz reveals the real reason he wanted a break from acting",
+          "source": "Page Six",
+          "url": "https://pagesix.com/2026/12/27/celebrity-news/david-krumholtz-reveals-the-real-reason-he-wanted-a-break-from-acting/"
+        },
+        {
+          "title": "‘The Santa Clause’ Star David Krumholtz Says He Wants ‘Something New’ for His Life After Taking a Big Step Away from Acting",
+          "source": "People.com",
+          "url": "https://people.com/david-krumholtz-wants-something-new-after-stepping-away-from-acting-12420665"
+        },
+        {
+          "title": "David Krumholtz: Acting, Therapy Plans and New Roles",
+          "source": "KarloBag.eu",
+          "url": "https://karlobag.eu/en/entertainment/david-krumholtz-is-not-leaving-acting-therapist-training-is-on-his-mind-as-mr-ir-cxx4j/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "kyle pitts",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 11:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Kyle Pitts Sr. or Ted Hurst III: Who Should I Start in Week 16? Fantasy Football",
+          "source": "RotoBaller",
+          "url": "https://www.rotoballer.com/who-should-i-start-fantasy-football-weekly-matchups?nfl=ppr-kyle-pittssr-ted-hurstiii"
+        },
+        {
+          "title": "Kyle Pitts Sr. Avoids injury designation",
+          "source": "Fantasy Footballers Podcast",
+          "url": "https://www.thefantasyfootballers.com/news/655157/kyle-pitts-avoids-injury-designation/"
+        },
+        {
+          "title": "Kyle Pitts Sr. Week 16 Outlook - Buccaneers at Falcons",
+          "source": "FantasyPros",
+          "url": "https://www.fantasypros.com/nfl/notes/527598/kyle-pitts-2026-week-16-outlook.php"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "thunder vs rockets",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sun, 27 Dec 2026 11:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Injury Notes: Thunder, Wemby, Hornets, Wizards",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/injury-notes-thunder-wemby-hornets-wizards.html"
+        },
+        {
+          "title": "Houston Rockets vs. Oklahoma City Thunder game preview",
+          "source": "The Dream Shake",
+          "url": "https://www.thedreamshake.com/rockets-game-previews/43253/houston-rockets-vs-oklahoma-city-thunder-game-preview"
+        },
+        {
+          "title": "Thunder vs Rockets Prediction, Pick, NBA Odds for Sunday, December 27",
+          "source": "Action Network",
+          "url": "https://www.actionnetwork.com/nba/oklahoma-city-thunder-vs-houston-rockets-prediction-pick-nba-odds-saturday-december-26"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "will howard",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "publishedAt": "Sun, 27 Dec 2026 11:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Asked and Answered: Dec. 27",
+          "source": "Steelers.com",
+          "url": "https://www.steelers.com/news/asked-and-answered-dec-27-x2662"
+        },
+        {
+          "title": "Panthers vs. Steelers score, live updates: Will Howard throws two INTs in first quarter of first career start",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/live/steelers-panthers-score-live-updates-highlights-stats-week-16-will-howard-164700973.html"
+        },
+        {
+          "title": "Who is Will Howard? New Steelers starting QB starred at Ohio State",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/sports/nfl/steelers/2026/12/27/steelers-turn-to-ohio-state-national-champ-will-howard-at-qb-after-mason-rudolph-injury/93363600007/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "darío osorio",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 27 Dec 2026 11:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "david howard thornton",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 11:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "‘Terrifier’s David Howard Thornton Reacts To Robert Eggers’ Criticism With Scathing ‘Werwulf’ Dig",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/terrifier-david-howard-thornton-reacts-robert-eggers-criticism-1237258994/"
+        },
+        {
+          "title": "Eggers On Ditching \"Carol,\" Hating \"Terrifier\"",
+          "source": "Dark Horizons",
+          "url": "https://www.darkhorizons.com/eggers-on-ditching-carol-hating-terrifier/"
+        },
+        {
+          "title": "Robert Eggers Draws the Line at Art the Clown: Why the Werwulf Director Isn’t a Fan of Terrifier",
+          "source": "IMDb",
+          "url": "https://www.imdb.com/news/ni66169293/?ref_=nmnw_art_perm"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "maldives",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 10:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
           "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
@@ -55,14 +336,14 @@
           "url": "https://www.reuters.com/world/asia-pacific/maldives-reassures-tourists-over-christmas-celebrations-after-ban-drew-criticism-2026-12-26/"
         },
         {
-          "title": "US criticises Maldives for banning Christmas celebrations; Male says circular was not approved",
-          "source": "Deccan Herald",
-          "url": "https://www.deccanherald.com/world/rest-of-world/after-enticing-international-visitors-us-criticises-maldives-for-banning-christmas-celebrations-4267990"
+          "title": "US backlash: Maldives reverses Christmas ban",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/news/world/news/us-backlash-maldives-reverses-christmas-ban-4371246"
         },
         {
-          "title": "Trump Admin Offers US Tourists Consular Help Over Maldives Christmas Ban",
-          "source": "Newsweek",
-          "url": "https://www.newsweek.com/trump-admin-offers-us-tourists-consular-help-over-maldives-christmas-ban-12874322"
+          "title": "Maldives Backtracks On Christmas Ban After Global Backlash, Says Order Was Issued Without Approval",
+          "source": "Swarajya",
+          "url": "https://swarajyamag.com/world/maldives-backtracks-on-christmas-ban-after-global-backlash-says-order-was-issued-without-approval"
         }
       ],
       "previousRank": null,
@@ -72,558 +353,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "malik washington",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 27 Dec 2026 07:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Maryland QB Malik Washington plans to enter NCAA Transfer Portal",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/maryland-qb-malik-washington-plans-144955665.html"
-        },
-        {
-          "title": "Inside the numbers: Malik Washington’s 2026 regression, explained",
-          "source": "Testudo Times",
-          "url": "https://www.testudotimes.com/maryland-terps-football/97282/inside-the-numbers-malik-washingtons-2026-regression-explained"
-        },
-        {
-          "title": "Will it be Malik Washington, Broc Lowry or a wildcard transfer at quarterback for Maryland?",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/maryland/article/will-it-be-malik-washington-broc-lowry-or-a-wildcard-transfer-at-quarterback-for-maryland-294821906/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ted turner",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 27 Dec 2026 07:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "In 2000, Jane Fonda fell in love with a 2,300-acre New Mexico ranch at first sight and began a new chapte",
-          "source": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/in-2000-jane-fonda-fell-in-love-with-a-2300-acre-new-mexico-ranch-at-first-sight-and-began-a-new-chapter-after-her-split-from-ted-turner/articleshow/137061861.cms"
-        },
-        {
-          "title": "In 2000, Jane Fonda Purchased a 2,300-Acre Ranch in New Mexico After Her Split From Ex-Husband Ted Turner",
-          "source": "People.com",
-          "url": "https://people.com/jane-fonda-purchased-a-2-300-new-mexico-ranch-after-ted-turner-split-12293171"
-        },
-        {
-          "title": "Massive Ted Turner ranch to become New Mexico-owned",
-          "source": "High Country News",
-          "url": "https://www.hcn.org/articles/massive-ted-turner-ranch-to-become-new-mexico-owned/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "red dead redemption 2",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 27 Dec 2026 07:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Red Dead Redemption 2 takes a page out of the GTA 6 playbook with this new immersive banking add-on",
-          "source": "GAMINGbible",
-          "url": "https://www.gamingbible.com/news/platform/pc/red-dead-redemption-2-banking-framework-mod-915355-20261221"
-        },
-        {
-          "title": "Red Dead Redemption 2 gets unofficial PS5 port mod with 60 fps, full 4K mode and DualSense adaptive triggers",
-          "source": "Notebookcheck",
-          "url": "https://www.notebookcheck.net/Red-Dead-Redemption-2-gets-unofficial-PS5-port-mod-with-60-fps-full-4K-mode-and-DualSense-adaptive-triggers.1489318.0.html"
-        },
-        {
-          "title": "Developer Releases Unofficial Red Dead Redemption 2 PS5 Mod",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/red-dead-redemption-2-ps5-mod"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "jalen coker",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 27 Dec 2026 07:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Three takeaways from Friday, including hope for Jalen Coker and Darren Waller",
-          "source": "Carolina Panthers",
-          "url": "https://www.panthers.com/news/three-takeaways-from-friday-including-hope-for-jalen-coker-and-darren-waller-jaycee-horn-ikem-ekwonu"
-        },
-        {
-          "title": "Is Jalen Coker Playing Today? (Injury Update, Betting Impact for Panthers vs. Steelers in NFL Week 16)",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/betting/jalen-coker-injury-update-betting-impact-for-panthers-vs-steelers-in-nfl-week-16-2026"
-        },
-        {
-          "title": "1 Panther ruled out for Week 16 vs. Steelers",
-          "source": "Carlisle Sentinel",
-          "url": "https://cumberlink.com/sports/professional/nfl/article_d6beac2e-0b90-5f0e-89fa-a23fd97f3149.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "rhamondre stevenson",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 27 Dec 2026 06:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Patriots looking to lighten Rhamondre Stevenson's workload",
-          "source": "ESPN",
-          "url": "https://www.espn.com/video/clip/_/id/50879573/patriots-looking-lighten-rhamondre-stevenson-workload"
-        },
-        {
-          "title": "DeVito, Stevenson questionable vs. Jets; Henderson ruled out",
-          "source": "NBC Sports Boston",
-          "url": "https://www.nbcsportsboston.com/nfl/new-england-patriots/tommy-devito-rhamondre-stevenson-questionable-vs-jets-henderson-ruled-out/821803/"
-        },
-        {
-          "title": "Is Rhamondre Stevenson Playing Today? (Injury Update, Betting Impact for Patriots vs. Jets in NFL Week 16)",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/betting/rhamondre-stevenson-injury-update-betting-impact-for-patriots-vs-jets-in-nfl-week-16-2026"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "kate o'flynn",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 27 Dec 2026 06:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Mike Leigh’s ‘Tender Loving Care’ is one of the year’s best movies",
-          "source": "The Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/23/arts/kate-oflynn-tender-loving-care/"
-        },
-        {
-          "title": "Actor Kate O'Flynn discusses her role in 'Tender Loving Care'",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/27/nx-s1-5931744/actor-kate-oflynn-discusses-her-role-in-tender-loving-care"
-        },
-        {
-          "title": "Award nominations cap stellar year for Kate O’Flynn",
-          "source": "Boston Herald",
-          "url": "https://www.bostonherald.com/2026/12/27/award-nominations-cap-stellar-year-for-kate-oflynn/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "princess charlotte christmas walkabout",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 27 Dec 2026 06:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Princess Charlotte Wore a Burgundy Coat and Bow to the 2026 Royal Family Christmas Service",
-          "source": "ELLE",
-          "url": "https://www.elle.com/culture/celebrities/a74655885/princess-charlotte-outfit-photos-royal-family-christmas-service-2026/"
-        },
-        {
-          "title": "Princess Charlotte, 11, is the picture of 'understated elegance and confidence' on Christmas Day walkabout",
-          "source": "HELLO!",
-          "url": "https://www.hellomagazine.com/royalty/943018/princess-charlotte-understated-elegance-christmas-day-walkabout/"
-        },
-        {
-          "title": "Princess Charlotte's Gorgeous Brooch Boasts a 97-Year Royal History",
-          "source": "PureWow",
-          "url": "https://www.purewow.com/news/princess-charlotte-brooch-together-at-christmas-2026"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "sam leavitt",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 27 Dec 2026 06:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "LSU QB Sam Leavitt Under Fire After Leaving Future College Decision Entirely on Money",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/lsu-qb-sam-leavitt-under-113000024.html"
-        },
-        {
-          "title": "SEC transfer portal update: Bid or pass on Sam Leavitt?",
-          "source": "LouisianaSports.Net",
-          "url": "https://www.louisianasports.net/2026/12/23/will-pcsa-decision-flood-portal-market/lsu-sports/"
-        },
-        {
-          "title": "Why it Makes Sense, Why It Doesn't: LSU 2027 QB edition",
-          "source": "On3",
-          "url": "https://www.on3.com/teams/lsu-tigers/news/why-it-makes-sense-why-it-doesnt-lsu-2027-qb-edition/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "গ্রেফতার",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 27 Dec 2026 07:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "এখনও সময় আছে, সংলাপ করুন: সরকারকে নাহিদ ইসলাম",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/politics/h6o2q78x2p"
-        },
-        {
-          "title": "‘শেখ হাসিনা যদি বাংলাদেশের মাটিতে পা রাখেন, তবে তাকে অবিলম্বে গ্রেপ্তার করা উচিত’",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828429/%E2%80%98%E0%A6%B6%E0%A7%87%E0%A6%96-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A6%BE-%E0%A6%AF%E0%A6%A6%E0%A6%BF-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BE%E0%A6%9F%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%AA%E0%A6%BE-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A7%87%E0%A6%A8-%E0%A6%A4%E0%A6%AC%E0%A7%87"
-        },
-        {
-          "title": "চুক্তি ছাড়া হাসিনা ফিরলে সরকার পতনের আন্দোলন শুরু",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/politics/289291"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "al-nassr vs al wasl",
+      "title": "jumanji open world",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Sun, 27 Dec 2026 07:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Al-Nassr vs Al Wasl Prediction: Super Cup Winners Al-Nassr to Edge Al Wasl in Open Game",
-          "source": "Telecom Asia Sport",
-          "url": "https://www.telecomasia.net/sports-betting/tips/football/afc-champions-league/al-nassr-vs-al-wasl-match-prediction-27-december-2026/"
-        },
-        {
-          "title": "Kingsley Coman leads Al Nassr's reserves against Al Wasl",
-          "source": "jadwallive.com",
-          "url": "https://jadwallive.com/en/news/22048"
-        },
-        {
-          "title": "Postecoglou opens fire before Al-Wasl clash: Al-Nassr victims of an unfair schedule!",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-in/news/postecoglou-opens-fire-before-al-wasl-clash-al-nassr-victims-of-an-unfair-schedule/blt90effe869d28093d"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "apple iphone 18",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 27 Dec 2026 07:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "The 5 Coolest New iOS 27 Features That Came Out In 2026",
-          "source": "Engadget",
-          "url": "https://www.engadget.com/2352725/ios-27-coolest-new-features-released-in-2026/"
-        },
-        {
-          "title": "5 reasons to give Siri another chance after Apple's latest iPhone update",
-          "source": "TechRadar",
-          "url": "https://www.techradar.com/ai-platforms-assistants/got-a-new-iphone-for-christmas-here-are-5-amazing-things-you-should-try-with-siri-ai-straight-away"
-        },
-        {
-          "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
-          "source": "The Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/21/with-services-growth-slowing-apple-is-capping-free-siri-ai-usage-to-push-icloud-upgrades-will-it-pay-off/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "দীনেশ ত্রিবেদী",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Sun, 27 Dec 2026 07:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "শেষ মুহূর্তে শেখ হাসিনার পরিকল্পনায় পরিবর্তন",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/awami-league/1205017"
-        },
-        {
-          "title": "প্রত্যর্পণ ছাড়া শেখ হাসিনার ফেরার সুযোগ নেই, নয়াদিল্লিকে বার্তা ঢাকার",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/news/bangladesh/politics/news-3993711"
-        },
-        {
-          "title": "'যে কোনও পরিস্থিতিতে লড়াই জারি থাকবে'",
-          "source": "TheWall",
-          "url": "https://www.thewall.in/video-story/the-struggle-will-continue-under-any-circumstances/tid/212837"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "david bedingham",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 27 Dec 2026 07:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Iran war live: Iran says Israel ‘gripped by madness’ after Lebanon attacks",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert"
-        },
-        {
-          "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-          "source": "NPR",
-          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
-        },
-        {
-          "title": "Israel’s new leader faces turmoil at home and escalates abroad, killing Hezbollah’s commander in Lebanon",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/world/israel/israel-kills-hezbollah-commander-lebanon-eisenkot-protests-netanyahu-rcna616570"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "কিং",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Sun, 27 Dec 2026 06:50:00 -0800",
+      "publishedAt": "Sun, 27 Dec 2026 10:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "‘কিং’-বিরোধিতা শিলিগুড়ির মতো কৃষ্ণনগরেও! ‘জয় শ্রীরাম’ ধ্বনি দিয়ে বন্ধ করে দেওয়া হল শাহরুখের ছবির প্রদর্শনী",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/west-bengal/after-siliguri-a-few-protesters-also-halted-screenings-of-the-shah-rukh-khan-starrer-film-king-in-krishnanagar-dgtld/cid/1735677"
+          "title": "‘Jumanji: Open World’ Review: Snipe Hunt of a Safari",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/arts-culture/film/jumanji-open-world-review-snipe-hunt-of-a-safari-0de92b80"
         },
         {
-          "title": "‘কিং’: পরতে পরতে চমক, ছিলেন শাহরুখপুত্র আরিয়ানও",
+          "title": "‘Jumanji: Open World’ brings the game back to cinemas after seven years",
           "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/glitz/5z42bcjdvr"
+          "url": "https://bdnews24.com/entertainment/uzhqess6lo"
         },
         {
-          "title": "‘গুরুতর অপরাধ করেছে...’, ‘কিং’-এর বিতর্কিত দৃশ্য নিয়ে মুখ খুললেন শুভেন্দু অধিকারী",
-          "source": "Ei Samay",
-          "url": "https://eisamay.com/entertainment/shah-rukh-khan-king-durga-puja-scene-controversy-protest/200584716.cms"
+          "title": "Dwayne Johnson Breaks Guy Ritchie’s 17-Year-Old Box-Office Record With ‘Jumanji: Open World’",
+          "source": "Collider",
+          "url": "https://collider.com/dwayne-johnson-jumanji-open-world-box-office-25-million/"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "emiliano martínez",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Sun, 27 Dec 2026 06:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "¡Hostigamiento total! – Lluvia de chiflidos para Dibu Martínez en Coventry",
-          "source": "Yahoo",
-          "url": "https://es-us.noticias.yahoo.com/deportes/hostigamiento-lluvia-chiflidos-dibu-mart%C3%ADnez-144600703.html"
-        },
-        {
-          "title": "Buendía ganó el duelo marplatense de la Premier",
-          "source": "Diario La Capital de Mar del Plata",
-          "url": "https://www.lacapitalmdp.com/buendia-gano-el-duelo-marplatense-de-la-premier/"
-        },
-        {
-          "title": "Noche para el olvido del Dibu Martínez: los cánticos de los hinchas del Aston Villa en la derrota del Chelsea",
-          "source": "Lmneuquen.com",
-          "url": "https://www.lmneuquen.com/deportes/noche-el-olvido-del-dibu-martinez-los-canticos-los-hinchas-del-aston-villa-la-derrota-del-chelsea-n1265967"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "tilak varma",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sun, 27 Dec 2026 06:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "If everything goes well, I will play the ODI World Cup: Tilak Varma",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-videos/226305/if-everything-goes-well-i-will-play-the-odi-world-cup-tilak-varma"
-        },
-        {
-          "title": "Tilak Varma targets ICC Men's Cricket World Cup 2027 berth",
-          "source": "ICC",
-          "url": "https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/tilak-varma-targets-icc-men-s-cricket-world-cup-2027-berth"
-        },
-        {
-          "title": "December 27 Sports Bulletin: Tilak Varma Eyes 2027 World Cup Spot, Shafali Shines, Richa Ghosh Makes History",
-          "source": "myKhel",
-          "url": "https://www.mykhel.com/more-sports/december-27-sports-bulletin-tilak-varma-eyes-2027-world-cup-spot-shafali-shines-richa-ghosh-makes-463155.html"
-        }
-      ],
-      "previousRank": 10,
-      "rankChange": 2,
+      "previousRank": 6,
+      "rankChange": 4,
       "trendStatus": "Reappeared",
       "previousTraffic": "200+",
       "previousTrafficValue": 200
     },
     {
-      "title": "জাহাঙ্গীর কবির নানক",
+      "title": "palace vs arsenal",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sun, 27 Dec 2026 06:20:00 -0800",
+      "rank": 3,
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sun, 27 Dec 2026 10:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "বরিশালে নানকের পৈত্রিক বাড়িতে ভাঙচুর-অগ্নিসংযোগ",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/samagrabangladesh/lui247hbf4"
+          "title": "Premier League LIVE: Crystal Palace vs Arsenal after wins for Man Utd and Chelsea",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cmzx919g7xz3t"
         },
         {
-          "title": "জাহাঙ্গীর কবির নানকের বাড়িতে হামলা-ভাঙচুর",
-          "source": "Ntvbd",
-          "url": "https://www.ntvbd.com/bangladesh/news-1858521"
+          "title": "Crystal Palace vs Arsenal LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/13626778/crystal-palace-vs-arsenal-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
         },
         {
-          "title": "নানকের বরিশালের বাড়িতে হামলা-ভাঙচুর",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/979567"
+          "title": "Champions return to the scene of their triumph",
+          "source": "BeSoccer Livescore",
+          "url": "https://www.besoccer.com/new/champions-return-to-the-scene-of-their-triumph-1449727"
         }
       ],
       "previousRank": null,
@@ -633,30 +419,228 @@
       "previousTrafficValue": null
     },
     {
-      "title": "রমজান",
+      "title": "bollywood movie box office collection",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 10,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sun, 27 Dec 2026 06:10:00 -0800",
+      "rank": 4,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 27 Dec 2026 10:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "রমজানে অফিস সময়সূচি মন্ত্রিসভায় অনুমোদন",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/office-schedule-for-ramadan-approved-by-the-cabinet-394918"
+          "title": "King Worldwide Box Office: Shah Rukh Khan Surpasses Lifetime Total Of Aamir Khan, & Salman Khan’s Last Theatrical Releases!",
+          "source": "IMDb",
+          "url": "https://www.imdb.com/news/ni66168940/?ref_=int_nwr_1"
         },
         {
-          "title": "পবিত্র রমজানে সরকারি অফিসের নতুন সময়সূচি",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangla/bangladesh/news-details-583816"
+          "title": "‘King’ puts SRK’s stardom and Suhana’s potential to the test",
+          "source": "The Daily Star",
+          "url": "https://www.thedailystar.net/culture/entertainment/news/king-puts-srks-stardom-and-suhanas-potential-the-test-4369366"
         },
         {
-          "title": "জানুয়ারিতে প্রাথমিক শিক্ষকদের বেতন বাড়বে কত টাকা?",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/26/1785289"
+          "title": "King Box Office Collection Day 4",
+          "source": "Sacnilk",
+          "url": "https://www.sacnilk.com/quicknews/King_2026_Box_Office_Collection_Day_4"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "শ্রদ্ধা",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 27 Dec 2026 09:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "মেহেরপুরে জাসাসের প্রতিষ্ঠাবার্ষিকী উদযাপন",
+          "source": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/country/2026/12/27/1344313"
+        },
+        {
+          "title": "ঢাকায় জাসাসের জিয়া ও খালেদা'র মাজার জিয়ারতকালে বিএনপি মহাসচিব রিজভী",
+          "source": "Daily Gonokantho",
+          "url": "https://www.gonokantho.com/details.php?id=115609"
+        },
+        {
+          "title": "জাসাস’র ৪৮তম প্রতিষ্ঠা বার্ষিকী উপলক্ষ্যে পটুয়াখালীতে আলোচনা সভা ও কম্বল বিতরণ",
+          "source": "https://bhorerdarpan.com/",
+          "url": "https://bhorerdarpan.com/archives/202264"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "axar patel",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sun, 27 Dec 2026 09:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Axar Patel breaks record for most wickets by a spinner in T20Is in a calendar year",
+          "source": "Sportstar",
+          "url": "https://sportstar.thehindu.com/cricket/axar-patel-records-most-wickets-in-a-calendar-year-by-a-spinner-t20is-india-vs-sri-lanka/article71862793.ece"
+        },
+        {
+          "title": "India bat and bring in Brar and Siraj; Sri Lanka also make two changes",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-3rd-t20i-india-bat-and-bring-in-mohammed-siraj-and-gurnoor-brar-1568539"
+        },
+        {
+          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
+          "source": "Cricbuzz",
+          "url": "https://m.cricbuzz.com/player-match-performance/match/151668/player/36139/batting"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "কম্পন",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 27 Dec 2026 08:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "ভূমিকম্পে কেঁপে উঠল ভারত",
+          "source": "সময়ের কণ্ঠস্বর",
+          "url": "https://www.somoyerkonthosor.com/post/2026/12/27/6b3113b125419"
+        },
+        {
+          "title": "ভারতে ফের ভূমিকম্প, আতঙ্কে ঘর ছাড়লেন বাসিন্দারা",
+          "source": "NewsNow24",
+          "url": "https://newsnow24.com/asia/t4KF9Rt2Wx"
+        },
+        {
+          "title": "তুষারপাত, বৃষ্টিতে বিপর্যস্ত হিমাচলে এবার ভূমিকম্প, রবি সন্ধ্যায় কেঁপে উঠল পাঞ্জাবের একাংশও",
+          "source": "Sangbad Pratidin",
+          "url": "https://www.sangbadpratidin.in/india/earthquake-of-magnitude-4-3-hits-himachals-chamba-and-tremors-felt-in-punjab-too/pid/1493058/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "serginho",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 8,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 27 Dec 2026 08:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Isabel Teixeira e Leticia Colin refletem sobre parceria de sucesso em 'Quem Ama Cuida'",
+          "source": "UOL",
+          "url": "https://f5.folha.uol.com.br/televisao/2026/12/isabel-teixeira-e-leticia-colin-refletem-sobre-parceria-de-sucesso-em-quem-ama-cuida.shtml"
+        },
+        {
+          "title": "João Victor Gonçalves, o Mau Mau de ‘Quem Ama Cuida’ vai às lágrimas com recado de Letícia Colin e Isabel Teixeira: ‘A gente tem uma troca muito grande’",
+          "source": "Jornal Correio",
+          "url": "https://www.correio24horas.com.br/em-alta/joao-victor-goncalves-o-mau-mau-de-quem-ama-cuida-vai-as-lagrimas-com-recado-de-leticia-colin-e-isabel-teixeira-a-gente-tem-uma-troca-muito-grande-1226"
+        },
+        {
+          "title": "Altas Horas hoje: quem são os convidados do último do ano",
+          "source": "Fashion Bubbles",
+          "url": "https://www.fashionbubbles.com/noticias/famosos/altas-horas-hoje-convidados-26-12-2026-102565.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "coventry city vs chelsea",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 9,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sun, 27 Dec 2026 08:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Villa's deadly duo strike again in 2-0 win over Leeds",
+          "source": "bdnews24.com",
+          "url": "https://bdnews24.com/sport/pjskz37y4t"
+        },
+        {
+          "title": "Aston Villa 2-0 Leeds United: Ilia Gruev's own goal helps Villa beat Leeds",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cwkggn2xvxzxt"
+        },
+        {
+          "title": "Premier League - Crystal Palace v Arsenal",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/premier-league-crystal-palace-v-arsenal/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1IxRDhLNlc"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "varun chakaravarthy",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 10,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sun, 27 Dec 2026 08:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "IND vs SL 2026, 3rd T20I: Varun Chakaravarthy Interview",
+          "source": "BCCI",
+          "url": "https://www.bcci.tv/videos/s-ind-vs-sl-2026-3rd-t20i-varun-chakaravarthy-interview-mvynl"
+        },
+        {
+          "title": "Varun: 'Tough to come to terms' with injuries",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/cricket-videos/varun-chakravarthy-tough-to-come-to-terms-with-injuries-1568080"
+        },
+        {
+          "title": "Varun Chakravarthy shares fitness update, explains bowling changes for 50-over cricket",
+          "source": "Dailyhunt",
+          "url": "https://m.dailyhunt.in/news/india/english/cricket+addictor+english-epaper-cricaden/varun+chakravarthy+shares+fitness+update+explains+bowling+changes+for+50over+cricket-newsid-n737912155"
         }
       ],
       "previousRank": null,
