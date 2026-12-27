@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-26T22:27:10.015631+00:00",
+  "updatedAt": "2026-12-27T01:49:16.265351+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 30,
   "feedErrors": [],
   "trends": [
     {
-      "title": "lightning vs panthers",
+      "title": "brian flores",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Sat, 26 Dec 2026 14:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 26 Dec 2026 17:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "What we know about the Lightning coming out of the holiday break",
-          "source": "Tampa Bay Times",
-          "url": "https://www.tampabay.com/sports/lightning/2026/12/25/nikita-kucherov-julien-brisebois-andrei-vasilevskiy-ottawa-senators-atlantic-division/"
-        },
-        {
-          "title": "Nuts & Bolts: A post-holiday showdown | Tampa Bay Lightning",
-          "source": "NHL.com",
-          "url": "https://www.nhl.com/lightning/news/nuts-bolts-a-post-holiday-showdown-dec-26-2026"
-        },
-        {
-          "title": "Lightning vs Panthers Prediction, Pick, NHL Odds for Saturday, December 26",
+          "title": "‘New Head Coach Next Season,’ ‘We Need an Offensive Guy’ — Commanders Fans Split Over GM Adam Peters’ Conversation With Brian Flores Before Vikings Matchup",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/betting/articles/lightning-vs-panthers-prediction-pick-165356087.html"
+          "url": "https://sports.yahoo.com/nfl/articles/head-coach-next-season-offensive-005403381.html"
+        },
+        {
+          "title": "Washington might hesitate to hire Brian Flores, but could they consider Mike Tomlin?",
+          "source": "Audacy",
+          "url": "https://www.audacy.com/theteam980/video/washington-might-hesitate-to-hire-brian-flores-but-could-they-consider-mike-tomlin-xc7lcr2"
+        },
+        {
+          "title": "Vikings Can't Forget That Brian Flores's Offseason Future Likely Hinges on Remaining Games",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/vikings-cant-forget-brian-floress-190003649.html"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "nick sirianni",
+      "title": "jaden daniels",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sat, 26 Dec 2026 14:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 26 Dec 2026 17:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "No targets, no club record for Zach Ertz. Nick Sirianni takes 'full responsibility' for all-time Eagle's snub.",
-          "source": "NFL.com",
-          "url": "https://www.nfl.com/news/no-targets-no-club-record-for-zach-ertz-nick-sirianni-takes-full-responsibility-for-all-time-eagle-s-snub"
+          "title": "Lions Sign TE Sam LaPorta To Extension",
+          "source": "ProFootballRumors.com",
+          "url": "https://www.profootballrumors.com/2026/12/lions-sam-laporta-agree-on-extension"
         },
         {
-          "title": "Tony Gonzalez Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale",
-          "source": "Bleacher Report",
-          "url": "https://bleacherreport.com/articles/25548849-tony-gonzalez-rips-siriannis-eagles-over-ertzs-0-targets-chance-set-record-home-finale"
+          "title": "Patriots lose Sam LaPorta as free-agent option (but another ideal fit awaits)",
+          "source": "Musket Fire",
+          "url": "https://musketfire.com/patriots-lose-sam-laporta-as-free-agent-option-but-another-ideal-fit-awaits-01m9p7mex6aj"
         },
         {
-          "title": "Harold Carmichael on Zach Ertz and the Eagles' all-time receptions record: 'He deserves it'",
-          "source": "Philadelphia Eagles",
-          "url": "https://www.philadelphiaeagles.com/news/harold-carmichael-on-zach-ertz-and-the-eagles-all-time-receptions-record-he-deserves-it"
+          "title": "Sam LaPorta extension may have gift-wrapped the Jets their ideal free agent",
+          "source": "The Jet Press",
+          "url": "https://thejetpress.com/sam-laporta-extension-may-have-gift-wrapped-jets-ideal-free-agent-01m9nsd7738v"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "steelers lineup changes before panthers",
+      "title": "kevin o'connell",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 14:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 26 Dec 2026 17:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Steelers make roster moves ahead of Panthers game",
-          "source": "Steelers.com",
-          "url": "https://www.steelers.com/news/steelers-make-roster-moves-ahead-of-panthers-game"
+          "title": "The Vikings and Kirk Cousins have a pressure problem they need to solve. Fast.",
+          "source": "Star Tribune",
+          "url": "https://www.startribune.com/minnesota-vikings-offense-kirk-cousins-stats-kevin-oconnell-pressure-stats-washington-commanders/601948125"
         },
         {
-          "title": "Steelers elevate veteran QB Cooper Rush to active roster",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/steelers-elevate-veteran-qb-cooper-213456985.html"
+          "title": "Vikings' offensive struggles put spotlight on Kevin O'Connell",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50858631/minnesota-vikings-kevin-oconnell-kirk-cousins-offense"
         },
         {
-          "title": "Steelers Make Final Roster Moves Before Panthers Game",
-          "source": "Steelers Depot",
-          "url": "https://steelersdepot.com/2026/12/steelers-make-final-roster-moves-before-panthers-game/"
+          "title": "Vikings’ naughty and nice list: Handing out Christmas cheer and coal",
+          "source": "The Viking Age",
+          "url": "https://thevikingage.com/minnesota-vikings-christmas-naughty-nice-list-kevin-oconnell-brian-flores"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "pelicans vs nets",
+      "title": "john collins",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Sat, 26 Dec 2026 14:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 26 Dec 2026 17:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "New Orleans Pelicans vs Brooklyn Nets Prediction, Picks & Odds | NBA Saturday",
-          "source": "Sportsgambler",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-brooklyn-nets-prediction-odds-6019996/"
+          "title": "What happened to John Collins? Live injury updates for Pistons at Bulls on Saturday 12/26/26",
+          "source": "DraftKings Network",
+          "url": "https://dknetwork.draftkings.com/2026/12/26/what-happened-to-john-collins-live-injury-updates-for-pistons-at-bulls-on-saturday-12-26-26/"
         },
         {
-          "title": "Nets vs. Pelicans: Trey Murphy III, Jordan Poole face former team for first time",
-          "source": "NetsDaily",
-          "url": "https://www.netsdaily.com/nets-game-previews/118148/nets-pelicans-preview-trey-murphy-michael-porter-trade"
+          "title": "Jalen Duren injury update: Pistons center out against Bulls",
+          "source": "Detroit Free Press",
+          "url": "https://www.freep.com/story/sports/nba/pistons/2026/12/26/jalen-duren-injury-update-detroit-pistons/93382452007/"
         },
         {
-          "title": "New Orleans faces Brooklyn, seeks to end 6-game slide",
-          "source": "Oskaloosa Herald",
-          "url": "https://www.oskaloosa.com/sports/national_sports/new-orleans-faces-brooklyn-seeks-to-end-6-game-slide/article_3233e211-9ce4-5ae2-96d0-a4091fa64c4b.html"
+          "title": "Pistons Notes: Duren, Reed, Green, Shooting, Okorie",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/pistons-notes-duren-reed-green-shooting-okorie.html"
         }
       ],
       "previousRank": null,
@@ -138,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "game of thrones",
+      "title": "the office",
       "region": "Global",
       "geo": "US",
       "rank": 5,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Sat, 26 Dec 2026 14:00:00 -0800",
+      "publishedAt": "Sat, 26 Dec 2026 17:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cm3ee3xqj5l3o"
+          "title": "The Office Plot Hole That Still Makes No Sense",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/office-plot-hole-still-makes-000500592.html"
         },
         {
-          "title": "‘Harry Potter’ Conjures Up Biggest UK Audience For An HBO Series Since ‘Game Of Thrones’ Finale",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/"
+          "title": "Kate Flannery Reveals How Steve Carell Made Her Comfortable During Her First Topless Scene",
+          "source": "Yahoo News UK",
+          "url": "https://uk.news.yahoo.com/kate-flannery-reveals-steve-carell-212457752.html"
         },
         {
-          "title": "BBC loses millions of viewers while Harry Potter grabs 2.7m",
-          "source": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/news/2026/12/26/bbc-claims-beat-hbo-harry-potter-christmas-day-viewing-war/"
+          "title": "‘The Office’ star Kate Flannery on growing up in a Philly bar and finding fame at 40",
+          "source": "Inquirer.com",
+          "url": "https://www.inquirer.com/arts/kate-flannery-the-office-overserved-memoir-philadelphia-20261225.html"
         }
       ],
       "previousRank": null,
@@ -171,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "mike tyson",
+      "title": "kevin oconnell",
       "region": "Global",
       "geo": "US",
       "rank": 6,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 14:00:00 -0800",
+      "publishedAt": "Sat, 26 Dec 2026 17:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Naoya Inoue to challenge Bruce \"Shu Shu\" Carrington in Tokyo",
-          "source": "ESPN",
-          "url": "https://www.espn.com/boxing/story/_/id/50844630/naoya-inoue-challenge-bruce-shu-shu-carrington-tokyo"
+          "title": "Watch Debating Kirk Cousins vs. Kyler Murray for the Vikings - First Things First",
+          "source": "FOX One",
+          "url": "https://www.fox.com/watch/clip/fmc-ieo8xygxdrensagg/debating-kirk-cousins-vs-kyler-murray-for-the-vikings"
         },
         {
-          "title": "Naoya Inoue questions whether featherweight is beyond his limits",
-          "source": "BoxingScene",
-          "url": "https://www.boxingscene.com/articles/naoya-inoue-questions-whether-featherweight-is-beyond-his-limits"
+          "title": "Why isn’t Kyler Murray starting today for Vikings vs Commanders in 2026 NFL Week 16?",
+          "source": "Bolavip US",
+          "url": "https://bolavip.com/en/nfl/why-isnt-kyler-murray-starting-today-for-vikings-vs-commanders-in-2026-nfl-week-16"
         },
         {
-          "title": "Floyd Mayweather Bets $1 Million On Jake Paul To Lose To Cedric Doumbe",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/fox-sports-radio-510516/5081808429631-floyd-mayweather-bets-1-million-on-jake-paul-to-lose-to-cedric-doumbe"
+          "title": "Vikings Fans Complain About Kevin O’Connell While Discussing Kirk Cousins’ Future",
+          "source": "Pro Football Network",
+          "url": "https://www.profootballnetwork.com/kevin-oconnell-fans-kirk-cousins-vikings/"
         }
       ],
       "previousRank": null,
@@ -204,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "spencer shrader",
+      "title": "julius randle",
       "region": "Global",
       "geo": "US",
       "rank": 7,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 14:00:00 -0800",
+      "publishedAt": "Sat, 26 Dec 2026 17:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Colts’ future will include Adetomiwa Adebawore, Spencer Shrader",
-          "source": "Fox 59",
-          "url": "https://fox59.com/indiana-news/colts-future-will-include-adetomiwa-adebawore-spencer-shrader/"
+          "title": "6-Player Trade Proposal Sends Julius Randle To Phoenix Suns In Deal With Brooklyn Nets",
+          "source": "Fadeaway World",
+          "url": "https://fadeawayworld.net/nba-trade-rumors/phoenix-suns/6-player-trade-proposal-sends-julius-randle-phoenix-suns-deal-brooklyn-nets"
         },
         {
-          "title": "Colts commit to kicker Spencer Shrader with multiyear extension",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50828937/colts-sign-kicker-spencer-shrader-multiyear-extension"
+          "title": "NBA trade proposal sends Nets’ Julius Randle to Suns in six-player deal",
+          "source": "Hoops Wire",
+          "url": "https://hoopswire.com/nba-trade-proposal-sends-nets-julius-randle-to-suns-in-six-player-deal/"
         },
         {
-          "title": "Spencer Shrader makes two XPs in Week 15",
-          "source": "FantasyPros",
-          "url": "https://www.fantasypros.com/nfl/news/628060/spencer-shrader-makes-two-xps-week-15.php"
+          "title": "Julius Randle has 19/14/5 line in loss vs. Spurs",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-23/julius-randle-has-19-14-5-line-in-loss-vs-spurs"
         }
       ],
       "previousRank": null,
@@ -237,63 +237,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "west weeks",
+      "title": "brandon aiyuk",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 26 Dec 2026 13:50:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Sat, 26 Dec 2026 17:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Colts undrafted rookie West Weeks waited his turn. When opportunity came, he delivered",
-          "source": "IndyStar",
-          "url": "https://www.indystar.com/story/sports/nfl/colts/2026/12/25/how-undrafted-colts-rookie-west-weeks-earned-his-chance-on-defense/93373164007/"
+          "title": "Brandon Aiyuk: Not elevated for Week 16",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/football/news/brandon-aiyuk-not-elevated-for-week-16/"
         },
         {
-          "title": "Rookie Colts LB West Weeks is finally getting a chance to play",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/videos/sports/nfl/colts/2026/12/22/rookie-colts-lb-west-weeks-is-finally-getting-a-chance-to-play/93352566007/"
+          "title": "Commanders' Brandon Aiyuk experiment risks becoming a wasted exercise",
+          "source": "Riggo's Rag",
+          "url": "https://riggosrag.com/washington-commanders-brandon-aiyuk-experiment-risks-becoming-wasted-exercise"
         },
         {
-          "title": "Shane Steichen Expected To Generate HC Interest If Colts Move On",
-          "source": "ProFootballRumors.com",
-          "url": "https://www.profootballrumors.com/2026/12/shane-steichen-expected-to-generate-hc-interest-if-colts-move-on"
+          "title": "‘Chasing This Guy Like a Dog,’ ‘It Is Embarrassing’ — Analyst Sounds Off at Commanders Over ‘Desperate’ Brandon Aiyuk Signing",
+          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://www.newsbreak.com/pro-football-sports-network-299253692/5090121783150-chasing-this-guy-like-a-dog-it-is-embarrassing-analyst-sounds-off-at-commanders-over-desperate-brandon-aiyuk-signing"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 1,
+      "rankChange": -7,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "500+",
+      "previousTrafficValue": 500
     },
     {
-      "title": "marshall vs central mi",
+      "title": "michael porter jr.",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Sat, 26 Dec 2026 13:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 26 Dec 2026 17:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Scouting report: What you need to know about Saturday’s 68 Ventures Bowl",
-          "source": "AL.com",
-          "url": "https://www.al.com/sports/2026/12/scouting-report-what-you-need-to-know-about-saturdays-68-ventures-bowl.html"
+          "title": "Michael Porter Jr. Says His Body Hasn't Felt 'Optimal' Since Pelicans Trade Because of NOLA Food",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25549254-michael-porter-jr-says-his-body-hasnt-felt-optimal-pelicans-trade-because-nola-food"
         },
         {
-          "title": "Marshall vs Central Michigan Prediction, Odds, Time: Expert Picks for College Football's 68 Ventures Bowl",
-          "source": "Action Network",
-          "url": "https://www.actionnetwork.com/ncaaf/marshall-thundering-herd-vs-central-michigan-chippewas-prediction-pick-odds-68-ventures-bowl-saturday-december-26"
+          "title": "Why Pelicans’ Michael Porter Jr.’s body still doesn’t ‘feel optimal’ since Nets trade",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/why-pelicans-michael-porter-jr-004509039.html"
         },
         {
-          "title": "Establishing run game a focal point for Herd, Chippewas",
-          "source": "WV MetroNews",
-          "url": "https://wvmetronews.com/2026/12/25/establishing-run-game-a-focal-point-for-herd-chippewas-leading-into-matchup/"
+          "title": "Michael Porter Jr. calls out Brooklyn Nets after trade decision",
+          "source": "BasketNews.com",
+          "url": "https://basketnews.com/news-261934-michael-porter-jr-calls-out-brooklyn-nets-after-trade-decision.html"
         }
       ],
       "previousRank": null,
@@ -303,30 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "daniel jones",
+      "title": "tj hockenson",
       "region": "Global",
       "geo": "US",
       "rank": 10,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Sat, 26 Dec 2026 13:40:00 -0800",
+      "publishedAt": "Sat, 26 Dec 2026 17:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Daniel Jones takes reins as Falcons' QB1 with focus on Sunday vs. Bucs, future",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50869082/daniel-jones-takes-falcons-qb1-eye-future"
+          "title": "Vikings TE T.J. Hockenson can give himself a late Christmas present with a great game vs. Commanders",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/vikings-te-t-j-hockenson-190706692.html"
         },
         {
-          "title": "Falcons use standard practice squad elevation on QB Daniel Jones, WR Antwane Wells Jr.",
-          "source": "Atlanta Falcons",
-          "url": "https://www.atlantafalcons.com/news/falcons-standard-practice-squad-elevation-qb-daniel-jones-wr-antwane-wells"
+          "title": "T.J. Hockenson up to full practice, Kyle Van Noy remains out",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-hockenson-up-to-full-practice-kyle-van-noy-remains-out"
         },
         {
-          "title": "Falcons' Daniel Jones: Elevated from practice squad",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/falcons-daniel-jones-elevated-from-practice-squad-655314/"
+          "title": "Fantasy Football: Should you start T.J. Hockenson in Week 16?",
+          "source": "Vikings Wire",
+          "url": "https://vikingswire.usatoday.com/story/sports/nfl/vikings/2026/12/25/should-you-start-t-j-hockenson-in-fantasy-football-in-week-16/93379667007/"
         }
       ],
       "previousRank": null,
@@ -336,30 +336,129 @@
       "previousTrafficValue": null
     },
     {
-      "title": "newcastle vs man city",
+      "title": "todd murphy",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "20000+",
-      "trafficValue": 20000,
-      "publishedAt": "Sat, 26 Dec 2026 11:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 26 Dec 2026 17:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
+        {
+          "title": "Renshaw hopeful for Sydney Test, Starc unsure amid hamstring recovery",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/matt-renshaw-hopeful-for-sydney-test-mitchell-starc-unsure-1568344"
+        },
+        {
+          "title": "Australia shake up playing XI for Boxing Day Test",
+          "source": "ICC",
+          "url": "https://www.icc-cricket.com/tournaments/world-test-championship/news/australia-shake-up-playing-xi-for-boxing-day-test"
+        },
+        {
+          "title": "Renshaw ruled out of Boxing Day Test; Konstas added to squad",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-news/141419/matt-renshaw-ruled-out-of-boxing-day-test-sam-konstas-added-to-squad-cricbuzzcom"
+        }
+      ],
+      "previousRank": 7,
+      "rankChange": 6,
+      "trendStatus": "Rising",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
+    },
+    {
+      "title": "শেখ হাসিনা",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sat, 26 Dec 2026 16:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "হাসিনার ঘোষণা ‘ধাপ্পাবাজি’! আদৌ ফিরছেন না বাংলাদেশে, মত তারেকের সহযোগীর, কেন ‘অবাস্তব’? জানালেন তা-ও",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/world/tarique-rahmans-political-assistant-rashed-khan-calls-sheikh-hasinas-return-declaration-bluff-dgtl/cid/1735590"
+        },
+        {
+          "title": "বাংলাদেশকে জাতির স্বার্থবিরোধী শক্তির কবল থেকে মুক্ত করাই লক্ষ্য",
+          "source": "TheWall",
+          "url": "https://www.thewall.in/bangladesh/sheikh-hasina-return-to-bangladesh-full-address-delhi-message/tid/212819"
+        },
+        {
+          "title": "ফিরবেন না, আরেকটি নতুন ঘোষণার অপেক্ষায় থাকুন",
+          "source": "কালবেলা",
+          "url": "https://www.kalbela.com/politics/365274"
+        }
+      ],
+      "previousRank": 5,
+      "rankChange": 3,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "5000+",
+      "previousTrafficValue": 5000
+    },
+    {
+      "title": "sri lanka national cricket team",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 26 Dec 2026 16:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "India vs Sri Lanka, 3rd T20I: Preview",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-videos/226174/india-vs-sri-lanka-3rd-t20i-preview"
+        },
+        {
+          "title": "India look for more of the same in Cuttack, Sri Lanka need much more",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-india-look-for-more-of-the-same-in-cuttack-while-sri-lanka-need-to-do-much-more-1568108"
+        },
+        {
+          "title": "3rd T20I - India vs Sri Lanka - Cricket Match Predictions: December 27th",
+          "source": "Cricket World",
+          "url": "https://www.cricketworld.com/3rd-t20i-india-vs-sri-lanka-cricket-match-predictions-december-27th/114986.htm"
+        }
+      ],
+      "previousRank": 9,
+      "rankChange": 6,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
+    },
+    {
+      "title": "newcastle united f.c. vs man city standings",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "publishedAt": "Sat, 26 Dec 2026 14:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Newcastle 1-2 Man City: Maresca's side go second courtesy of Doku stunner - as it happened",
+          "source": "ESPN India",
+          "url": "https://www.espn.in/football/story/_/id/50885478/newcastle-vs-man-city-live-premier-league-updates-score"
+        },
         {
           "title": "Newcastle 1-2 Man City: City win despite another Gianluigi Donnarumma error",
           "source": "BBC",
           "url": "https://www.bbc.com/sport/football/live/cm200679g4e5t"
         },
         {
-          "title": "Maresca: City need to recover early-season form to challenge Arsenal",
-          "source": "ESPN India",
-          "url": "https://www.espn.in/football/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal"
-        },
-        {
-          "title": "Preview: Newcastle United vs Manchester City - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/man-city/preview/newcastle-vs-man-city-prediction-team-news-lineups_611725.html"
+          "title": "Doku earns Manchester City win at Newcastle after another Donnarumma howler",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/26/newcastle-manchester-city-premier-league-match-report"
         }
       ],
       "previousRank": null,
@@ -372,7 +471,7 @@
       "title": "alexis mac allister",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 2,
+      "rank": 5,
       "traffic": "200+",
       "trafficValue": 200,
       "publishedAt": "Sat, 26 Dec 2026 10:30:00 -0800",
@@ -380,24 +479,24 @@
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "El Hull y el árbitro frustran a Iraola",
+          "title": "Hull City - Liverpool, en directo: Premier League, en vivo hoy",
           "source": "Diario AS",
-          "url": "https://as.com/futbol/internacional/el-hull-y-el-arbitro-frustran-a-iraola-f202612-n/"
-        },
-        {
-          "title": "El Liverpool pone fin a su idilio con el Boxing Day",
-          "source": "Mundo Deportivo",
-          "url": "https://www.mundodeportivo.com/futbol/premier-league/20261226/1004267031/liverpool.html"
+          "url": "https://as.com/futbol/internacional/hull-city-liverpool-en-directo-premier-league-en-vivo-hoy-f202612-d/"
         },
         {
           "title": "El tamaño no importa para Alexis Mac Allister: marcó de cabeza para el Liverpool ante Hull City, y tiene números de especialista por la vía aérea",
           "source": "Clarin.com",
           "url": "https://www.clarin.com/deportes/tamano-importa-alexis-mac-allister-marco-cabeza-liverpool-hull-city-numeros-especialista-via-aerea_0_Rih7WGtTMS.html"
+        },
+        {
+          "title": "Los de Andoni Iraloa le dejaron el camino libre a Arsenal y Brighton",
+          "source": "FDP Radio",
+          "url": "https://fdpradio.com/los-de-andoni-iraloa-le-dejaron-el-camino-libre-a-arsenal-y-brighton/"
         }
       ],
-      "previousRank": 1,
-      "rankChange": -1,
-      "trendStatus": "Stable",
+      "previousRank": 2,
+      "rankChange": -3,
+      "trendStatus": "Falling",
       "previousTraffic": "200+",
       "previousTrafficValue": 200
     },
@@ -405,7 +504,7 @@
       "title": "fortune vs blue star",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 3,
+      "rank": 6,
       "traffic": "200+",
       "trafficValue": 200,
       "publishedAt": "Sat, 26 Dec 2026 09:30:00 -0800",
@@ -413,9 +512,9 @@
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Ivanovic vs Biolay | Prediction Markets",
+          "title": "BYU vs Georgia: Overtime | Prediction Markets",
           "source": "Coinbase",
-          "url": "https://www.coinbase.com/predictions/event/KXITFWMATCH-26DEC26IVABIO"
+          "url": "https://www.coinbase.com/predictions/event/KXNCAAFOT-27JAN01BYUUGA"
         },
         {
           "title": "Coinbase Integrates AI Agent Muse for Chat-Based Crypto Trading",
@@ -428,17 +527,50 @@
           "url": "https://www.playmichigan.com/news/coinbase-adds-ai-prediction-market-tools-with-sports-excluded-in-michigan/"
         }
       ],
-      "previousRank": 2,
-      "rankChange": -1,
-      "trendStatus": "Stable",
+      "previousRank": 3,
+      "rankChange": -3,
+      "trendStatus": "Falling",
       "previousTraffic": "200+",
       "previousTrafficValue": 200
+    },
+    {
+      "title": "ipswich town vs brentford f.c. standings",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Sat, 26 Dec 2026 09:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Ipswich Town 0-0 Brentford: Managerless hosts earn goalless draw to halt losing run",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c62kkdjw0232t"
+        },
+        {
+          "title": "From Super Eagles forward to Premier League coach: Sone Aluko’s historic journey",
+          "source": "Punch Newspapers",
+          "url": "https://punchng.com/from-super-eagles-forward-to-premier-league-coach-sone-alukos-historic-journey/"
+        },
+        {
+          "title": "How to watch Premier League Live Stream, TV Channel and Time for a EPL game on December 26, 2026",
+          "source": "Steady",
+          "url": "https://steady.page/en/cca51888-8567-46a5-ada6-103c5a481ef4/posts/d8b4b64b-7ce2-4d53-8c7b-00c75185348a"
+        }
+      ],
+      "previousRank": 3,
+      "rankChange": -4,
+      "trendStatus": "Falling",
+      "previousTraffic": "500+",
+      "previousTrafficValue": 500
     },
     {
       "title": "polymarket",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 4,
+      "rank": 8,
       "traffic": "100+",
       "trafficValue": 100,
       "publishedAt": "Sat, 26 Dec 2026 09:20:00 -0800",
@@ -446,9 +578,9 @@
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Polymarket Promo Code WCPVIP: Get Up to $70 Bonus for Suns vs. Mavericks (Dec. 26)",
-          "source": "Washington City Paper",
-          "url": "https://washingtoncitypaper.com/article/800451/polymarket-promo-code-wcpvip-70-bonus-suns-vs-mavericks-december-26-2026/"
+          "title": "Polymarket Referral Code “CUSE” unlocks $70 bonus for Commanders-Vikings",
+          "source": "Syracuse.com",
+          "url": "https://www.syracuse.com/prediction-markets/2026/12/polymarket-referral-code-cuse-unlocks-70-bonus-for-commanders-vikings.html"
         },
         {
           "title": "Kalshi Promo Code ROCKY: Extended $55 bonus for 76ers vs. Lakers on Christmas Day",
@@ -456,14 +588,14 @@
           "url": "https://www.rockytopinsider.com/2026/12/25/kalshi-promo-code-rocky-55-bonus-76ers-lakers-christmas-day/"
         },
         {
-          "title": "Polymarket Sign-Up Bonus Code SBWIRE | Get $70 for NFL, College Bowls, Politics",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/sports/2026/12/26/polymarket-sign-up-promo-sbwire-dec-26/89936398007/"
+          "title": "Polymarket unlocks new $70 Promo Code “OREGON” for Nuggets-Warriors on Christmas night",
+          "source": "OregonLive.com",
+          "url": "https://www.oregonlive.com/prediction-markets/2026/12/polymarket-unlocks-free-70-bonus-for-nuggets-warriors-on-christmas-night-with-promo-code-oregon.html"
         }
       ],
       "previousRank": 4,
-      "rankChange": 0,
-      "trendStatus": "Stable",
+      "rankChange": -4,
+      "trendStatus": "Falling",
       "previousTraffic": "100+",
       "previousTrafficValue": 100
     },
@@ -471,7 +603,7 @@
       "title": "tottenham vs afc bournemouth standings",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 5,
+      "rank": 9,
       "traffic": "10000+",
       "trafficValue": 10000,
       "publishedAt": "Sat, 26 Dec 2026 09:10:00 -0800",
@@ -479,14 +611,14 @@
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Spurs 1-0 Bournemouth (Dec 26, 2026) Game Analysis",
-          "source": "ESPN",
-          "url": "https://www.espn.com/soccer/report/_/gameId/401878731"
+          "title": "Maddison seals Spurs win to extend Bournemouth's barren streak",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cm3vvkx4l22xt"
         },
         {
-          "title": "Tottenham Hotspur 1-0 Bournemouth: no Cherry on top as Spurs edge tight encounter",
-          "source": "Cartilage Free Captain",
-          "url": "https://cartilagefreecaptain.sbnation.com/tottenham-hotspur-match-reports/75608/tottenham-hotspur-1-0-bournemouth-no-cherry-on-top-as-spurs-edge-tight-encounter"
+          "title": "Tottenham 1 Bournemouth 0: Just how important is Maddison? Do Spurs need to sign a striker in January? - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7884597/2026/12/26/tottenham-bournemouth-result-win-maddison-goal-talking-points/"
         },
         {
           "title": "Spurs vs Bournemouth LIVE! Premier League match updates, team news and score",
@@ -494,17 +626,17 @@
           "url": "https://www.skysports.com/football/live-blog/13623743/spurs-vs-bournemouth-live-premier-league-match-updates-team-news-and-score"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 5,
+      "rankChange": -4,
+      "trendStatus": "Falling",
+      "previousTraffic": "10000+",
+      "previousTrafficValue": 10000
     },
     {
       "title": "hull vs liverpool",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 6,
+      "rank": 10,
       "traffic": "20000+",
       "trafficValue": 20000,
       "publishedAt": "Sat, 26 Dec 2026 08:40:00 -0800",
@@ -517,153 +649,21 @@
           "url": "https://www.bbc.com/sport/football/live/cw33gzx0yv51t"
         },
         {
-          "title": "Hull City 1-1 Liverpool: Tigers extend unbeaten home run following controversial equaliser",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/13626791/hull-city-x-x-liverpool"
-        },
-        {
           "title": "Team news: Confirmed Liverpool line-up v Hull City",
           "source": "Liverpool FC",
           "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-hull-city"
-        }
-      ],
-      "previousRank": 5,
-      "rankChange": -1,
-      "trendStatus": "Stable",
-      "previousTraffic": "20000+",
-      "previousTrafficValue": 20000
-    },
-    {
-      "title": "sa-w vs indw",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 08:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Kayla Reyneke, Eliz-Mari Marx ruled out of India T20Is",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141423/kayla-reyneke-eliz-mari-marx-ruled-out-of-india-t20is-cricbuzzcom"
         },
         {
-          "title": "South Africa bank on T20I pedigree to challenge strong India",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-preview"
-        },
-        {
-          "title": "India shape dynamic squad for Champions Trophy quest",
-          "source": "ICC",
-          "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/india-shape-dynamic-squad-for-champions-trophy-quest"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "south africa vs india",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 8,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Sat, 26 Dec 2026 08:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Kayla Reyneke, Eliz-Mari Marx ruled out of India T20Is",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141423/kayla-reyneke-eliz-mari-marx-ruled-out-of-india-t20is-cricbuzzcom"
-        },
-        {
-          "title": "South Africa bank on T20I pedigree to challenge strong India",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-preview"
-        },
-        {
-          "title": "India shape dynamic squad for Champions Trophy quest",
-          "source": "ICC",
-          "url": "https://www.icc-cricket.com/tournaments/icc-women-s-champions-trophy-2027/news/india-shape-dynamic-squad-for-champions-trophy-quest"
+          "title": "Hull City 1-1 Liverpool: Tigers extend unbeaten home run following controversial equaliser",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13626791/hull-city-x-x-liverpool"
         }
       ],
       "previousRank": 6,
-      "rankChange": -2,
+      "rankChange": -4,
       "trendStatus": "Falling",
-      "previousTraffic": "10000+",
-      "previousTrafficValue": 10000
-    },
-    {
-      "title": "ডাকাতি",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Sat, 26 Dec 2026 07:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "পিস্তল ঠেকিয়ে ১০৫ ভরি সোনা লুট, ফেরত দিয়ে ডাকাত বললেন রাস্তায় কুড়িয়ে পেয়েছেন",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/crime/x49sfeo9g8"
-        },
-        {
-          "title": "তাঁতীবাজারে দিন-দুপুরে সোনা ও রুপা লুট, ১০৩ ভরি সোনাসহ কর্মচারী গ্রেপ্তার",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/nbme881m5h"
-        },
-        {
-          "title": "তাঁতীবাজারে স্বর্ণের কারখানায় ডাকাতি, স্বর্ণ লুটের অভিযোগ",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828259/%E0%A6%A4%E0%A6%BE%E0%A6%81%E0%A6%A4%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%96%E0%A6%BE%E0%A6%A8%E0%A6%BE%E0%A7%9F-%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%B2%E0%A7%81%E0%A6%9F%E0%A7%87%E0%A6%B0"
-        }
-      ],
-      "previousRank": 7,
-      "rankChange": -2,
-      "trendStatus": "Falling",
-      "previousTraffic": "500+",
-      "previousTrafficValue": 500
-    },
-    {
-      "title": "wolves vs swansea",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Sat, 26 Dec 2026 07:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Wolves v Swansea City Bet Builder: Lopez can help land 12/1 Bet Builder",
-          "source": "news.bet365.com",
-          "url": "https://news.bet365.com/en-gb/article/football-wolves-swansea-city-bet-builder-tips/2026122312461953510"
-        },
-        {
-          "title": "Togetherness is in our city - Swansea's Alexandersson",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/soccer/articles/togetherness-city-swanseas-alexandersson-182357014.html"
-        },
-        {
-          "title": "Peixoto | 'I felt the team had too many emotions' | Men's First-Team | Latest News",
-          "source": "Wolverhampton Wanderers FC",
-          "url": "https://www.wolves.co.uk/news/mens-first-team/20261226-peixoto-i-felt-the-team-had-too-many-emotions/?isnative=true"
-        }
-      ],
-      "previousRank": 8,
-      "rankChange": -2,
-      "trendStatus": "Falling",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
+      "previousTraffic": "20000+",
+      "previousTrafficValue": 20000
     }
   ]
 }
