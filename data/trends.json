@@ -1,233 +1,35 @@
 {
-  "updatedAt": "2026-12-28T14:43:23.587774+00:00",
+  "updatedAt": "2026-12-28T23:58:45.416496+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 29,
   "feedErrors": [],
   "trends": [
     {
-      "title": "tgl broadcast error charlie woods",
+      "title": "grand theft auto",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 06:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "ESPN wrongfully identifies Charlie Woods during Tiger Woods' TGL return: 'That's not me'",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/outkick-sports/espn-wrongfully-identifies-charlie-woods-tiger-woods-tgl-return-thats-not-me"
-        },
-        {
-          "title": "ESPN mistakes random TGL fan for Tiger Woods' son Charlie in embarrassing moment",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/the-mirror-us-1900780/5094233517395-espn-mistakes-random-tgl-fan-for-tiger-woods-son-charlie-in-embarrassing-moment"
-        },
-        {
-          "title": "ESPN makes embarrassing Charlie Woods mistake during Tiger Woods' TGL return",
-          "source": "Golfmagic",
-          "url": "https://www.golfmagic.com/tour/tgl/espn-makes-embarrassing-charlie-woods-mistake-during-tiger-woods-tgl-return"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "duke blue devils rankings projection",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 06:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Breaking down the 2026-27 AP Top 25 men's basketball poll for Week 7",
-          "source": "ESPN",
-          "url": "https://www.espn.com/mens-college-basketball/story/_/id/50848650/ap-mens-top-25-poll-reaction-week-7"
-        },
-        {
-          "title": "College basketball rankings predictions: Duke jumps back into top 5",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/sports/ncaab/2026/12/28/college-basketball-rankings-top-25-poll-prediction-duke-back-in-top-5/93388781007/"
-        },
-        {
-          "title": "AP Top 25: Illinois holds at No. 1, red-hot Kentucky returns to men’s college basketball rankings",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7880669/2026/12/21/ap-college-basketball-top-25-illinois-lsu-virginia/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "white house",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 06:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Nearly Everything Trump Touched This Year Failed",
-          "source": "The Atlantic",
-          "url": "https://www.theatlantic.com/politics/2026/12/trump-iran-failures/689865/"
-        },
-        {
-          "title": "Key 2026 White House moments: staff shakeups, foreign policy reset and crushing midterms mark whirlwind year",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/politics/key-2026-white-house-moments-staff-shakeups-foreign-policy-reset-crushing-midterms-mark-whirlwind-year"
-        },
-        {
-          "title": "Donald Trump Finally Paid for His Sins in 2026",
-          "source": "New York Magazine",
-          "url": "https://nymag.com/intelligencer/article/donald-trump-finally-paid-for-his-sins-in-2026.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "usar stock",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 06:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "USAR at $5.82, half size until the range narrows",
-          "source": "Quantisnow",
-          "url": "https://www.quantisnow.com/desk/natalia-petrova/natalia-usar-at-5-82-half-size-until-the-range-2026-12-28"
-        },
-        {
-          "title": "MP Materials vs. USA Rare Earth: Which Rare Earth Stock Is the Better Buy in 2027?",
-          "source": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-vs-usa-rare-132801630.html"
-        },
-        {
-          "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "gustavo petro",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 06:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Pacto Histórico reacciona al ataque de EE. UU. contra Cuba y lanza cinco exigencias: hizo llamado al Gobierno De La Espriella",
-          "source": "Revista Semana",
-          "url": "https://www.semana.com/politica/articulo/pacto-historico-reacciona-al-ataque-de-ee-uu-contra-cuba-y-lanza-cinco-exigencias-hizo-llamado-al-gobierno-de-la-espriella/202631/"
-        },
-        {
-          "title": "Gustavo Petro pide a México establecer un «puente aéreo humanitario» para mandar alimentos y paneles...",
-          "source": "CiberCuba",
-          "url": "https://www.cibercuba.com/noticias/2026-12-27-u1-e208512-s27061-nid349301-gustavo-petro-pide-mexico-establecer-puente-aereo"
-        },
-        {
-          "title": "Expresidentes colombianos creen que EE. UU. rompió el derecho internacional",
-          "source": "Prensa Libre",
-          "url": "https://www.prensalibre.com/ahora/internacional/expresidentes-colombianos-creen-que-ee-uu-rompio-el-derecho-internacional-al-atacar-cuba/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "when does the stock market open",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 06:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Here's How the Christmas Holiday Will Affect Wall Street's 23/5 Trading Hours",
-          "source": "Barchart.com",
-          "url": "https://www.barchart.com/story/news/9412087/here-s-how-the-christmas-holiday-will-affect-wall-street-s-23-5-trading-hours"
-        },
-        {
-          "title": "Heads up: Which markets are closed over the Christmas holidays?",
-          "source": "investingLive",
-          "url": "https://investinglive.com/news/heads-up-which-markets-are-closed-over-the-christmas-holidays/"
-        },
-        {
-          "title": "Markets are closed for Christmas| Market Minute",
-          "source": "Brownfield Ag News",
-          "url": "https://brownfieldagnews.com/news/markets-are-closed-for-christmas-market-minute-2/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "joe craddock",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Mon, 28 Dec 2026 06:10:00 -0800",
+      "publishedAt": "Mon, 28 Dec 2026 15:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Wake Forest targeting Florida's Joe Craddock as next OC",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/wake-forest-targeting-floridas-joe-140326594.html"
+          "title": "The Group Representing 38,000 ER Doctors Told Rockstar 'This Is Not A Game' And Wants Violence Out Of 'GTA 6' Hospitals",
+          "source": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/group-representing-38-000-er-025808918.html"
         },
         {
-          "title": "Joe Craddock Named Wake Forest Offensive Coordinator",
-          "source": "Wake Forest University Athletics",
-          "url": "https://godeacs.com/news/2026/12/28/football-joe-craddock-named-wake-forest-offensive-coordinator"
+          "title": "One of GTA 6's best missions is getting backlash from doctors IRL",
+          "source": "Polygon.com",
+          "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/"
         },
         {
-          "title": "Wake Forest hires UF's Joe Craddock as OC",
-          "source": "On3",
-          "url": "https://www.on3.com/teams/florida-gators/news/wake-forest-hires-ufs-joe-craddock-as-oc/"
+          "title": "Grand Theft Auto VI: Emergency physicians urge Rockstar Games to ban hospital violence",
+          "source": "FOX 13 Tampa Bay",
+          "url": "https://www.fox13news.com/news/grand-theft-auto-vi-emergency-physicians-urge-rockstar-games-ban-hospital-violence"
         }
       ],
       "previousRank": null,
@@ -237,30 +39,212 @@
       "previousTrafficValue": null
     },
     {
-      "title": "2026",
+      "title": "2027 haircut trends",
+      "region": "Global",
+      "geo": "US",
+      "rank": 2,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Mon, 28 Dec 2026 15:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "The 7 Haircut Trends That’ll Be Everywhere in 2027",
+          "source": "Vogue",
+          "url": "https://www.vogue.com/article/2027-haircut-trends"
+        },
+        {
+          "title": "Experts Have Confirmed—These 6 Hair Trends Will Be Most Requested in Salons in 2027",
+          "source": "Who What Wear",
+          "url": "https://www.whowhatwear.com/beauty/hair/hair-trends-2027"
+        },
+        {
+          "title": "From Shadow Blonde To Moody Berry: 8 Hair Colour Trends Set To Take Over In 2027",
+          "source": "British Vogue",
+          "url": "https://www.vogue.co.uk/article/hair-colour-trends-2027"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "when is super bowl 2027",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Mon, 28 Dec 2026 15:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "pelicans vs raptors",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Mon, 28 Dec 2026 15:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "New Orleans Pelicans vs Toronto Raptors Prediction, Picks & Odds | NBA Monday",
+          "source": "Sportsgambler",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/new-orleans-pelicans-vs-toronto-raptors-prediction-odds-6020029/"
+        },
+        {
+          "title": "Pelicans vs Raptors Prediction, Picks & Best Bet for Tonight's NBA Game",
+          "source": "Covers.com",
+          "url": "https://www.covers.com/nba/pelicans-vs-raptors-prediction-picks-dec-28-2026"
+        },
+        {
+          "title": "4 Keys to Raptors Bouncing Back versus Pelicans",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/4-keys-raptors-bouncing-back-140005140.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "retirement",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Mon, 28 Dec 2026 15:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law"
+        },
+        {
+          "title": "President Trump Signs Bill for Combat Veterans",
+          "source": "C-SPAN",
+          "url": "https://www.c-span.org/event/white-house-event/president-trump-signs-bill-for-combat-veterans/450797"
+        },
+        {
+          "title": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
+          "source": "AP News",
+          "url": "https://apnews.com/article/trump-veterans-benefits-bill-signing-fe0b235024027e428f60084801b48a60"
+        }
+      ],
+      "previousRank": 1,
+      "rankChange": -4,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
+    },
+    {
+      "title": "lions injury report",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 28 Dec 2026 15:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "First-place Giants will be without Deonte Banks, Paulson Adebo against Lions",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50886865/giants-banks-adebo-lions-mnf"
+        },
+        {
+          "title": "Lions vs. Giants injury report: Amon-Ra St. Brown questionable, Giants without both starting cornerbacks",
+          "source": "Lyndy's Sports Annuals",
+          "url": "https://lindyssports.com/nfl/detroit-lions/lions-vs-giants-injury-report-amon-ra-st-brown-questionable-giants-without-both-starting-cornerbacks"
+        },
+        {
+          "title": "Giants-Lions final injury report: Colton Hood’s time is now at cornerback",
+          "source": "Big Blue View",
+          "url": "https://www.bigblueview.com/new-york-giants-injuries/185375/final-injury-report-amon-ra-st-brown-paulson-adebo-tae-banks-greg-newsome-colton-hood"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "wcco on-air staff exits",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 28 Dec 2026 15:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "WCCO reveals 9 more departures, including anchors, reporters and meteorologists",
+          "source": "Bring Me The News",
+          "url": "https://bringmethenews.com/minnesota-lifestyle/wcco-reveals-9-more-departures-including-anchors-reporters-and-meteorologists"
+        },
+        {
+          "title": "WCCO celebrates the careers and contributions of our journalists moving on in 2027",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/minnesota/news/wcco-celebrates-careers-journalists-moving-on-2027/"
+        },
+        {
+          "title": "Nine more on-air staffers, including three longtimers, depart WCCO-TV",
+          "source": "Pioneer Press",
+          "url": "https://www.twincities.com/2026/12/28/wcco-tv-more-departures/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "knicks pelicans trade talks",
       "region": "Global",
       "geo": "US",
       "rank": 8,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 06:10:00 -0800",
+      "publishedAt": "Mon, 28 Dec 2026 15:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html"
+          "title": "Knicks in serious trade talks for Pelicans center, potential package revealed",
+          "source": "BasketNews.com",
+          "url": "https://basketnews.com/news-262010-knicks-pelicans-yves-missi-miles-mcbride-trade-talks.html"
         },
         {
-          "title": "What Do 2026’s Biggest Tech Acquisitions Tell Founders About Who’s Buying?",
-          "source": "TechRound",
-          "url": "https://techround.co.uk/?post_type=post&p=166535"
+          "title": "Fans React to Knicks, Pelicans Miles McBride Trade Idea Involving Former First-Round Pick",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/fans-react-knicks-pelicans-miles-215911525.html"
         },
         {
-          "title": "10 Tech Deals That Would Have Been Unthinkable Before 2026",
-          "source": "Forbes",
-          "url": "https://www.forbes.com/sites/janakirammsv/2026/12/28/10-tech-deals-that-would-have-been-unthinkable-before-2026/"
+          "title": "Knicks should avoid Yves Missi as he's too similar to Andre Drummond",
+          "source": "Daily Knicks",
+          "url": "https://dailyknicks.com/knicks-avoid-yves-missi-similar-andre-drummond"
         }
       ],
       "previousRank": null,
@@ -270,30 +254,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "manuel cuesta morúa",
+      "title": "eagles coach leaves late season",
       "region": "Global",
       "geo": "US",
       "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 06:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 28 Dec 2026 15:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "El régimen cubano detiene en La Habana al líder disidente Manuel Cuesta Morúa",
-          "source": "El Mundo",
-          "url": "https://www.elmundo.es/internacional/2026/12/28/6b32414fe85ecef33b8b4583.html"
+          "title": "Another Eagles assistant coach reportedly leaving Philly",
+          "source": "Bleeding Green Nation",
+          "url": "https://www.bleedinggreennation.com/news/195494/another-eagles-assistant-coach-reportedly-leaving-philly"
         },
         {
-          "title": "La dictadura cubana detuvo al opositor Manuel Cuesta Morúa después del operativo de EEUU en La Habana",
-          "source": "Infobae",
-          "url": "https://www.infobae.com/cuba/2026/12/28/la-dictadura-cubana-detuvo-al-opositor-manuel-cuesta-morua-despues-del-operativo-de-eeuu-en-la-habana/"
+          "title": "Lance Taylor pulls from NFL to upgrade Maryland football's struggling unit",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/maryland/article/lance-taylor-pulls-from-nfl-to-upgrade-maryland-footballs-struggling-unit-294887974/"
         },
         {
-          "title": "Régimen cubano detiene a líder opositor tras ataque de precisión de EEUU contra Cuba",
-          "source": "Diario Las Américas",
-          "url": "https://www.diariolasamericas.com/america-latina/regimen-cubano-detiene-lider-opositor-ataque-precision-eeuu-contra-cuba-n5407396"
+          "title": "Eagles assistant reportedly leaving for job at Maryland",
+          "source": "NBC Sports Philadelphia",
+          "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-assistant-greg-austin-reportedly-leaving-for-job-at-maryland/776976/"
         }
       ],
       "previousRank": null,
@@ -303,30 +287,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "seth rollins",
+      "title": "riley burruss",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 28 Dec 2026 05:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 28 Dec 2026 15:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "\"You make it seem like they had full-blown s*x on TV” - WWE legend reacts to controversial moment",
-          "source": "Sportskeeda",
-          "url": "https://www.sportskeeda.com/wwe/news-you-make-seem-like-full-blown-s-x-tv-wwe-legend-reacts-controversial-moment"
+          "title": "Riley Reveals Emotional New Insight Into Her Family's Dynamic After Kandi & Todd's Divorce",
+          "source": "Bravo",
+          "url": "https://www.bravotv.com/the-daily-dish/riley-burruss-family-dynamic-update-kandi-todd-divorce-holidays-december-2026"
         },
         {
-          "title": "D-Von Dudley Shuts Down Claims CM Punk and Seth Rollins’ Kiss Was Inappropriate",
-          "source": "Ringside News",
-          "url": "https://www.ringsidenews.com/d-von-dudley-shuts-down-claims-cm-punk-seth-rollins-kiss-inappropriate/"
+          "title": "Aww! #JadaWallace and #RoyaltyBrown with the link up 💗! (📸: @gettyimages) ✍🏾: #TSRStaffST",
+          "source": "Instagram",
+          "url": "https://www.instagram.com/reel/DhcFgaPSrNg/"
         },
         {
-          "title": "Natalya Says She Was 'As Shocked As Anyone' By CM Punk And Seth Rollins' Kiss After WWE Wrestlepalooza Went Off Air",
-          "source": "www.mcgoo.com.au",
-          "url": "https://www.mcgoo.com.au/natalya-says-she-was-as-shocked-as-anyone-by-cm-punk-and-seth-rollins-kiss-after-wwe-wrestlepalooza-went-off-air/"
+          "title": "Kandi Burruss’ Daughter Says She Wasn’t Invited to Christmas With Her Siblings. Her Stepsister Brings Up a Text",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kandi-burruss-daughter-says-she-213036781.html"
         }
       ],
       "previousRank": null,
@@ -336,30 +320,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "শিক্ষার্থী",
+      "title": "goldbet",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 28 Dec 2026 06:30:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Mon, 28 Dec 2026 14:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "প্রাথমিক বৃত্তির বাংলা পরীক্ষার প্রশ্ন দেখুন",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/see-the-bengali-exam-questions-for-the-primary-level-scholarship-394978"
+          "title": "\"È il punto della partita!\": Musetti ipnotizza Alcaraz e vince lo scambio così",
+          "source": "La Gazzetta dello Sport",
+          "url": "https://video.gazzetta.it/video-musetti-alcaraz-six-kings-slam-punto-assurdo-di-lorenzo/a4300332-5ac7-4096-8cf1-7662e31b3xlk"
         },
         {
-          "title": "প্রাথমিক বৃত্তি পরীক্ষা–২০২৬। ইংরেজি—Wh Question পরীক্ষায় থাকবে ১০টি, নম্বর থাকবে ৫",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/education/examination/ke1qdabt2z"
+          "title": "Assurdi fischi a Carlos Alcaraz a Riad: chi lo ha fatto non ha capito niente",
+          "source": "Fanpage",
+          "url": "https://www.fanpage.it/sport/tennis/assurdi-fischi-a-carlos-alcaraz-a-riad-chi-lo-ha-fatto-non-ha-capito-niente/"
         },
         {
-          "title": "পাঠদানের অনুমতির জটিলতায় প্রাথমিক বৃত্তি পরীক্ষা থেকে বঞ্চিত প্রায় ২ লাখ শিক্ষার্থী",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828454/%E0%A6%AA%E0%A6%BE%E0%A6%A0%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AE%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%9C%E0%A6%9F%E0%A6%BF%E0%A6%B2%E0%A6%A4%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A5%E0%A6%AE%E0%A6%BF%E0%A6%95-%E0%A6%AC%E0%A7%83%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%AA%E0%A6%B0%E0%A7%80%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE"
+          "title": "Lorenzo Musetti verso la finale del Six Kings Slam: “Con Djokovic sarà difficile, dovrò sfruttare le mie opportunità”",
+          "source": "OA Sport",
+          "url": "https://www.oasport.it/2026/12/lorenzo-musetti-verso-la-finale-del-six-kings-slam-con-djokovic-sara-difficile-dovro-sfruttare-le-mie-opportunita/"
         }
       ],
       "previousRank": null,
@@ -369,30 +353,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "d3 trophy live score",
+      "title": "oppo reno 17 5g",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 28 Dec 2026 06:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 28 Dec 2026 12:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Spectators show up, entertainment doesn’t",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/sports/cricket/news/spectators-show-entertainment-doesnt-4369481"
+          "title": "OPPO Reno17 battery stays at 8,000mAh in Indonesia",
+          "source": "Techish Kenya",
+          "url": "https://tech-ish.com/2026/12/27/oppo-reno17-8000mah-battery-outside-china/"
         },
         {
-          "title": "Afif, Sofor star as Blue Star thrash Walton by 47 runs",
-          "source": "Cricfrenzy",
-          "url": "https://cricfrenzy.com/en/news/FRxlOSkVeQ"
+          "title": "OPPO Reno 17 F launched in Indonesia with Dimensity 7360 Max, 50MP cameras, and 7,000mAh battery",
+          "source": "91Mobiles",
+          "url": "https://www.91mobiles.com/hub/oppo-reno-17-f-launched-indonesia-price-specifications/"
         },
         {
-          "title": "Blue Star begin D3 campaign with big win over Walton",
-          "source": "Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/sports/460507"
+          "title": "Oppo's Reno17 F is a familiar phone with a fresh coat of paint - GSMArena.com news",
+          "source": "GSMArena.com",
+          "url": "https://www.gsmarena.com/oppos_reno17_f_is_a_familiar_phone_with_a_fresh_coat_of_paint-news-76055.php"
         }
       ],
       "previousRank": null,
@@ -402,30 +386,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "aiden markram",
+      "title": "porto vs nacional",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 28 Dec 2026 06:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 28 Dec 2026 12:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Markram issues apology after accidentally hitting fan with bat",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/eng-vs-sa-2nd-test-markram-issues-apology-after-accidentally-hitting-fan-with-bat-1568558"
+          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding"
         },
         {
-          "title": "South Africa apology after Markram's bat hits fan",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/cricket/articles/cq233ngvy10go"
+          "title": "Licensable picture: Protest in solidarity with Cuba in Istanbul",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/protest-in-solidarity-with-cuba-in-istanbul/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMjRIUEFFT1ZKTA"
         },
         {
-          "title": "Markram faces possible ICC action after throwing bat in frustration",
-          "source": "en.bd-pratidin.com",
-          "url": "https://en.bd-pratidin.com/sports/2026/12/28/75413"
+          "title": "Paraguay expands Concepción aid as pumping-station repairs await lower river levels",
+          "source": "www.razonysaber.com",
+          "url": "https://www.razonysaber.com/en/2026/paraguay/paraguay-concepcion-itaipu-flood-aid-pumping-stations-december-28-2026/"
         }
       ],
       "previousRank": null,
@@ -435,30 +419,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বাবর আজম",
+      "title": "iqoo 16r 5g",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 28 Dec 2026 05:50:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Mon, 28 Dec 2026 10:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "সেঞ্চুরি খরা কাটালেন বাবর",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/cricket/zd6zkbxsvi"
+          "title": "iQOO 16R tipped for 9,100mAh battery, up from 15R's 7,600mAh",
+          "source": "Techish Kenya",
+          "url": "https://tech-ish.com/2026/12/27/iqoo-16r-9100mah-battery-leak/"
         },
         {
-          "title": "Shreyas Iyer Breaks Babar Azam Record: ফের বেইজ্জত পাকিস্তান! বাবর আজমের রেকর্ড ভেঙে নতুন নজির শ্রেয়সের",
-          "source": "Indian Express Bengali",
-          "url": "https://bengali.indianexpress.com/sports/shreyas-iyer-breaks-babar-azam-record-most-t20-runs-asian-captain-2026-12954447"
+          "title": "Flagship Snapdragon phone with 8,300 mAh battery, up to 16 GB RAM and 512 GB storage reaches more markets",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/Flagship-Snapdragon-phone-with-8-300-mAh-battery-up-to-16-GB-RAM-and-512-GB-storage-reaches-more-markets.1488819.0.html"
         },
         {
-          "title": "Shreyas Iyer: মাত্র ৭ মাস! এই অল্প সময়েই সূর্যকুমার যাদবের রেকর্ড ভেঙে দিলেন অধিনায়ক শ্রেয়স আইয়ার",
-          "source": "Bangla Hunt",
-          "url": "https://banglahunt.com/sports-shreyas-iyer-overtakes-suryakumar-yadav-as-indian-cricket-team-captain-with-2nd-most-whitewash-rd/"
+          "title": "iQOO 16 and iQOO 16s to Get OriginOS 7, Up to 8,100mAh Battery, and 7 Years of Security Updates",
+          "source": "Gadget Bridge",
+          "url": "https://www.gadgetbridge.com/iqoo-16-and-iqoo-16s-to-get-originos-7-up-to-8100mah-battery-and-7-years-of-security-updates/"
         }
       ],
       "previousRank": null,
@@ -468,30 +452,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "south africa national cricket team vs england cricket team",
+      "title": "marítimo vs braga",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Mon, 28 Dec 2026 05:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Mon, 28 Dec 2026 10:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "South Africa vs England LIVE: Second Test, day three, Centurion - cricket score & updates",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/cricket/live/c802nkx3ng5t"
+          "title": "'Roupa velha' do Natal foi prato favorito de Gabi... golo (crónica)",
+          "source": "A Bola",
+          "url": "https://www.abola.pt/noticias/roupa-velha-do-natal-foi-prato-favorito-de-gabi-golo-cronica-2026122820434192407"
         },
         {
-          "title": "South Africa v England: second men’s cricket Test, day three – live",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/sport/live/2026/dec/28/south-africa-v-england-second-mens-cricket-test-day-three-live?page=with:block-6b326ed08f0850f334e66d32"
+          "title": "João Pereira reconhece quebra do Marítimo na segunda parte",
+          "source": "dnoticias.pt",
+          "url": "https://www.dnoticias.pt/2026/12/28/517708-joao-pereira-reconhece-quebra-do-maritimo-na-segunda-parte/"
         },
         {
-          "title": "Atkinson reveals his true character to save England from themselves",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/eng-vs-sa-2nd-test-atkinson-reveals-his-true-character-to-save-england-from-themselves-1568568"
+          "title": "Franclim Carvalho: \"Falta-nos mais consistência num nível acima, vamos ter de chegar a esse ponto\"",
+          "source": "O MINHO",
+          "url": "https://ominho.pt/franclim-carvalho-falta-nos-mais-consistencia-num-nivel-acima-vamos-ter-de-chegar-a-esse-ponto/"
         }
       ],
       "previousRank": null,
@@ -501,30 +485,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "মৃত্যুবার্ষিকী",
+      "title": "mashrafe bin mortaza",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 28 Dec 2026 05:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 28 Dec 2026 09:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "প্রধানমন্ত্রীর সঙ্গে ৫ বিদেশি মন্ত্রীর সাক্ষাৎ",
+          "title": "Mashrafe Mortaza arrested by Dhaka police",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/story/mashrafe-mortaza-arrested-by-dhaka-police-1568688"
+        },
+        {
+          "title": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-news/141457/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka"
+        },
+        {
+          "title": "DB chief alleges Mashrafe travelled to Gopalganj to carry out ‘terrorist activities’",
           "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/8qzmz9f836"
-        },
-        {
-          "title": "খালেদা জিয়ার স্মরণে নাগরিক স্মরণসভা কাল, উপস্থিত থাকবেন প্রধানমন্ত্রী",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/politics/m0mrdmsblz"
-        },
-        {
-          "title": "সিআইটিএফ পরিদর্শনে ইসরাফিল খসরু",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/daily-chittagong/news/bd/1702467.details"
+          "url": "https://bdnews24.com/bangladesh/mlq5ihe4dv"
         }
       ],
       "previousRank": null,
@@ -534,30 +518,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "জাতীয় সংসদের স্পিকার",
+      "title": "dulquer salmaan aakasamlo oka tara",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 05:20:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Mon, 28 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ভারতকে বাংলাদেশ দখল করে ক্ষমতায় বসানোর অনুরোধ করছেন সাবেক মন্ত্রী-এমপিরা: স্পিকার",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/politics/0ui5o7pb38"
+          "title": "Dulquer Salmaan’s new film wins hearts",
+          "source": "Daily Observer",
+          "url": "https://observerbd.com/news/616321"
         },
         {
-          "title": "জাতীয় সংসদের কার্যক্রম সম্পর্কে সাংবাদিকদের জ্ঞান বাড়ানোর আহ্বান স্পিকারের",
-          "source": "Bangladesh Sangbad Sangstha (BSS)",
-          "url": "https://www.bssnews.net/bangla/news-flash/374011"
+          "title": "Aakasamlo Oka Tara Review: A space dream, an understanding husband and a melodramatic story full of heart",
+          "source": "India TV News",
+          "url": "https://www.indiatvnews.com/entertainment/regional-cinema/aakasamlo-oka-tara-a-space-dream-an-understanding-husband-and-a-melodramatic-story-full-of-heart-2026-12-26-1062928"
         },
         {
-          "title": "অনুশোচনা নেই, উল্টো ভারতকে দেশ দখলের আহ্বান: আ.লীগ নেতাদের নিয়ে স্পিকার",
-          "source": "দৈনিক ইনকিলাব",
-          "url": "https://dailyinqilab.com/national/news/979950"
+          "title": "Aakasamlo Oka Tara | Song - Manasse Manasse",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/videos/entertainment/music/malayalam/aakasamlo-oka-tara-song-manasse-manasse/videoshow/136950845.cms"
         }
       ],
       "previousRank": null,
@@ -567,30 +551,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "wiaan mulder",
+      "title": "tuition teacher",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 05:20:00 -0800",
+      "publishedAt": "Mon, 28 Dec 2026 09:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Root channels Tendulkar and memories of grandad in emotional century",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/joe-root-channels-sachin-tendulkar-and-memories-of-grandad-in-century-1567727"
+          "title": "The promise Cikgu Haq kept after the 2004 tsunami",
+          "source": "Free Malaysia Today",
+          "url": "https://www.freemalaysiatoday.com/category/leisure/2026/12/26/the-promise-cikgu-haq-kept-after-the-2004-tsunami"
         },
         {
-          "title": "South Africa vs England: Stephen Fleming era starts with statement win for tourists in first Test",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/cricket/articles/cw055jgm3dn2o"
+          "title": "PJ Muslim Tuition Teacher Keeps 2004 Boxing Day Tsunami Promise",
+          "source": "TRP | The Rakyat Post",
+          "url": "https://www.therakyatpost.com/living/2026/12/26/pj-muslim-tuition-teacher-keeps-2004-boxing-day-tsunami-promise/"
         },
         {
-          "title": "Michael Jordan's daughter announces engagement to partner Kimmy after she divorced former NBA player",
-          "source": "Daily Mail",
-          "url": "https://www.dailymail.com/sport/nba/article-16391357/michael-jordan-daughter-engagement-kimmy.html"
+          "title": "Cabin crew industrial action: SriLankan Airlines issues clarification",
+          "source": "Newswire",
+          "url": "https://www.newswire.lk/2026/12/28/cabin-crew-industrial-action-srilankan-airlines-issues-clarification/"
         }
       ],
       "previousRank": null,
@@ -600,30 +584,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "brisbane heat vs adelaide strikers standings",
+      "title": "উপবৃত্তি",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Mon, 28 Dec 2026 04:10:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Mon, 28 Dec 2026 09:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Big Bash League 2026-27 Match 15 - Brisbane Heat vs Adelaide Strikers – Cricket Match Predictions: December 28th",
-          "source": "Cricket World",
-          "url": "https://www.cricketworld.com/big-bash-league-2026-27-match-15-brisbane-heat-vs-adelaide-strikers-cricket-match-predictions-december-28th/114994.htm"
+          "title": "উপবৃত্তি পাচ্ছে ৬২ লাখ ৭৪ হাজার শিক্ষার্থী, বিতরণ হবে ১১৪৯ কোটি টাকা",
+          "source": "The Daily Campus",
+          "url": "https://thedailycampus.com/education-ministry/289496"
         },
         {
-          "title": "Curran holds nerve in final-ball thriller at Gabba",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141455/curran-holds-nerve-in-final-ball-thriller-at-gabba"
+          "title": "'শিক্ষা মন্ত্রণালয়ের কার্যক্রম ব্যাপকভাবে এগিয়ে চলছে, আরো ইনোভেটিভ কাজ করা হবে'",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/the-ministry-of-educations-activities-are-progressing-significantly-and-further-innovative-initiatives-will-be-undertaken-393962"
         },
         {
-          "title": "Big Bash League 2026-27 LIVE: Brisbane Heat vs Adelaide Strikers - cricket score & commentary",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/cricket/live/c65y1l5xjk3vt"
+          "title": "পৌনে ৬৩ লাখ শিক্ষার্থী পাচ্ছে ১ হাজার ১৪৯ কোটি টাকার উপবৃত্তি",
+          "source": "The Business Standard",
+          "url": "https://www.tbsnews.net/bangla/bangladesh/news-details-584286"
         }
       ],
       "previousRank": null,
@@ -633,37 +617,37 @@
       "previousTrafficValue": null
     },
     {
-      "title": "কিউবা",
+      "title": "চীন",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 04:10:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Mon, 28 Dec 2026 08:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "কিউবায় হামলার তথ্য জানালেন ট্রাম্প",
-          "source": "BBC",
-          "url": "https://www.bbc.com/bengali/articles/c6eqq9px041zo"
+          "title": "ক্ষমতাচ্যুত শেখ হাসিনার বাংলাদেশে প্রবেশ নিয়ে প্রশ্নে কী প্রতিক্রিয়া জানাল চীন",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/asia/oif2np98y5"
         },
         {
-          "title": "কিউবায় হামলা চালাল যুক্তরাষ্ট্র",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangla/international/news-details-584061"
+          "title": "শেখ হাসিনা ইস্যুতে যা বললো চীন",
+          "source": "RTV News",
+          "url": "https://rtvonline.com/international/asia/423981"
         },
         {
-          "title": "কিউবায় মার্কিন হামলা | কিউবাতে হামলা চালিয়েছে যুক্তরাষ্ট্র",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/international/news-3994066"
+          "title": "কঠিন সিদ্ধান্তের মুখে থাকা ভারতের কাছে ঢাকার সঙ্গে সম্পর্ক স্বাভাবিক রাখাই অগ্রাধিকার: টাইমস অব ইন্ডিয়া",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/international/news/979925"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 5,
+      "rankChange": -5,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "100+",
+      "previousTrafficValue": 100
     }
   ]
 }
