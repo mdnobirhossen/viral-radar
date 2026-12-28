@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-27T23:55:56.768373+00:00",
+  "updatedAt": "2026-12-28T05:22:43.983991+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 29,
   "snapshots": [
-    {
-      "timestamp": "2026-12-21T02:06:36.734622+00:00",
-      "trends": [
-        {
-          "title": "jahmyr gibbs",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "10000+",
-          "trafficValue": 10000
-        },
-        {
-          "title": "aaron jones",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "mike tirico",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "tulsa king season 5",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "ron desantis",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "arnold schwarzenegger christmas movie",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "neuromancer apple tv",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "jordan mason",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "devin white",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "kerby joseph",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "শ্রীলঙ্কা জাতীয় ক্রিকেট দল",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "banw vs nz-w",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "শৈত্য প্রবাহ",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ব্যাংক",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "গ্লেন ফিলিপস",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "বাংলাদেশের ইউনিয়ন",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "atalanta bc vs ssc napoli standings",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "সুহানা খান",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "deportivo de la coruna vs real madrid standings",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "20000+",
-          "trafficValue": 20000
-        },
-        {
-          "title": "boca juniors",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-21T08:55:40.679516+00:00",
       "trends": [
@@ -4206,6 +4061,151 @@
           "rank": 10,
           "traffic": "1000+",
           "trafficValue": 1000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-28T05:22:43.983991+00:00",
+      "trends": [
+        {
+          "title": "내일 날씨",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "terry crews",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "nfl standings cowboys",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "20000+",
+          "trafficValue": 20000
+        },
+        {
+          "title": "jaguars nfl standings",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "50000+",
+          "trafficValue": 50000
+        },
+        {
+          "title": "lions vs giants",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "clippers",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "timberwolves vs golden state warriors",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "is amon ra playing this week",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "brook lopez",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "j.k. dobbins",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "tom blundell",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "daryl mitchell",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "হেলিকপ্টার",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "live tv",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "bbc",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "a",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "school teacher student viral video",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "imdb",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "bbc news",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "মন্ত্রিসভা",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
         }
       ]
     }
