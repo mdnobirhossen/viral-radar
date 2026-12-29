@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-29T06:55:06.145857+00:00",
+  "updatedAt": "2026-12-29T15:39:19.907673+00:00",
   "source": "Google Trends RSS",
   "total": 20,
-  "historySnapshots": 29,
+  "historySnapshots": 28,
   "feedErrors": [],
   "trends": [
     {
-      "title": "san francisco weather",
+      "title": "emilie kiser",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Mon, 28 Dec 2026 22:40:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 07:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Storm live updates: Flood Watch in effect for entire Bay Area; Blizzard Warning for Sierra Nevada",
-          "source": "ABC7 Bay Area",
-          "url": "https://abc7news.com/live-updates/bay-area-weather-live-updates-flood-watch-effect-entire-region-storm-dump-several-feet-snow-sierra-nevada/20202007/"
+          "title": "Emilie Kiser Says She Was ‘Blinded by Rage’ at Husband Brady, Considered Leaving Him After Son’s Fatal Drowning",
+          "source": "People.com",
+          "url": "https://people.com/emilie-kiser-blinded-by-rage-at-husband-brady-considered-leaving-him-after-sons-fatal-drowning-12427134"
         },
         {
-          "title": "Bay Area braces for week of damaging winds, heavy rain and more flooding",
-          "source": "NBC Bay Area",
-          "url": "https://www.nbcbayarea.com/news/local/new-bay-area-storm-series-flooding-monday-tuesday/4196329/"
+          "title": "My Year of Grieving My Son in Front of Millions",
+          "source": "The Cut",
+          "url": "https://www.thecut.com/article/emilie-kiser-grieving-son.html"
         },
         {
-          "title": "Bay Area storm updates",
-          "source": "KRON4",
-          "url": "https://www.kron4.com/weather/rain-returns-monday-ahead-of-wet-windy-week/"
+          "title": "Emilie Kiser Reveals Whether Her Family Will Keep Their Pool Nearly Two Years After Son Trigg’s Drowning Death",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/emilie-kiser-reveals-whether-her-105602430.html"
         }
       ],
       "previousRank": null,
@@ -39,269 +39,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "stable ronaldo",
+      "title": "kelly ripa",
       "region": "Global",
       "geo": "US",
       "rank": 2,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 22:30:00 -0800",
+      "publishedAt": "Tue, 29 Dec 2026 06:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "StableRonaldo announces extreme 72-hour isolation challenge to end 2026",
-          "source": "Sportskeeda",
-          "url": "https://www.sportskeeda.com/us/streamers/news-stableronaldo-announces-extreme-72-hour-isolation-challenge-end-2026"
+          "title": "Kelly Ripa Supports Lola's Upcoming London Music Show",
+          "source": "Peradaban.id",
+          "url": "https://peradaban.id/en/kelly-ripa-supports-lola-london-show"
         },
         {
-          "title": "StableRonaldo spending the rest of 2026 isolated in white room with zero human interaction",
-          "source": "Dexerto",
-          "url": "https://www.dexerto.com/twitch/stableronaldo-spending-the-rest-of-2026-isolated-in-white-room-with-zero-human-interaction-3439674/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "a24",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 28 Dec 2026 22:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
-          "source": "Polygon.com",
-          "url": "https://www.polygon.com/spring-breakers-gta-6-a24-free-pluto-tv/"
+          "title": "Kelly Ripa Supports Lola's London Music Show",
+          "source": "BeritaJejaring.co.id",
+          "url": "https://beritajejaring.co.id/en/kelly-ripa-supports-lola-london-show"
         },
         {
-          "title": "A24’s R-Rated Florida Crime Thriller Is Practically GTA 6, and It Streams Free",
-          "source": "eGamers.io",
-          "url": "https://egamers.io/a24s-r-rated-florida-crime-thriller-is-practically-gta-6-and-it-streams-free/"
-        },
-        {
-          "title": "A24’s R-Rated Florida Crime Thriller Is Basically GTA 6, and It’s Free to Stream",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/a24-r-rated-florida-crime-230017120.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "weather san diego",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 22:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "El Niño Could Bring Heavy Rain, Flooding to San Diego County",
-          "source": "San Diego County News Center",
-          "url": "https://www.countynewscenter.com/el-nino-could-bring-heavy-rain-flooding-to-san-diego-county/"
-        },
-        {
-          "title": "NWS San Diego & City's Office of Emergency Services discuss the impact of upcoming weather systems",
-          "source": "10News.com",
-          "url": "https://www.10news.com/news/local-news/nws-san-diego-citys-office-of-emergency-services-discuss-the-impact-of-upcoming-weather-systems"
-        },
-        {
-          "title": "Heavy rain, big winds and strong surf to hit San Diego County",
-          "source": "San Diego Union-Tribune",
-          "url": "https://www.sandiegouniontribune.com/2026/12/28/heavy-rain-big-winds-and-strong-surf-to-hit-san-diego-county-starting-monday/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "natalie portman",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 22:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Extended Cut of Natalie Portman’s Raunchy R-Rated Fantasy Finds New Streaming Home",
-          "source": "ComingSoon.net",
-          "url": "https://www.comingsoon.net/movies/news/2251231-your-highness-extended-cut-natalie-portman-movie-hbo-max-release-date"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "when is new years eve",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 28 Dec 2026 22:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "New Year’s Eve events in Philadelphia area: Fireworks, food, parties and concerts",
-          "source": "FOX 29 Philadelphia",
-          "url": "https://www.fox29.com/news/new-years-eve-events-philadelphia-area-fireworks-parties-concerts"
-        },
-        {
-          "title": "The best New Year’s Eve concerts in Philly, plus Alanis Morissette, Fantastic Cat, and Samara Joy",
-          "source": "Inquirer.com",
-          "url": "https://www.inquirer.com/entertainment/music/new-years-eve-concerts-philadelphia-tigers-jaw-alanis-morissette-20261225.html"
-        },
-        {
-          "title": "New Year’s Eve guide; Tips for foster care youth getting documents; Philly teacher honored | Morning Roundup",
-          "source": "Billy Penn at WHYY",
-          "url": "https://billypenn.com/2026/12/28/new-years-eve-guide-philly-foster-care-youth-documents-morning-roundup/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "lea seydoux",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 22:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Léa Seydoux and Adèle Exarchopoulos say they were told to stay quiet to protect ‘Blue Is the Warmest Colour’ awards hopes",
-          "source": "Digg",
-          "url": "https://digg.com/entertainment/qfhq2dbe"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "lamelo ball",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Mon, 28 Dec 2026 22:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "LaMelo Ball's Baby Mama Ana Montana Indicted On Drug Charges",
-          "source": "TMZ",
-          "url": "https://www.tmz.com/2026/12/28/ana-montana-indicted-felony-drug-charges/"
-        },
-        {
-          "title": "TSR Staff China! @China_lovelace _____________________________________ #Roomies, there’s a new development in #AnaMontana’s prescription drug case. According to @tmztv, court documents state that the mother of LaMelo Ball’s son has been in",
-          "source": "Instagram",
-          "url": "https://www.instagram.com/p/DhgtPIGmBjD/"
-        },
-        {
-          "title": "LaMelo Ball’s girlfriend Ana Montana indicted on felony drug charges",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/lamelo-ball-girlfriend-ana-montana-031536305.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ubisoft",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 22:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Ubisoft Just Gave Gamers the Best Christmas Present: No Internet Required",
-          "source": "Polygon.com",
-          "url": "https://www.polygon.com/ubisoft-riders-republic-offline-mode-december-2026/"
-        },
-        {
-          "title": "Ubisoft Adds Offline Play and Expands Visa Gaming Deal in Asia",
-          "source": "Limapagi",
-          "url": "https://www.limapagi.id/en/ubisoft-offline-play-visa-asia"
-        },
-        {
-          "title": "Ubisoft Adds Offline Play and Gaming Rewards Across Markets",
+          "title": "Kelly Ripa Supports Lola as Singer Announces London Show",
           "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/ubisoft-offline-play-gaming-rewards"
+          "url": "https://cwibc.co.id/en/kelly-ripa-supports-lola-london-show"
         }
       ],
-      "previousRank": 8,
-      "rankChange": -1,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "wolves",
+      "title": "ticketmaster",
       "region": "Global",
       "geo": "US",
-      "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 22:10:00 -0800",
+      "rank": 3,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Tue, 29 Dec 2026 06:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Watford vs Wolverhampton Wanderers: Championship stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cwnvvjnj10lqt"
+          "title": "One Direction alum Niall Horan cancels Hartford show",
+          "source": "CTPost",
+          "url": "https://www.ctpost.com/entertainment/article/niall-horan-hartford-concert-canceled-22599798.php"
         },
         {
-          "title": "Preview: Watford vs Wolverhampton Wanderers - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/wolves/preview/watford-vs-wolves-prediction-team-news-lineups_611871.html"
+          "title": "Niall Horan Cancels Five Spring 2027 US Tour Dates via Ticketmaster With No Specific Explanation Given",
+          "source": "International Business Times UK",
+          "url": "https://www.ibtimes.co.uk/niall-horan-cancels-five-us-tour-dates-2027-1841347"
         },
         {
-          "title": "Accumulator Tips: 9/1 BTTS Five Fold for Tuesday's EFL",
-          "source": "Oddschecker",
-          "url": "https://www.oddschecker.com/tips/football/20261228-accumulator-tips-9-1-btts-five-fold-for-tuesdays-efl"
+          "title": "Niall Horan Sparks ‘Serious Worries About His Health’ After Suddenly Canceling 5 Shows Without Detailed Explanation, Source Says",
+          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://www.newsbreak.com/ok-magazine-561398/5093496097129-niall-horan-sparks-serious-worries-about-his-health-after-suddenly-canceling-5-shows-without-detailed-explanation-source-says"
         }
       ],
       "previousRank": null,
@@ -311,147 +105,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ধূমপান",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 21:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "দিনে অনায়াসেই ৪-৫ টা সিগারেট খেয়ে ফেলেন? শরীরের অন্দরের খবর জানতে এই ৪ পরীক্ষা আজই করান",
-          "source": "Indian Express Bengali",
-          "url": "https://bengali.indianexpress.com/lifestyle/smokers-health-checkup-4-essential-tests-lung-heart-liver-12958824"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "হুমাম কাদের চৌধুরী",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 2,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 28 Dec 2026 21:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "আওয়ামী লীগ পেলে আগে হাসপাতালে, পরে কারাগারে : হুমাম কাদের চৌধুরী",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828744/%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97-%E0%A6%AA%E0%A7%87%E0%A6%B2%E0%A7%87-%E0%A6%86%E0%A6%97%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%B8%E0%A6%AA%E0%A6%BE%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%B0%E0%A7%87"
-        },
-        {
-          "title": "আ. লীগকে শায়েস্তা করে নতুন রাজনীতি শুরু করব: হুমাম কাদের চৌধুরী",
-          "source": "Barta 24",
-          "url": "https://barta24.com/details/national/354454"
-        },
-        {
-          "title": "আওয়ামী লীগ নেতা-কর্মীদের নিয়ে কঠোর হুঁশিয়ারি হুমাম কাদেরের",
-          "source": "The New Nation Bangla",
-          "url": "https://bn.dailynewnation.com/news/191628/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "11",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 21:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "11 jolly ways to spend it in January",
-          "source": "Financial Times",
-          "url": "https://www.ft.com/content/187ad699-4f37-43ce-b040-dabdf8b261c0"
-        },
-        {
-          "title": "Jacksonville District 11 Councilman Raul Arias won’t seek re-election",
-          "source": "News4JAX",
-          "url": "https://www.news4jax.com/news/local/2026/12/29/jacksonville-district-11-councilman-raul-arias-wont-seek-re-election/"
-        },
-        {
-          "title": "Jacksonville councilman Raul Arias says he won’t seek re-election, comes after tumultuous 18 months",
-          "source": "Action News Jax",
-          "url": "https://www.actionnewsjax.com/news/local/jacksonville-city-councilman-raul-arias-announces-he-wont-seek-re-election/WC6VOBDMVVG3RHD5KNPBR4F6SA/"
-        }
-      ],
-      "previousRank": 3,
-      "rankChange": 0,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
-    },
-    {
-      "title": "খালেদা জিয়ার মৃত্যুবার্ষিকী",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "usar stock",
+      "region": "Global",
+      "geo": "US",
       "rank": 4,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 21:30:00 -0800",
+      "publishedAt": "Tue, 29 Dec 2026 06:40:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "‘অপরাজেয়’ খালেদা জিয়াকে স্মরণ: ‘যারা বিএনপি করেন, তার জীবনী পড়বেন’",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/thfqb4l6oo"
+          "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html"
         },
         {
-          "title": "প্রধানমন্ত্রীর সঙ্গে দক্ষিণ এশিয়ার ৫ দেশের মন্ত্রীর সাক্ষাৎ",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/national/news/bd/1702684.details"
+          "title": "US AI chip curbs have made rare-earth stocks a bet on who can supply magnets from outside China",
+          "source": "Business Insider",
+          "url": "https://www.businessinsider.com/rare-earth-stocks-china-magnets-nvidia-ai-chip-export-curbs-2026-12"
         },
         {
-          "title": "খালেদা জিয়ার স্মরণে নাগরিক স্মরণসভা কাল, উপস্থিত থাকবেন প্রধানমন্ত্রী",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/politics/m0mrdmsblz"
+          "title": "MP Materials and These Rare-Earth Stocks May Win Big From U.S.-China Trade Tensions",
+          "source": "Barron's",
+          "url": "https://www.barrons.com/articles/mp-materials-stock-china-rare-earth-88731c05"
         }
       ],
-      "previousRank": null,
+      "previousRank": 4,
       "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "trendStatus": "Reappeared",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
     },
     {
-      "title": "free fire 10th anniversary date",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "superhero",
+      "region": "Global",
+      "geo": "US",
       "rank": 5,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 21:10:00 -0800",
+      "publishedAt": "Tue, 29 Dec 2026 06:30:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Free Fire Officially Launches Year-Long 10th Anniversary Campaign",
-          "source": "Bleeding Cool News",
-          "url": "https://bleedingcool.com/games/free-fire-officially-launches-year-long-10th-anniversary-campaign/"
+          "title": "5 Masterpiece Superhero Movies Better Than Avengers: Doomsday",
+          "source": "Comic Book Resources",
+          "url": "https://www.cbr.com/best-superhero-movies-better-than-avengers-doomsday-list/"
         },
         {
-          "title": "Free Fire Marks 10th Anniversary With A Free Evo Gun For All Players From 1 January",
-          "source": "Pokde.Net",
-          "url": "https://pokde.net/gaming/mobile/free-fire-10th-anniversary-evo-gun"
+          "title": "5 Unwatchable Movies That Are Still Better Than ‘Avengers: Doomsday’",
+          "source": "Collider",
+          "url": "https://collider.com/unwatchable-movies-better-than-avengers-doomsday/"
+        },
+        {
+          "title": "6 Grittiest Superhero Movies Darker Than Avengers: Doomsday, Ranked",
+          "source": "IMDb",
+          "url": "https://www.imdb.com/news/ni66167638/?ref_=int_nwr_2"
         }
       ],
       "previousRank": null,
@@ -461,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বিনিয়োগ",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "francesca eastwood tribute clint eastwood",
+      "region": "Global",
+      "geo": "US",
       "rank": 6,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Mon, 28 Dec 2026 21:00:00 -0800",
+      "publishedAt": "Tue, 29 Dec 2026 06:10:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "তিন বছর মেয়াদি গ্রিন বন্ড ছাড়বে ইস্টার্ন ব্যাংক",
-          "source": "অর্থসূচক",
-          "url": "https://www.arthosuchak.com/archives/989766/%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%AC%E0%A6%9B%E0%A6%B0-%E0%A6%AE%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A6%E0%A6%BF-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%A8-%E0%A6%AC%E0%A6%A8%E0%A7%8D/"
+          "title": "Francesca Eastwood Shares ‘Last Photo’ She Took of Dad Clint Eastwood Before His Death: ‘Still a Twinkle in His Eye’",
+          "source": "People.com",
+          "url": "https://people.com/francesca-eastwood-shares-last-photo-she-took-of-dad-clint-eastwood-before-his-death-12426769"
         },
         {
-          "title": "চীনে শাখা খুলছে ইবিএল, পরিবেশবান্ধব অর্থায়নে ১১৮ কোটি টাকার বন্ড",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/economics-business/289494"
+          "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html"
         },
         {
-          "title": "ইবিএলের প্রথম গ্রিন জিরো-কুপন বন্ড ইস্যুর অনুমোদন",
-          "source": "Corporate Sangbad",
-          "url": "https://corporatesangbad.com/share-market/1004746/"
+          "title": "Clint Eastwood's cause of death at 96 is revealed",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/23/clint-eastwood-cause-of-death/93355936007/"
         }
       ],
       "previousRank": null,
@@ -494,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "sheikh hasina news",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "car chase",
+      "region": "Global",
+      "geo": "US",
       "rank": 7,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Mon, 28 Dec 2026 20:50:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 29 Dec 2026 06:10:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Sheikh Hasina’s foiled homecoming tests India's gamble on Bangladesh",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/c68jj8vmkvpko"
+          "title": "Suspect dies after shooting at Irving police during West Oak Cliff SWAT standoff",
+          "source": "FOX 4 News Dallas-Fort Worth",
+          "url": "https://www.fox4news.com/news/swat-standoff-underway-west-oak-cliff"
         },
         {
-          "title": "Dhaka urges India to expedite Sheikh Hasina's extradition",
-          "source": "Prothom Alo English",
-          "url": "https://en.prothomalo.com/bangladesh/o61mryk6ta"
+          "title": "Suspect killed in officer-involved shooting in Dallas after police chase from Irving",
+          "source": "NBC 5 Dallas-Fort Worth",
+          "url": "https://www.nbcdfw.com/news/local/suspect-killed-in-officer-involved-shooting-in-dallas-after-police-chase-from-irving/4122331/"
         },
         {
-          "title": "Hasina’s return bid ends at zero line",
-          "source": "The Daily Star",
-          "url": "https://www.thedailystar.net/news/bangladesh/news/hasinas-return-bid-ends-zero-line-4372261"
+          "title": "Irving DWI suspect shot, killed by officers after police chase, standoff and exchange of gunfire in Dallas, officials say",
+          "source": "CBS News",
+          "url": "https://www.cbsnews.com/texas/news/irving-dui-suspect-shot-killed-police-chase-standoff-shooting-dallas-texas-12-28-26/"
         }
       ],
       "previousRank": null,
@@ -527,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "julian quiñones wife",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "today show",
+      "region": "Global",
+      "geo": "US",
       "rank": 8,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Mon, 28 Dec 2026 20:40:00 -0800",
+      "publishedAt": "Tue, 29 Dec 2026 06:10:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Al Qadsiah envía condolencias a Julián Quiñones por fallecimiento de su esposa",
-          "source": "ESPN Deportes",
-          "url": "https://espndeportes.espn.com/futbol/nota/_/id/17683669/julian-quinones-fallece-esposa-mensaje-al-qadsiah"
+          "title": "We Tried Hundreds of Amazon Products in 2026 — These Are the Best, From $8",
+          "source": "TODAY.com",
+          "url": "https://www.today.com/shop/amazon-bestselling-products-2026-rcna616730"
         },
         {
-          "title": "Revelan detalles sobre lo que habría ocurrido con la esposa de Julián Quiñones antes de morir",
-          "source": "Publimetro México",
-          "url": "https://www.publimetro.com.mx/deportes/2026/12/28/revelan-detalles-sobre-lo-que-habria-ocurrido-con-la-esposa-de-julian-quinones-antes-de-morir/"
+          "title": "Best Shop TODAY Finds From 2026: Astercook, Carhartt, More!",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/videos/best-shop-today-finds-2026-134951358.html"
         },
         {
-          "title": "Aficionados del Atlas llevan veladoras afuera del Estadio Jalisco en memoria de la esposa de Julián Quiñones",
-          "source": "Récord",
-          "url": "https://www.record.com.mx/historia/aficionados-atlas-veladoras-esposa-de-julian-quinones-2026122905252073191"
+          "title": "37 Beauty Products From Amazon Our Readers Loved In 2026",
+          "source": "BuzzFeed",
+          "url": "https://www.buzzfeed.com/jordanagrigs/amazon-beauty-products-our-readers-loved-2026"
         }
       ],
       "previousRank": null,
@@ -560,25 +270,124 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বাংলাদেশ আওয়ামী লীগ",
-      "region": "Bangladesh",
-      "geo": "BD",
+      "title": "sitcom",
+      "region": "Global",
+      "geo": "US",
       "rank": 9,
       "traffic": "5000+",
       "trafficValue": 5000,
-      "publishedAt": "Mon, 28 Dec 2026 20:40:00 -0800",
+      "publishedAt": "Tue, 29 Dec 2026 06:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "‘The King of Queens’ writer says working on sitcom was a ‘nightmare’",
+          "source": "Entertainment Weekly",
+          "url": "https://ew.com/king-of-queens-writer-recalls-nightmare-experience-on-sitcom-12364066"
+        },
+        {
+          "title": "Writer slams ‘nightmare’ sitcom and star",
+          "source": "News.com.au",
+          "url": "https://www.news.com.au/entertainment/tv/flashback/the-king-of-queens-writer-slams-nightmare-sitcom-and-star-kevin-james/news-story/c127a5d56357dd16329248393f849eb3"
+        },
+        {
+          "title": "King of Queens Producer Details Workplace Disputes",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/king-queens-producer-workplace-disputes"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "today's bowl game matchups",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 29 Dec 2026 06:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
+          "source": "NCAA.com",
+          "url": "https://www.ncaa.com/news/football/article/2026-12-28/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
+        },
+        {
+          "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Oregon, Oklahoma",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/college-football-bowl-cfp-quarterfinal-2026-27-score-predictions-picks-best-bets-today/"
+        },
+        {
+          "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Houston-Oregon",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-houston-oregon-001825657.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "আগামীকালের আবহাওয়া",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Tue, 29 Dec 2026 06:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "‘মা দেশে ফিরুন চাইনি’, হাসিনা জ়িরো পয়েন্ট থেকে ফেরার পরে বললেন পুত্র জয়! দাবি, খুব ঝুঁকি ছিল",
+          "title": "আবার ফিরবে শীতের আমেজ! এক দিন পর থেকেই ঠান্ডা বাড়বে কলকাতা-সহ রাজ্যের সর্বত্র, পারদ নামতে পারে ৫ ডিগ্রি",
           "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/world/sheikh-hasinas-son-says-he-did-not-want-mother-to-go-back-to-bangladesh-because-the-risks-are-too-high-dgtl/cid/1736037"
+          "url": "https://www.anandabazar.com/west-bengal/minimum-temperature-of-west-bengal-may-fall-in-this-week-again-dgtl/cid/1736218"
         },
         {
-          "title": "পেট্রাপোল থেকে ফিরে গেলেন শেখ হাসিনা",
+          "title": "West Bengal Weather Update: নতুন বছরে নামবে পারদ! কলকাতায় ফের ১২-১৩ ডিগ্রিতে তাপমাত্রা কবে থেকে? জেনে নিন আগামী ক’দিনের আবহাওয়ার পূর্বাভাস",
+          "source": "News18 Bengali",
+          "url": "https://bengali.news18.com/news/kolkata/west-bengal-weather-update-temperatures-to-drop-in-the-new-year-when-will-the-mercury-in-kolkata-fall-back-to-12-degrees-ss-3011369.html"
+        },
+        {
+          "title": "নতুন বছরের শুরুতে ফের জাঁকিয়ে ঠান্ডার পূর্বাভাস",
+          "source": "Ei Samay",
+          "url": "https://eisamay.com/west-bengal-news/kolkata-news/kolkata-winter-temperatures-rise-amid-western-disturbance-with-a-mercury-drop-forecast-for-the-new-year/200585022.cms"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "সজীব ওয়াজেদ",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 06:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "ভারতে শেখ হাসিনার চলাচলে কোনো বিধিনিষেধ নেই: নয়াদিল্লি",
           "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994061"
+          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994471"
+        },
+        {
+          "title": "সীমান্তে পৌঁছেও দেশে ফেরা হল না, এর পর কী পদক্ষেপ নেবেন হাসিনা",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/video/sheikh-hasinas-failed-return-the-political-developments-behind-her-exile-dgtl/cid/1736309"
         },
         {
           "title": "Benapole Border Bangladesh: বেনাপোল সীমান্ত যেন দুর্ভেদ্য দূর্গ! এখন কী পরিস্থিতি বাংলাদেশে?",
@@ -593,30 +402,261 @@
       "previousTrafficValue": null
     },
     {
-      "title": "10",
+      "title": "সনদ",
       "region": "Bangladesh",
       "geo": "BD",
-      "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Mon, 28 Dec 2026 20:40:00 -0800",
+      "rank": 3,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 29 Dec 2026 06:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "TOP 10 chapter stories of 2026",
-          "source": "Designboom",
-          "url": "https://www.designboom.com/design/top-10-chapter-stories-2026/"
+          "title": "ডিজি প্রতিনিধির স্বাক্ষর জাল করে এমপিওর আবেদন, স্থায়ী বরখাস্তের মুখে মাদ্রাসা অধ্যক্ষ",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/madrasa-principal-faces-permanent-dismissal-for-forging-dg-representatives-signature-on-mpo-application-395108"
         },
         {
-          "title": "Browse the top 10 architecture moments of 2026",
-          "source": "Wallpaper*",
-          "url": "https://www.wallpaper.com/architecture/top-10-architecture-moments-of-2026"
+          "title": "৩৬৪ শিক্ষক-কর্মচারীর এমপিও বাতিল",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/campus-online/2026/12/29/1786299"
         },
         {
-          "title": "This year we visited 10 unforgettable architectural landmarks: you should check them out, too",
-          "source": "DomusWeb",
-          "url": "https://www.domusweb.it/en/architecture/2026/12/17/unforgettable-architecture-seen-by-domus.html"
+          "title": "মাদ্রাসা-কারিগরির ৩৬৪ শিক্ষক-কর্মচারীর এমপিও বাতিল",
+          "source": "NewsNow24",
+          "url": "https://newsnow24.com/education/uioLA5bUhR"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "আমিনুল হক",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Tue, 29 Dec 2026 06:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "গোপালগঞ্জে সন্ত্রাসী কর্মকাণ্ডের উদ্দেশ্যে গিয়েছিলেন মাশরাফি: ডিবি",
+          "source": "Banglanews24",
+          "url": "https://www.banglanews24.com/national/news/bd/1702708.details"
+        },
+        {
+          "title": "মাশরাফি বিন মুর্তজা ও তার বাবা গ্রেপ্তার",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/v0p0rizmvi"
+        },
+        {
+          "title": "বাবাসহ মাশরাফির ১০ দিনের রিমান্ড আবেদন",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/Court/2026/12/29/1786175"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "messi",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 06:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "\"Messi the saviour\": girl turns to Argentina legend to rescue her village",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/messi-the-saviour-girl-turns-to-argentina-legend-to-rescue-her-village/blt3aacb8c88ffdb1a1"
+        },
+        {
+          "title": "A message about a flooded town reached Lionel Messi: What happened next was a Christmas miracle",
+          "source": "Diario AS",
+          "url": "https://en.as.com/soccer/a-message-about-a-flooded-town-reached-lionel-messi-what-happened-next-was-a-christmas-miracle-f202612-n/"
+        },
+        {
+          "title": "Lionel Messi steps in to help flood victims in Argentina after touching appeal from 11-year-old girl",
+          "source": "Tribuna.com",
+          "url": "https://tribuna.com/en/blogs/lionel-messi-steps-in-to-help-flood-victims-in-argentina-aft/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "হাসনাত আবদুল্লাহ",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Tue, 29 Dec 2026 06:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "পুলিশকে ব্যবহার করে আওয়ামী লীগ রাজনৈতিক স্বার্থ হাসিল করবে: হাসনাত",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/tube/hpiu7sivmb"
+        },
+        {
+          "title": "‘আপনি ছাত্রলীগের ডিসি’—পুলিশ কর্মকর্তাকে হাসনাত আবদুল্লাহ",
+          "source": "The Daily Campus",
+          "url": "https://thedailycampus.com/politics/289552"
+        },
+        {
+          "title": "‘আপনি ছাত্রলীগের ডিসি’—পুলিশ কর্মকর্তাকে হাসনাত আবদুল্লাহ",
+          "source": "New York Voice Bangla",
+          "url": "https://newyorkvoicebangla.com/news/apani-chatraligera-disi-pulisa-karmakartake-hasanata-abadullaha"
+        }
+      ],
+      "previousRank": 8,
+      "rankChange": 2,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
+    },
+    {
+      "title": "england cricket team",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "South Africa vs England: Kagiso Rabada and Anrich Nortje destroy tourists in second Test",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/cricket/articles/cq2dd4551l01o"
+        },
+        {
+          "title": "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/ball-by-ball-commentary"
+        },
+        {
+          "title": "Bedingham career-best, Jansen fifty stretch South Africa's lead to 385",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-news/141460/david-bedingham-career-best-182-marco-jansen-fifty-stretch-south-africas-lead-to-385"
+        }
+      ],
+      "previousRank": 8,
+      "rankChange": 1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "200+",
+      "previousTrafficValue": 200
+    },
+    {
+      "title": "realme 17 ultra",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 8,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Tue, 29 Dec 2026 05:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Realme 17 Ultra shows up in real-life photos with its cooling fan case - GSMArena.com news",
+          "source": "GSMArena.com",
+          "url": "https://www.gsmarena.com/realme_17_ultra_shows_up_in_reallife_photos_with_its_cooling_fan_case-news-76080.php"
+        },
+        {
+          "title": "realme, MOONTON Announce Three-Year Partnership; upcoming realme 17 Ultra Supports 185 FPS in MLBB",
+          "source": "WalasTech",
+          "url": "https://walastech.com/news/realme-moonton-announce-three-year-partnership-upcoming-realme-17-ultra-supports-185-fps-in-mlbb/"
+        },
+        {
+          "title": "realme 17 Ultra AceCooling Technology confirmed with 17mm detachable fan, claims over 184fps gaming",
+          "source": "MobiGyaan",
+          "url": "https://www.mobigyaan.com/realme-17-ultra-acecooling-fan-184fps-gaming"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "যশোর",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 05:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "যশোরের এসপি রফিকুল ইসলামকে প্রত্যাহার",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994446"
+        },
+        {
+          "title": "এবার প্রত্যাহার যশোর কোতোয়ালি থানার ওসি, নেপথ্যে কী?",
+          "source": "The Daily Campus",
+          "url": "https://thedailycampus.com/crime-and-discipline/289727"
+        },
+        {
+          "title": "যশোরে সহিংসতার পর এসপি-ওসিকে প্রত্যাহার",
+          "source": "দৈনিক এদিন",
+          "url": "https://dailyadin.com/country/36384"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ব্যাংক",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 10,
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Tue, 29 Dec 2026 04:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "ব্যাংকে সব ধরনের লেনদেন বন্ধ বৃহস্পতিবার",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/all-types-of-banking-transactions-will-be-suspended-on-thursday-395174"
+        },
+        {
+          "title": "টানা তিন দিন বন্ধ থাকবে ব্যাংক লেনদেন",
+          "source": "Jugantor",
+          "url": "https://www.jugantor.com/economics/1205973"
+        },
+        {
+          "title": "টানা তিন দিন ব্যাংকের লেনদেন বন্ধ",
+          "source": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/business/ajp5d5q2enks2"
         }
       ],
       "previousRank": null,
