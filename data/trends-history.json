@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-29T15:39:19.907673+00:00",
+  "updatedAt": "2026-12-29T21:55:47.222337+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 28,
   "snapshots": [
-    {
-      "timestamp": "2026-12-22T20:58:41.714172+00:00",
-      "trends": [
-        {
-          "title": "sheridan refunded jennifer lawrence lessons",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "blizzard warning",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "bank",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "chris johnson",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "morgan freeman",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "annabel bowlen",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "cedar park",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "sporting vs estoril",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "supercopa de italia",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "robinhood",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "mc stan",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "inter vs lazio",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "barnet vs leicester city",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "nadine de klerk",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "turkish cup",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "neymar",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "sheikh hasina bangladesh",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "আবহাওয়া বার্তা",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "চাকরিতে প্রবেশের বয়সসীমা ৩৫",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "tilak varma",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-23T01:14:17.771621+00:00",
       "trends": [
@@ -4061,6 +3916,151 @@
           "rank": 10,
           "traffic": "5000+",
           "trafficValue": 5000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-29T21:55:47.222337+00:00",
+      "trends": [
+        {
+          "title": "google gemini ai",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "laguardia airport",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "new taylor sheridan thriller streaming",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "lakers rumors",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "oklahoma st vs clemson",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "50000+",
+          "trafficValue": 50000
+        },
+        {
+          "title": "dallas cowboys news",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "cj carr",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "riley green meets elderly fan",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "chicago budget",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "fetterman",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "championship",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "gerónimo rulli",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "pl",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "benfica vs sporting",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "teacher viral video",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "derby county vs sheffield united",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "everton vs man city",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "fc",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "casa pia vs famalicão",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "prema rawat",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
         }
       ]
     }

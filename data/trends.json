@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-29T15:39:19.907673+00:00",
+  "updatedAt": "2026-12-29T21:55:47.222337+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 28,
   "feedErrors": [],
   "trends": [
     {
-      "title": "emilie kiser",
+      "title": "google gemini ai",
       "region": "Global",
       "geo": "US",
       "rank": 1,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 07:00:00 -0800",
+      "publishedAt": "Tue, 29 Dec 2026 13:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Emilie Kiser Says She Was ‘Blinded by Rage’ at Husband Brady, Considered Leaving Him After Son’s Fatal Drowning",
-          "source": "People.com",
-          "url": "https://people.com/emilie-kiser-blinded-by-rage-at-husband-brady-considered-leaving-him-after-sons-fatal-drowning-12427134"
+          "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
         },
         {
-          "title": "My Year of Grieving My Son in Front of Millions",
-          "source": "The Cut",
-          "url": "https://www.thecut.com/article/emilie-kiser-grieving-son.html"
+          "title": "Two of Google’s Most Powerful AI Models Were Hacked Over Christmas",
+          "source": "Gizmodo",
+          "url": "https://gizmodo.com/two-of-googles-most-powerful-ai-models-were-hacked-over-christmas-2000858369"
         },
         {
-          "title": "Emilie Kiser Reveals Whether Her Family Will Keep Their Pool Nearly Two Years After Son Trigg’s Drowning Death",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/emilie-kiser-reveals-whether-her-105602430.html"
+          "title": "Google says hacker stole code of two Gemini AI models in data breach",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "kelly ripa",
+      "title": "laguardia airport",
       "region": "Global",
       "geo": "US",
       "rank": 2,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 06:50:00 -0800",
+      "publishedAt": "Tue, 29 Dec 2026 13:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Kelly Ripa Supports Lola's Upcoming London Music Show",
-          "source": "Peradaban.id",
-          "url": "https://peradaban.id/en/kelly-ripa-supports-lola-london-show"
+          "title": "Live stream: Unconfirmed threat on flight from Detroit to New York",
+          "source": "ClickOnDetroit | WDIV Local 4",
+          "url": "https://www.clickondetroit.com/news/local/2026/12/29/live-stream-unconfirmed-threat-on-flight-from-detroit-to-new-york/"
         },
         {
-          "title": "Kelly Ripa Supports Lola's London Music Show",
-          "source": "BeritaJejaring.co.id",
-          "url": "https://beritajejaring.co.id/en/kelly-ripa-supports-lola-london-show"
+          "title": "Frontier pilots just received message about '5 or 6 bombs on board' while airborne en route to LaGuardia",
+          "source": "airlive",
+          "url": "https://airlive.net/incident/2026/12/29/frontier-pilots-just-received-message-about-5-or-6-bombs-on-board-while-airborne-en-route-to-laguardia/"
         },
         {
-          "title": "Kelly Ripa Supports Lola as Singer Announces London Show",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/kelly-ripa-supports-lola-london-show"
+          "title": "Frontier flight bound for LaGuardia Airport reports possible bomb threat",
+          "source": "The Mirror US - News, Sports, Celebrities and Showbiz",
+          "url": "https://www.themirror.com/news/us-news/breaking-frontier-flight-bound-laguardia-2145704"
         }
       ],
       "previousRank": null,
@@ -72,294 +72,426 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ticketmaster",
+      "title": "new taylor sheridan thriller streaming",
       "region": "Global",
       "geo": "US",
       "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 13:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "'Landman' & 'Tulsa King' Are Good, But Taylor Sheridan's New Crime Thriller Beats Them Both on Streaming",
+          "source": "MovieWeb",
+          "url": "https://movieweb.com/frisco-king-taylor-sheridan-streaming-december-2026/"
+        },
+        {
+          "title": "Review: Samuel L. Jackson is a smooth operator in 'Frisco King'",
+          "source": "Dallas News",
+          "url": "https://www.dallasnews.com/arts-entertainment/tv/article/review-samuel-l-jackson-smooth-operator-frisco-22596764.php"
+        },
+        {
+          "title": "FRISCO KING Episode 104 to Premiere Exclusively on Paramount+ with Samuel L. Jackson",
+          "source": "BroadwayWorld",
+          "url": "https://www.broadwayworld.com/bwwtv/article/FRISCO-KING-Episode-104-to-Premiere-Exclusively-on-Paramount-with-Samuel-L-Jackson-20261229"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "lakers rumors",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 13:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "How a rotation change helped Sandro Mamukelashvili start to bounce back for Lakers",
+          "source": "Silver Screen and Roll",
+          "url": "https://www.silverscreenandroll.com/lakers-news/130804/lakers-news-sandro-mamukelashvili"
+        },
+        {
+          "title": "JJ Redick explained his adjustment to Sandro Mamukelashvili's minutes",
+          "source": "Lakers Nation",
+          "url": "https://lakersnation.com/lakers-news-jj-redick-explains-adjustments-to-sandro-mamukelashvili-minutes/"
+        },
+        {
+          "title": "Lakers Concerns Raised on $52 Million Newcomer’s ‘Limitations’",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/lakers-concerns-raised-52-million-163525033.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "oklahoma st vs clemson",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "50000+",
+      "trafficValue": 50000,
+      "publishedAt": "Tue, 29 Dec 2026 13:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Clemson AD offers up pathetic reason behind Tigers opting out of sprinkles-themed helmets for Pop-Tarts Bowl",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/outkick-sports/clemson-ad-offers-pathetic-reason-tigers-opting-sprinkles-themed-helmets-pop-tarts-bowl"
+        },
+        {
+          "title": "Oklahoma State unveils sprinkles-themed helmets for Pop-Tarts Bowl",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50867965/oklahoma-state-pop-tarts-bowl-helmet-sprinkles"
+        },
+        {
+          "title": "What channel is Oklahoma State vs Clemson football on today? Pop-Tarts Bowl game time, TV schedule",
+          "source": "The Oklahoman",
+          "url": "https://www.oklahoman.com/story/sports/college/cowboys/2026/12/29/oklahoma-state-clemson-channel-today-pop-tarts-bowl-time-tv-schedule-streaming-info/93403579007/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "dallas cowboys news",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 13:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Troy Aikman makes clear on what the next Cowboys head coach has to be after team's dismal year",
+          "source": "Fox News",
+          "url": "https://www.foxnews.com/outkick-sports/troy-aikman-makes-clear-next-cowboys-head-coach-must-be-after-teams-dismal-year"
+        },
+        {
+          "title": "Troy Aikman points out biggest flaw with Cowboys organization",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/troy-aikman-points-biggest-flaw-005904207.html"
+        },
+        {
+          "title": "Troy Aikman questions Jerry Jones’ power: ‘The head coach has to have the biggest voice’",
+          "source": "Awful Announcing",
+          "url": "https://awfulannouncing.com/espn/troy-aikman-questions-jerry-jones-power-the-head-coach-has-to-have-the-biggest-voice.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "cj carr",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 29 Dec 2026 13:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Notre Dame is an elite college football program again. It was a long journey back - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7895438/2026/12/29/notre-dame-college-football-elite-cfp/"
+        },
+        {
+          "title": "Notre Dame hasn't sat around with 33 days between games. It's gotten healthy, prepared for Iowa",
+          "source": "IndyStar",
+          "url": "https://www.indystar.com/story/sports/college/notre-dame/2026/12/28/notre-dame-football-vs-iowa-in-cfp-game-days-off-injuries-expectations-marcus-freeman/93394571007/"
+        },
+        {
+          "title": "Just how good is this Notre Dame team?",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/video/just-how-good-is-this-notre-dame-team-195810369.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "riley green meets elderly fan",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 13:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Riley Green Surprises Grandmother After Her Viral Reaction to Concert Tickets",
+          "source": "People.com",
+          "url": "https://people.com/riley-green-surprises-grandmother-with-meet-and-greet-after-viral-reaction-concert-tickets-12427846"
+        },
+        {
+          "title": "Two Grandmothers Got Riley Green Tickets for Christmas. Now They Both Get to Meet Him",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/music/concerts/articles/two-grandmothers-got-riley-green-212524497.html"
+        },
+        {
+          "title": "Riley Green Surprises Nana Who Asked 'Is This a Joke?' Over Her Christmas Concert Tickets",
+          "source": "Country Thang Daily",
+          "url": "https://www.countrythangdaily.com/riley-green-surprises-nana-who-asked-is-this-a-joke-over-her-christmas-concert-tickets/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "chicago budget",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 13:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "City Council Passes Budget After Weeks Of Political Infighting And Public Outcry",
+          "source": "Block Club Chicago",
+          "url": "https://blockclubchicago.org/2026/12/29/chicago-aldermen-pass-budget-after-weeks-of-political-infighting-and-public-outcry/"
+        },
+        {
+          "title": "Chicago aldermen narrowly pass budget, averting shutdown and again seizing control from Mayor Johnson",
+          "source": "Chicago Tribune",
+          "url": "https://www.chicagotribune.com/2026/12/29/chicago-city-council-budget-shutdown/"
+        },
+        {
+          "title": "Hours before deadline, Chicago lawmakers vote to pass budget and avoid shutdown",
+          "source": "NBC 5 Chicago",
+          "url": "https://www.nbcchicago.com/news/local/hours-before-deadline-chicago-lawmakers-vote-to-pass-budget-and-avoid-shutdown/4033962/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "fetterman",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 13:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Fetterman named to powerful U.S. Senate committee",
+          "source": "ABC27",
+          "url": "https://www.abc27.com/pennsylvania-politics/fetterman-named-to-powerful-u-s-senate-committee/"
+        },
+        {
+          "title": "Fetterman tapped to join top Senate committee in new Congress",
+          "source": "PennLive.com",
+          "url": "https://www.pennlive.com/nation-world/2026/12/fetterman-tapped-to-join-top-senate-committee-in-new-congress.html"
+        },
+        {
+          "title": "How in the World Did John Fetterman Get This Committee Assignment?",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/politics/articles/world-did-john-fetterman-committee-190105877.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "championship",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 29 Dec 2026 12:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Preview: Birmingham City vs Cardiff City - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/birmingham-city/preview/birmingham-vs-cardiff-prediction-team-news-lineups_611916.html"
+        },
+        {
+          "title": "Preview: Birmingham City v Cardiff City",
+          "source": "Birmingham City Football Club",
+          "url": "https://bcfc.com/pages/en/media-article/preview-birmingham-city-v-cardiff-city"
+        },
+        {
+          "title": "Team News | Birmingham City vs. Cardiff City",
+          "source": "Cardiff City",
+          "url": "https://www.cardiffcityfc.co.uk/news/team-news-birmingham-city-vs-cardiff-city-0"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "gerónimo rulli",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "VI Live: Rulli de redder in nood van Man City, dat het moeilijk heeft",
+          "source": "Voetbal International",
+          "url": "https://www.vi.nl/nieuws/vi-live-tottenham-ontvangt-brighton-man-city-naar-everton-en-portugese-kraker"
+        },
+        {
+          "title": "Live: volg hier al het nieuws over de Premier League",
+          "source": "De Telegraaf",
+          "url": "https://www.telegraaf.nl/sport/voetbal/live-premier-league-tottenham-en-brighton-spelen-gelijk-leeds-haalt-uit-everton-manchester-city-nog-zonder-goals-bij-rust/166841701.html"
+        },
+        {
+          "title": "LIVE Premier League | Marmoush mist enorme kans op tweede treffer Spurs, Leeds United virtueel vierde",
+          "source": "AD.nl",
+          "url": "https://www.ad.nl/voetbal/live-premier-league-marmoush-mist-enorme-kans-op-tweede-treffer-spurs-leeds-united-virtueel-vierde~a30ffe95/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "pl",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Tue, 29 Dec 2026 12:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Spełni się czarny scenariusz ws. Rosji? Tak powinna zareagować Polska",
+          "source": "Sport.pl",
+          "url": "https://www.sport.pl/zimowe/7,79264,33197661,spelni-sie-czarny-scenariusz-ws-rosji-tak-powinna-zareagowac.html"
+        },
+        {
+          "title": "Prezes polskiego związku zachwycona startem sezonu. Mówi też o Rosji",
+          "source": "SportoweFakty",
+          "url": "https://sportowefakty.wp.pl/biathlon/1290700/ostre-stanowisko-polskiej-prezes-ws-rosjan-zagrazajace-zyciu"
+        },
+        {
+          "title": "Rosyjscy biathloniści nadal wykluczeni, CAS oddalił sprawę przeciwko IBU",
+          "source": "ProXCskiing",
+          "url": "https://www.proxcskiing.com/pl/biathlon/russian-biathletes-stay-excluded-as-cas-dismisses-case-against-the-ibu/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "benfica vs sporting",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Tue, 29 Dec 2026 12:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Benfica vs Sporting Lisbon prediction, preview & betting tips – 29/12/2026",
+          "source": "Football Whispers",
+          "url": "https://footballwhispers.com/blog/benfica-vs-sporting-lisbon-prediction-29-12-2026/"
+        },
+        {
+          "title": "SL Benfica vs Sporting CP Prediction: Who will win the Lisbon Derby?",
+          "source": "Telecom Asia Sport",
+          "url": "https://www.telecomasia.net/sports-betting/tips/football/sl-benfica-vs-sporting-cp-match-prediction-29-december-2026/"
+        },
+        {
+          "title": "Benfica vs Sporting CP Live: Benfica takes the lead.",
+          "source": "Báo Nghệ An",
+          "url": "https://baonghean.vn/en/truc-tiep-benfica-vs-sporting-cp-benfica-vuot-len-dan-truoc-10358924.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "teacher viral video",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Tue, 29 Dec 2026 06:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "One Direction alum Niall Horan cancels Hartford show",
-          "source": "CTPost",
-          "url": "https://www.ctpost.com/entertainment/article/niall-horan-hartford-concert-canceled-22599798.php"
-        },
-        {
-          "title": "Niall Horan Cancels Five Spring 2027 US Tour Dates via Ticketmaster With No Specific Explanation Given",
-          "source": "International Business Times UK",
-          "url": "https://www.ibtimes.co.uk/niall-horan-cancels-five-us-tour-dates-2027-1841347"
-        },
-        {
-          "title": "Niall Horan Sparks ‘Serious Worries About His Health’ After Suddenly Canceling 5 Shows Without Detailed Explanation, Source Says",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/ok-magazine-561398/5093496097129-niall-horan-sparks-serious-worries-about-his-health-after-suddenly-canceling-5-shows-without-detailed-explanation-source-says"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "usar stock",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 06:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "U.S. Firms Seek New Sources for Rare Earths Amid Trade Sparring With China",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/23/business/us-manufacturers-rare-earths-china.html"
-        },
-        {
-          "title": "US AI chip curbs have made rare-earth stocks a bet on who can supply magnets from outside China",
-          "source": "Business Insider",
-          "url": "https://www.businessinsider.com/rare-earth-stocks-china-magnets-nvidia-ai-chip-export-curbs-2026-12"
-        },
-        {
-          "title": "MP Materials and These Rare-Earth Stocks May Win Big From U.S.-China Trade Tensions",
-          "source": "Barron's",
-          "url": "https://www.barrons.com/articles/mp-materials-stock-china-rare-earth-88731c05"
-        }
-      ],
-      "previousRank": 4,
-      "rankChange": 0,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
-    },
-    {
-      "title": "superhero",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 06:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "5 Masterpiece Superhero Movies Better Than Avengers: Doomsday",
-          "source": "Comic Book Resources",
-          "url": "https://www.cbr.com/best-superhero-movies-better-than-avengers-doomsday-list/"
-        },
-        {
-          "title": "5 Unwatchable Movies That Are Still Better Than ‘Avengers: Doomsday’",
-          "source": "Collider",
-          "url": "https://collider.com/unwatchable-movies-better-than-avengers-doomsday/"
-        },
-        {
-          "title": "6 Grittiest Superhero Movies Darker Than Avengers: Doomsday, Ranked",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66167638/?ref_=int_nwr_2"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "francesca eastwood tribute clint eastwood",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 29 Dec 2026 06:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Francesca Eastwood Shares ‘Last Photo’ She Took of Dad Clint Eastwood Before His Death: ‘Still a Twinkle in His Eye’",
-          "source": "People.com",
-          "url": "https://people.com/francesca-eastwood-shares-last-photo-she-took-of-dad-clint-eastwood-before-his-death-12426769"
-        },
-        {
-          "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/29/btig-slashes-coinbase-share-price-target-29percent-citing-security-concerns-.html"
-        },
-        {
-          "title": "Clint Eastwood's cause of death at 96 is revealed",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/23/clint-eastwood-cause-of-death/93355936007/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "car chase",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 29 Dec 2026 06:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Suspect dies after shooting at Irving police during West Oak Cliff SWAT standoff",
-          "source": "FOX 4 News Dallas-Fort Worth",
-          "url": "https://www.fox4news.com/news/swat-standoff-underway-west-oak-cliff"
-        },
-        {
-          "title": "Suspect killed in officer-involved shooting in Dallas after police chase from Irving",
-          "source": "NBC 5 Dallas-Fort Worth",
-          "url": "https://www.nbcdfw.com/news/local/suspect-killed-in-officer-involved-shooting-in-dallas-after-police-chase-from-irving/4122331/"
-        },
-        {
-          "title": "Irving DWI suspect shot, killed by officers after police chase, standoff and exchange of gunfire in Dallas, officials say",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/texas/news/irving-dui-suspect-shot-killed-police-chase-standoff-shooting-dallas-texas-12-28-26/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "today show",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 06:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "We Tried Hundreds of Amazon Products in 2026 — These Are the Best, From $8",
-          "source": "TODAY.com",
-          "url": "https://www.today.com/shop/amazon-bestselling-products-2026-rcna616730"
-        },
-        {
-          "title": "Best Shop TODAY Finds From 2026: Astercook, Carhartt, More!",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/news/videos/best-shop-today-finds-2026-134951358.html"
-        },
-        {
-          "title": "37 Beauty Products From Amazon Our Readers Loved In 2026",
-          "source": "BuzzFeed",
-          "url": "https://www.buzzfeed.com/jordanagrigs/amazon-beauty-products-our-readers-loved-2026"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "sitcom",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Tue, 29 Dec 2026 06:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "‘The King of Queens’ writer says working on sitcom was a ‘nightmare’",
-          "source": "Entertainment Weekly",
-          "url": "https://ew.com/king-of-queens-writer-recalls-nightmare-experience-on-sitcom-12364066"
-        },
-        {
-          "title": "Writer slams ‘nightmare’ sitcom and star",
-          "source": "News.com.au",
-          "url": "https://www.news.com.au/entertainment/tv/flashback/the-king-of-queens-writer-slams-nightmare-sitcom-and-star-kevin-james/news-story/c127a5d56357dd16329248393f849eb3"
-        },
-        {
-          "title": "King of Queens Producer Details Workplace Disputes",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/king-queens-producer-workplace-disputes"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "today's bowl game matchups",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 29 Dec 2026 06:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "2026-27 college football bowl game schedule, scores, TV channels, times",
-          "source": "NCAA.com",
-          "url": "https://www.ncaa.com/news/football/article/2026-12-28/2026-27-college-football-bowl-game-schedule-scores-tv-channels-times"
-        },
-        {
-          "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Oregon, Oklahoma",
-          "source": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/college-football-bowl-cfp-quarterfinal-2026-27-score-predictions-picks-best-bets-today/"
-        },
-        {
-          "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Houston-Oregon",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/betting/article/2026-27-college-football-bowl-schedule-odds-betting-picks-best-bets-for-houston-oregon-001825657.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "আগামীকালের আবহাওয়া",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Tue, 29 Dec 2026 06:50:00 -0800",
+      "publishedAt": "Tue, 29 Dec 2026 12:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "আবার ফিরবে শীতের আমেজ! এক দিন পর থেকেই ঠান্ডা বাড়বে কলকাতা-সহ রাজ্যের সর্বত্র, পারদ নামতে পারে ৫ ডিগ্রি",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/west-bengal/minimum-temperature-of-west-bengal-may-fall-in-this-week-again-dgtl/cid/1736218"
+          "title": "School Teacher Viral Video 2027 – Latest Viral Teacher Student Moment",
+          "source": "Steady",
+          "url": "https://steady.page/en/hub/posts/1cd9047a-dbfb-4899-86f4-95074a2f0e39"
         },
         {
-          "title": "West Bengal Weather Update: নতুন বছরে নামবে পারদ! কলকাতায় ফের ১২-১৩ ডিগ্রিতে তাপমাত্রা কবে থেকে? জেনে নিন আগামী ক’দিনের আবহাওয়ার পূর্বাভাস",
-          "source": "News18 Bengali",
-          "url": "https://bengali.news18.com/news/kolkata/west-bengal-weather-update-temperatures-to-drop-in-the-new-year-when-will-the-mercury-in-kolkata-fall-back-to-12-degrees-ss-3011369.html"
+          "title": "LATEST viral tuition teacher trending video ORIGINAL 2027",
+          "source": "Steady",
+          "url": "https://steady.page/en/hdfasdf/posts/1b33bca8-775a-4adc-8566-f9a097dc8db6"
         },
         {
-          "title": "নতুন বছরের শুরুতে ফের জাঁকিয়ে ঠান্ডার পূর্বাভাস",
-          "source": "Ei Samay",
-          "url": "https://eisamay.com/west-bengal-news/kolkata-news/kolkata-winter-temperatures-rise-amid-western-disturbance-with-a-mercury-drop-forecast-for-the-new-year/200585022.cms"
+          "title": "Texas teacher breaks silence on viral F-bomb rant: 'I stand by what I said'",
+          "source": "Chron",
+          "url": "https://www.chron.com/news/article/texas-teacher-viral-rant-bryan-isd-22593225.php"
         }
       ],
       "previousRank": null,
@@ -369,228 +501,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "সজীব ওয়াজেদ",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 06:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "ভারতে শেখ হাসিনার চলাচলে কোনো বিধিনিষেধ নেই: নয়াদিল্লি",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994471"
-        },
-        {
-          "title": "সীমান্তে পৌঁছেও দেশে ফেরা হল না, এর পর কী পদক্ষেপ নেবেন হাসিনা",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/video/sheikh-hasinas-failed-return-the-political-developments-behind-her-exile-dgtl/cid/1736309"
-        },
-        {
-          "title": "Benapole Border Bangladesh: বেনাপোল সীমান্ত যেন দুর্ভেদ্য দূর্গ! এখন কী পরিস্থিতি বাংলাদেশে?",
-          "source": "ABP Ananda",
-          "url": "https://bengali.abplive.com/news/benapole-border-bangladesh-what-is-the-current-situation-of-bangladesh-after-sheikh-hasina-returns-from-the-zero-point-1203320"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "সনদ",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 29 Dec 2026 06:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "ডিজি প্রতিনিধির স্বাক্ষর জাল করে এমপিওর আবেদন, স্থায়ী বরখাস্তের মুখে মাদ্রাসা অধ্যক্ষ",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/madrasa-principal-faces-permanent-dismissal-for-forging-dg-representatives-signature-on-mpo-application-395108"
-        },
-        {
-          "title": "৩৬৪ শিক্ষক-কর্মচারীর এমপিও বাতিল",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/campus-online/2026/12/29/1786299"
-        },
-        {
-          "title": "মাদ্রাসা-কারিগরির ৩৬৪ শিক্ষক-কর্মচারীর এমপিও বাতিল",
-          "source": "NewsNow24",
-          "url": "https://newsnow24.com/education/uioLA5bUhR"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "আমিনুল হক",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Tue, 29 Dec 2026 06:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "গোপালগঞ্জে সন্ত্রাসী কর্মকাণ্ডের উদ্দেশ্যে গিয়েছিলেন মাশরাফি: ডিবি",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/national/news/bd/1702708.details"
-        },
-        {
-          "title": "মাশরাফি বিন মুর্তজা ও তার বাবা গ্রেপ্তার",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/v0p0rizmvi"
-        },
-        {
-          "title": "বাবাসহ মাশরাফির ১০ দিনের রিমান্ড আবেদন",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/Court/2026/12/29/1786175"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "messi",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 06:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "\"Messi the saviour\": girl turns to Argentina legend to rescue her village",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/messi-the-saviour-girl-turns-to-argentina-legend-to-rescue-her-village/blt3aacb8c88ffdb1a1"
-        },
-        {
-          "title": "A message about a flooded town reached Lionel Messi: What happened next was a Christmas miracle",
-          "source": "Diario AS",
-          "url": "https://en.as.com/soccer/a-message-about-a-flooded-town-reached-lionel-messi-what-happened-next-was-a-christmas-miracle-f202612-n/"
-        },
-        {
-          "title": "Lionel Messi steps in to help flood victims in Argentina after touching appeal from 11-year-old girl",
-          "source": "Tribuna.com",
-          "url": "https://tribuna.com/en/blogs/lionel-messi-steps-in-to-help-flood-victims-in-argentina-aft/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "হাসনাত আবদুল্লাহ",
+      "title": "derby county vs sheffield united",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "Tue, 29 Dec 2026 06:00:00 -0800",
+      "publishedAt": "Tue, 29 Dec 2026 11:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "পুলিশকে ব্যবহার করে আওয়ামী লীগ রাজনৈতিক স্বার্থ হাসিল করবে: হাসনাত",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/tube/hpiu7sivmb"
+          "title": "TEAM NEWS: Derby County vs Sheffield United",
+          "source": "Derby County",
+          "url": "https://www.dcfc.co.uk/news/2026/12/team-news-derby-county-vs-sheffield-united-202627"
         },
         {
-          "title": "‘আপনি ছাত্রলীগের ডিসি’—পুলিশ কর্মকর্তাকে হাসনাত আবদুল্লাহ",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/politics/289552"
+          "title": "Looking to maintain the momentum",
+          "source": "Sheffield United FC",
+          "url": "https://www.sufc.co.uk/news/2026/december/28/derby-preview/"
         },
         {
-          "title": "‘আপনি ছাত্রলীগের ডিসি’—পুলিশ কর্মকর্তাকে হাসনাত আবদুল্লাহ",
-          "source": "New York Voice Bangla",
-          "url": "https://newyorkvoicebangla.com/news/apani-chatraligera-disi-pulisa-karmakartake-hasanata-abadullaha"
+          "title": "Inside the decisive moments between Derby County and Sheffield United",
+          "source": "VAVEL.com",
+          "url": "https://www.vavel.com/en/football/2026/12/29/1285414-derby-county-vs-sheffield-united-live-latest-score-goals-and-efl-championship-updates.html"
         }
       ],
-      "previousRank": 8,
-      "rankChange": 2,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
     },
     {
-      "title": "england cricket team",
+      "title": "everton vs man city",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Tue, 29 Dec 2026 05:50:00 -0800",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Tue, 29 Dec 2026 11:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "South Africa vs England: Kagiso Rabada and Anrich Nortje destroy tourists in second Test",
+          "title": "Premier League LIVE: Match stats, score updates & live text commentary from across the Premier League",
           "source": "BBC",
-          "url": "https://www.bbc.com/sport/cricket/articles/cq2dd4551l01o"
+          "url": "https://www.bbc.com/sport/football/live/c6n90j2req39t"
         },
         {
-          "title": "Ball by Ball Commentary & Live Score - SA vs ENG, 2nd Test",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/england-in-south-africa-2026-27-1525641/south-africa-vs-england-2nd-test-1525672/ball-by-ball-commentary"
+          "title": "Everton vs Man City LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/13610535/everton-vs-man-city-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
         },
         {
-          "title": "Bedingham career-best, Jansen fifty stretch South Africa's lead to 385",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141460/david-bedingham-career-best-182-marco-jansen-fifty-stretch-south-africas-lead-to-385"
-        }
-      ],
-      "previousRank": 8,
-      "rankChange": 1,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
-    },
-    {
-      "title": "realme 17 ultra",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 8,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Tue, 29 Dec 2026 05:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Realme 17 Ultra shows up in real-life photos with its cooling fan case - GSMArena.com news",
-          "source": "GSMArena.com",
-          "url": "https://www.gsmarena.com/realme_17_ultra_shows_up_in_reallife_photos_with_its_cooling_fan_case-news-76080.php"
-        },
-        {
-          "title": "realme, MOONTON Announce Three-Year Partnership; upcoming realme 17 Ultra Supports 185 FPS in MLBB",
-          "source": "WalasTech",
-          "url": "https://walastech.com/news/realme-moonton-announce-three-year-partnership-upcoming-realme-17-ultra-supports-185-fps-in-mlbb/"
-        },
-        {
-          "title": "realme 17 Ultra AceCooling Technology confirmed with 17mm detachable fan, claims over 184fps gaming",
-          "source": "MobiGyaan",
-          "url": "https://www.mobigyaan.com/realme-17-ultra-acecooling-fan-184fps-gaming"
+          "title": "Preview: Everton vs. Manchester City - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/everton/title-race/preview/everton-vs-man-city-prediction-team-news-lineups_611903.html"
         }
       ],
       "previousRank": null,
@@ -600,30 +567,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "যশোর",
+      "title": "fc",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 8,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 29 Dec 2026 11:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "More than a training session at Estadi Johan Cruyff",
+          "source": "FC Barcelona",
+          "url": "https://www.fcbarcelona.com/en/news/4629014/more-than-a-training-session-at-estadi-johan-cruyff"
+        },
+        {
+          "title": "Licensable picture: FC Barcelona Open Doors Training",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/fc-barcelona-open-doors-training/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwMEw0M1BEUg"
+        },
+        {
+          "title": "5 Barcelona youngsters spotted training with first-team after festive break",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/5-barcelona-youngsters-spotted-training-204500075.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "casa pia vs famalicão",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 05:00:00 -0800",
+      "publishedAt": "Tue, 29 Dec 2026 11:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "যশোরের এসপি রফিকুল ইসলামকে প্রত্যাহার",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994446"
+          "title": "Preview: Casa Pia vs Famalicao - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/famalicao/preview/casa-pia-vs-famalicao-prediction-team-news-lineups_611909.html"
         },
         {
-          "title": "এবার প্রত্যাহার যশোর কোতোয়ালি থানার ওসি, নেপথ্যে কী?",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/crime-and-discipline/289727"
+          "title": "Casa Pia 2-2 Famalicão: Pauwels's equaliser at 90+5",
+          "source": "Tu Futbolero",
+          "url": "https://www.tufutbolero.com/en/news/casa-pia-2-2-famalicao-pauwels-s-equaliser-at-90-5-1d34ce"
         },
         {
-          "title": "যশোরে সহিংসতার পর এসপি-ওসিকে প্রত্যাহার",
-          "source": "দৈনিক এদিন",
-          "url": "https://dailyadin.com/country/36384"
+          "title": "Casa Pia vs Famalicão: kick-off, TV and Primeira Liga preview",
+          "source": "jadwallive.com",
+          "url": "https://jadwallive.com/en/news/22721"
         }
       ],
       "previousRank": null,
@@ -633,32 +633,16 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ব্যাংক",
+      "title": "prema rawat",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Tue, 29 Dec 2026 04:40:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Tue, 29 Dec 2026 11:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "ব্যাংকে সব ধরনের লেনদেন বন্ধ বৃহস্পতিবার",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/all-types-of-banking-transactions-will-be-suspended-on-thursday-395174"
-        },
-        {
-          "title": "টানা তিন দিন বন্ধ থাকবে ব্যাংক লেনদেন",
-          "source": "Jugantor",
-          "url": "https://www.jugantor.com/economics/1205973"
-        },
-        {
-          "title": "টানা তিন দিন ব্যাংকের লেনদেন বন্ধ",
-          "source": "Ajker Patrika",
-          "url": "https://www.ajkerpatrika.com/business/ajp5d5q2enks2"
-        }
-      ],
+      "relatedNews": [],
       "previousRank": null,
       "rankChange": 0,
       "trendStatus": "New",
