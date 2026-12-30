@@ -1,134 +1,35 @@
 {
-  "updatedAt": "2026-12-30T09:54:40.242853+00:00",
+  "updatedAt": "2026-12-30T17:29:17.392943+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 28,
   "feedErrors": [],
   "trends": [
     {
-      "title": "princess kate",
+      "title": "lily rose depp",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 01:40:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 30 Dec 2026 09:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "This Is the Ugly Truth About Kate’s Viral Moment: Royal Guru",
+          "title": "‘Werwulf’ audiences flee theaters over horror film’s grisly scenes: ‘I could not stomach it’",
+          "source": "Page Six",
+          "url": "https://pagesix.com/2026/12/30/entertainment/werwulf-audiences-flee-theaters-over-horror-films-grisly-scenes/"
+        },
+        {
+          "title": "‘Evil Film’: Werwulf Viewers Debate if Movie Should’ve Gotten NC-17 Rating for NSFW Content",
           "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/ugly-truth-kate-viral-moment-220822091.html"
+          "url": "https://www.yahoo.com/entertainment/movies/articles/evil-film-werwulf-viewers-debate-003050821.html"
         },
         {
-          "title": "Princess Kate’s Christmas Church Walk Spurs On Sussex Squad Criticisms",
-          "source": "Newsweek",
-          "url": "https://www.newsweek.com/princess-kate-christmas-church-walk-sussex-squad-criticisms-12886347"
-        },
-        {
-          "title": "Kate’s nine-word comment to 14yo Georgina Sperling goes viral",
-          "source": "News24",
-          "url": "https://www.news24.com.au/lifestyle/celebrity-life/princess-kates-nineword-comment-to-georgina-sperling-14-revealed-by-professional-lip-reader-after-awkward-moment-during-her-sandringham-christmas-debut-goes-viral/news-story/7024fd87000d0b579c163b770d92ab7b"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "brisbane bullets",
-      "region": "Global",
-      "geo": "US",
-      "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 00:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Brisbane Bullets vs Adelaide 36ers Prediction, Betting Tips & Odds | 30 Dec 2026",
-          "source": "Sportsgambler",
-          "url": "https://www.sportsgambler.com/betting-tips/basketball/brisbane-bullets-vs-adelaide-36ers-prediction-odds-2026-12-30/"
-        },
-        {
-          "title": "Match Preview: Four straight and Ignite Cup points on offer in Brisbane",
-          "source": "Adelaide 36ers",
-          "url": "https://www.adelaide36ers.com/news/match-preview-four-straight-and-ignite-cup-points-on-offer-in-brisbane"
-        },
-        {
-          "title": "SuperCoach NBL PODs: Ultimate Round 15 Guide",
-          "source": "Basketball.com.au",
-          "url": "https://www.basketball.com.au/news/supercoach-nbl-pods-ultimate-round-15-guide"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "南大碎尸案",
-      "region": "Global",
-      "geo": "US",
-      "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 30 Dec 2026 00:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "江苏官媒：南京警方未辟谣碎尸案进展“富有想象力”",
-          "source": "联合早报",
-          "url": "https://www.zaobao.com.sg/news/china/story20261230-10224828"
-        },
-        {
-          "title": "“南大碎尸案”91岁疑凶落网？ 警方、律师：不信谣不传谣",
-          "source": "ThePaper.cn",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34809281"
-        },
-        {
-          "title": "律师：特别残忍手段致人死亡75岁也可判死刑",
-          "source": "中华网",
-          "url": "https://news.china.com/socialgd/10000169/20261230/50102489.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "defense rankings week 17",
-      "region": "Global",
-      "geo": "US",
-      "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 30 Dec 2026 00:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Fantasy football rankings for Week 17: Quarterback",
-          "source": "ESPN",
-          "url": "https://www.espn.com/fantasy/football/story/_/page/FFWeeklyPlayerRank26-50902406/nfl-fantasy-football-rankings-2026-qb-quarterback"
-        },
-        {
-          "title": "Fantasy football Week 17 waiver wire: Potential starters and pickups to block your opponent",
+          "title": "How Robert Eggers Mixes Horror With History in ‘Werwulf’",
           "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7894710/2026/12/29/fantasy-football-waiver-wire-week-17-potential-starters-and-ways-to-block-your-opponent/"
-        },
-        {
-          "title": "Week 17 Start ’Em, Sit ’Em Quarterbacks",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/fantasy/week-17-start-em-sit-em-quarterbacks"
+          "url": "https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html"
         }
       ],
       "previousRank": null,
@@ -138,492 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ronda rousey",
+      "title": "toledo vs michigan",
       "region": "Global",
       "geo": "US",
-      "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 00:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Former WWE WrestleMania Main Eventer Pregnant",
-          "source": "ITR Wrestling",
-          "url": "https://itrwrestling.com/news/ex-wwe-wrestlemania-main-eventer-pregnant/"
-        },
-        {
-          "title": "Ronda Rousey Announces Third Pregnancy at Los Angeles Event",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/ronda-rousey-third-pregnancy"
-        },
-        {
-          "title": "\"Rowdy\" Ronda Rousey announces she's expecting another child, makes gender reveal months after MMA fight",
-          "source": "MMA Sucka",
-          "url": "https://mmasucka.com/news/rowdy-ronda-rousey-announces-shes-expecting-another-child-makes-gender-reveal-months-after-mma-fight/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "blueface",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 30 Dec 2026 00:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Blueface's Baby Mama Admits to Pooping on His Porch",
-          "source": "TMZ",
-          "url": "https://www.tmz.com/2026/12/28/bluefaces-baby-mama-nevaeh-says-she-pooped-on-his-porch/"
-        },
-        {
-          "title": "Nevaeh Throws Ashley Nic's Belongings During Blueface Livestream",
-          "source": "Peradaban.id",
-          "url": "https://peradaban.id/en/nevaeh-ashley-blueface-livestream-dispute"
-        },
-        {
-          "title": "Nevaeh Akira Explains Defecating on Blueface's Porch",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/nevaeh-akira-blueface-porch-incident"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "lol",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 30 Dec 2026 00:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "LoL Esports Players to Watch in 2027",
-          "source": "Insider Gaming",
-          "url": "https://insider-gaming.com/lol-esports-players-to-watch-in-2027/"
-        },
-        {
-          "title": "Bilibili Gaming is the team that played the most games in competitive LoL in 2026",
-          "source": "Sheep Esports",
-          "url": "https://www.sheepesports.com/en/articles/bilibili-gaming-is-the-team-that-played-the-most-games-in-competitive-lol-in-2026/en"
-        },
-        {
-          "title": "5star eSports VS Lynn Vision live score and match stats",
-          "source": "EGamersWorld",
-          "url": "https://egamersworld.com/counterstrike/match/NkUYeymxHe/5star-esports-vs-lynn-vision--qEmfaNfu"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "nicki minaj",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Kenneth Petty's Longtime Attorney Says He Was Dismissed by Text as Jennifer Hough Lawsuit Continues",
-          "source": "Music Times",
-          "url": "https://www.musictimes.com/articles/113676/20261229/kenneth-pettys-longtime-attorney-says-he-was-dismissed-text-jennifer-hough-lawsuit-continues.htm"
-        },
-        {
-          "title": "Nicki Minaj's Husband Kenneth Petty Reportedly Cuts Ties With Lawyer Through Text",
-          "source": "Complex",
-          "url": "https://www.complex.com/music/a/treyalston/nicki-minaj-kenneth-petty-fires-lawyer-text-jennifer-hough-lawsuit"
-        },
-        {
-          "title": "Kenneth Petty Ends Lawyer Representation Before Key Court Filing",
-          "source": "bsinews.id",
-          "url": "https://bsinews.id/en/petty-lawyer-civil-lawsuit"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "sfo",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 29 Dec 2026 23:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "San Francisco airport expects hours-long delays, some cancellations for in-bound flights",
-          "source": "CBS News",
-          "url": "https://www.cbsnews.com/sanfrancisco/news/sfo-faa-hours-long-delays-some-cancellations-in-bound-flights/"
-        },
-        {
-          "title": "SFO travelers face 5-hour flight delays as staffing issues disrupt holiday travel",
-          "source": "San Francisco Chronicle",
-          "url": "https://www.sfchronicle.com/travel/article/sfo-flight-delays-holiday-22599186.php"
-        },
-        {
-          "title": "Wind-Related Ground Delays Continue at SFO After Lengthy Delays Sunday",
-          "source": "SFist",
-          "url": "https://sfist.com/2026/12/28/wind-related-ground-delays-continue-at-sfo-after-lengthy-delays-sunday/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "miles teller",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 23:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "We Already Pretty Much Know Who’s Going to Win the Best Actress Oscar, and She Absolutely Deserves It",
-          "source": "Slate",
-          "url": "https://slate.com/culture/2026/12/paper-tiger-adam-driver-miles-teller-scarlett-johansson-movie.html"
-        },
-        {
-          "title": "James Gray Has Some Brutal Truths",
-          "source": "Interview Magazine",
-          "url": "https://www.interviewmagazine.com/film/james-gray-has-some-brutal-truths"
-        },
-        {
-          "title": "Movie Review – Paper Tiger (2026)",
-          "source": "Flickering Myth",
-          "url": "https://www.flickeringmyth.com/movie-review-paper-tiger-2026-2/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "মুশফিকুর রহিম",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 30 Dec 2026 00:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "আচরণবিধি ভেঙে শাস্তি পেলেন মাহমুদউল্লাহ ও মুশফিক",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/sports/cricket/news-3994491"
-        },
-        {
-          "title": "মেজাজ হারিয়ে মুগ্ধর কাছে ক্ষমা চাইলেন মাহমুদ উল্লাহ",
-          "source": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/sports/2026/12/29/1345000"
-        },
-        {
-          "title": "অর্পিতা পালের ৬ গোল, নারী হকি ডেভেলপমেন্ট কাপে জোন-২ ও বিকেএসপির বড় জয়",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/sports/news/bd/1702666.details"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "স্বর্ণের দাম ভরি",
-      "region": "Bangladesh",
-      "geo": "BD",
       "rank": 2,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 30 Dec 2026 00:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "টানা তিন দফায় কমলো স্বর্ণের দাম, ভরিতে ১ হাজার ৪৯ টাকা",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828935/%E0%A6%9F%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A7%8B-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%AD%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A7%A7-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A7%AA%E0%A7%AF"
-        },
-        {
-          "title": "বিশ্ববাজারে পতনের পর আরও বাড়ল স্বর্ণের দাম",
-          "source": "Dhakatimes24",
-          "url": "https://www.dhakatimes24.com/2026/12/30/419899"
-        },
-        {
-          "title": "আবারও দেশের বাজারে স্বর্ণের দামে বড় পতন",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/another-significant-drop-in-gold-prices-in-the-domestic-market-394972"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "বাংলাদেশ সশস্ত্র বাহিনী",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 30 Dec 2026 00:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "পরিবর্তন হচ্ছে সশস্ত্র বাহিনীর বেতন কাঠামো, ভিন্ন ভিন্ন ভার্টিক্যাল স্কেল প্রস্তাব",
-          "source": "bvnews24",
-          "url": "https://www.bvnews24.com/national/news/226850"
-        },
-        {
-          "title": "নিজ দেশের নাগরিকদের মার্কিন দূতাবাসের সতর্কবার্তা",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2026/12/28/1785783"
-        },
-        {
-          "title": "সশস্ত্র বাহিনীতে চালু হচ্ছে ‘ভার্টিক্যাল পে স্কেল’",
-          "source": "24 Live Newspaper",
-          "url": "https://www.bangla.24livenewspaper.com/post-166977"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "যুবরাজ সিং",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 23:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "মৃত্যুর মুখ থেকে ফিরেছেন দু’জনই! সেই অভিজ্ঞতা কাছে এনেছে যুবরাজ ও পন্থকে",
-          "source": "TheWall",
-          "url": "https://www.thewall.in/cricket/yuvraj-singh-rishabh-pant-bond-near-death-experience-delhi-capitals-ipl-2027/tid/213092"
-        },
-        {
-          "title": "Kurnool Crash: ট্রফি জিতে ফেরার পথেই সব শেষ, পথ দুর্ঘটনায় প্রাণ হারালেন ছয় জন ক্রিকেটার",
-          "source": "ABP Ananda",
-          "url": "https://bengali.abplive.com/news/kurnool-car-crash-six-cricketers-die-while-coming-after-winning-tournament-1203423"
-        },
-        {
-          "title": "ভারতে ক্রিকেট টুর্নামেন্ট খেলে ফেরার পথে সড়ক দুর্ঘটনায় প্রাণ গেল ছয়জনের",
-          "source": "thenews24.com",
-          "url": "https://www.thenews24.com/international/news/98952"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "গোপালগঞ্জ জেলা",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Tue, 29 Dec 2026 23:40:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "বেনাপোল ও গোপালগঞ্জের পরিস্থিতি এখন কেমন?",
-          "source": "BBC",
-          "url": "https://www.bbc.com/bengali/articles/c6grr2x08zejo"
-        },
-        {
-          "title": "গোপালগঞ্জে আবার সড়ক–মহাসড়ক অবরোধ করল কার্যক্রম নিষিদ্ধ আওয়ামী লীগ",
-          "source": "প্রথম আলো",
-          "url": "https://www.prothomalo.com/bangladesh/district/ddb9kg2iis"
-        },
-        {
-          "title": "৮৯৪ টন ছোলা নিলামে তুলছে কাস্টম হাউস",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/daily-chittagong/news/bd/1702933.details"
-        }
-      ],
-      "previousRank": 1,
-      "rankChange": -4,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
-    },
-    {
-      "title": "উপবৃত্তি",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 23:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "শিক্ষার্থীরা উপবৃত্তির টাকা পেয়েছেন কিনা জানতে চাইলেন প্রধানমন্ত্রী",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/the-prime-minister-inquired-whether-the-students-had-received-their-stipend-money-395231"
-        },
-        {
-          "title": "মাস্টার্স পর্যন্ত মেয়েদের উপবৃত্তি দেওয়ার পরিকল্পনা সরকারের: প্রধানমন্ত্রী",
-          "source": "Banglanews24",
-          "url": "https://www.banglanews24.com/national/news/bd/1702992.details"
-        },
-        {
-          "title": "এক কোটির বেশি শিক্ষার্থী পাচ্ছেন উপবৃত্তি, কার্যক্রম উদ্বোধন করলেন প্রধানমন্ত্রী",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/bangladesh/64fbg7bsv7"
-        }
-      ],
-      "previousRank": 9,
-      "rankChange": 3,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "500+",
-      "previousTrafficValue": 500
-    },
-    {
-      "title": "hsc result 2026",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 23:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "HSC supplementary exam results on Thursday: How candidates can check their results",
-          "source": "Prothom Alo English",
-          "url": "https://en.prothomalo.com/youth/education/5d0stv84ed"
-        },
-        {
-          "title": "HSC supplementary exam results on Thursday",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/en/news/hsc-supplementary-exam-results-on-thursday-395177"
-        },
-        {
-          "title": "HSC supplementary results: New info announced education board",
-          "source": "Dainik Amader Barta",
-          "url": "https://www.amaderbarta.net/en/news/hsc-supplementary-results-new-info-announced-education-board-394705"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ছুটির দিন",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 8,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Tue, 29 Dec 2026 23:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "বছরে মোট ৭০ দিন ছুটি, গরমের ছুটি কতদিন...? ২০২৭ সালের প্রাথমিক স্কুলের ছুটির তালিকা প্রকাশ করল প্রাথমিক শিক্ষা পর্ষদ",
-          "source": "News18 Bengali",
-          "url": "https://bengali.news18.com/photogallery/education-career/primary-school-holiday-list-2027-a-total-of-70-days-holidays-per-year-how-long-is-the-summer-vacation-the-primary-education-council-has-released-the-list-of-primary-school-holiday-chart-sanj-3012030.html"
-        },
-        {
-          "title": "প্রাথমিকে পুজোর ছুটি টানা ২৩ দিন, গরমে ১২ দিন ছুটির সিদ্ধান্ত DPSC-কে ছাড়ল পর্ষদ",
-          "source": "Ei Samay",
-          "url": "https://eisamay.com/job-education-news/west-bengal-primary-school-puja-vacation-23-days-summer-holiday-12-days-to-decide/200585613.cms"
-        },
-        {
-          "title": "প্রাথমিকে ৭০ দিন ছুটি পাবেন শিক্ষক-শিক্ষার্থীরা",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/world-news/289800"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "australia cricket team",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Tue, 29 Dec 2026 22:40:00 -0800",
+      "publishedAt": "Wed, 30 Dec 2026 09:00:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Rain denies thrilling finish to MCG Test after Nathan Smith takes six",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-3rd-test-1528713/match-report"
+          "title": "Preview and prediction: Michigan basketball vs. Toledo",
+          "source": "On3",
+          "url": "https://www.on3.com/teams/michigan-wolverines/news/michigan-wolverines-basketball-vs-toledo-preview-and-prediction-2/"
         },
         {
-          "title": "Nathan Smith takes six, but rain has final say in MCG draw",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/cricket-news/141473/nathan-smith-takes-six-but-rain-has-final-say-in-mcg-draw"
+          "title": "Toledo at Michigan College Basketball Preview",
+          "source": "Maize n Brew",
+          "url": "https://www.maizenbrew.com/michigan-mens-basketball/132441/michigan-basketball-vs-toledo-college-basketball-game-preview"
         },
         {
-          "title": "New Zealand and Australia draw third Test after rain intervenes",
-          "source": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/sport/cricket/429062/new-zealand-and-australia-draw-third-test-after"
+          "title": "Toledo Rockets vs Michigan Wolverines Picks, Prop Bets For December 30, 2026 - NCAAB Predictions",
+          "source": "Covers.com",
+          "url": "https://www.covers.com/sport/basketball/ncaab/matchup/391542/picks"
         }
       ],
       "previousRank": null,
@@ -633,30 +72,591 @@
       "previousTrafficValue": null
     },
     {
-      "title": "বাংলাদেশ জাতীয়তাবাদী যুবদল",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 10,
+      "title": "briggs cherry",
+      "region": "Global",
+      "geo": "US",
+      "rank": 3,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Wed, 30 Dec 2026 08:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "NFL Week 16 Quick Outs: Seahawks QB Sam Darnold has rediscovered his form",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7897042/2026/12/30/nfl-week-16-quick-outs-darnold-seahawks/"
+        },
+        {
+          "title": "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50882023/rams-seahawks-christmas-playoffs-darnold-jsn-stafford"
+        },
+        {
+          "title": "Seahawks Show 'Competitive Stamina' On Way To Their Fourth Straight Win",
+          "source": "Seattle Seahawks",
+          "url": "https://www.seahawks.com/news/seahawks-show-competitive-stamina-on-the-way-to-their-fourth-straight-win"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "kate middleton ring stack change",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 30 Dec 2026 08:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
+          "source": "People.com",
+          "url": "https://people.com/did-kate-middleton-break-royal-protocol-surprise-beauty-move-christmas-12424070"
+        },
+        {
+          "title": "Kate Middleton Makes a Major Change to Her $527K Ring Stack During Latest Appearance",
+          "source": "InStyle",
+          "url": "https://www.instyle.com/kate-middleton-skips-engagement-ring-christmas-2026-12430420"
+        },
+        {
+          "title": "Princess Kate Broke One of Queen Elizabeth's Biggest Royal Style and Beauty Rules on Christmas Day",
+          "source": "Marie Claire",
+          "url": "https://www.marieclaire.com/celebrity/royals/princess-kate-broke-queen-elizabeth-royal-beauty-style-rules/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "carlos alcaraz",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Tue, 29 Dec 2026 21:50:00 -0800",
+      "publishedAt": "Wed, 30 Dec 2026 08:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "“They’re Both Going To Get Booed” – Fans In Disbelief Watching Carlos Alcaraz & Alexander Zverev Practice Ahead of Six Kings Slam Clash",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/tennis/articles/both-going-booed-fans-disbelief-095850363.html"
+        },
+        {
+          "title": "+#√[WATCHLIvE@TV]ᴴᴰ*!]Riyadh Tennis 2026 – Alcaraz vs Zverev",
+          "source": "tallahatchienews.ms",
+          "url": "https://www.tallahatchienews.ms/node/506917"
+        },
+        {
+          "title": "How and Where To Watch Carlos Alcaraz vs Alexander Zverev at the Six Kings Slam? Start Time, Live Streaming, and More",
+          "source": "Athlon Sports",
+          "url": "https://athlonsports.com/tennis/carlos-alcaraz-alexander-zverev-six-kings-slam-start-time-live-streaming"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "sheryl lee ralph",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 08:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Sheryl Lee Ralph Is 70! See the Emmy Award-Winning Actress’ Life and Career in Photos",
+          "source": "People.com",
+          "url": "https://people.com/sheryl-lee-ralph-life-in-photos-12428194"
+        },
+        {
+          "title": "Sheryl Lee Ralph: Bio And Career Highlights",
+          "source": "Bored Panda",
+          "url": "https://www.boredpanda.com/sheryl-lee-ralph-bio-and-career-highlights/"
+        },
+        {
+          "title": "#TSRBirfdayz: 70 WHERE?! 🤩 Actress #SherylLeeRalph looked absolutely gorgeous while celebrating her birthday. #Roomies, let’s show her some love! 💗 (📸: @tegabaahmedia) ✍🏾: #TSRStaffLG",
+          "source": "Instagram",
+          "url": "https://www.instagram.com/p/DhlE3Ullq8C/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "michael schumacher",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 08:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Michael Schumacher’s Bugatti EB110 Super Sport heads to auction with seven-figure estimate",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/michael-schumachers-bugatti-eb110-super-sport-heads-to-auction-with-seven-figure-estimate/10885574/"
+        },
+        {
+          "title": "Michael Schumacher’s One-of-One 1994 Bugatti EB110 Super Sport Is Headed to Auction in Paris",
+          "source": "Hypebeast",
+          "url": "https://hypebeast.com/2026/12/michael-schumacher-bugatti-eb110-super-sport-auction-info"
+        },
+        {
+          "title": "Michael Schumacher’s crashed, flooded Bugatti is up for auction",
+          "source": "Torquecafe",
+          "url": "https://torquecafe.com/michael-schumacher-bugatti-eb110-auction-paris-2027/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "meghan markle news",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 08:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Meghan Markle Reveals Prince Harry Took Her to See Her Musical Idol, and She Had ‘Zero Chill’",
+          "source": "People.com",
+          "url": "https://people.com/meghan-markle-had-zero-chill-meeting-james-taylor-12356275"
+        },
+        {
+          "title": "Meghan Markle reveals which singer made her completely lose her cool",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/meghan-markle-reveals-singer-made-150747681.html"
+        },
+        {
+          "title": "Meghan Markle Reveals Prince Harry Took Her to See Her Favorite Musician in Concert: “I’m the Biggest Fangirl”",
+          "source": "InStyle",
+          "url": "https://www.instyle.com/meghan-markle-prince-harry-james-taylor-concert-12430860"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "wilmerhale",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 08:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Chinese Intelligence Used WilmerHale Lawyer to Target U.S. Diplomats With Sex",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2026/12/30/us/politics/china-spying-wilmerhale-lawyer.html"
+        },
+        {
+          "title": "China used lawyer to target US diplomats: Report",
+          "source": "The Hawk",
+          "url": "https://www.thehawk.in/news/international-relations/india-china/china-used-lawyer-to-target-us-diplomats-report"
+        },
+        {
+          "title": "Beijing Embassy Targeted by Chinese Honey Trap",
+          "source": "Political Wire",
+          "url": "https://politicalwire.com/2026/12/30/beijing-embassy-targeted-by-chinese-honey-trap/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "six kings slam",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 30 Dec 2026 08:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Djokovic Dominates World No. 1 Zverev And Will Play For $6 Million Prize In Six Kings Slam Final",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/adamzagoria/2026/12/28/djokovic-dominates-world-no-1-zverev-will-play-for-6m-prize-in-six-kings-slam-final/"
+        },
+        {
+          "title": "Six Kings Slam 2026 Bracket, Schedule, Prize Money and More for Tennis Exhibition",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25548704-six-kings-slam-2026-bracket-schedule-prize-money-and-more-tennis-exhibition"
+        },
+        {
+          "title": "Novak Djokovic’s biggest-ever event payout ahead of the $6 million Six Kings Slam final",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/tennis/articles/novak-djokovic-biggest-ever-event-210000870.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "school teacher viral video",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Wed, 30 Dec 2026 09:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "স্বপদে ফিরলেন নোয়াখালী জেলা যুবদলের সাধারণ সম্পাদক নুরুল আমিন",
-          "source": "সময়ের কণ্ঠস্বর",
-          "url": "https://www.somoyerkonthosor.com/post/2026/12/29/6b33ce44d8ac8"
+          "title": "Viral Video: Tution Teacher-Student Video Sparks Massive Debate on Social Media Ahead of 2027; Here's Why Everyone Is Talking!",
+          "source": "The Sunday Guardian",
+          "url": "https://sundayguardianlive.com/trending/viral-video-tution-teacher-student-video-sparks-massive-debate-on-social-media-ahead-of-2027-heres-why-everyone-is-talking-342851/"
         },
         {
-          "title": "পদ ফিরে পেলেন পটুয়াখালী যুবদল সভাপতি রুমি",
-          "source": "The New Nation Bangla",
-          "url": "https://bn.dailynewnation.com/news/191755/"
+          "title": "Viral Teacher Video Latest 2027 – Tuition Teacher Student Full Private Clip",
+          "source": "Steady",
+          "url": "https://steady.page/en/hub/posts/bec2cfc7-131e-4b75-9272-001f8356ff58"
         },
         {
-          "title": "স্বরাষ্ট্রমন্ত্রীর পদত্যাগে আল্টিমেটাম দিয়ে পদ হারানো যুবদল নেতা রুমি ফিরলেন স্বপদে",
-          "source": "New York Voice Bangla",
-          "url": "https://newyorkvoicebangla.com/news/sbarastramantrira-padatyage-altimetama-diye-pada-harano-yubadala-neta-rumi-phiralena-sbapade"
+          "title": "2027 viral video viral tuition teacher trending video",
+          "source": "Steady",
+          "url": "https://steady.page/en/hdfasdf/posts/317bdeec-419d-489a-9cf5-7be88d1a251d"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "amanjot kaur",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 08:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Amanjot Kaur Blames Sloppy Fielding for India’s 2nd T20I Loss to South Africa",
+          "source": "Female Cricket",
+          "url": "https://femalecricket.com/india-women-tour-of-south-africa-2026/102107-amanjot-kaur-blames-sloppy-fielding-for-indias-2nd-t20i-loss-to-south-africa.html"
+        },
+        {
+          "title": "India were sluggish on the field and we would like to improve that, says Amanjot Kaur",
+          "source": "Lokmat Times",
+          "url": "https://www.lokmattimes.com/other-sports/india-were-sluggish-on-the-field-and-we-would-like-to-improve-that-says-amanjot-kaur-a001-w02/"
+        },
+        {
+          "title": "Shafali Verma on Deepti Sharma: “We will try to motivate her and give more opportunities to bowl”",
+          "source": "Revsportz",
+          "url": "https://revsportz.in/shafali-verma-on-deepti-sharma-we-will-try-to-motivate-her-and-give-more-opportunities-to-bowl/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "india vs south africa",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "Wed, 30 Dec 2026 08:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Tryon five-for, Kapp 71 end India's 12-match winning run",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-news/141471/tryon-five-for-kapp-71-end-indias-12-match-winning-run"
+        },
+        {
+          "title": "South Africa Women vs India Women – 3rd T20I match predictions, December 30, 2026",
+          "source": "Cricket World",
+          "url": "https://www.cricketworld.com/match-predictions-india-women-tour-of-south-africa-2026-3rd-t20i-match-south-africa-women-vs-india-women-december-30th/115020.htm"
+        },
+        {
+          "title": "Shafali Verma, Richa Ghosh power India to 1-0",
+          "source": "Cricinfo",
+          "url": "https://www.cricinfo.com/series/india-women-in-south-africa-2026-27-1543874/south-africa-women-vs-india-women-1st-t20i-1548868/match-report"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "পুলিশ সুপার",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 30 Dec 2026 08:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "প্রত্যাহারের পর যশোরের সেই পুলিশ সুপার এবার সাময়িক বরখাস্ত",
+          "source": "BBC",
+          "url": "https://www.bbc.com/bengali/live/c6x22gwen2vjt"
+        },
+        {
+          "title": "‘৪ ঘণ্টা ফোন ধরেননি যশোরের এসপি’, পুলিশ সদর দপ্তরের রুদ্ধদ্বার বৈঠকে আলোচনা",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994841"
+        },
+        {
+          "title": "প্রত্যাহারের পরের দিন বরখাস্ত এসপি রফিকুল",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/445dqz6yzy"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "খেলা",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 30 Dec 2026 08:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "টিভি সূচি (বুধবার, ৩০ ডিসেম্বর ২০২৬)",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/sport/l41xrdzsfr"
+        },
+        {
+          "title": "অস্ট্রেলিয়ার ম্যাচসহ টিভির পর্দায় আজকের যত খেলা",
+          "source": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/sports/2026/12/29/1344923"
+        },
+        {
+          "title": "টিভিতে দেখুন",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/sports/others/980574"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "সহানুভূতি",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 08:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "যিনি হয়তো কখনোই সহানুভূতির যোগ্য ছিলেন না, তার প্রতি সহানুভূতি দেখানোর জন্য আমি ক্ষমা প্রার্থনা করছি: শবনম ফারিয়া",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828991/%E0%A6%AF%E0%A6%BF%E0%A6%A8%E0%A6%BF-%E0%A6%B9%E0%A7%9F%E0%A6%A4%E0%A7%8B-%E0%A6%95%E0%A6%96%E0%A6%A8%E0%A7%8B%E0%A6%87-%E0%A6%B8%E0%A6%B9%E0%A6%BE%E0%A6%A8%E0%A7%81%E0%A6%AD%E0%A7%82%E0%A6%A4%E0%A6%BF%E0%A6%B0-%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%8D%E0%A6%AF-%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%A8%E0%A6%BE-%E0%A6%A4%E0%A6%BE%E0%A6%B0"
+        },
+        {
+          "title": "‘এইমাত্র অডিওটা শুনলাম!’ —মাশরাফি ইস্যুতে ক্ষমা চেয়ে যা বললেন শবনম ফারিয়া",
+          "source": "The Daily Campus",
+          "url": "https://thedailycampus.com/country-others/289874"
+        },
+        {
+          "title": "মাশরাফির প্রসঙ্গে শবনম ফারিয়া, ‘এমন মানুষের প্রতি সহানুভূতি দেখানোর জন্য আমি ক্ষমাপ্রার্থী’",
+          "source": "দৈনিক ইনকিলাব",
+          "url": "https://dailyinqilab.com/entertainment/news/980935"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "আর্জেন্টিনা জাতীয় ফুটবল দল",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 07:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "‘নিকো পাজ আর্জেন্টিনার আগামী ১০ বছরের ভবিষ্যৎ’",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/sports/football/news-3994796"
+        },
+        {
+          "title": "মেসিবিহীন আর্জেন্টিনার ভবিষ্যৎ নিয়ে যা বললেন ম্যাক অ্যালিস্টার",
+          "source": "The sangbad",
+          "url": "https://sangbad.net/news/27187/"
+        },
+        {
+          "title": "পাজকে নিয়ে ভবিষ্যদ্বাণী",
+          "source": "Tsports",
+          "url": "https://www.tsports.com/football/6318/%E0%A6%AA%E0%A6%BE%E0%A6%9C%E0%A6%95%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AD%E0%A6%AC%E0%A6%BF%E0%A6%B7%E0%A7%8D%E0%A6%AF%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%A3%E0%A7%80"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "happy new year",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 8,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 30 Dec 2026 07:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Why I’m Not a Doomer About 2027",
+          "source": "The Bulwark",
+          "url": "https://www.thebulwark.com/p/why-im-not-a-doomer-about-2027-blue-wave-pope-dog-max-zelensky-magyar-eisenkot-ukraine-russia-trump-truth-lawsuit-ai"
+        },
+        {
+          "title": "Column: What I DON’T want to happen in ’27",
+          "source": "Southgate News Herald",
+          "url": "https://www.thenewsherald.com/2026/12/30/column-what-i-dont-want-to-happen-in-27/"
+        },
+        {
+          "title": "My Column Never Got to Press",
+          "source": "WTVB",
+          "url": "https://wtvbam.com/2026/12/28/1014926/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "নাহিদ ইসলাম",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 9,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 30 Dec 2026 07:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "বিশেষ বিসিএসে ৭০০ নিয়োগ হতে দেবো না, রাজপথে থাকব: নাহিদ",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/i-will-not-allow-700-recruitments-through-a-special-bcs-i-will-remain-on-the-streets-nahid-395311"
+        },
+        {
+          "title": "৩০০ নম্বরের বিশেষ বিসিএস, প্রশাসন ও পুলিশ ক্যাডারে ৭০০ নিয়োগের পরিকল্পনা",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994271"
+        },
+        {
+          "title": "বিশেষ বিসিএসে প্রশাসন ও পুলিশ ক্যাডারে কর্মকর্তা নিয়োগের উদ্যোগ, পরীক্ষা হবে ৩০০ নম্বরের",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/gnxrb40ojm"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "অস্ট্রেলিয়া",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 10,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 30 Dec 2026 07:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "৫৩ বছর পর মাইক্রোফোন ছাড়ছেন ম্যাক্সওয়েল, অস্ট্রেলিয়ার ‘গ্রীষ্মের কণ্ঠস্বর’ এবার থামছে",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/cricket/rvftssmg8o"
+        },
+        {
+          "title": "মেলবোর্নে শেষের রোমাঞ্চে বৃষ্টির বাগড়া",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/cricket/qnmgxt686m"
+        },
+        {
+          "title": "যে তোয়ালে সাত বছর ধোয়া হয়নি, সেঞ্চুরির পর সেটিই দেখালেন ব্লান্ডেল",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/sports/cricket/0l0i7cegc3"
         }
       ],
       "previousRank": null,
