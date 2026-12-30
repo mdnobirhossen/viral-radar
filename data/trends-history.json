@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-30T17:29:17.392943+00:00",
+  "updatedAt": "2026-12-30T22:54:33.151199+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 28,
   "snapshots": [
-    {
-      "timestamp": "2026-12-23T20:42:17.481075+00:00",
-      "trends": [
-        {
-          "title": "olympiacos f.c. vs aek athens f.c. standings",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "georgetown vs uconn",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "faizon brandon",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "russo brothers avengers doomsday interview",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "news leak",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "bowl games",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "cooper rush",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "bears injury report",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "joel huiqui",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "tom dundon",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ডি থ্রি ট্রফি",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "openai gpt 6.2 cyber",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "দ্বিকক্ষ আইনসভা",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "olympiacos vs aek",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "bangladeshi",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "turkish cup",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "kingsley coman",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "redmi note 17 5g aura edition",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "দর্শনা",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "édouard mendy",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-24T00:54:47.027537+00:00",
       "trends": [
@@ -4061,6 +3916,151 @@
           "rank": 10,
           "traffic": "100+",
           "trafficValue": 100
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-30T22:54:33.151199+00:00",
+      "trends": [
+        {
+          "title": "college football tonight",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "scarlett johansson new sci-fi film",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "prince george unexpected dance move",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ann lawani",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "aston villa vs liverpool f.c. standings",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "cj rosser",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "brett randle",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "florian wirtz",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "cboe volatility index",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "giovanni leoni",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "newcastle united f.c. vs nottingham forest standings",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "crystal palace f.c. vs afc bournemouth standings",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "liverpool",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "premier league standings",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "pl",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "chizaram ezenwata",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "aston villa vs liverpool",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "ipswich town vs chelsea",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "নেইমার",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "coventry vs brentford",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "1000+",
+          "trafficValue": 1000
         }
       ]
     }
