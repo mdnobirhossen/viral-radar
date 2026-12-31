@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-30T22:54:33.151199+00:00",
+  "updatedAt": "2026-12-31T03:27:58.716460+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 28,
   "snapshots": [
-    {
-      "timestamp": "2026-12-24T00:54:47.027537+00:00",
-      "trends": [
-        {
-          "title": "jonathan kolb",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "incredible hulk coaster",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "harry potter coffee creamer",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "sixers schedule",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "dayton basketball",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "belichick dallas cowboys job rumor",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "jason momoa",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "kai trump",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "zooey deschanel",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "the night before",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "সোনা",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "sheikh hasina",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "নামাজের সময়সূচি",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ডি থ্রি ট্রফি",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "openai gpt 6.2 cyber",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "দ্বিকক্ষ আইনসভা",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "bangladeshi",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "olympiacos vs aek",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "turkish cup",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "kingsley coman",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-24T07:06:40.283864+00:00",
       "trends": [
@@ -4061,6 +3916,151 @@
           "rank": 10,
           "traffic": "1000+",
           "trafficValue": 1000
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T03:27:58.716460+00:00",
+      "trends": [
+        {
+          "title": "baker mayfield",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "punisher",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "lidom",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "toronto raptors",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "raúl castro",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "cher",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "lauri markkanen",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "alex sarr",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "jon bernthal",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "chicago med",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "কেন্দ্রীয় ব্যাংক",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ভিনিসিয়াস জুনিয়র",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "অধ্যক্ষ",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "aston villa",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "নির্বাচন",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "কর্মকর্তা",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "বাংলাদেশ পুলিশের মহাপরিদর্শক",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "ইসলামী ব্যাংক বাংলাদেশ লিমিটেড",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "প্রধানমন্ত্রী",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "aston villa vs liverpool f.c. standings",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "20000+",
+          "trafficValue": 20000
         }
       ]
     }

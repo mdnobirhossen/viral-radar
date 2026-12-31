@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-30T22:54:33.151199+00:00",
+  "updatedAt": "2026-12-31T03:27:58.716460+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 28,
   "feedErrors": [],
   "trends": [
     {
-      "title": "college football tonight",
+      "title": "baker mayfield",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 30 Dec 2026 19:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Every team's uniforms for the College Football Playoff quarterfinals",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50913767/college-football-playoff-quarterfinal-uniforms"
+          "title": "Baker Mayfield: Ben Chukwuma Was \"Strong\" for Bucs on Sunday",
+          "source": "Tampa Bay Buccaneers",
+          "url": "https://www.buccaneers.com/news/baker-mayfield-ben-chukwuma-strong-bucs-sunday-falcons"
         },
         {
-          "title": "2026-27 College Football Playoff Quarterfinals Uniform Preview",
-          "source": "SportsLogos.Net News",
-          "url": "https://news.sportslogos.net/2026/12/30/2026-27-college-football-playoff-quarterfinals-uniform-preview/college/"
+          "title": "Buccaneers HC Sees Future Starter in Former UDFA",
+          "source": "Heavy.com",
+          "url": "https://heavy.com/sports/nfl/tampa-bay-buccaneers/ben-chukwuma-starting-tackle/"
         },
         {
-          "title": "Miami Hurricanes are giving a nod to their past with Fiesta Bowl uniforms against Utah",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/miami-hurricanes-giving-nod-past-185243462.html"
+          "title": "Tristan Wirfs Out for remainder of season",
+          "source": "Fantasy Footballers Podcast",
+          "url": "https://www.thefantasyfootballers.com/news/654862/-out-for-remainder-of-season/"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "scarlett johansson new sci-fi film",
+      "title": "punisher",
       "region": "Global",
       "geo": "US",
       "rank": 2,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "publishedAt": "Wed, 30 Dec 2026 19:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Scarlett Johansson's New Netflix Sci-Fi Action Hit Scores 32.4 Million Hours Viewed in Two Weeks",
-          "source": "MovieWeb",
-          "url": "https://movieweb.com/ray-gunn-scarlett-johansson-streaming-netflix-december-2026/"
+          "title": "Punisher Gets A Rambo Redesign In Flawless New Marvel Art",
+          "source": "ScreenRant",
+          "url": "https://screenrant.com/punisher-rambo-redesign-marvel-cover/"
         },
         {
-          "title": "‘Ray Gunn’ Hits Netflix Top Movies List in First Week",
-          "source": "Animation Magazine",
-          "url": "https://www.animationmagazine.net/2026/12/ray-gunn-hits-netflix-top-movies-list-in-first-week/"
+          "title": "Frank Castle Goes Militant Tarzan in the Cover Reveal for Punisher #15 (Exclusive)",
+          "source": "ComicBook.com",
+          "url": "https://comicbook.com/comics/news/frank-castle-goes-militant-tarzan-in-the-cover-reveal-for-punisher-15-exclusive/"
         },
         {
-          "title": "Brad Bird, Kimbra and Michael Giacchino Bring the Fantastic World of ‘Ray Gunn’ to Life",
-          "source": "NBC Palm Springs",
-          "url": "https://www.nbcpalmsprings.com/manny-the-movie-guy/2026/12/30/brad-bird-kimbra-and-michael-giacchino-bring-the-fantastic-world-of-ray-gunn-to-life"
+          "title": "What the Punisher Does in Spider-Man: Brand New Day",
+          "source": "Digital Boom",
+          "url": "https://adigitalboom.com/culture/punisher-spider-man-brand-new-day/"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "prince george unexpected dance move",
+      "title": "lidom",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 30 Dec 2026 19:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Prince William Makes Hilarious 7-Word Quip About Prince George’s Recent Growth Spurt",
-          "source": "InStyle",
-          "url": "https://www.instyle.com/prince-william-quip-prince-george-growth-spurt-12430846"
+          "title": "Boston Red Sox: Checking In on Triston Casas’ Performance in LIDOM Round Robin Play",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/boston-red-sox-checking-triston-203958893.html"
         },
         {
-          "title": "Prince George, 13, Busts Into Shuffle in Spontaneous Moment of Royal Christmas Walk",
-          "source": "People.com",
-          "url": "https://people.com/prince-george-13-shuffle-dance-spontaneous-moment-royal-christmas-walk-12431251"
+          "title": "LIDOM: Aguilas, Estrellas, Leones All 2-1; Tigres Fall to 0-3 In Round Robin",
+          "source": "World Baseball Network",
+          "url": "https://www.worldbaseball.com/news/lidom-aguilas-estrellas-leones-all-2-1-tigres-fall-to-0-3-in-round-robin-mya4y0a5"
         },
         {
-          "title": "Royal Family heights revealed - how tall William, Princess Kate and other royals are",
-          "source": "Daily Express",
-          "url": "https://www.express.co.uk/news/royal/2277969/royal-family-heights-revealed-kate-william-king"
+          "title": "LIDOM: Round Robin 2026-2027 Heats Up—Three-Way Tie at the Top, Licey in Hot Water",
+          "source": "Al Bat",
+          "url": "https://en.albat.com/thedugout/lidom-round-robin-2026-2027-heats-upthree-way-tie-at-the-top-licey-in-hot-water-20261230-0023.html"
         }
       ],
       "previousRank": null,
@@ -105,30 +105,509 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ann lawani",
+      "title": "toronto raptors",
       "region": "Global",
       "geo": "US",
       "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 14:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 30 Dec 2026 19:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Court Orders ICE to Release Beloved Nurse Held for More Than 3 Months",
+          "title": "Wizards at Raptors Discussion",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/wizards-raptors-discussion-233000824.html"
+        },
+        {
+          "title": "Toronto Raptors vs. Washington Wizards - 1st Quarter Highlights",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/watch/video/toronto-raptors-vs-washington-wizards-1st-quarter-highlights-3?plsrc=nba&collection=trae-young"
+        },
+        {
+          "title": "Wizards vs Raptors Prediction, Picks & Best Bet for Tonight’s NBA Game",
+          "source": "Covers.com",
+          "url": "https://www.covers.com/nba/wizards-vs-raptors-prediction-picks-dec-30-2026"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "raúl castro",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 19:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Rubio says US wants Cuban people to elect their leaders, not ‘dominion’ over the island",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/29/politics/live-news/us-cuba-strikes-fallout"
+        },
+        {
+          "title": "Rubio Spoke on Phone to Castro’s Grandson After U.S. Attack on Cuba",
           "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/30/us/ann-lawani-ice-detention-release.html"
+          "url": "https://www.nytimes.com/2026/12/29/us/politics/rubio-castro-cuba-strike.html"
         },
         {
-          "title": "A California nurse in ICE detention sent a message to her students. You need to read it",
-          "source": "San Francisco Chronicle",
-          "url": "https://www.sfchronicle.com/opinion/openforum/article/ann-lawani-immigration-nursing-22592380.php"
+          "title": "Rubio Contacted Some in Congress, State Department Says",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/us-cuba-conflict-latest-news/card/rubio-contacted-more-than-a-dozen-members-of-congress-state-department-says-IgVlwZ4MPqOJiOUBR8lH"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "cher",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Wed, 30 Dec 2026 18:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Cher’s Timeless Quote on Working Later in Life: ‘I never thought about getting this old and still having a job!’",
+          "source": "graziamagazine.com",
+          "url": "https://graziamagazine.com/us/articles/chers-timeless-quote-on-working-later-in-life-i-never-thought-about-getting-this-old-and-still-having-a-job/"
         },
         {
-          "title": "ICE has LOCKED UP this beloved nurse & professor for 90+ days. Her dean pleads for her release.",
-          "source": "Modern Ghana",
-          "url": "https://www.modernghana.com/videonews/nbc/13/778541"
+          "title": "In an iconic 1975 clip, a teenage Michael Jackson stuns Cher during hypnotic robot dance duet",
+          "source": "Upworthy",
+          "url": "https://www.upworthy.com/michael-jackson-cher-1975-clip-hypnotic-robot-dance-duet-ex1/"
+        },
+        {
+          "title": "Cher’s Timeless Quote on Working Later in Life: ‘I never thought about getting this old and still having a job!’",
+          "source": "graziamagazine.com",
+          "url": "https://graziamagazine.com/us/articles/chers-timeless-quote-on-working-later-in-life-i-never-thought-about-getting-this-old-and-still-having-a-job/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "lauri markkanen",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 18:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Lauri Markkanen landing spots: Jazz 'not discouraging' trade interest in former All-Star, per report",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/lauri-markkanen-landing-spots-jazz-trade-rumors/"
+        },
+        {
+          "title": "Why the Celtics Should — and Shouldn't — Trade for $196 Million NBA All-Star",
+          "source": "NESN",
+          "url": "https://nesn.com/boston-celtics/news/why-celtics-should-shouldnt-trade-196-million-nba-all-star/0440f16840e9c845d2c8dc80"
+        },
+        {
+          "title": "Stein’s Latest: Markkanen, Pacers, Gordon, Lively, Trent, Bucks",
+          "source": "Hoops Rumors",
+          "url": "https://www.hoopsrumors.com/2026/12/steins-latest-markkanen-pacers-gordon-lively-trent-bucks.html"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "alex sarr",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 18:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "WAS starts Young, Johnson, Dybantsa, Bilal, Sarr",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-30/was-starts-young-johnson-dybantsa-bilal-sarr"
+        },
+        {
+          "title": "Wizards' Tre Johnson: Earning first start of season Wednesday",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/wizards-tre-johnson-earning-first-start-of-season-wednesday/"
+        },
+        {
+          "title": "WAS starts Young, Bub, Dybantsa, Davis, Sarr",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-27/was-starts-young-bub-dybantsa-davis-sarr"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "jon bernthal",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 30 Dec 2026 18:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Tom Holland wears tight black briefs in leaked 'Spider-Man' video",
+          "source": "Out Magazine",
+          "url": "https://www.out.com/celebs/tom-holland-spider-man-bathhouse"
+        },
+        {
+          "title": "Netflix’s Best New Movie Has An Unsurprising 97% Rotten Tomatoes Audience Score",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/paultassi/2026/12/30/netflixs-best-new-movie-has-an-unsurprising-97-rotten-tomatoes-audience-score/"
+        },
+        {
+          "title": "Jon Bernthal & Florence Pugh's 145-Minute Action Sequel Is Crowned One of the Year's Biggest Films",
+          "source": "MovieWeb",
+          "url": "https://movieweb.com/spider-man-brand-new-day-imdb-most-popular-2026/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "chicago med",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 18:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "NBC Officially Sets One Chicago Return Ahead of 2027 Crossover",
+          "source": "IMDb",
+          "url": "https://www.imdb.com/news/ni66168060/?ref_=ttnw_art_perm"
+        },
+        {
+          "title": "NBC confirms Chicago Med, Fire and PD schedule plans ahead of their January returns",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/tv/articles/nbc-confirms-chicago-med-fire-145846988.html"
+        },
+        {
+          "title": "NBC confirms first 12 Chicago Med, Fire, and PD characters appearing in 2027 One Chicago crossover",
+          "source": "One Chicago Center",
+          "url": "https://onechicagocenter.com/nbc-confirms-first-12-chicago-med-fire-pd-characters-appearing-2027-one-chicago-crossover"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "কেন্দ্রীয় ব্যাংক",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 18:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "বাংলাদেশ ব্যাংক সুদহার কমালেও যে কারণে কমবে না চালের দাম",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/economy/news-3994791"
+        },
+        {
+          "title": "আগামীকাল নতুন মুদ্রানীতি জানাবে বাংলাদেশ ব্যাংক",
+          "source": "The Financial Express",
+          "url": "https://bangla.thefinancialexpress.com.bd/economy/agameekal-ntun-mudraneeti-janabe-banglades-bzangk"
+        },
+        {
+          "title": "৬০ হাজার কোটি টাকার প্রণোদনা প্যাকেজের অর্ধেক বিতরণ",
+          "source": "Ajker Patrika",
+          "url": "https://www.ajkerpatrika.com/business/ajpepr0ta2hzs"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ভিনিসিয়াস জুনিয়র",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 18:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "নিখোঁজ ছিলেন, শেষমেশ মৃত্যুই হল নেমারের সতীর্থের! মৃত তাঁর ১১ মাসের ছেলেও, ব্রাজ়িলের ফুটবলে শোকের ছায়া",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/sports/football/neymars-teammate-diogenes-vinicius-dead-dgtl/cid/1736553"
+        },
+        {
+          "title": "স্পিডবোট দুর্ঘটনায় নিখোঁজ ব্রাজিলিয়ান গোলরক্ষক",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/sports/football/news-3994571"
+        },
+        {
+          "title": "জীবিত উদ্ধার করা গেল না নেইমারের সতীর্থ ভিনিসিয়ুসকে",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/829006/%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%BF%E0%A6%A4-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A6%B0%E0%A6%BE-%E0%A6%97%E0%A7%87%E0%A6%B2-%E0%A6%A8%E0%A6%BE-%E0%A6%A8%E0%A7%87%E0%A6%87%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%A5"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "অধ্যক্ষ",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 3,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 30 Dec 2026 17:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "মাধ্যমিকে শূন্য ৪৪৭৮ প্রধান শিক্ষকের পদ— অধ্যক্ষ নেই ১৫৩১ কলেজে, অঞ্চলভিত্তিক তালিকা দেখুন",
+          "source": "The Daily Campus",
+          "url": "https://thedailycampus.com/dshe/289890"
+        },
+        {
+          "title": "স্কুল-কলেজে ১১ হাজার ৭১৩ পদে নিয়োগ দেবে এনটিআরসিএ",
+          "source": "Shomoyer Alo",
+          "url": "https://www.shomoyeralo.com/news/404635"
+        },
+        {
+          "title": "আন্তর্জাতিক ইংলিশ অলিম্পিয়াডের শীর্ষস্থানে বাংলাদেশের দুই ভাইবোন",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/education/article/391065/%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A7%8D%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%95-%E0%A6%87%E0%A6%82%E0%A6%B2%E0%A6%BF%E0%A6%B6-%E0%A6%85%E0%A6%B2%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A1%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%AD%E0%A6%BE%E0%A6%87%E0%A6%AC%E0%A7%8B%E0%A6%A8"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "aston villa",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 4,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 16:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Liverpool analysis: Comeback at Villa can be Andoni Iraola's sliding door",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/articles/cmp331yd7r5lo"
+        },
+        {
+          "title": "Liverpool show no mercy with five-goal fightback as Mings red costs Aston Villa",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/30/aston-villa-liverpool-premier-league-match-report"
+        },
+        {
+          "title": "Aston Villa 2-5 Liverpool: Tyrone Mings' red card turns the game as Reds come from two down to score five in big win",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/13626759/aston-villa-2-5-liverpool-tyrone-mings-red-card-turns-the-game-as-reds-come-from-two-down-to-score-five-in-big-win"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "নির্বাচন",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 5,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 16:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "প্রার্থীর মৃত্যু, রাজবাড়ীর নবাবপুর ইউপির নির্বাচন স্থগিত",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/bangladesh/8c61ttqkbm"
+        },
+        {
+          "title": "রাজবাড়ীতে পৃথক হামলায় দুই ইউনিয়ন বিএনপি সভাপতি নিহত",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3993991"
+        },
+        {
+          "title": "পাংশায় গুলিতে নিহত মান্নান প্রামাণিকের পরিবারে কান্না",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/whole-country/article/390837/%E0%A6%AA%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A6%BE%E0%A7%9F-%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%BE%E0%A6%A8-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%A3%E0%A6%BF%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%BE"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "কর্মকর্তা",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 6,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Wed, 30 Dec 2026 16:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "একযোগে ৩১৪ পুলিশ কর্মকর্তাকে পদোন্নতি দিয়ে প্রজ্ঞাপন",
+          "source": "RTV News",
+          "url": "https://rtvonline.com/national/424326"
+        },
+        {
+          "title": "পুলিশের ইন্সপেক্টর পদে পদোন্নতি পেলেন ২৩৩ কর্মকর্তা",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/829015/%E0%A6%AA%E0%A7%81%E0%A6%B2%E0%A6%BF%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%87%E0%A6%95%E0%A7%8D%E0%A6%9F%E0%A6%B0-%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%AA%E0%A6%A6%E0%A7%8B%E0%A6%A8%E0%A7%8D%E0%A6%A8%E0%A6%A4%E0%A6%BF-%E0%A6%AA%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A7%A8%E0%A7%A9%E0%A7%A9"
+        },
+        {
+          "title": "আয়কর রিটার্ন জমার সময় বাড়তে পারে",
+          "source": "কালের কণ্ঠ",
+          "url": "https://www.kalerkantho.com/online/national/2026/12/30/1786552"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "বাংলাদেশ পুলিশের মহাপরিদর্শক",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 7,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Wed, 30 Dec 2026 15:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "যশোরে ডিবির এসআই বাবলা দাস হত্যার ঘটনায় গ্রেপ্তার ২",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/crime-justice/news-3994606"
+        },
+        {
+          "title": "গোলাগুলি-অগ্নিসংযোগের অভিযোগে যশোরে আওয়ামী লীগের ৫২ জন কারাগারে",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/828875/%E0%A6%97%E0%A7%8B%E0%A6%B2%E0%A6%BE%E0%A6%97%E0%A7%81%E0%A6%B2%E0%A6%BF-%E0%A6%85%E0%A6%97%E0%A7%8D%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97%E0%A7%87-%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%86%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%AE%E0%A7%80-%E0%A6%B2%E0%A7%80%E0%A6%97%E0%A7%87%E0%A6%B0"
+        },
+        {
+          "title": "বেনাপোলে শুরু হয়েছে আমদানি-রপ্তানি, যশোরে স্বাভাবিক জনজীবন",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/whole-country/article/390885/%E0%A6%AC%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%AA%E0%A7%8B%E0%A6%B2%E0%A7%87-%E0%A6%B6%E0%A7%81%E0%A6%B0%E0%A7%81-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A7%87-%E0%A6%86%E0%A6%AE%E0%A6%A6%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%B0%E0%A6%AA%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%AF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%95-%E0%A6%9C%E0%A6%A8%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%A8"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "ইসলামী ব্যাংক বাংলাদেশ লিমিটেড",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 8,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Wed, 30 Dec 2026 15:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "প্রধানমন্ত্রী",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 9,
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Wed, 30 Dec 2026 15:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "খালেদা জিয়া ছিলেন রাজনৈতিক ইতিহাসের ধ্রুবতারা : স্বরাষ্ট্রমন্ত্রী",
+          "source": "Ntvbd",
+          "url": "https://www.ntvbd.com/bangladesh/news-1860381"
+        },
+        {
+          "title": "স্বাধীনতা-সার্বভৌমত্বে আঘাতের চেষ্টা করলে বিষদাঁত ভেঙে দেওয়া হবে: প্রধানমন্ত্রী",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3994826"
+        },
+        {
+          "title": "খালেদা জিয়ার প্রথম মৃত্যুবার্ষিকী আজ",
+          "source": "Dainik Shiksha",
+          "url": "https://www.dainikshiksha.com/bn/news/today-marks-the-first-death-anniversary-of-khaleda-zia-395218"
         }
       ],
       "previousRank": null,
@@ -139,19 +618,19 @@
     },
     {
       "title": "aston villa vs liverpool f.c. standings",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Wed, 30 Dec 2026 14:30:00 -0800",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 10,
+      "traffic": "20000+",
+      "trafficValue": 20000,
+      "publishedAt": "Wed, 30 Dec 2026 14:40:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Aston Villa v Liverpool: Premier League – live",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/live/2026/dec/30/aston-villa-v-liverpool-premier-league-live-score-updates"
+          "title": "Andoni Iraola still unsure of availability of key players for Aston Villa clash",
+          "source": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50910487/liverpool-andoni-iraola-aston-villa-team-news-injuries"
         },
         {
           "title": "Team news: Confirmed Liverpool line-up v Aston Villa",
@@ -159,499 +638,9 @@
           "url": "https://www.liverpoolfc.com/news/team-news-confirmed-liverpool-line-up-v-aston-villa"
         },
         {
-          "title": "How to watch Liverpool vs. Aston Villa Premier League match streaming live for free today: Channel, time, odds",
-          "source": "OregonLive.com",
-          "url": "https://www.oregonlive.com/tv/2026/12/how-to-watch-liverpool-vs-aston-villa-premier-league-match-streaming-live-for-free-today-channel-time-odds.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "cj rosser",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 14:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Rosser Speaks About UNC After A Big Performance at John Wall",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/north-carolina/article/cj-rosser-bentley-lusakuenodylan-betts--294957667/"
-        },
-        {
-          "title": "CJ Rosser wins MVP as Southeastern Prep gets even, takes Wall title: 'Very personal'",
-          "source": "Tar Heel Times",
-          "url": "https://www.tarheeltimes.com/article170795.aspx"
-        },
-        {
-          "title": "‘Very personal’: Rosser wins MVP as Southeastern Prep gets even, takes Wall title that eluded team last season",
-          "source": "Tar Heel Tribune",
-          "url": "https://tarheeltribune.com/2026/12/30/rosser-wins-mvp-as-southeastern-prep-takes-john-wall-title/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "brett randle",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 14:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "'Southern Charm' Star Madison LeCroy's Firefighter Husband Put on Leave Amid Investigation",
-          "source": "TMZ",
-          "url": "https://www.tmz.com/2026/12/30/madison-lecroy-husband-brett-placed-on-leave-at-work/"
-        },
-        {
-          "title": "Brett Randle Placed on Leave Amid Fire Department Investigation",
-          "source": "bsinews.id",
-          "url": "https://bsinews.id/en/brett-randle-firefighter-investigation-leave"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "florian wirtz",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Wed, 30 Dec 2026 14:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Liveticker | Aston Villa - FC Liverpool 2:5 | 18. Spieltag | Premier League 2026/27",
-          "source": "Kicker",
-          "url": "https://www.kicker.de/villa-gegen-liverpool-2026-premier-league-5213440/ticker"
-        },
-        {
-          "title": "Wirtz trifft und legt auf: Liverpool rückt an die Verfolger ran",
-          "source": "sportschau.de",
-          "url": "https://www.sportschau.de/fussball/premier-league/liverpool-rueckt-an-die-verfolger-ran,audio-aston-villa-liverpool-100.html"
-        },
-        {
-          "title": "Liverpool gehen die Spieler aus! Heute wichtiges Premier-League-Spiel",
-          "source": "Sport Bild",
-          "url": "https://sportbild.bild.de/fussball/internationaler-fussball/liverpool-gehen-die-spieler-aus-heute-wichtiges-premier-league-spiel-6b351c9ba11b8fcd3184f454"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "cboe volatility index",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 14:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "The VIX is at its lowest level since October — and that could spell trouble for stocks in the new year",
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f"
-        },
-        {
-          "title": "The S&P 500’s Fear Gauge Flashed a Warning We Haven’t Seen Since 2015",
-          "source": "Barron's",
-          "url": "https://www.barrons.com/articles/stock-market-vix-fear-gauge-d9447f9a"
-        },
-        {
-          "title": "Wall Street volatility gauge retreats from early spike",
-          "source": "TipRanks",
-          "url": "https://www.tipranks.com/news/the-fly-forex/wall-street-volatility-gauge-retreats-from-early-spike"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "giovanni leoni",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 14:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Difesa, oltre a Leoni e Rrahmani l'Inter su un altro nome in A: \"Considerato vero marcatore\"",
-          "source": "FC Inter 1908",
-          "url": "https://www.fcinter1908.it/calciomercato/mercato-inter/difesa-oltre-a-leoni-e-rrahmani-linter-su-un-altro-nome-in-a-considerato-vero-marcatore/"
-        },
-        {
-          "title": "TuttoJuve: Juventus e Napoli vogliono Leoni in prestito, ma il Liverpool non ha intenzione di cederlo",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/it/article/100105636"
-        },
-        {
-          "title": "Leoni, fine dell'incubo. L'annuncio di Iraola: \"Il momento giusto non è lontano\"",
-          "source": "Tuttosport",
-          "url": "https://www.tuttosport.com/news/calcio/calcio-estero/premier-league/liverpool/2026/12/23-153499619/leoni_fine_dell_incubo_l_annuncio_di_iraola_il_momento_giusto_non_lontano"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "newcastle united f.c. vs nottingham forest standings",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "Wed, 30 Dec 2026 14:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Newcastle 2-2 Nottingham Forest: Four-goal thriller at St James' Park with Dan Burn sent off",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cm4gg284p3qjt"
-        },
-        {
-          "title": "Preview: Newcastle United vs Nottingham Forest - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-nottm-forest-prediction-team-news-lineups_611954.html"
-        },
-        {
-          "title": "Licensable picture: Newcastle United v Nottingham Forest FC - Premier League 2026/27",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/newcastle-united-v-nottingham-forest-fc-premier-league-202627/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMU5VUlBITzAwME5QQUU4Rg"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "crystal palace f.c. vs afc bournemouth standings",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 2,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 14:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "‘Challenging but rewarding’: Fermanagh foster couple made MBEs for taking in more than 80 children",
-          "source": "BreakingNews.ie",
-          "url": "https://www.breakingnews.ie/ireland/challenging-but-rewarding-fermanagh-foster-couple-made-mbes-for-taking-in-more-than-80-children-1162252968.html"
-        },
-        {
-          "title": "Caicedo nets twice and Rogers scores stunner as Chelsea overpower struggling Ipswich",
-          "source": "BreakingNews.ie",
-          "url": "https://www.breakingnews.ie/soccer/caicedo-nets-twice-and-rogers-scores-stunner-as-chelsea-overpower-struggling-ipswich-1414092488.html"
-        },
-        {
-          "title": "Payne: Pat yourselves on the back, Munster. Now can we repeat that in Galway?",
-          "source": "BreakingNews.ie",
-          "url": "https://www.breakingnews.ie/rugby/payne-pat-yourselves-on-the-back-munster-now-can-we-repeat-that-in-galway-1342287233.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "liverpool",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 14:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Aston Villa vs Liverpool: Visitors storm back to win 5-2",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cqx22nk38rdxt"
-        },
-        {
-          "title": "Federico Chiesa scores for Liverpool after almost 11 months",
-          "source": "Tu Futbolero",
-          "url": "https://www.tufutbolero.com/en/news/federico-chiesa-scores-for-liverpool-after-almost-11-months-72bf4c"
-        },
-        {
-          "title": "Andoni Iraola reaction — What did Liverpool boss say after comeback win vs Aston Villa?",
-          "source": "NBC Sports",
-          "url": "https://www.nbcsports.com/soccer/news/andoni-iraola-reaction-what-did-liverpool-boss-say-after-comeback-win-vs-aston-villa"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "premier league standings",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 30 Dec 2026 13:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "This midweek's Premier League fixtures and channels",
+          "title": "Aston Villa vs Liverpool LIVE! Premier League score updates, news, prediction, line-ups and how to watch or stream",
           "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/13628095/premier-league-watch-every-game-of-midweek-matchweek-18-festive-fixtures-on-sky-sports-and-stream-with-no-contract-on-now"
-        },
-        {
-          "title": "Premier League: Man United seek to end dismal 2026 with back-to-back wins, Arsenal look to capitalise on Man City dropping points - and little-known teenager starts up front for Chelsea",
-          "source": "b-c-e.us",
-          "url": "https://b-c-e.us/news/soccer/article.php?id=premier-league-man-united-seek-to-end-dismal-2026-with-back-to-back-wins-arsenal-look-to-capitalise-on-man-city-dropping-points-and-little-known-teenager-starts-up-front-for-chelsea"
-        },
-        {
-          "title": "English Premier League results & scorers (Matchday 18) - World - Sports",
-          "source": "Ahram Online",
-          "url": "https://english.ahram.org.eg/NewsContent/6/55/586878/Sports/World/English-Premier-League-results-amp;-scorers-Matchd.aspx"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "pl",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 12:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "W Polsce padł rekord. Dzięki temu każdy Polak zaoszczędzi 425 zł",
-          "source": "Strefa Biznesu",
-          "url": "https://strefabiznesu.pl/w-polsce-padl-rekord-dzieki-temu-kazdy-polak-zaoszczedzi-425-zl/ar/c3p2-29645509"
-        },
-        {
-          "title": "Polskie wiatraki pokazują moc. Zaspokajają połowę zapotrzebowania na prąd",
-          "source": "Gramwzielone.pl",
-          "url": "https://www.gramwzielone.pl/energia-wiatrowa/20392434/farmy-wiatrowe-polska-rekord-produkcji"
-        },
-        {
-          "title": "Prezes PSE: dzięki wysokiej generacji z wiatraków we wtorek nie spaliliśmy węgla za 26,5 mln zł",
-          "source": "wnp.pl",
-          "url": "https://www.wnp.pl/rynki/prezes-pse-dzieki-wysokiej-generacji-z-wiatrakow-we-wtorek-nie-spalilismy-wegla-za-26-5-mln-zl,1134533.html"
-        }
-      ],
-      "previousRank": 3,
-      "rankChange": -2,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
-    },
-    {
-      "title": "chizaram ezenwata",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Wed, 30 Dec 2026 12:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/articles/cm755dweyy73o"
-        },
-        {
-          "title": "Team News: Alonso stuns everyone with start for academy starlet against Ipswich",
-          "source": "Talk Chelsea",
-          "url": "https://www.talkchelsea.net/team-news-line-ups/alonso-stunts-everyone-start-starlet/"
-        },
-        {
-          "title": "Who is Chelsea striker Chizaram Ezenwata, the teenager who starts against Ipswich? | News | Official Site",
-          "source": "Chelsea Football Club",
-          "url": "https://www.chelseafc.com/en/news/article/who-is-chelsea-striker-chizaram-ezenwata-starts-against-ipswich"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "aston villa vs liverpool",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 7,
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "Wed, 30 Dec 2026 11:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Andoni Iraola press conference: Fitness update and requirements at Aston Villa",
-          "source": "Liverpool FC",
-          "url": "https://www.liverpoolfc.com/news/andoni-iraola-press-conference-fitness-update-and-requirements-at-aston-villa"
-        },
-        {
-          "title": "+![TOTAL SPORTEK],.!!Liverpool vs Aston villa LIVE Free STREAMS Premier League COVERAGE On TV Dec 30 2026",
-          "source": "Steady",
-          "url": "https://steady.page/en/0ec492bf-105e-4a20-a991-ede83eb23032/posts/57836ba0-5b31-44c9-bb43-aa8e45fde629?dtx"
-        },
-        {
-          "title": "(OFFICIAL-PPV TV)™]Crystal Palace vs AFC Bournemouth 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍ Ｆ",
-          "source": "Steady",
-          "url": "https://steady.page/en/epl-live-tv/posts/312e8ae9-9c2a-4b71-bd19-e75367e0d4df"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ipswich town vs chelsea",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 8,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Wed, 30 Dec 2026 11:30:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Ipswich Town vs Chelsea: Premier League preview, team news, stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cwq662m0lmplt"
-        },
-        {
-          "title": "Preview: Ipswich Town vs. Chelsea - prediction, team news, lineups",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/ipswich-town/relegation-battle/preview/ipswich-vs-chelsea-prediction-team-news-lineups_611973.html"
-        },
-        {
-          "title": "『LIVeSTREAMS』 Ipswich Town vs Chelsea Premier League 𝐋𝐈𝐕𝐄 Ｓｔｒｅａｍｉｎ",
-          "source": "Steady",
-          "url": "https://steady.page/en/chelsea-vs-ipswich-town-tv/posts/f26a4dfd-0a26-4e81-938e-59ce2670c418"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "নেইমার",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Wed, 30 Dec 2026 11:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "নৌকাডুবিতে নিখোঁজ নেইমারের সতীর্থ ভিনিসিয়ুস",
-          "source": "Tsports",
-          "url": "http://www.tsports.com/football/6308/%E0%A6%A8%E0%A7%8C%E0%A6%95%E0%A6%BE%E0%A6%A1%E0%A7%81%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%96%E0%A7%8B%E0%A6%81%E0%A6%9C-%E0%A6%A8%E0%A7%87%E0%A6%87%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%A4%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%A5-%E0%A6%AD%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%BF%E0%A7%9F%E0%A7%81%E0%A6%B8"
-        },
-        {
-          "title": "সন্তান ও মাকে নিয়ে প্রাণ হারালেন ব্রাজিলিয়ান গোলরক্ষক",
-          "source": "দ্য ডেইলি স্টার বাংলা",
-          "url": "https://bangla.thedailystar.net/sports/football/news-3994801"
-        },
-        {
-          "title": "নৌকাডুবির ঘটনায় সান্তোসের গোলরক্ষকের মৃত্যু",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/football/289954"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "coventry vs brentford",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 10,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Wed, 30 Dec 2026 10:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Coventry City 1-3 Brentford: Jaidon Anthony, Igor Thiago and Fabio Carvalho goals as Bees beat 10-man Sky Blues",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cw077gd59gryt"
-        },
-        {
-          "title": "(WATCHLIVE/FREE+) Newcastle vs Nottm Forest Live FREE Premier League…",
-          "source": "Steady",
-          "url": "https://steady.page/en/live-stream-online/posts/ed0a92c2-01f2-4f97-b873-ababd76c720b"
-        },
-        {
-          "title": "Licensable picture: Premier League - Coventry City v Brentford",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/premier-league-coventry-city-v-brentford/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ1UxTlREUUw"
+          "url": "https://www.skysports.com/football/live-blog/13610577/aston-villa-vs-liverpool-live-premier-league-score-updates-news-prediction-line-ups-and-how-to-watch-or-stream"
         }
       ],
       "previousRank": null,
