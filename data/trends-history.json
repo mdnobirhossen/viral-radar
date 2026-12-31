@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-31T11:28:45.600297+00:00",
+  "updatedAt": "2026-12-31T18:58:08.530537+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 28,
   "snapshots": [
-    {
-      "timestamp": "2026-12-24T14:51:43.994674+00:00",
-      "trends": [
-        {
-          "title": "sylvester stallone",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "horacio beamonte",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ageing",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "mortgage rates",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "surf adaptado",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "gen x",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "india vs sri lanka",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "20000+",
-          "trafficValue": 20000
-        },
-        {
-          "title": "powerball numbers",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "oklahoma sooners football",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "t-mobile 2026 recap news",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "সংবাদ",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "dushmantha chameera",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "shreyas iyer",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ভারত বনাম শ্রীলঙ্কা",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "abhishek sharma",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "vaibhav sooryavanshi",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "india vs sri lanka",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "50000+",
-          "trafficValue": 50000
-        },
-        {
-          "title": "মালয়েশিয়া",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "openai ai agents wedding",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "রেল পরিবহন",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-24T20:29:04.156954+00:00",
       "trends": [
@@ -4061,6 +3916,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-31T18:58:08.530537+00:00",
+      "trends": [
+        {
+          "title": "grayson allen",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "trump reflecting pool",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "grand theft auto vi likeness lawsuit",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "spurs game today",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "troy basketball",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "fireworks for new years near me",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "naz reid",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "hurricanes vs red wings",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "canadiens vs lightning",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "penguins vs senators",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "new year wishes",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "নতুন বছর",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "নববর্ষের দিন",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "ai",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "calendar 2027",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "new",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "chatgpt",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "today",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "al kholood vs al-hazem f.c. standings",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "২০২৭",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "1000+",
+          "trafficValue": 1000
         }
       ]
     }
