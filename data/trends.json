@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2027-01-01T07:14:05.639191+00:00",
+  "updatedAt": "2027-01-01T15:53:16.001880+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 27,
   "feedErrors": [],
   "trends": [
     {
-      "title": "star wars starfighter",
+      "title": "al-nassr - al hilal",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 31 Dec 2026 23:00:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 1 Jan 2027 07:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Everything We Know About STAR WARS: STARFIGHTER",
-          "source": "Nerdist",
-          "url": "https://nerdist.com/?post_type=article&p=1112558"
+          "title": "Al Nassr vs Al Hilal: Saudi Pro League stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c8lyye3l9rzkt"
         },
         {
-          "title": "The Movies I’m Most Looking Forward To in 2027, Only One of Which Is “The Breakfast Club Meets Inception”",
-          "source": "Slate",
-          "url": "https://slate.com/culture/2026/12/movies-coming-2027-jennifer-lawrence-dicaprio-coen-brothers.html"
+          "title": "Preview: Al-Nassr vs Al-Hilal - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html"
         },
         {
-          "title": "Duelling monsters, tech bros and gory possessions: 30 films to look forward to in 2027",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/film/2026/dec/29/30-films-to-look-forward-to-in-2027"
+          "title": "Al-Nassr lose their star ahead of the eagerly awaited derby",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/al-nassr-lose-their-star-ahead-of-the-eagerly-awaited-derby/blt25c958260dbff5c0"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "willem dafoe",
+      "title": "kourtney kardashian son rocky christmas",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 31 Dec 2026 23:00:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 1 Jan 2027 07:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Conan O’Brien Apologizes to Willem Dafoe for Making Up a Celebrity Feud Between Them During His Live Shows",
+          "title": "Kourtney Kardashian Shares Rare Christmas Photos With 6 of Her and Travis Barker’s 7 Kids",
           "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/conan-o-brien-apologizes-willem-185114656.html"
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/kourtney-kardashian-shares-rare-christmas-211508639.html"
         },
         {
-          "title": "Conan O’Brien Issues Apology to Willem Dafoe Over Fake Celebrity Feud: “It Was Such a Weird Left Turn”",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/lifestyle/lifestyle-news/conan-obrien-apology-willem-dafoe-fake-celebrity-feud-1236786958/"
+          "title": "Kourtney Kardashian Shares Photos from Christmas with Travis Barker and Son Rocky",
+          "source": "People.com",
+          "url": "https://people.com/kourtney-kardashian-photos-christmas-travis-barker-son-rocky-12436463"
         },
         {
-          "title": "Conan O’Brien apologizes to Willem Dafoe for creating a fake ‘beef’ between them: ‘I just doubled down on it’",
-          "source": "Entertainment Weekly",
-          "url": "https://ew.com/conan-obrien-apologizes-willem-dafoe-creating-fake-feud-12428053"
+          "title": "Kourtney Kardashian and Travis Barker Celebrate Christmas With 6 of Their 7 Kids in Rare Family Photos",
+          "source": "InStyle",
+          "url": "https://www.instyle.com/kourtney-kardashian-travis-barker-christmas-photos-kids-12432078"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "lindsay lohan",
+      "title": "pat mcafee",
       "region": "Global",
       "geo": "US",
       "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 31 Dec 2026 23:00:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 1 Jan 2027 07:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Kit Harington & Lindsay Lohan Lead First Look at New 8-Part Streaming Thriller Based on Hit Novel",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66172261/?ref_=nmnw_art_perm"
+          "title": "The best sporting events we watched in 2026, from the Olympics to NBA Finals",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7865994/2026/12/31/best-sports-games-2026-knicks-olympics-world-cup/"
         },
         {
-          "title": "Lindsay Lohan’s New 8-Part Psychological Thriller Officially Arrives in March",
-          "source": "Collider",
-          "url": "https://collider.com/count-my-lies-hulu-release-date-kit-harington-katherine-lanasa-sophia-bush/"
+          "title": "Alysa Liu, the Knicks and a fight at the White House headline 2026’s defining sports moments",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/sports/olympics/alysa-liu-new-york-knicks-ufc-olympics-sports-2026-rcna615263"
         },
         {
-          "title": "Shailene Woodley’s Housemaid Replacement Officially Confirms Release Date",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/shailene-woodley-count-my-lies-housemaid-replacement-hulu-release-date/"
+          "title": "From the Azteca to AI: football delivered again in 2026, if only I could remember it",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/31/football-2026-england-mexico-argentina-azteca-world-cup-arsenal-premier-league"
         }
       ],
       "previousRank": null,
@@ -105,16 +105,32 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ken jeong",
+      "title": "mahi vij",
       "region": "Global",
       "geo": "US",
       "rank": 4,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "publishedAt": "Fri, 1 Jan 2027 07:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [],
+      "relatedNews": [
+        {
+          "title": "Mahhi Vij's Father Death: Ex-Husband Jay Bhanushali, Shehnaaz Gill, Gauahar Khan And Others Pay Last Respects",
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/entertainment/mahhi-vijs-father-death-ex-husband-jay-bhanushali-shehnaaz-gill-gauahar-khan-and-others-pay-last-respects-12538900"
+        },
+        {
+          "title": "Mahhi Vij's father passes away; actress breaks down as his mortal remains arrive at Mumbai home",
+          "source": "The Times of India",
+          "url": "https://timesofindia.indiatimes.com/tv/news/hindi/mahhi-vijs-father-passes-away-actress-breaks-down-as-his-mortal-remains-arrive-at-mumbai-home/articleshow/137223916.cms"
+        },
+        {
+          "title": "New Swiggy food report reveals the most popular dishes Indians ordered on the last day of 2026",
+          "source": "Mid-Day",
+          "url": "https://www.mid-day.com/text-shots/new-swiggy-food-report-reveals-the-most-popular-dishes-indians-ordered-on-the-last-day-of-2026-23666452"
+        }
+      ],
       "previousRank": null,
       "rankChange": 0,
       "trendStatus": "New",
@@ -122,30 +138,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ktvb",
+      "title": "wake forest football",
       "region": "Global",
       "geo": "US",
       "rank": 5,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Fri, 1 Jan 2027 07:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Security breach on Idaho Fish and Game third-party site; multiple states potentially affected",
-          "source": "KTVB",
-          "url": "https://www.ktvb.com/article/news/local/security-breach-idaho-fish-and-game-third-party-site-multiple-states-potentially-affected/277-3bb68402-183b-4a53-9084-c64c9e6024dd"
+          "title": "A head coach gone, a CFP game to play: What comes next for Wake Forest?",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50873591/playoff-wake-forest-whats-next-dickert"
         },
         {
-          "title": "Kansas’ app for hunting and fishing licenses involved in cybersecurity incident",
-          "source": "KSN-TV",
-          "url": "https://www.ksn.com/news/state-regional/kansas-app-for-hunting-and-fishing-licenses-involved-in-cybersecurity-incident/"
+          "title": "Texas vs. Wake Forest odds, Rose Bowl picks, prediction, time: College Football Playoff betting preview",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/texas-vs-wake-forest-odds-rose-bowl-picks-prediction-time-college-football-playoff-betting-preview/"
         },
         {
-          "title": "Idaho’s Fish and Game vendor affected by recent multi-state security breach",
-          "source": "East Idaho News",
-          "url": "https://www.eastidahonews.com/2026/12/idahos-fish-and-game-vendor-affected-by-recent-multi-state-security-breach/"
+          "title": "Texas, Wake Forest coaches don't want Rose Bowl postponed: 'We've been waiting long enough'",
+          "source": "Los Angeles Times",
+          "url": "https://www.latimes.com/sports/story/2026-12-31/rose-bowl-weather-rain-texas-wake-forest-cfp-sarkisian"
         }
       ],
       "previousRank": null,
@@ -155,30 +171,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "space needle fireworks",
+      "title": "democrats",
       "region": "Global",
       "geo": "US",
       "rank": 6,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 31 Dec 2026 22:50:00 -0800",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 1 Jan 2027 07:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Seattle prepares to ring in 2027 with fireworks, lasers and heightened security",
-          "source": "KING5.com",
-          "url": "https://www.king5.com/article/news/local/seattle/seattle-prepares-to-ring-in-2027-with-fireworks-lasers-and-heightened-security/281-53cdf0f0-d9cb-404e-842a-7634495c5ea7"
+          "title": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html"
         },
         {
-          "title": "The Space Needle and beyond: Plenty of events to ring in the New Year",
-          "source": "The Seattle Times",
-          "url": "https://www.seattletimes.com/entertainment/events/new-years-eve-fireworks-and-events-around-seattle-to-ring-in-2027/"
+          "title": "The first day of the Democratic Congress will go like this",
+          "source": "Politico",
+          "url": "https://www.politico.com/news/2027/01/01/democratic-congress-first-day-01231639"
         },
         {
-          "title": "How to watch 'New Year's at the Needle' fireworks show",
-          "source": "KGW",
-          "url": "https://www.kgw.com/article/entertainment/events/how-to-watch-new-years-at-the-needle-fireworks-show/283-18203f52-a070-4980-9b38-83bc4b6cccf7"
+          "title": "How the new GOP minority leaders plan to navigate the Democratic majority",
+          "source": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/"
         }
       ],
       "previousRank": null,
@@ -188,30 +204,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "stranger things",
+      "title": "la tornado warning",
       "region": "Global",
       "geo": "US",
       "rank": 7,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Thu, 31 Dec 2026 22:40:00 -0800",
+      "publishedAt": "Fri, 1 Jan 2027 07:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "‘Stranger Things’ Officially Returns to Netflix in 2028 With New Release",
-          "source": "Collider",
-          "url": "https://collider.com/netflix-stranger-things-return-2028-other-worlds-spin-off/"
+          "title": "Live updates: Tornado warning issued for parts of LA County",
+          "source": "NBC Los Angeles",
+          "url": "https://www.nbclosangeles.com/weather-news/live-updates-los-angeles-storm-rain-winds-new-years-day/3988239/"
         },
         {
-          "title": "Stranger Things’ New 2028 Prequel Series Takes Big Step Forward In New Production Report",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/other-worlds-a-stranger-things-adventure-prequel-series-production-report/"
+          "title": "NWS Maintains Tornado Warning for Three California Areas",
+          "source": "Peradaban.id",
+          "url": "https://peradaban.id/en/california-tornado-warning-areas"
         },
         {
-          "title": "Stranger Things: Other Worlds – Release Date, Cast, Story and Everything We Know",
-          "source": "Geek Vibes Nation",
-          "url": "https://geekvibesnation.com/stranger-things-other-worlds-release-date-cast-story/"
+          "title": "Severe thunderstorm warning issued for San Luis Obispo and Santa Barbara, California",
+          "source": "cedarnews.net",
+          "url": "https://cedarnews.net/newstasks/1386772/severe-thunderstorm-warning-issued-for-san-luis-obispo-and-santa-barbara-california/"
         }
       ],
       "previousRank": null,
@@ -221,30 +237,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "emilia clarke",
+      "title": "gio lopez",
       "region": "Global",
       "geo": "US",
       "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 31 Dec 2026 22:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 1 Jan 2027 07:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "’Sons of Anarchy’s Charlie Hunnam Officially Returns to the Crime Genre in 2027",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66168955/?ref_=nm_nwr_1"
+          "title": "Gio Lopez, Wake Forest focused on CFP goals, not Jake Dickert's exit",
+          "source": "ESPN",
+          "url": "https://www.espn.com/college-football/story/_/id/50932326/gio-lopez-wake-forest-focused-cfp-not-dickert-exit"
         },
         {
-          "title": "Emilia Clarke’s (Very) R-Rated Crime Thriller Officially Arrives in 2 Weeks",
-          "source": "Collider",
-          "url": "https://collider.com/criminal-series-premiere-airdate/"
+          "title": "Wake Forest lost its coach. Can it still win a national title?",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/sports/college-football/wake-forest-lost-coach-can-still-win-national-title-rcna616840"
         },
         {
-          "title": "Criminal Key Art: Two Stories, One World & A Whole Lot of Bad Choices",
-          "source": "Bleeding Cool News",
-          "url": "https://bleedingcool.com/tv/criminal-key-art-two-stories-one-world-a-whole-lot-of-bad-choices/"
+          "title": "Newsstand: Michigan's Jake Dickert hasn't had contact with Wake Forest players since hire",
+          "source": "On3",
+          "url": "https://www.on3.com/teams/michigan-wolverines/news/newsstand-michigans-jake-dickert-hasnt-had-contact-with-wake-forest-players-since-hire/"
         }
       ],
       "previousRank": null,
@@ -254,30 +270,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "la times",
+      "title": "birmingham vs portsmouth",
       "region": "Global",
       "geo": "US",
       "rank": 9,
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "Thu, 31 Dec 2026 22:40:00 -0800",
+      "publishedAt": "Fri, 1 Jan 2027 07:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "With border mostly closed, immigrant smugglers are finding other work",
-          "source": "Los Angeles Times",
-          "url": "https://www.latimes.com/world-nation/story/2026-12-28/with-border-mostly-closed-immigrant-smugglers-are-finding-other-work"
+          "title": "Birmingham City v Portsmouth: Championship stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/c6m22910xx3xt"
         },
         {
-          "title": "Los Angeles Times reports immigrant smugglers 'struggling' after Trump closed the border",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/news/us/articles/los-angeles-times-reports-immigrant-014634016.html"
+          "title": "Preview: Birmingham City vs Portsmouth - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/birmingham-city/preview/birmingham-vs-portsmouth-prediction-team-news-lineups_612110.html"
         },
         {
-          "title": "Don’t mourn the migrant smugglers forced to get real jobs",
-          "source": "New York Post",
-          "url": "https://nypost.com/2026/12/29/opinion/dont-mourn-the-migrant-smugglers-forced-to-get-real-jobs/"
+          "title": "EFL Streams!Soccer:Birmingham vs Portsmouth LIVE Streams ON TV CHANNEL",
+          "source": "Buttondown",
+          "url": "https://buttondown.com/aznewz/archive/efl-streamssoccerbirmingham-vs-portsmouth-live/"
         }
       ],
       "previousRank": null,
@@ -287,30 +303,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "dog daycare",
+      "title": "nick minchin",
       "region": "Global",
       "geo": "US",
       "rank": 10,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Thu, 31 Dec 2026 22:30:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 1 Jan 2027 07:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Video Shows Dogs Escaping From Kennel Before 2 Were Killed by Cars",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/29/nyregion/brooklyn-kennel-dogs-escape-killed.html"
+          "title": "Nick Minchin casts doubt on 9/11 attacks, saying there is ‘some dispute’ about Pentagon crash",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2027/jan/01/nick-minchin-911-attacks-pentagon-crash-comments-ntwnfb"
         },
         {
-          "title": "Grief-stricken owners mourn dog killed after escaping Brooklyn doggy daycare",
-          "source": "ABC7 New York",
-          "url": "https://abc7ny.com/story/missing-dog-found-williamsburg-brooklyn-pawffice-daycare-loses-6/20204596/"
+          "title": "‘Conspiracy theorists in my ears’: Former Australian minister casts doubt on Pentagon 9/11 attack",
+          "source": "Politico",
+          "url": "https://www.politico.com/news/2026/12/31/conspiracy-theorists-in-my-ears-former-australian-minister-casts-doubt-on-pentagon-9-11-attack-01227458"
         },
         {
-          "title": "Owner Recounts the Harrowing Moments She Learned Dog Escaped Brooklyn Daycare After 2 Other Dogs Died (Exclusive)",
-          "source": "People.com",
-          "url": "https://people.com/owner-recounts-harrowing-moments-she-learned-dog-escaped-brooklyn-daycare-after-2-other-dogs-died-exclusive-12429109"
+          "title": "Former MP's 9/11 comments labelled 'absurd and offensive'",
+          "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+          "url": "https://www.abc.net.au/news/2027-01-01/victims-son-lashes-former-mp-minchin-conspiracy-theories/107550194"
         }
       ],
       "previousRank": null,
@@ -320,30 +336,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "mustafizur rahman",
+      "title": "al-nassr vs al-hilal",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 1,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 31 Dec 2026 22:40:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Fri, 1 Jan 2027 07:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "source": "Cricbuzz",
-          "url": "https://m.cricbuzz.com/player-match-performance/match/167501/player/8642/batting?inningsId=1"
+          "title": "Preview: Al-Nassr vs Al-Hilal - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/al-nassr/preview/al-nassr-vs-al-hilal-prediction-team-news-lineups_612115.html"
         },
         {
-          "title": "Cricket match player highlights | MLR vs HBH, 11th Match, Big Bash League 2026-27",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/player-match-highlights/167501/2/1449141/bowling"
+          "title": "Taib Fears Al Hilal's Variety and Picks Summerville and Felix",
+          "source": "jadwallive.com",
+          "url": "https://jadwallive.com/en/news/23951"
         },
         {
-          "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos",
-          "source": "Cricbuzz",
-          "url": "https://www.cricbuzz.com/player-match-performance/match/167501/player/1481312/bowling?inningsId=1"
+          "title": "From the Premier League: English storm threatens Ronaldo in Riyadh derby",
+          "source": "Goal.com",
+          "url": "https://www.goal.com/en/news/from-the-premier-league-english-storm-threatens-ronaldo-in-riyadh-derby/blta304ab0e36b667c2"
         }
       ],
       "previousRank": null,
@@ -353,30 +369,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ipswich town vs chelsea highlights",
+      "title": "salman khan",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 2,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Thu, 31 Dec 2026 22:30:00 -0800",
+      "publishedAt": "Fri, 1 Jan 2027 07:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Full Match: Ipswich Town vs Chelsea | Video | Official Site",
-          "source": "Chelsea Football Club",
-          "url": "https://www.chelseafc.com/en/video/pl-full-match-ipswich-town-vs-chelsea-or-premier-league-or-2026-27"
+          "title": "'Bhai Ko Bhi Pyaar Mil Gaya': Salman Khan 'Hard-Launching' Iulia Vantur Was Not On Internet's 2027 Bingo Card",
+          "source": "NDTV",
+          "url": "https://www.ndtv.com/entertainment/bhai-ko-bhi-pyaar-mil-gaya-salman-khan-hard-launching-iulia-vantur-was-not-on-internets-2027-bingo-card-12538479"
         },
         {
-          "title": "Moisés Caicedo double sets Chelsea up for dominant win at leaderless Ipswich",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/30/ipswich-chelsea-premier-league-match-report"
+          "title": "Murder accused hacked to death inside Nanded court premises in Maharashtra",
+          "source": "Mid-Day",
+          "url": "https://www.mid-day.com/text-shots/nanded-murder-case-murder-accused-hacked-to-death-inside-nanded-court-premises-in-maharashtra-gang-rivalry-suspected-23666459"
         },
         {
-          "title": "Why Joao Pedro Didn’t Start for Chelsea vs. Ipswich Town",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/soccer/why-joao-pedro-didn-t-start-for-chelsea-vs-ipswich-town-12-30-26"
+          "title": "Salman Khan’s New Year photo with mystery woman sparks fresh romance rumours",
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/entertainment/bollywood/salman-khans-new-year-photo-with-mystery-woman-sparks-fresh-romance-rumours-11029566/"
         }
       ],
       "previousRank": null,
@@ -386,30 +402,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "big bash",
+      "title": "middlesbrough vs preston",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 3,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Thu, 31 Dec 2026 22:30:00 -0800",
+      "publishedAt": "Fri, 1 Jan 2027 07:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "How to Watch ‘New Year’s Eve Live: Nashville’s Big Bash’ 2027 Online",
-          "source": "Steady",
-          "url": "https://steady.page/en/new-year-s-eve/posts/b27507bc-d1a2-4c0f-9c07-91aed3b77e8f"
+          "title": "Preview: Middlesbrough vs Preston North End - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/middlesbrough/championship-promotion-race/preview/middlesbrough-vs-preston-prediction-team-news-lineups_612117.html"
         },
         {
-          "title": "Licensable picture: Fireworks combust and confetti bursts onto the crowd during Nashville Big Bash, New Year’s Eve celebration at Bicentennial",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/fireworks-combust-and-confetti-bursts-onto-the-crowd-during-nashville-big-bash-new-years-eve-celebration-at-bicentennial/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMVVTQVRPREFZMzA2OTU4MjQ"
+          "title": "Middlesbrough v Preston North End: Championship stats & head-to-head",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/football/live/cm4gg762v334t"
         },
         {
-          "title": "2026 New Year's Eve Live: Nashville's Big Bash",
-          "source": "The Batesville Daily Guard",
-          "url": "https://www.guardonline.com/news/national/2026-new-years-eve-live-nashvilles-big-bash/image_5d9ca12a-95aa-5c60-9ad1-440a8a2127c5.html"
+          "title": "Kim Hellberg's key attacking call as Boro make two changes for Preston home game",
+          "source": "The Northern Echo",
+          "url": "https://www.thenorthernecho.co.uk/sport/26859552.middlesbrough-v-preston-team-news-sam-byram-riley-mcgree-start/"
         }
       ],
       "previousRank": null,
@@ -419,30 +435,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "12",
+      "title": "birmingham vs portsmouth",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 4,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 31 Dec 2026 22:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Fri, 1 Jan 2027 07:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Everything Pete Golding said after Ole Miss’ Las Vegas Bowl win",
-          "source": "HottyToddy.com",
-          "url": "https://www.hottytoddy.com/2026/12/31/ole-miss-football-pete-golding-las-vegas-bowl-press-conference/"
+          "title": "Preview: Birmingham City vs Portsmouth - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/birmingham-city/preview/birmingham-vs-portsmouth-prediction-team-news-lineups_612110.html"
         },
         {
-          "title": "USC’s Lincoln Riley reveals questionable decison not to play Jonas Williams in Las Vegas Bowl",
-          "source": "AOL.com",
-          "url": "https://www.aol.com/articles/usc-lincoln-riley-reveals-questionable-021207000.html"
+          "title": "Licensable picture: Birmingham City v Portsmouth Sky Bet Championship",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/birmingham-city-v-portsmouth-sky-bet-championship/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMVNJUEEwMDBDWkU2UFQ"
         },
         {
-          "title": "TST Images: Rebels defeat Trojans, 35-24, in Las Vegas Bowl XXXV, at Allegiant Stadium",
-          "source": "The Sporting Tribune",
-          "url": "https://www.thesportingtribune.com/2026/12/31/261231-usc-olemiss-images"
+          "title": "EFL Streams!Soccer:Birmingham vs Portsmouth LIVE Streams ON TV CHANNEL",
+          "source": "Buttondown",
+          "url": "https://buttondown.com/aznewz/archive/efl-streamssoccerbirmingham-vs-portsmouth-live/"
         }
       ],
       "previousRank": null,
@@ -452,30 +468,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "গুজরাট",
+      "title": "derby county vs blackburn rovers",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "Thu, 31 Dec 2026 22:10:00 -0800",
+      "publishedAt": "Fri, 1 Jan 2027 07:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "ভারতের প্রথম বুলেট ট্রেনের পাইলট মুসলিম তরুণী বিলকিস",
-          "source": "bvnews24",
-          "url": "https://www.bvnews24.com/international/news/227240"
+          "title": "Preview: Derby County vs Blackburn Rovers - prediction, team news, lineups",
+          "source": "Sports Mole",
+          "url": "https://www.sportsmole.co.uk/football/derby-county/preview/derby-vs-blackburn-prediction-team-news-lineups_612059.html"
         },
         {
-          "title": "ভারতে বুলেট ট্রেনের পাইলট হলেন বিলকিস",
-          "source": "Daily Naya Diganta",
-          "url": "https://dailynayadiganta.com/post/other/1083727"
+          "title": "FANS' GUIDE: Blackburn Rovers (H)",
+          "source": "Derby County",
+          "url": "https://www.dcfc.co.uk/news/2026/12/fans-guide-blackburn-rovers-h"
         },
         {
-          "title": "ভারতের প্রথম বুলেট ট্রেন চালক নির্বাচিত হলেন মুসলিম নারী",
-          "source": "The Daily Campus",
-          "url": "https://thedailycampus.com/world-news/290087"
+          "title": "How to watch Derby County v Blackburn Rovers: Live stream, TV channel, kick-off time and head-to-head stats",
+          "source": "news.bet365.com",
+          "url": "https://news.bet365.com/en-gb/article/how-to-watch-derby-county-v-blackburn-rovers-live-stream-tv-channel-kick-off-time-and-head-to-head-stats/2026123017494571341"
         }
       ],
       "previousRank": null,
@@ -485,30 +501,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "fmc",
+      "title": "সোনা",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 31 Dec 2026 22:00:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Fri, 1 Jan 2027 07:10:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "SFBS Ex-Dividend Reminder - 1/4/27",
-          "source": "Nasdaq",
-          "url": "https://www.nasdaq.com/articles/sfbs-ex-dividend-reminder-1-4-27"
+          "title": "২০২৭ সালে কেমন থাকবে স্বর্ণের দাম?",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/829214/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AD-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%95%E0%A7%87%E0%A6%AE%E0%A6%A8-%E0%A6%A5%E0%A6%BE%E0%A6%95%E0%A6%AC%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE"
         },
         {
-          "title": "FMC Stops the Dividend and Keeps the Quarter",
-          "source": "Quantisnow",
-          "url": "https://www.quantisnow.com/desk/sanjay-kulkarni/sanjay-fmc-stops-the-dividend-and-keeps-the-quarter-2026-12-31"
+          "title": "২০২৭ সালে বিশ্বজুড়ে কেমন থাকবে সোনার দাম",
+          "source": "Banglanews24",
+          "url": "https://www.banglanews24.com/international/news/bd/1703378.details"
         },
         {
-          "title": "LULU Shareholder Alert: lululemon athletica inc. Securities Class Action Lawsuit - Investors With Losses May Contact Levi & Korsinsky",
-          "source": "ACCESS Newswire",
-          "url": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/lulu-shareholder-alert-lululemon-athletica-inc.-securities-class-1567922"
+          "title": "Gold: ২০২৭ সালে কি সোনায় বিনিয়োগকারীদের মুখে হাসি ফুটবে?",
+          "source": "News18 Bengali",
+          "url": "https://bengali.news18.com/photogallery/business/gold-price-prediction-for-2027-will-it-shine-again-for-investors-dc-3014837.html"
         }
       ],
       "previousRank": null,
@@ -518,30 +534,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "six vs ren",
+      "title": "wycombe vs leicester city",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Thu, 31 Dec 2026 21:20:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 1 Jan 2027 06:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Match Predictions: Big Bash League 2026-27 - Melbourne Renegades vs Sydney Sixers - Brisbane Heat vs Hobart Hurricanes - January 1st",
-          "source": "Cricket World",
-          "url": "https://www.cricketworld.com/match-predictions-big-bash-league-2026-27-melbourne-renegades-vs-sydney-sixers-brisbane-heat-vs-hobart-hurricanes-january-1st/115034.htm"
+          "title": "Wycombe Wanderers vs Leicester City confirmed lineups and team news",
+          "source": "news.bet365.com",
+          "url": "https://news.bet365.com/en-gb/article/wycombe-wanderers-vs-leicester-city-confirmed-lineups-and-team-news/2027010112410955087"
         },
         {
-          "title": "BBL 2026-27: Match 19, REN vs SIX Match Prediction – Who will win today’s BBL match between Melbourne Renegades vs Sydney Sixers?",
-          "source": "CricTracker",
-          "url": "https://www.crictracker.com/cricket-match-predictions/bbl-2026-27-match-19-ren-vs-six-match-prediction-who-will-win-todays-bbl-match-between-melbourne-renegades-vs-sydney-sixers/"
+          "title": "Wycombe Wanderers vs Leicester City: Joslin on the Foxes' 'threat and quality'",
+          "source": "Bucks Free Press",
+          "url": "https://www.bucksfreepress.co.uk/highwycombe/26854258.wycombe-aware-leicesters-quality-ahead-adams-park-clash/"
         },
         {
-          "title": "Melbourne Renegades v Sydney Sixers: match preview",
-          "source": "cricket.com.au",
-          "url": "https://www.cricket.com.au/news/4629638/melbourne-renegades-sydney-sixers-big-bash-league-bbl16-match-preview-venue-team-news-how-to-watch-broadcast-get-tickets"
+          "title": "Wycombe vs Leicester: Lineups, Prediction, Odds & Bet Builder Tip",
+          "source": "WhoScored.com",
+          "url": "http://www.whoscored.com/articles/DTEKI2HSwUC_3502arMKkA/show/cng111-20270101-wycombe-vs-leicester-prediction-1798787145"
         }
       ],
       "previousRank": null,
@@ -551,103 +567,103 @@
       "previousTrafficValue": null
     },
     {
-      "title": "11",
+      "title": "জাহানাবাদ এক্সপ্রেস",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 31 Dec 2026 21:20:00 -0800",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Fri, 1 Jan 2027 06:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Legal notice seeks suspension of Indian TV channels in Bangladesh",
-          "source": "Dhaka Tribune",
-          "url": "https://www.dhakatribune.com/bangladesh/429203/legal-notice-seeks-suspension-of-indian-tv"
+          "title": "৪৩ দিন পর ঢাকা-নড়াইল ট্রেন চলাচল শুরু, ভাঙ্গা-কাশিয়ানীতে থামছে না",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/samagrabangladesh/9bakpc24vq"
         },
         {
-          "title": "Legal notice seeks review of Indian TV broadcasts in BD",
-          "source": "Daily Observer",
-          "url": "https://observerbd.com/news/617536"
+          "title": "১৭ দিন পর পদ্মা সেতু রুটে ট্রেন চলাচল স্বাভাবিক",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3995291"
         },
         {
-          "title": "11 Lawyers Serve Legal Notice Seeking Suspension of Indian TV Channels in Bangladesh",
-          "source": "The Daily Inqilab",
-          "url": "https://en.dailyinqilab.com/11-lawyers-serve-legal-notice-seeking-suspension-of-indian-tv-channels-in-bangladesh/"
+          "title": "গোপালগঞ্জ হয়ে ঢাকা-খুলনা রুটে ট্রেন চলাচল শুরু, বিরতি নেই চার স্টেশনে",
+          "source": "bd-pratidin.com",
+          "url": "https://www.bd-pratidin.com/country/2027/01/01/1346099"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "পাকিস্তান",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 9,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 1 Jan 2027 06:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "ঢাকায় ভারতের হস্তক্ষেপ নিয়ে পাকিস্তানের অভিযোগ প্রত্যাখ্যান করল দিল্লি",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/international/article/391443/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A7%87%E0%A6%B0-%E0%A6%B9%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%87%E0%A6%AA-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%AD%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%96%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%A8-%E0%A6%95%E0%A6%B0%E0%A6%B2-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%8D%E0%A6%B2%E0%A6%BF"
+        },
+        {
+          "title": "বাংলাদেশ নিয়ে পাকিস্তানের বিবৃতি প্রত্যাখ্যান ভারতের",
+          "source": "bdnews24.com",
+          "url": "https://bangla.bdnews24.com/neighbour/7t8xdx4v70"
+        },
+        {
+          "title": "বাংলাদেশে অস্থিতিশীলতার জন্য ভারতকে দায়ী করায় পাকিস্তানকে কড়া জবাব দিল্লির",
+          "source": "RTV News",
+          "url": "https://rtvonline.com/international/india/424537"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "হেলিকপ্টার",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 10,
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "Fri, 1 Jan 2027 06:30:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "সিঁদুর অভিযানের সময় দেদার অস্ত্র দিয়েছিল পাকিস্তানকে, সেই তুরস্ক থেকে এ বার যুদ্ধ হেলিকপ্টার কিনছে বাংলাদেশ",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/world/bangladesh-signs-deal-with-turkey-for-six-t129-atak-multi-role-attack-helicopters-dgtl/cid/1736521"
+        },
+        {
+          "title": "চীনা যুদ্ধবিমান-তুর্কি অ্যাটাক হেলিকপ্টার কেনার চুক্তির বিষয়টি গভীরভাবে পর্যবেক্ষণ করছে ভারত",
+          "source": "The Daily Ittefaq",
+          "url": "https://www.ittefaq.com.bd/829312/%E0%A6%9A%E0%A7%80%E0%A6%A8%E0%A6%BE-%E0%A6%AF%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8-%E0%A6%A4%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A6%BF-%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%9F%E0%A6%BE%E0%A6%95-%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%AA%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%95%E0%A7%87%E0%A6%A8%E0%A6%BE%E0%A6%B0"
+        },
+        {
+          "title": "তুরস্ক থেকে কোন ধরনের সামরিক হেলিকপ্টার কিনছে বাংলাদেশ, আর কারা কিনেছে?",
+          "source": "BBC",
+          "url": "https://www.bbc.com/bengali/articles/c6kggz3ympx1o"
         }
       ],
       "previousRank": 3,
-      "rankChange": -5,
+      "rankChange": -7,
       "trendStatus": "Reappeared",
-      "previousTraffic": "200+",
-      "previousTrafficValue": 200
-    },
-    {
-      "title": "10",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 9,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Thu, 31 Dec 2026 20:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "From Newlands to Lord’s and Dharamshala, all via Essex’s finest. My 10 favourite cricket grounds",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7898233/2027/01/01/cricket-beautiful-grounds-newlands-lords-dharamshala/"
-        },
-        {
-          "title": "Top 10 Male Superstars of 2026",
-          "source": "WWE",
-          "url": "https://www.wwe.com/article/top-10-male-superstars-of-2026"
-        },
-        {
-          "title": "The Unsteady State Of Pro Wrestling In 2026",
-          "source": "Defector",
-          "url": "https://defector.com/the-unsteady-state-of-pro-wrestling-in-2026"
-        }
-      ],
-      "previousRank": 10,
-      "rankChange": 1,
-      "trendStatus": "Reappeared",
-      "previousTraffic": "100+",
-      "previousTrafficValue": 100
-    },
-    {
-      "title": "মুদ্রা",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 10,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Thu, 31 Dec 2026 20:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "আরও সাড়ে ১২ কোটি ডলার বিক্রি বাংলাদেশ ব্যাংকের",
-          "source": "bdnews24.com",
-          "url": "https://bangla.bdnews24.com/economy/n18yfknbco"
-        },
-        {
-          "title": "বাংলাদেশি টাকায় আজকের মুদ্রা বিনিময় হার",
-          "source": "bd-pratidin.com",
-          "url": "https://www.bd-pratidin.com/economy/2026/12/31/1345698"
-        },
-        {
-          "title": "রিজার্ভ থেকে আরও ১৭ কোটি ডলার বিক্রি করলো বাংলাদেশ ব্যাংক",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/828885/%E0%A6%B0%E0%A6%BF%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AD-%E0%A6%A5%E0%A7%87%E0%A6%95%E0%A7%87-%E0%A6%86%E0%A6%B0%E0%A6%93-%E0%A7%A7%E0%A7%AD-%E0%A6%95%E0%A7%8B%E0%A6%9F%E0%A6%BF-%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B0%E0%A6%BF-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%8B-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousTraffic": "5000+",
+      "previousTrafficValue": 5000
     }
   ]
 }
