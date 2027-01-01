@@ -1,299 +1,9 @@
 {
-  "updatedAt": "2027-01-01T00:15:09.033444+00:00",
+  "updatedAt": "2027-01-01T07:14:05.639191+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
-  "snapshotCount": 28,
+  "snapshotCount": 27,
   "snapshots": [
-    {
-      "timestamp": "2026-12-25T00:37:28.620577+00:00",
-      "trends": [
-        {
-          "title": "ryan seacrest",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "givespree lucy guo",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "chinese new year 2027",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "xavier hutchinson",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "laura bozzo",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "braves trade william contreras brewers",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "semi truck chase",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "epic games december 24 freebie",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "tanner mckee",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "ice online detainee locator ruling",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "শিশু",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "adhure hum adhure tum",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "asm abdur rab",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "oppo coloros 17",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "divya agarwal",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "সাবিনা ইয়াসমিন",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "janith liyanage",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "আ স ম আবদুর রব",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "trabzonspor vs sebat gençlikspor",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "nothing phone 4c",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        }
-      ]
-    },
-    {
-      "timestamp": "2026-12-25T07:01:16.816850+00:00",
-      "trends": [
-        {
-          "title": "bowl game",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "nintendo",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "celine dion",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "jorge ortiz de pinedo",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "power outage nyc",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "fireworks",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "miami heat dancer collapse",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "gabriel iglesias",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "florence pugh",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "brooke shields",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "শাহরুখ খান",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "০৫",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "11",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "four banks nagad cyber breach",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "হাসপাতাল",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "স্বর্ণের দাম",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "coloros",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "শিক্ষা",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "nothing phone 4c specifications",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "আসিফ নজরুল",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "100+",
-          "trafficValue": 100
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-25T14:47:16.396534+00:00",
       "trends": [
@@ -4061,6 +3771,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2027-01-01T07:14:05.639191+00:00",
+      "trends": [
+        {
+          "title": "star wars starfighter",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "willem dafoe",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "lindsay lohan",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ken jeong",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ktvb",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "space needle fireworks",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "stranger things",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "emilia clarke",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "la times",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "dog daycare",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "mustafizur rahman",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ipswich town vs chelsea highlights",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "big bash",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "12",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "গুজরাট",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "fmc",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "six vs ren",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "11",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "10",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "মুদ্রা",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "100+",
+          "trafficValue": 100
         }
       ]
     }
