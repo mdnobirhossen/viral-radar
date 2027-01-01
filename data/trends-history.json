@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2026-12-31T18:58:08.530537+00:00",
+  "updatedAt": "2027-01-01T00:15:09.033444+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 28,
   "snapshots": [
-    {
-      "timestamp": "2026-12-24T20:29:04.156954+00:00",
-      "trends": [
-        {
-          "title": "packers injury report",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "netflix r-rated thriller views",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "tom hiddleston apple tv series",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "albuquerque weather",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "bill murray",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "harry potter movies",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "beyond the gates",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "weather atlanta",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "taser",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "alistair overeem",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "asm abdur rab",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "oppo coloros 17",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ওবায়দুল কাদের",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "divya agarwal",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "সাবিনা ইয়াসমিন",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "janith liyanage",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "trabzonspor vs sebat gençlikspor",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "nothing phone 4c",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "সংশোধন",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "আ স ম আব্দুর রব",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-25T00:37:28.620577+00:00",
       "trends": [
@@ -4061,6 +3916,151 @@
           "rank": 10,
           "traffic": "1000+",
           "trafficValue": 1000
+        }
+      ]
+    },
+    {
+      "timestamp": "2027-01-01T00:15:09.033444+00:00",
+      "trends": [
+        {
+          "title": "heat vs thunder",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "alabama vs south carolina",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "lakers vs pelicans",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "uconn men's basketball",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "iran",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "david muir",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "tornado warning california",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "meet the fockers 2026",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "tristan vukcevic",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "best movies on netflix right now",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "spirit movie prabhas sandeep vanga",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "goldbet",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "03",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "tuition teacher",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "দীপক তিজোরি",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "happy new year picture",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "নববর্ষের দিন",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "ai",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "calendar 2027",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "new year countdown 2027",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
