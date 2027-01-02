@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2027-01-02T02:36:08.177369+00:00",
+  "updatedAt": "2027-01-02T09:37:05.930732+00:00",
   "source": "Google Trends RSS",
   "total": 20,
   "historySnapshots": 27,
   "feedErrors": [],
   "trends": [
     {
-      "title": "bradley cooper",
+      "title": "coco gauff",
       "region": "Global",
       "geo": "US",
       "rank": 1,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 1 Jan 2027 18:20:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 2 Jan 2027 01:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Danny McBride’s G.I. Joe Reboot Villain Seemingly Confirmed In New Casting Report",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/danny-mcbride-gi-joe-reboot-villain-cobra-casting-report/"
+          "title": "United Cup 2027 Perth Media Day 2 | United Cup | Tennis",
+          "source": "United Cup",
+          "url": "https://www.unitedcup.com/en/media/news/united-cup-2027-perth-media-day-2"
         },
         {
-          "title": "Bradley Cooper's G.I. Joe Reboot Will Bring Back An Iconic Franchise Villain",
-          "source": "SlashFilm",
-          "url": "https://www.slashfilm.com/2360757/bradley-cooper-gi-joe-reboot-villain-cobra/"
+          "title": "Coco Gauff And Ben Shelton Lead Team USA’s Bid For Third United Cup",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/merlisalawrencecorbett/2026/12/31/coco-gauff-and-ben-shelton-lead-team-usas-bid-for-third-united-cup/"
         },
         {
-          "title": "Danny McBride’s G.I. JOE Movie Eyes More Big-Name Stars and a New Cobra Commander",
-          "source": "GeekTyrant",
-          "url": "https://geektyrant.com/news/danny-mcbrides-gi-joe-movie-eyes-more-big-name-stars-and-a-new-cobra-commander"
+          "title": "“Proud Of You Gang” – Ben Shelton’s Sister Emma Shares Rare Message As American Looks Back On 2026",
+          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://www.newsbreak.com/college-sports-network-302312545/5103575152416-proud-of-you-gang-ben-shelton-s-sister-emma-shares-rare-message-as-american-looks-back-on-2026"
         }
       ],
       "previousRank": null,
@@ -39,30 +39,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "rockets",
+      "title": "united cup 2027",
       "region": "Global",
       "geo": "US",
       "rank": 2,
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "Fri, 1 Jan 2027 18:00:00 -0800",
+      "traffic": "10000+",
+      "trafficValue": 10000,
+      "publishedAt": "Sat, 2 Jan 2027 01:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=US",
       "relatedNews": [
         {
-          "title": "Rockets bring in New Year versus Mavericks",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/rockets-bring-versus-mavericks-230000365.html"
+          "title": "Leonard Williams: Seahawks felt “disrespected” by Rams’ fourth-down QB sneak",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/leonard-williams-seahawks-felt-disrespected-by-rams-fourth-down-qb-sneak"
         },
         {
-          "title": "Mavericks vs Rockets Preview and Injury Update: You, yes you, are suiting up versus Houston",
-          "source": "Mavs Moneyball",
-          "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/65161/mavericks-vs-rockets-preview-start-time-tv-stream-injury-report-how-to-watch"
+          "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
         },
         {
-          "title": "Mavericks vs Rockets Prediction, Pick, NBA Odds for Friday, January 1",
-          "source": "Action Network",
-          "url": "https://www.actionnetwork.com/nba/dallas-mavericks-vs-houston-rockets-prediction-pick-odds-nba-friday-january-1"
+          "title": "Sean McVay takes blame for 'terrible' 4th-down call in loss to Seahawks as Rams near elimination",
+          "source": "NFL.com",
+          "url": "https://www.nfl.com/news/sean-mcvay-shoulders-blame-fourth-down-stuff-loss-seahawks-rams-near-elimination"
         }
       ],
       "previousRank": null,
@@ -72,30 +72,350 @@
       "previousTrafficValue": null
     },
     {
-      "title": "the hunger games",
+      "title": "bobby fischer",
       "region": "Global",
       "geo": "US",
+      "rank": 3,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 2 Jan 2027 01:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Two chess games against the all-time greats Bobby Fischer and Mikhail Botvinnik",
+          "source": "Financial Times",
+          "url": "https://www.ft.com/content/5d71741f-587f-4d0b-bb90-feaf19c4d5cc?syn-25a6b1a6=1"
+        },
+        {
+          "title": "Fischer on the five greatest players",
+          "source": "ChessBase",
+          "url": "https://en.chessbase.com/post/fischer-on-the-five-greatest-players"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "newark liberty international airport",
+      "region": "Global",
+      "geo": "US",
+      "rank": 4,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 2 Jan 2027 01:10:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Helsinki Vantaa Airport Departures",
+          "source": "Flightradar24",
+          "url": "https://www.flightradar24.com/data/airports/1332/helsinki-vantaa-airport/departures?date=1798881540&page=2"
+        },
+        {
+          "title": "Geneva International Airport Arrivals",
+          "source": "Flightradar24",
+          "url": "https://www.flightradar24.com/data/airports/1277/geneva-international-airport/arrivals?date=1798880940&page=-1"
+        },
+        {
+          "title": "Chisinau International Airport Arrivals",
+          "source": "Flightradar24",
+          "url": "https://www.flightradar24.com/data/airports/1738/chisinau-international-airport/arrivals?date=1798880940&page=-1"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "jiri lehecka",
+      "region": "Global",
+      "geo": "US",
+      "rank": 5,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 2 Jan 2027 01:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Linda Noskova to miss United Cup match vs. Sakkari with injury, replaced by Samson",
+          "source": "WTA Tennis",
+          "url": "https://www.wtatennis.com/news/4629948/linda-noskova-to-miss-united-cup-match-vs-sakkari-with-injury-replaced-by-samson"
+        },
+        {
+          "title": "United Cup Day 2 Predictions Including Linda Noskova vs Maria Sakkari",
+          "source": "Last Word On Sports",
+          "url": "https://lastwordonsports.com/tennis/2027/01/01/united-cup-day-2-predictions-noskova-sakkari/"
+        },
+        {
+          "title": "Who is Linda Nosková? The Wimbledon champion starts her season at the United Cup in Sydney on Saturday",
+          "source": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/who-is-linda-noskova-wimbledon-champion-united-cup-sydney-2027-sakkari"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "justin bieber",
+      "region": "Global",
+      "geo": "US",
+      "rank": 6,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 2 Jan 2027 01:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Justin Bieber Shoves Photographer in New Year's Eve Video",
+          "source": "TMZ",
+          "url": "https://www.tmz.com/2027/01/01/justin-bieber-pushes-photographer-on-new-years-eve/"
+        },
+        {
+          "title": "Justin Bieber shoves photographer during New Year’s Eve confrontation after dinner with wife Hailey",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/celebrity/articles/justin-bieber-shoves-photographer-during-214228258.html"
+        },
+        {
+          "title": "Justin Bieber Appears to Shove Photographer In Aspen",
+          "source": "Complex",
+          "url": "https://www.complex.com/pop-culture/a/treyalston/justin-bieber-shoves-photographer-aspen-nye"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "blade",
+      "region": "Global",
+      "geo": "US",
+      "rank": 7,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 2 Jan 2027 01:00:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Ryan Gosling’s R-Rated 164-Minute Sci-Fi Flop Officially Lands on Netflix",
+          "source": "Polygon.com",
+          "url": "https://www.polygon.com/blade-runner-2049-streaming-netflix-january-2027/"
+        },
+        {
+          "title": "Blade Runner 2049 Begins Streaming on Netflix",
+          "source": "A 90s Kid",
+          "url": "https://www.a90skid.com/blade-runner-2049-begins-streaming-on-netflix/"
+        },
+        {
+          "title": "Netflix Just Added Denis Villeneuve's Most Quietly Influential Movie",
+          "source": "inkl",
+          "url": "https://www.inkl.com/news/netflix-just-added-denis-villeneuves-most-quietly-influential-movie"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "paul giamatti",
+      "region": "Global",
+      "geo": "US",
+      "rank": 8,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 2 Jan 2027 00:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Paul Giamatti: Palm Springs Chairman’s Award on 7 January 2027 for The Debut",
+          "source": "www.mcgoo.com.au",
+          "url": "https://www.mcgoo.com.au/paul-giamatti-palm-springs-chairmans-award-on-7-january-2027-for-the-debut/"
+        },
+        {
+          "title": "Paul Giamatti Earns Palm Springs Chairman Award for The Debut",
+          "source": "BeritaJejaring.co.id",
+          "url": "https://beritajejaring.co.id/en/giamatti-palm-springs-chairman-award"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "mayweather fight",
+      "region": "Global",
+      "geo": "US",
+      "rank": 9,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Sat, 2 Jan 2027 00:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "Lawsuit filed in Thailand in attempt to block Mayweather fight",
+          "source": "ESPN",
+          "url": "https://www.espn.com/boxing/story/_/id/50925794/civil-lawsuit-filed-thailand-attempt-block-mayweather-fight"
+        },
+        {
+          "title": "Floyd Mayweather vs. Matty Floyd live results, round-by-round updates, ring walks for today's fight",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/boxing/live/floyd-mayweather-vs-matty-floyd-live-results-round-by-round-updates-ring-walks-for-todays-fight-090000224.html"
+        },
+        {
+          "title": "Floyd Mayweather vs. Matty Floyd Start Time and Ring Walks",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/brianmazique/2027/01/01/floyd-mayweather-fights-saturday-morning-but-when-should-you-tune-in/"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "karbala",
+      "region": "Global",
+      "geo": "US",
+      "rank": 10,
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Sat, 2 Jan 2027 00:40:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=US",
+      "relatedNews": [
+        {
+          "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/people-have-been-killed-attacks-iraq-popular-mobilisation-forces-it-says-2027-01-02/"
+        },
+        {
+          "title": "Iraq Says Attacks Hit Baghdad, Three Other Provinces",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/iraq-says-attacks-hit-baghdad-three-other-provinces-1OKNSs4UNmnt1s5ZiXUe"
+        },
+        {
+          "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "kashmir avalanche",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 1,
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "Sat, 2 Jan 2027 00:20:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+          "source": "BBC",
+          "url": "https://www.bbc.com/news/articles/cmx22q790zl6o"
+        },
+        {
+          "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/environment/deep-snow-bad-weather-hamper-rescue-efforts-indian-kashmir-avalanche-site-2027-01-01/"
+        },
+        {
+          "title": "‘Snow graves’: Families mourn relatives killed in deadly Kashmir avalanche",
+          "source": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2027/1/1/snow-graves-families-mourn-relatives-killed-in-deadly-kashmir-avalanche"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "মন্ত্রী",
+      "region": "Bangladesh",
+      "geo": "BD",
+      "rank": 2,
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 1 Jan 2027 23:50:00 -0800",
+      "description": "",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
+      "relatedNews": [
+        {
+          "title": "প্রধানমন্ত্রী তারেক রহমানকে নরেন্দ্র মোদির ধন্যবাদ, নববর্ষের শুভেচ্ছা",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/qb75lzjy8a"
+        },
+        {
+          "title": "তারেক রহমানের শুভেচ্ছার জবাব দিলেন নরেন্দ্র মোদি",
+          "source": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/national/991336/%E0%A6%A4%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%95-%E0%A6%B0%E0%A6%B9%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%81%E0%A6%AD%E0%A7%87%E0%A6%9A%E0%A7%8D%E0%A6%9B%E0%A6%BE%E0%A6%B0-%E0%A6%9C%E0%A6%AC%E0%A6%BE%E0%A6%AC-%E0%A6%A6%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%AE%E0%A7%8B%E0%A6%A6%E0%A6%BF-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95"
+        },
+        {
+          "title": "ট্রাম্পকে নতুন বছরের শুভেচ্ছা জানিয়ে যা বললেন তারেক রহমান",
+          "source": "Jugantor",
+          "url": "https://www.jugantor.com/national-others/1207476"
+        }
+      ],
+      "previousRank": null,
+      "rankChange": 0,
+      "trendStatus": "New",
+      "previousTraffic": null,
+      "previousTrafficValue": null
+    },
+    {
+      "title": "robinio vaz hull city",
+      "region": "Bangladesh",
+      "geo": "BD",
       "rank": 3,
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "Fri, 1 Jan 2027 18:00:00 -0800",
+      "publishedAt": "Fri, 1 Jan 2027 23:50:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "The Hunger Games: Sunrise on the Reaping 4K Blu-ray",
-          "source": "Blu-ray.com",
-          "url": "https://www.blu-ray.com/news/?id=39520"
+          "title": "Deux clubs sont déjà prêts à relancer Robinio Vaz !",
+          "source": "Foot Mercato",
+          "url": "https://www.footmercato.net/a439199501205351739-deux-clubs-sont-deja-prets-a-relancer-robinio-vaz"
         },
         {
-          "title": "‘The Hunger Games: Sunrise on the Reaping’ Says Goodbye to 2K Theaters",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66172208/?ref_=nmnw_art_perm"
+          "title": "RC Lens Mercato : la voie est libre pour cet ancien buteur de l’OM !",
+          "source": "But! Football Club",
+          "url": "https://www.butfootballclub.fr/1726134-rc-lens-mercato-la-voie-est-libre-pour-cet-ancien-buteur-de-lom/"
         },
         {
-          "title": "‘The Hunger Games: Sunrise on the Reaping’ Comes to Streaming",
-          "source": "Men's Journal",
-          "url": "https://www.mensjournal.com/news/the-hunger-games-sunrise-on-the-reaping-comes-to-streaming"
+          "title": "« Je ne l’ai pas vu depuis le 19 décembre » : ce joueur français, passé par l’OM, est introuvable selon son entraîneur",
+          "source": "Ouest-France",
+          "url": "https://www.ouest-france.fr/sport/football/je-ne-lai-pas-vu-depuis-le-19-decembre-ce-joueur-francais-passe-par-lom-est-introuvable-selon-son-entraineur-c401fb44-05c4-11f2-8f3f-4b9fb244b22a"
         }
       ],
       "previousRank": null,
@@ -105,393 +425,63 @@
       "previousTrafficValue": null
     },
     {
-      "title": "scarlett johansson thriller streaming free",
-      "region": "Global",
-      "geo": "US",
+      "title": "গোপালগঞ্জ জেলা",
+      "region": "Bangladesh",
+      "geo": "BD",
       "rank": 4,
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "Fri, 1 Jan 2027 18:00:00 -0800",
+      "publishedAt": "Fri, 1 Jan 2027 23:50:00 -0800",
       "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
+      "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Scarlett Johansson's (Very) R-Rated 108-Minute Sci-Fi Thriller Is Officially Streaming Free",
-          "source": "MovieWeb",
-          "url": "https://movieweb.com/under-the-skin-scarlett-johansson-stream-free-january-2027/"
-        },
-        {
-          "title": "Scarlett Johansson's Hard R-Rated 108-Minute Sci-Fi Thriller Is Free To Stream Again",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/scarlett-johansson-under-the-skin-movie-stream-free/"
-        },
-        {
-          "title": "Scarlett Johansson’s (Very) R-Rated Sci-Fi Thriller Officially Hits Free Streaming",
-          "source": "Collider",
-          "url": "https://collider.com/scarlett-johansson-under-the-skin-streaming-tubi-december-2026/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "bad monkey season 2",
-      "region": "Global",
-      "geo": "US",
-      "rank": 5,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 1 Jan 2027 18:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Bad Monkey Star Vince Vaughn And EP Break Down How This Week's Heartbreaking Twist Will Affect Yancy",
-          "source": "TVLine",
-          "url": "https://www.tvline.com/2360363/bad-monkey-season-2-episode-5-jim-death-vince-vaughn-interview/"
-        },
-        {
-          "title": "‘Bad Monkey’ Season 2 Episode 5 Recap & Ending Explained: Who Did Ya-Ya Warn Yancy About?",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66172692/?ref_=int_nwr_1"
-        },
-        {
-          "title": "Bad Monkey season 2 on Apple TV: Episode release schedule and times by country",
-          "source": "Sortir à Paris",
-          "url": "https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/articles/362530-bad-monkey-season-2-on-apple-tv-episode-release-schedule-and-times-by-country"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ben stiller",
-      "region": "Global",
-      "geo": "US",
-      "rank": 6,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 1 Jan 2027 18:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Ben Stiller to ‘forget’ Knicks’ ugly Suns loss in reflective New Year’s post",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/ben-stiller-forget-knicks-ugly-125225053.html"
-        },
-        {
-          "title": "Ben Stiller chooses to ‘forget’ Knicks’ blowout loss to end 2026",
-          "source": "HITC",
-          "url": "https://www.hitc.com/ben-stiller-chooses-to-forget-knicks-blowout-loss-to-end-2026/"
-        },
-        {
-          "title": "Ben Stiller Shrugs Off Knicks Loss and Celebrates 2026 Title",
-          "source": "BeritaJejaring.co.id",
-          "url": "https://beritajejaring.co.id/en/ben-stiller-knicks-loss-championship"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "shiloh hill",
-      "region": "Global",
-      "geo": "US",
-      "rank": 7,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 1 Jan 2027 17:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Shiloh Hill makes his SmackDown debut against Kit Wilson",
-          "source": "WWE",
-          "url": "https://www.wwe.com/shows/smackdown/2027-01-01/shiloh-hill-kit-wilson"
-        },
-        {
-          "title": "WWE SmackDown Live Updates, Results and Highlights From 2027 Debut",
-          "source": "Bleacher Report",
-          "url": "https://bleacherreport.com/liveblogs/25551956-wwe-smackdown-live-updates-results-and-highlights-2027-debut"
-        },
-        {
-          "title": "WWE's Breakout Star of 2027",
-          "source": "TheSportster",
-          "url": "https://www.thesportster.com/wwe-shiloh-hill-breakout-star-2027/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "park bo young",
-      "region": "Global",
-      "geo": "US",
-      "rank": 8,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 1 Jan 2027 17:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Park Bo Young and Gong Myung reportedly dating as Dispatch reveals 2027's first celebrity couple",
-          "source": "allkpop",
-          "url": "https://www.allkpop.com/article/2027/01/park-bo-young-and-gong-myung-reportedly-dating-as-dispatch-reveals-2027s-first-celebrity-couple"
-        },
-        {
-          "title": "Park Boyoung and Gong Myoung reportedly date as old Kim Hie-won rumor resurfaces",
-          "source": "Chosunbiz",
-          "url": "https://biz.chosun.com/en/en-entertainment/2027/01/02/XY6AZPZQBFENLDYKQDFTIOMLSM/"
-        },
-        {
-          "title": "Park Bo-young and Gong Myung — 2027’s First Celebrity Couple Rumor",
-          "source": "The Korea Daily",
-          "url": "https://en.koreadaily.com/park-bo-young-and-gong-myung-dating-rumor/"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "سعید جلیلی",
-      "region": "Global",
-      "geo": "US",
-      "rank": 9,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 1 Jan 2027 17:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "حملات آمریکا و اسرائیل به ایران؛ گزارش‌ها از کشته شدن سعید جلیلی",
+          "title": "গোপালগঞ্জে যৌথবাহিনী-আওয়ামী লীগ সংঘর্ষে নিহত ছয়, ১৪৪ ধারা জারি",
           "source": "BBC",
-          "url": "https://www.bbc.com/persian/live/cqkggrwr54nwt"
+          "url": "https://www.bbc.com/bengali/articles/crwyy67lde4do"
         },
         {
-          "title": "آنچه امروز ملت ایران را التیام می‌بخشد، انتقام است",
-          "source": "خبرگزاری صدا و سیما",
-          "url": "https://www.iribnews.ir/fa/news/6008436/%D8%A2%D9%86%DA%86%D9%87-%D8%A7%D9%85%D8%B1%D9%88%D8%B2-%D9%85%D9%84%D8%AA-%D8%A7%DB%8C%D8%B1%D8%A7%D9%86-%D8%B1%D8%A7-%D8%A7%D9%84%D8%AA%DB%8C%D8%A7%D9%85-%D9%85%DB%8C-%D8%A8%D8%AE%D8%B4%D8%AF-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-%D8%A7%D8%B3%D8%AA"
+          "title": "টুঙ্গিপাড়ায় আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সংঘর্ষ, নিহত ১",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/bangladesh/district/w2i5uxlz5b"
         },
         {
-          "title": "شهادت سعید جلیلی؛ نماینده رهبر انقلاب در حملات نظامی تایید شد",
-          "source": "https://khabarjadid.com/",
-          "url": "https://khabarjadid.com/%D8%B4%D9%87%D8%A7%D8%AF%D8%AA-%D8%B3%D8%B9%DB%8C%D8%AF-%D8%AC%D9%84%DB%8C%D9%84%DB%8C%D8%9B-%D9%86%D9%85%D8%A7%DB%8C%D9%86%D8%AF%D9%87-%D8%B1%D9%87%D8%A8%D8%B1-%D8%A7%D9%86%D9%82%D9%84%D8%A7%D8%A8/"
+          "title": "গোপালগঞ্জে সংঘর্ষ: নিহত বেড়ে ৬, আহত অন্তত ২০ | দ্য ডেইলি স্টার বাংলা",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/news/bangladesh/news-3995401"
         }
       ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
+      "previousRank": 5,
+      "rankChange": 1,
+      "trendStatus": "Reappeared",
+      "previousTraffic": "500+",
+      "previousTrafficValue": 500
     },
     {
-      "title": "severance",
-      "region": "Global",
-      "geo": "US",
-      "rank": 10,
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "Fri, 1 Jan 2027 17:50:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=US",
-      "relatedNews": [
-        {
-          "title": "Apple TV's 4-Season Sitcom Is Officially 2026's Most-Watched Comedy After a 3-Year Hiatus",
-          "source": "Comic Book Resources",
-          "url": "https://www.cbr.com/apple-tv-ted-lasso-officially-2026-most-watched-comedy/"
-        },
-        {
-          "title": "'Severance' & 'Slow Horses' Are Good, But Apple's 2-Part Crime Thriller Is One of 2026's Biggest Shows",
-          "source": "MovieWeb",
-          "url": "https://movieweb.com/your-friends-and-neighbors-stream-apple-january-2026/"
-        },
-        {
-          "title": "5 Best New Apple TV Series To Binge-Watch This Week (Dec 28–Jan 1)",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/5-best-apple-tv-series-013021138.html"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "ছুটির তালিকা",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 1,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 1 Jan 2027 18:20:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "জানুয়ারিতেই টানা ৩ দিনের ছুটি পাচ্ছেন সরকারি চাকরিজীবীরা",
-          "source": "Dainik Shiksha",
-          "url": "https://www.dainikshiksha.com/bn/news/government-employees-will-get-three-consecutive-days-off-in-january-395504"
-        },
-        {
-          "title": "আসছে টানা ৩ দিনের ছুটির সুযোগ!",
-          "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/829280/%E0%A6%86%E0%A6%B8%E0%A6%9B%E0%A7%87-%E0%A6%9F%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A7%A9-%E0%A6%A6%E0%A6%BF%E0%A6%A8%E0%A7%87%E0%A6%B0-%E0%A6%9B%E0%A7%81%E0%A6%9F%E0%A6%BF%E0%A6%B0-%E0%A6%B8%E0%A7%81%E0%A6%AF%E0%A7%8B%E0%A6%97"
-        },
-        {
-          "title": "২০২৭ সালে সরকারি ছুটি কত দিন, দেখে নিন পূর্ণ তালিকা",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2027/01/01/1787480"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "dare nijaat drama episode 43",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 2,
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "Fri, 1 Jan 2027 18:10:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "Dar-e-Nijaat: The Film To Release In Pakistan, Europe On January 1, 'Rest Of World' On January 8",
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/entertainment/dar-e-nijaat-l-the-film-to-release-in-pakistan-europe-on-january-1-rest-of-world-on-january-8-12534525"
-        },
-        {
-          "title": "Pakistani drama Dar-e-Nijaat stars set for Dubai visit: Fans await January 8 meet-and-greet",
-          "source": "Gulf News",
-          "url": "https://gulfnews.com/entertainment/pakistani-drama-dar-e-nijaat-stars-set-for-dubai-visit-fans-await-january-8-meet-and-greet-1.500802818"
-        },
-        {
-          "title": "Dar-e-Nijaat writer Umera Ahmed dedicates Pak drama finale to Indian and Bangladeshi fans",
-          "source": "IndulgExpress",
-          "url": "https://www.indulgexpress.com/entertainment/ott/2026/Dec/31/dar-e-nijaat-writer-umera-ahmed-dedicates-pak-drama-finale-to-indian-and-bangladeshi-fans"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "weather today",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 3,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 1 Jan 2027 18:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "More snowfall, rainfall in Western Himalayas in the offing",
-          "source": "Deccan Herald",
-          "url": "https://www.deccanherald.com/india/more-snowfall-rainfall-in-western-himalayas-in-the-offing-4274636"
-        },
-        {
-          "title": "Weather tomorrow January 2: IMD warns of very dense fog in Delhi, Punjab and UP, rain and snowfall in hill",
-          "source": "The Economic Times",
-          "url": "https://m.economictimes.com/news/new-updates/weather-tomorrow-today-january-2-imd-warns-of-very-dense-fog-in-delhi-punjab-and-up-rain-and-snowfall-in-hills-check-state-wise-forecast/articleshow/137228584.cms"
-        },
-        {
-          "title": "Licensable picture: India: Passanger Brave Winter At New Delhi Railway Station",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/india-passanger-brave-winter-at-new-delhi-railway-station/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDWUNISjk"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "আজকের আবহাওয়া",
-      "region": "Bangladesh",
-      "geo": "BD",
-      "rank": 4,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 1 Jan 2027 18:00:00 -0800",
-      "description": "",
-      "url": "https://trends.google.com/trending/rss?geo=BD",
-      "relatedNews": [
-        {
-          "title": "জানুয়ারিতে শৈত্যপ্রবাহেরও সম্ভাবনা পশ্চিমবঙ্গে! বছরের শুরুতে ফিরল ঠান্ডা, কতটা নামতে পারে কলকাতার পারদ",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/west-bengal/kolkata/temperature-drops-in-kolkata-and-surroundings-with-mainly-clear-sky-and-mist-in-the-morning-dgtl/cid/1736857"
-        },
-        {
-          "title": "ডিসেম্বরের শেষে উধাও শীত! স্বাভাবিকের চেয়ে ৪.৩ ডিগ্রি বেশি কলকাতার তাপমাত্রা, কবে ফিরবে জাঁকিয়ে ঠান্ডা? | Hindustan Times Bangla",
-          "source": "Hindustan Times",
-          "url": "https://www.hindustantimes.com/bangla/bengal/winter-vanishes-in-late-december-kolkatas-temperature-is-4-3-degrees-above-normal-when-will-the-intense-cold-return-271798530893722.html"
-        },
-        {
-          "title": "WB Winter Alerts: নতুন বছরের শুরুতেই কাঁপবে বাংলা! এক ধাক্কায় ৬ ডিগ্রি নামতে পারে পারদ",
-          "source": "Asianet News Bangla",
-          "url": "https://bangla.asianetnews.com/west-bengal/kolkata/wb-winter-alerts-temperature-may-decreased-from-january-2027-check-the-full-forecast-anbmp/photoshow-6mxg44t"
-        }
-      ],
-      "previousRank": null,
-      "rankChange": 0,
-      "trendStatus": "New",
-      "previousTraffic": null,
-      "previousTrafficValue": null
-    },
-    {
-      "title": "babar azam",
+      "title": "13",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 5,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 1 Jan 2027 17:00:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 1 Jan 2027 23:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Babar Azam begins World Cup year with century, nears Ricky Ponting in elite list",
-          "source": "India Today",
-          "url": "https://www.indiatoday.in/sports/cricket/story/babar-azam-century-ricky-ponting-record-pakistan-cricket-list-a-hundreds-3073053-2027-01-01"
+          "title": "Whitewright holds off Tom Bean in 13-2A action",
+          "source": "Herald Democrat",
+          "url": "https://www.heralddemocrat.com/2027/01/02/sports/whitewright-holds-off-tom-bean-in-13-2a-action/"
         },
         {
-          "title": "Kamran Ghulam and Abdullah Shafique hit match-winning centuries in President's Cup opening round",
-          "source": "Pakistan Cricket Board (PCB)",
-          "url": "https://www.pcb.com.pk/news-detail/kamran-ghulam-and-abdullah-shafique-hit-match-winning-centuries-in-president-s-cup-opening-round.html"
+          "title": "Elk City area supports family of 13-year-old Hadley Helton after death in ATV accident",
+          "source": "KOCO",
+          "url": "https://www.koco.com/article/elk-city-area-supports-family-13-year-old-hadley-helton-dies/74828485"
         },
         {
-          "title": "Babar’s brilliant century goes in vain in President's Cup",
-          "source": "The Express Tribune",
-          "url": "https://tribune.com.pk/story/2647842/babars-brilliant-century-goes-in-vain-in-presidents-cup"
+          "title": "Sports Ministry calls IPL franchises for meeting in New Delhi on January 13",
+          "source": "Cricbuzz",
+          "url": "https://www.cricbuzz.com/cricket-news/141492/sports-ministry-calls-ipl-franchises-for-meeting-in-new-delhi-on-january-13"
         }
       ],
       "previousRank": null,
@@ -501,30 +491,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "ভারত জাতীয় ক্রিকেট দল",
+      "title": "bsf",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 6,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 1 Jan 2027 17:00:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 1 Jan 2027 23:30:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "বাংলাদেশে এশিয়া কাপ খেলতে কি যাবে ভারত? বোর্ডের দোলাচলে ক্ষুব্ধ নকভি, প্রশ্ন এশীয় ক্রিকেট সংস্থার ভবিষ্যৎ নিয়েও",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/sports/cricket/acc-chairman-mohsin-naqvi-not-happy-with-indias-stance-on-asia-cup-dgtl/cid/1736984"
+          "title": "Locals detain BSF member who crossed into Bangladesh in Tentulia",
+          "source": "Prothom Alo English",
+          "url": "https://en.prothomalo.com/bangladesh/local-news/qvvyj7mi9r"
         },
         {
-          "title": "বাংলাদেশে এশিয়া কাপ আয়োজন নিয়ে অনিশ্চয়তা, ভারতের সিদ্ধান্তের অপেক্ষায় এসিসি",
-          "source": "NewsNow24",
-          "url": "https://newsnow24.com/cricket/o4N5KJDEtI"
+          "title": "BSF member detained for crossing into Bangladesh through Sylhet border",
+          "source": "Dhaka Tribune",
+          "url": "https://www.dhakatribune.com/bangladesh/nation/429230/bsf-member-detained-for-crossing-into-bangladesh"
         },
         {
-          "title": "ভারত না গেলে এশিয়া কাপ সরে যাবে বাংলাদেশ থেকেই? বিসিসিআইয়ের প্যাঁচে চাপে ট্রফিচোর নকভি",
-          "source": "Sangbad Pratidin",
-          "url": "https://www.sangbadpratidin.in/sports/cricket/will-india-play-2027-asia-cup-in-bangladesh-acc-chief-mohsin-naqvi-has-massive-concerns/pid/1500127/"
+          "title": "BGB Detains BSF Personnel for Illegally Crossing into Bangladesh at Panchagarh Border",
+          "source": "The Daily Inqilab",
+          "url": "https://en.dailyinqilab.com/bgb-detains-bsf-personnel-for-illegally-crossing-into-bangladesh-at-panchagarh-border/"
         }
       ],
       "previousRank": null,
@@ -534,30 +524,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "mahhi vij",
+      "title": "দুর্নীতি দমন কমিশন",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 7,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 1 Jan 2027 16:50:00 -0800",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "Fri, 1 Jan 2027 23:20:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Mahhi Vij’s father Vinod Vij dies; ex-husband Jay Bhanushali offers support",
-          "source": "The Indian Express",
-          "url": "https://indianexpress.com/article/entertainment/television/mahhi-vijs-father-vinod-vij-dies-ex-husband-jay-bhanushali-offers-support-11029763/"
+          "title": "দুদকে কনস্টেবল ও অফিস সহায়ক ৪০ পদে নিয়োগ, আবেদন শেষ ১৪ জানুয়ারি",
+          "source": "https://bhorerdarpan.com/",
+          "url": "https://bhorerdarpan.com/archives/204577"
         },
         {
-          "title": "New Swiggy food report reveals the most popular dishes Indians ordered on the last day of 2026",
-          "source": "Mid-Day",
-          "url": "https://www.mid-day.com/text-shots/new-swiggy-food-report-reveals-the-most-popular-dishes-indians-ordered-on-the-last-day-of-2026-23666452"
+          "title": "১৫৯ জনকে নিয়োগ দেবে দুদক, এইচএসসি পাসেও আবেদন",
+          "source": "lastnewsbd",
+          "url": "https://www.lastnewsbd.com/news-details/PST39756"
         },
         {
-          "title": "Mahhi Vij Breaks Down Inconsolably At Father Vinod Vij's Funeral",
-          "source": "ANI News",
-          "url": "https://www.aninews.in/videos/entertainment/mahhi-vij-breaks-down-inconsolably-at-father-vinod-vijs-funeral/"
+          "title": "দুর্নীতি দমন কমিশনে ৪০ পদে নিয়োগ",
+          "source": "SAMAKAL",
+          "url": "https://samakal.com/chakri/article/390506/%E0%A6%A6%E0%A7%81%E0%A6%B0%E0%A7%8D%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF-%E0%A6%A6%E0%A6%AE%E0%A6%A8-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A7%87-%E0%A7%AA%E0%A7%A6-%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%8B%E0%A6%97"
         }
       ],
       "previousRank": null,
@@ -567,30 +557,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "মুক্তিযোদ্ধা",
+      "title": "ক্যারেট",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 8,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 1 Jan 2027 16:30:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 1 Jan 2027 22:50:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "মুক্তিযোদ্ধাদের সম্মানী ভাতা বাড়ানোর উদ্যোগ নেওয়া হয়েছে: মুক্তিযুদ্ধমন্ত্রী",
+          "title": "২০২৬ সালে স্বর্ণের দামে রেকর্ড অস্থিরতা, বদলেছে ১৬৩ বার",
+          "source": "Bangla Tribune",
+          "url": "https://www.banglatribune.com/business/industry-and-trade/991357/%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC-%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A7%87-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE%E0%A7%87-%E0%A6%B0%E0%A7%87%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%A1-%E0%A6%85%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%B0%E0%A6%A4%E0%A6%BE-%E0%A6%AC%E0%A6%A6%E0%A6%B2%E0%A7%87%E0%A6%9B%E0%A7%87"
+        },
+        {
+          "title": "দেশের বাজারে আজ যে দামে বিক্রি হচ্ছে সোনা",
+          "source": "RTV News",
+          "url": "https://rtvonline.com/economy/424587"
+        },
+        {
+          "title": "টানা তিন দফায় কমলো স্বর্ণের দাম, ভরিতে ১ হাজার ৪৯ টাকা",
           "source": "The Daily Ittefaq",
-          "url": "https://www.ittefaq.com.bd/829344/%E0%A6%AE%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AF%E0%A7%8B%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A7%80-%E0%A6%AD%E0%A6%BE%E0%A6%A4%E0%A6%BE-%E0%A6%AC%E0%A6%BE%E0%A7%9C%E0%A6%BE%E0%A6%A8%E0%A7%8B%E0%A6%B0-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%97-%E0%A6%A8%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE"
-        },
-        {
-          "title": "ভুয়া মুক্তিযোদ্ধাদের তালিকা থেকে বাদ দেওয়ার উদ্যোগ",
-          "source": "24 Live Newspaper",
-          "url": "https://www.bangla.24livenewspaper.com/post-167524"
-        },
-        {
-          "title": "তালিকা থেকে ভুয়া মুক্তিযোদ্ধা বাদ দেওয়া হবে: মুক্তিযুদ্ধমন্ত্রী",
-          "source": "দৈনিক এদিন",
-          "url": "https://dailyadin.com/cuntry/36829"
+          "url": "https://www.ittefaq.com.bd/828935/%E0%A6%9F%E0%A6%BE%E0%A6%A8%E0%A6%BE-%E0%A6%A4%E0%A6%BF%E0%A6%A8-%E0%A6%A6%E0%A6%AB%E0%A6%BE%E0%A7%9F-%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A7%8B-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A7%87%E0%A6%B0-%E0%A6%A6%E0%A6%BE%E0%A6%AE-%E0%A6%AD%E0%A6%B0%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A7%A7-%E0%A6%B9%E0%A6%BE%E0%A6%9C%E0%A6%BE%E0%A6%B0-%E0%A7%AA%E0%A7%AF"
         }
       ],
       "previousRank": null,
@@ -600,30 +590,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "today weather",
+      "title": "ইসরাইল",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 9,
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "Fri, 1 Jan 2027 16:00:00 -0800",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "Fri, 1 Jan 2027 22:00:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Today's weather update for Illinois",
-          "source": "Southern Illinoisan",
-          "url": "https://thesouthern.com/news/state-and-regional/weather-forecast-illinois-bloomington-decatur-mattoon/article_8b1674f7-1cec-5192-84a7-0f421698fe6f.html"
+          "title": "ইরানজুড়ে ব্যাপক হামলা শুরু করেছে যুক্তরাষ্ট্র ও ইসরায়েল, মোজতবা খামেনি প্রধান লক্ষ্য",
+          "source": "BBC",
+          "url": "https://www.bbc.com/bengali/articles/c6m223l83173o"
         },
         {
-          "title": "More snowfall, rainfall in Western Himalayas in the offing",
-          "source": "Deccan Herald",
-          "url": "https://www.deccanherald.com/india/more-snowfall-rainfall-in-western-himalayas-in-the-offing-4274636"
+          "title": "ট্রাম্পের বিরুদ্ধে আগামীকালই অভিশংসনের প্রস্তাব আনতে পারেন ডেমোক্র্যাট সদস্য",
+          "source": "প্রথম আলো",
+          "url": "https://www.prothomalo.com/world/usa/ndbla38avf"
         },
         {
-          "title": "Weather tomorrow January 2: IMD warns of very dense fog in Delhi, Punjab and UP, rain and snowfall in hill",
-          "source": "The Economic Times",
-          "url": "https://m.economictimes.com/news/new-updates/weather-tomorrow-today-january-2-imd-warns-of-very-dense-fog-in-delhi-punjab-and-up-rain-and-snowfall-in-hills-check-state-wise-forecast/articleshow/137228584.cms"
+          "title": "ইরানে ‘মাদার অব অল বোম্বস’ ফেলেছে যুক্তরাষ্ট্র, জানাল সেন্টকম",
+          "source": "দ্য ডেইলি স্টার বাংলা",
+          "url": "https://bangla.thedailystar.net/international/news-3995411"
         }
       ],
       "previousRank": null,
@@ -633,30 +623,30 @@
       "previousTrafficValue": null
     },
     {
-      "title": "iran",
+      "title": "efootball new year gift",
       "region": "Bangladesh",
       "geo": "BD",
       "rank": 10,
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "Fri, 1 Jan 2027 15:40:00 -0800",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "Fri, 1 Jan 2027 21:40:00 -0800",
       "description": "",
       "url": "https://trends.google.com/trending/rss?geo=BD",
       "relatedNews": [
         {
-          "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-          "source": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran"
+          "title": "Who should you pick from eFootball 2027 New Year’s Gift",
+          "source": "Yahoo Tech",
+          "url": "https://tech.yahoo.com/gaming/articles/pick-efootball-2027-gift-103952490.html"
         },
         {
-          "title": "US-Israeli attacks targeted Iran’s top leaders as well as suspected chemical weapons sites: Live updates",
-          "source": "CNN",
-          "url": "https://www.cnn.com/2027/01/01/world/live-news/us-iran-strikes"
+          "title": "eFootball Highlight Mid Season MVPs Pack: Know Who To Pick",
+          "source": "Sportsdunia",
+          "url": "https://www.sportsdunia.com/esports/efootball-highlight-mid-season-mvps-pack"
         },
         {
-          "title": "Israel tries to assassinate Iran Supreme Leader Mojtaba Khamenei, sources say",
-          "source": "Axios",
-          "url": "https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel"
+          "title": "eFootball New Years Gift Pack 2027: Know Who To Pick",
+          "source": "Sportsdunia",
+          "url": "https://www.sportsdunia.com/esports/efootball-new-years-gift-pack-2027"
         }
       ],
       "previousRank": null,

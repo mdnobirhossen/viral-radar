@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2027-01-02T02:36:08.177369+00:00",
+  "updatedAt": "2027-01-02T09:37:05.930732+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 27,
   "snapshots": [
-    {
-      "timestamp": "2026-12-26T06:30:35.133960+00:00",
-      "trends": [
-        {
-          "title": "seth meyers",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "julian strawther",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "martin short",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "charles bassey",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "anya taylor-joy",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "warriors game today",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "anderson cooper",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "paddy pimblett",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "stephen amell",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "iren",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "ঈশান কিষাণ",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "৬ জানুয়ারি",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "সংবাদ",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "kyle jamieson",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "কর্মচারী সুবিধা",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "নাটক",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "todd murphy",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "উড়োজাহাজ",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "নগদ",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "jack clayton",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "200+",
-          "trafficValue": 200
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-26T13:45:18.712825+00:00",
       "trends": [
@@ -3916,6 +3771,151 @@
           "rank": 10,
           "traffic": "200+",
           "trafficValue": 200
+        }
+      ]
+    },
+    {
+      "timestamp": "2027-01-02T09:37:05.930732+00:00",
+      "trends": [
+        {
+          "title": "coco gauff",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "united cup 2027",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "10000+",
+          "trafficValue": 10000
+        },
+        {
+          "title": "bobby fischer",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "newark liberty international airport",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "jiri lehecka",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "justin bieber",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "blade",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "paul giamatti",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "mayweather fight",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "karbala",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "kashmir avalanche",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "মন্ত্রী",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "robinio vaz hull city",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "গোপালগঞ্জ জেলা",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "13",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "bsf",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "দুর্নীতি দমন কমিশন",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "ক্যারেট",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ইসরাইল",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "efootball new year gift",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
         }
       ]
     }
