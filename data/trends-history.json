@@ -1,154 +1,9 @@
 {
-  "updatedAt": "2027-01-01T21:59:18.706158+00:00",
+  "updatedAt": "2027-01-02T02:36:08.177369+00:00",
   "source": "Google Trends RSS",
   "retentionDays": 7,
   "snapshotCount": 27,
   "snapshots": [
-    {
-      "timestamp": "2026-12-26T00:26:42.029184+00:00",
-      "trends": [
-        {
-          "title": "thunder vs timberwolves",
-          "geo": "US",
-          "rank": 1,
-          "traffic": "5000+",
-          "trafficValue": 5000
-        },
-        {
-          "title": "anfernee simons",
-          "geo": "US",
-          "rank": 2,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "khalil shakir",
-          "geo": "US",
-          "rank": 3,
-          "traffic": "20000+",
-          "trafficValue": 20000
-        },
-        {
-          "title": "glen powell",
-          "geo": "US",
-          "rank": 4,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "jean smart",
-          "geo": "US",
-          "rank": 5,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "kobe bryant",
-          "geo": "US",
-          "rank": 6,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "mardi gras 2027",
-          "geo": "US",
-          "rank": 7,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "zach allen",
-          "geo": "US",
-          "rank": 8,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "nfl officiating packers vs bears",
-          "geo": "US",
-          "rank": 9,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "tyler bass",
-          "geo": "US",
-          "rank": 10,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "australia vs new zealand",
-          "geo": "BD",
-          "rank": 1,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "bangladesh prime minister sheikh hasina",
-          "geo": "BD",
-          "rank": 2,
-          "traffic": "1000+",
-          "trafficValue": 1000
-        },
-        {
-          "title": "nrb bank stolen funds recovered",
-          "geo": "BD",
-          "rank": 3,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "bcb d3 trophy t20",
-          "geo": "BD",
-          "rank": 4,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "news",
-          "geo": "BD",
-          "rank": 5,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "এমপিওভুক্ত শিক্ষকদের পে স্কেল",
-          "geo": "BD",
-          "rank": 6,
-          "traffic": "500+",
-          "trafficValue": 500
-        },
-        {
-          "title": "oppo a7 ultra",
-          "geo": "BD",
-          "rank": 7,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        },
-        {
-          "title": "dada movie",
-          "geo": "BD",
-          "rank": 8,
-          "traffic": "100+",
-          "trafficValue": 100
-        },
-        {
-          "title": "শেখ ফজলুল করিম সেলিম",
-          "geo": "BD",
-          "rank": 9,
-          "traffic": "200+",
-          "trafficValue": 200
-        },
-        {
-          "title": "hbo max harry potter series",
-          "geo": "BD",
-          "rank": 10,
-          "traffic": "2000+",
-          "trafficValue": 2000
-        }
-      ]
-    },
     {
       "timestamp": "2026-12-26T06:30:35.133960+00:00",
       "trends": [
@@ -3916,6 +3771,151 @@
           "rank": 10,
           "traffic": "500+",
           "trafficValue": 500
+        }
+      ]
+    },
+    {
+      "timestamp": "2027-01-02T02:36:08.177369+00:00",
+      "trends": [
+        {
+          "title": "bradley cooper",
+          "geo": "US",
+          "rank": 1,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "rockets",
+          "geo": "US",
+          "rank": 2,
+          "traffic": "5000+",
+          "trafficValue": 5000
+        },
+        {
+          "title": "the hunger games",
+          "geo": "US",
+          "rank": 3,
+          "traffic": "2000+",
+          "trafficValue": 2000
+        },
+        {
+          "title": "scarlett johansson thriller streaming free",
+          "geo": "US",
+          "rank": 4,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "bad monkey season 2",
+          "geo": "US",
+          "rank": 5,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "ben stiller",
+          "geo": "US",
+          "rank": 6,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "shiloh hill",
+          "geo": "US",
+          "rank": 7,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "park bo young",
+          "geo": "US",
+          "rank": 8,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "سعید جلیلی",
+          "geo": "US",
+          "rank": 9,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "severance",
+          "geo": "US",
+          "rank": 10,
+          "traffic": "500+",
+          "trafficValue": 500
+        },
+        {
+          "title": "ছুটির তালিকা",
+          "geo": "BD",
+          "rank": 1,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "dare nijaat drama episode 43",
+          "geo": "BD",
+          "rank": 2,
+          "traffic": "1000+",
+          "trafficValue": 1000
+        },
+        {
+          "title": "weather today",
+          "geo": "BD",
+          "rank": 3,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "আজকের আবহাওয়া",
+          "geo": "BD",
+          "rank": 4,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "babar azam",
+          "geo": "BD",
+          "rank": 5,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "ভারত জাতীয় ক্রিকেট দল",
+          "geo": "BD",
+          "rank": 6,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "mahhi vij",
+          "geo": "BD",
+          "rank": 7,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "মুক্তিযোদ্ধা",
+          "geo": "BD",
+          "rank": 8,
+          "traffic": "200+",
+          "trafficValue": 200
+        },
+        {
+          "title": "today weather",
+          "geo": "BD",
+          "rank": 9,
+          "traffic": "100+",
+          "trafficValue": 100
+        },
+        {
+          "title": "iran",
+          "geo": "BD",
+          "rank": 10,
+          "traffic": "200+",
+          "trafficValue": 200
         }
       ]
     }
